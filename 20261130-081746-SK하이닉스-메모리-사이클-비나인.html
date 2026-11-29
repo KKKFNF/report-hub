@@ -1,0 +1,209 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SK하이닉스 메모리 사이클(비나인) — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261130-081746-SK하이닉스-메모리-사이클-비나인.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-avoid">⚪ 관망 · 회피 ⓘ</span><span class="tip"><div class="tp-h">⚪ 관망 · 회피 — 판정 방식: 결정카드(에이전트 명시)</div><div class="tp-r"><b>기준</b> 결론에 &#x27;매력 낮음/없음·회피&#x27;가 있거나, &#x27;진입 부적합·관망&#x27;이면서 대안 진입 구간이 전혀 없는 경우. = 진입 부적합.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 관망 · 손익비 1:4.11</div><div class="tp-c"><b>결론 발췌</b> 3Q26 분기 영업이익 83.3조·OPM 79.7%·부채비율 27%로 HBM 사이클 정점 실적. 그러나 지수 하락 국면+외국인 20일 -7.3조 순매도+직전 손절 이탈로 추격 부적합. 판정 &#x27;관망&#x27; — KOSPI 20일선 회복 후 1,010,000~1,050,000원 눌림에서만 조건부. 1차 목표 1,400,000원(진입상단 기준 손익비 1:3.2·현재가 기준 1:1.7). ※매수·매도 강요 아님, 참고용. ⓪ 실전 기준 [실측: scorecard.py --brief 2026-11-27 · 표본 523건] • 시장 국면: 하락(KOSPI 4,916 &lt; 20일선 5,154 &lt; 60일선 6,016, 20일 -14.2%·VKOSPI 58.4)…</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(결정카드): 관망</span><h1>SK하이닉스 메모리 사이클(비나인)</h1>
+<div class="meta">📊 benine · 2026-11-30 08:17 · 코드 000660</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (KIS 11-30 08:17)</div><div class="kpi-v">1,110,000원</div></div><div class="kpi"><div class="kpi-l">시총</div><div class="kpi-v">784.5조</div></div><div class="kpi"><div class="kpi-l">PER (후행)</div><div class="kpi-v">18.83</div></div><div class="kpi"><div class="kpi-l">PBR (후행)</div><div class="kpi-v">6.46</div></div><div class="kpi"><div class="kpi-l">손익비(진입가)</div><div class="kpi-v">1:4.11</div></div><div class="kpi"><div class="kpi-l">손익비(현재가)</div><div class="kpi-v">1:1.71</div></div><div class="kpi"><div class="kpi-l">목표가</div><div class="kpi-v">1,400,000원</div></div></div><div class="decision"><span class="dc fut-y">⚡ 선물 有 · 레버리지 가능</span><span class="dc">진입 1,010,000~1,050,000원 (지정가형, 도달 시 · KOSPI 20일선 회복 전 대기)</span><span class="dc dn">손절 940,000원</span><span class="dc up">목표 1,400,000원</span><span class="dc">손익비 진입 1:4.11 · 현재가 1:1.71 <span class="tt" tabindex="0"><span class="flag miss">⚠️ 본문 1:3.2</span><span class="tip"><div class="tp-h">본문 손익비와 계산 불일치</div><div class="tp-r">리포트 본문은 1:3.2로 적었지만 진입·손절·목표로 계산하면 1:4.11다. 허브는 계산값을 쓴다.</div></span></span></span><span class="dc">기간 스윙 8~16주</span><span class="dc-src">결정카드</span></div><div class="dc-l">📅 촉매: 2027-01말 4Q26 잠정실적 · HBM4 양산 · CES 2027</div><div class="dc-l">🛑 반증: 4Q26 연결 영업이익 &lt; 70조이면 논지 폐기 / 종가 940,000원 이탈 시 청산</div></div>
+
+<div class="body"><p>🚀 정밀 리서치 — SK하이닉스(000660)  ※선물 有 (비나인/deskhunter &#x27;반도체 메모리 사이클&#x27; 스크랩 기반 딥리서치)</p>
+<p>📌 한줄 결론: 3Q26 분기 영업이익 83.3조·OPM 79.7%·부채비율 27%로 HBM 사이클 정점 실적. 그러나 지수 하락 국면+외국인 20일 -7.3조 순매도+직전 손절 이탈로 추격 부적합. 판정 &#x27;관망&#x27; — KOSPI 20일선 회복 후 1,010,000~1,050,000원 눌림에서만 조건부. 1차 목표 1,400,000원(진입상단 기준 손익비 1:3.2·현재가 기준 1:1.7). ※매수·매도 강요 아님, 참고용.</p>
+<p>⓪ 실전 기준 [실측: scorecard.py --brief 2026-11-27 · 표본 523건]</p>
+<ul>
+<li>시장 국면: 하락(KOSPI 4,916 &lt; 20일선 5,154 &lt; 60일선 6,016, 20일 <span class="down">-14.2%</span>·VKOSPI 58.4) → &#x27;매수&#x27; 판정 불가</li>
+<li>종목 일중 변동폭(14일) 6.8% → 손절 하한 = 진입 상단에서 10.2%(1.5배) 이상 아래 · 60일 베타 1.53 · 1회 손실예산 자산 0.5%</li>
+<li>최근 카드 사후 실적(하락 국면 구간지정가): 목표 먼저 16% / 손절 먼저 80% · 지수 대비 목표 35%</li>
+<li>직전 카드 점검:</li>
+<li>2026-11-21 관망(진입 1,050,000·손절 940,000·목표 1,520,000) → 이후 최저 1,003,000·최고 1,212,000 · 손절 유지</li>
+<li>2026-11-22 관심(진입 1,000,000~1,050,000·손절 940,000·목표 1,300,000) → 손절 유지·목표 미도달</li>
+<li>이번에 달라진 사실: 없음(블로그 의견은 공시·실적 아님) → R8에 따라 판정 &#x27;관망&#x27;</li>
+<li>선물매도 점검: S0 선물 有·유동성 통과 / S1 하락 통과 / S2 60일선(1,473,800) 아래 통과 / 숏 기저율 손익비1.5 절대 63%·지수대비 44% / 근거 F3(직전 롱 손절 이탈)·A3(20·60일선 하회) 해당 — 상세 ⑥</li>
+</ul>
+<p>① 포착 신호 [실측: enrich.py·KIS 2026-11-30]</p>
+<ul>
+<li>거래대금 20일 평균 45,077억(초대형 유동성) · 현재가 1,110,000원</li>
+<li>추세: MA정배열 X(현재가&lt;MA20 1,174,450&lt;MA60 1,462,233, 역배열) · 20일 <span class="down">-24.6%</span> / 60일 <span class="down">-34.4%</span> · 52주 고점 2,987,000 대비 <span class="down">-62.8%</span>, 저점 525,000 대비 <span class="up">+111.4%</span></li>
+<li>자금: 외국인 20일 -72,673억(대량 순매도)·기관 <span class="up">+611</span>·개인 -2,260 → 외국인 이탈이 급락 주도</li>
+</ul>
+<p>② 사업·급락사유 [실측: DART 분기보고서 2026.09 접수 20261116001715]</p>
+<ul>
+<li>주력: DRAM·NAND 중심 메모리 반도체 100%(+ Foundry 병행). HBM(고대역폭메모리) 글로벌 선두 — AI 데이터센터향 서버DRAM·eSSD가 실적 견인</li>
+<li>급락 사유(검증): 개별 악재 아님. 메모리 피크아웃·채널 재고조정 공포의 섹터 동반 약세 [인용: 네이버 프리미엄 2026-11-29 &quot;메모리 부족은 그대로인데 SK하이닉스는 왜 고점에서 62% 내렸을까&quot;, 제민일보 2026-11-29 &quot;마이크론·샌디스크·SK하이닉스 동반 약세&quot;]. 호재(배당)도 공존 [인용: 제민일보 2026-11-27 &quot;14조원대 현금 배당&quot;]</li>
+<li>기대 vs 실체: 실적(ASP·OPM)은 실체. 급락은 &#x27;2027 가격·재고&#x27; 선제 공포 = 기대감 소멸. BNK는 &quot;내년 2~3분기 채널 재고조정·드라마틱한 가격 하락&quot; 베어뷰 [인용: BNK투자 2026-11-20 보유 1,050,000]. 블로거 추정(④·⑤ 분리)은 &#x27;과도한 공포&#x27; 해석</li>
+</ul>
+<p>③ 실적 (DART 연결 실측) 연간(조원·연결): 2023 매출 32.77 / OP -7.73 / 적자 → 2024 66.19 / 23.47 / 35.5% → 2025 97.15 / 47.21 / 48.6% [실측: 사업보고서 CFS] 분기(조원·연결·3개월): Q4&#x27;25 32.83 / 19.17 / 58.4% → Q1&#x27;26 52.58 / 37.61 / 71.5% → Q2&#x27;26 79.32 / 60.54 / 76.3% → Q3&#x27;26 104.62 / 83.33 / 79.7% [실측: 분기보고서 3개월치]</p>
+<ul>
+<li>YoY: 3Q26 OP 83.33조 vs 3Q25 11.38조 = <span class="up">+632%</span> · 매출 <span class="up">+328%</span> · 3Q 서프라이즈(컨센 77.0조 대비 <span class="up">+8.2%</span>)</li>
+<li>DRAM ASP <span class="up">+20%</span>후반 QoQ(HBM4 비중 확대)·NAND ASP <span class="up">+20%</span>중반 QoQ [실측: 분기보고서 &#x27;가격변동추이&#x27;]</li>
+<li>재무건전성(3Q26 연결): 부채총계 82.71조 / 자본총계 309.09조 → 부채비율 26.8%(2023 적자기 대비 대폭 개선). 9M26 영업활동현금흐름 145.63조(25FY 53.37조) → 이자보상배율 압도적(이자비용&lt;&lt;OP, 정밀치 미확인)</li>
+<li>검산: 분기합 Q1~Q3&#x27;26 OP 37.61<span class="up">+60.54</span><span class="up">+83.33</span>=181.48 ≈ 9M 누적 181.49 ✓</li>
+</ul>
+<p>[시점별 밸류에이션·RS — hist_valuation.py 실측]</p>
+<p>| 시점 | 평균주가 | PER | PBR | RS(지수대비) |</p>
+<p>| 2022 | 102,117 | 31.5배 | 1.11배 | <span class="down">-10.8%</span>p |</p>
+<p>| 2023 | 108,270 | n/a(적자) | 1.38배 | <span class="up">+64.8%</span>p |</p>
+<p>| 2024 | 179,077 | 6.2배 | 1.77배 | <span class="up">+45.0%</span>p |</p>
+<p>| 2025 | 309,114 | 5.0배 | 1.78배 | <span class="up">+247.0%</span>p |</p>
+<p>| 26 1Q | 870,644 | n/a | 3.67배 | <span class="up">+1.7%</span>p |</p>
+<p>| 26 2Q | 1,792,230 | n/a | 4.73배 | <span class="up">+220.6%</span>p |</p>
+<p>| 26 3Q | 1,775,452 | n/a | 3.99배 | <span class="down">-22.4%</span>p |</p>
+<p>| 26 4Q | 1,327,450 | n/a | n/a | <span class="down">-18.5%</span>p | 한줄 해석: 2025 PBR 1.78→2026 2Q 4.73으로 폭발적 리레이팅(RS <span class="up">+220%</span>p) 뒤, 3Q·4Q 디레이팅(4.73→3.99→현 2.49)·RS 음전환(-22.4→<span class="down">-18.5%</span>p)으로 시장 열위. &#x27;실적 피크 + 멀티플 선반납&#x27; 구조는 삼성과 동일, 낙폭(<span class="down">-62.8%</span>)은 더 큼</p>
+<p>④ 미래실적·컨센서스 [실측: stockeasy_consensus.py 수집 2026-11-30 · fnguide/naver/hankyung]</p>
+<ul>
+<li>목표가 컨센 평균 3,132,174원(최고 4,000,000/최저 1,050,000·23건) — 최근 &#x27;하향&#x27; 다수: 다올 2,000,000(11/24·하향)·키움 1,800,000(11/16·하향)·하나 2,800,000(11/12·하향)·BNK 1,050,000(11/20·보유·베어) vs 신한 3,000,000·메리츠 3,200,000 유지. 투자의견 Buy 22/NR 2/보유 1</li>
+<li>연간 컨센(조원·EPS원): FY26E 매출 363.2 / OP 283.8 / 순이익 254.9 / EPS 354,118(PER 3.1·ROE 100.6%) · FY27E 매출 578 / OP 464.0 / EPS 536,292(PER 2.1) · FY28E OP 505.5</li>
+<li>분기 컨센: 4Q26 매출 127.4조 / OP 102.8조 / 순이익 76.6조 [naver]</li>
+<li>컨센 추이(R10): FY26 OP 283.8조 ← 3M전 266.6조(<span class="up">+6.4%</span> 상향)·6M전 255.9조 → 이익 컨센은 상향 중(삼성과 반대). 목표가만 디레이팅으로 하향</li>
+<li>달성 가능성: 中~高 — 3Q 서프라이즈(83.3조)·OP 컨센 상향으로 4Q 102.8조 런레이트 정합. 리스크는 2027 가격(BNK 재고조정 베어). FY27 OP 464조는 HBM4 램프·가격 유지 가정 의존</li>
+</ul>
+<p>⑤ 밸류에이션·목표가</p>
+<ul>
+<li>현 멀티플: Fwd PER 3.1배(FY26 EPS 354,118) / Fwd PBR ≈ 2.49배(현재가÷3Q26 BPS 445,284) [실측]. ※enrich PBR 6.46은 구 BPS 171,751 기준 — 시점 BPS로 보면 2.49배</li>
+<li>과거 밴드: PBR 2022~2025 1.11~1.78배 대비 현재 2.49배는 &#x27;밴드 상단 위&#x27;, 2026 피크 4.73배 대비로는 할인. 적자기(2023) 없이 ROE 100%대인 현 국면과 과거 밴드 단순비교엔 한계</li>
+<li>[블로거 추정·인용: deskhunter 2026-11-30] SK하이닉스 P/B-ROE 과거평균 대비 현재 17% 할인·내년말 42% 할인, 28년 피크아웃 선반영. → 블로거 개인 추정, DART 실측 아님</li>
+<li>자체 목표가 산식: Base = FY26 EPS 354,118 × 보수 PER 5배 ≈ 1,770,590원 또는 FY27 BPS(ROE 68% 반영 급증) × 보수 PBR → 1차 목표 1,400,000원(<span class="up">+26%</span>·디레이팅·가격불확실성 할인). 2차 1,800,000원(키움 목표)</li>
+<li>증권사 목표가 병기: 평균 3,132,174 / 최근 보수 cluster 1,800,000~2,000,000·베어 1,050,000 / 자체 Base 1,400,000(가장 보수적 할인치)</li>
+</ul>
+<p>⑥ 진입전략·손익비 (선물 有)</p>
+<ul>
+<li>위치: 현재가 1,110,000 &lt; MA20 1,174,450 &lt; MA60 1,462,233(역배열), 52주 고점 <span class="down">-62.8%</span>·저점 <span class="up">+111%</span>. 지지 20일 저가 1,030,000·최근 저점 1,003,000·52주 저점 525,000 / 저항 MA20 1,174,450·MA60 1,462,233</li>
+<li>손익비(진입 상단 1,050,000 기준): 상승여력 33.3%(1,400,000) ÷ 하락폭 10.5%(손절 940,000) = 1:3.2 · 현재가 기준 1:1.7 · 손익분기 승률 24% vs 최근 실제 16%(브리프, 지수대비 35%)</li>
+<li>손절: 940,000원 = 진입 상단 대비 <span class="down">-10.5%</span> = 일중 변동폭의 1.5배(하한 충족). 최근 저점 1,003,000 아래</li>
+<li>진입 조건(지정가형): 1,010,000~1,050,000원 도달 시 — 단 KOSPI 20일선 회복 전까지 대기. 눌림 없이 오르면: 1,174,000원(MA20) 종가 회복 확인 시 소량 접근, 아니면 추격 안 함</li>
+<li>선물 실측 [futures_quote.py 2026-11-30]: 사용 월물 A50612·최종거래일 2026-12-10(D-8거래일) / 선물가 1,111,000원·베이시스 <span class="up">+0.09%</span> / 20일 평균 명목 45,274억·1일 체결 상한 4,527억 / 유동성 판정 통과 / 증거금률 미확인. 만기 임박(8거래일) → 스윙은 차근월물 롤오버 필요</li>
+<li>선물매도 점검: 해당 없음(카드 미작성) — S0·S1·S2 통과 및 근거 F3·A3 성립하나, 현재가가 MA20 아래 과매도권이라 추격매도 금지(S2)·매도진입 구간(반등) 밖(S4). 숏은 MA20(약 1,174,000) 반등 실패 확인 시에만 &#x27;매도관심&#x27;으로 재검토</li>
+</ul>
+<p>⑧ 산업·제품 바텀업 모델</p>
+<ul>
+<li>9-1 제품분해: 반도체(DRAM·NAND) 100% — 단일 부문(9M26 매출 236.51조) [실측: dart_biz]</li>
+<li>9-4 단가: DRAM ASP <span class="up">+20%</span>후반 QoQ·NAND <span class="up">+20%</span>중반 QoQ(3Q26, HBM4·eSSD 믹스) [실측]</li>
+<li>9-7 바텀업(4Q26 분기 OP 중심): Base = 컨센 102.8조(HBM4 램프·가격 유지) / Bear = 채널 재고조정·DDR 약세로 70조↓ / Bull = 서버DRAM 강세 지속 115조↑</li>
+<li>민감도: DRAM ASP <span class="down">-10%</span> → 분기 OP 약 -15~20조(메모리 단일 레버리지)</li>
+<li>결론 문장: 4Q26 연결 영업이익 ≥ 90조(Base)이면 사이클 지속·조건부 접근 유지, &lt; 70조(Bear)이면 피크아웃·재고조정 논지 폐기</li>
+</ul>
+<p>⑦ 촉매·반증·이벤트</p>
+<ul>
+<li>촉매 캘린더: 2027-01 말 4Q26 잠정실적(법정기한) / HBM4 양산·공급계약 뉴스 / 2027-01 CES 2027 / 분기보고서 법정기한</li>
+<li>반증 3개: ①4Q26 연결 영업이익 &lt; 70조이면 논지 폐기·청산 ②종가 940,000원 이탈 시 청산 ③FY27 OP 컨센 10% 이상 하향 전환(현 상향 추세 꺾이면) 시 목표가 하향</li>
+<li>이벤트 매트릭스: 4Q 실적 [쇼크&lt;70조→청산/인라인 70~103조→보유/서프 &gt;103조→추가검토] × 당일 [갭하락→분할/보합→관망/갭상승→추격금지]</li>
+<li>확률가중 시나리오(현재가 1,110,000 기준·브리프 Bear 기저율 46%에서 출발):</li>
+<li>Bear 42% | 재고조정·피크아웃 확인, PBR 1.8배권 | 820,000원(<span class="down">-26.1%</span>)</li>
+<li>Base 40% | HBM 사이클 지속·멀티플 바닥 | 1,400,000원(<span class="up">+26.1%</span>)</li>
+<li>Bull 18% | 서버DRAM 재강세·센티 전환 | 1,800,000원(<span class="up">+62.2%</span>)</li>
+<li>기대수익(시나리오 가격) = <span class="up">+10.7%</span> / 기대수익(손절 적용, 브리프 목표16%·손절80%) = 0.16×33.3 − 0.80×10.5 = <span class="down">-3.1%</span> → 하락 국면 음(-)의 기댓값 = 관망 근거</li>
+<li>수급·유동성: 외국인 20일 -72,673억(대량)·기관 <span class="up">+611</span> / 20일 평균 거래대금 45,077억 → 1일 체결 상한(10%) 약 4,508억</li>
+<li>거래 제약·오버행(R9): 시장조치·관리종목·거래정지·신용불가 해당 없음 / 미상환 CB·BW·진행 중 유상증자 없음(보통주) [확인: 분기보고서 2026.09 접수 20261116001715]</li>
+<li>컨센 방향(R10): FY26 OP 3M전 대비 <span class="up">+6.4%</span> 상향 → 이익 추세는 우호적이나 디레이팅으로 목표가 보수 적용(PER 5배)</li>
+<li>포지션 사이징: 자산의 4.8% = min(손실예산 0.5%÷손절폭 10.5%=4.8% / Bear 손실 한도 6.8% / 집중 50% / 이벤트 전 25%)</li>
+</ul>
+<p>⚠️ 리서치 참고용, 매수/매도 강요 아님. 블로거·증권사 추정치는 &#x27;추정&#x27; 명시. 실측 못한 값은 &#x27;미확인&#x27;. [미확인 목록] 이자비용 정밀치·이자보상배율 수치 / 선물 위탁증거금률 / 2027 DRAM 가격 경로 [출처] DART 분기보고서 2026.09(접수 20261116001715)·사업보고서 2025.12(접수 20260317000635) / stockeasy_consensus 2026-11-30 / KIS·enrich 2026-11-30 / deskhunter 블로그(m.blog.naver.com/deskhunter/224497441649) [검산] 분기합 181.48≈9M누적 181.49 ✓ / 손익비 산식 헤더·본문 1:3.2 일치 / 시나리오 확률합 100% ✓</p>
+<p>&lt;!-- hub:enrich:begin --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-11-30 08:17 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 1,110,000원 (<span class="up">+0.0%</span>) · 시총 784.55조 · 5일 <span class="up">+2.3%</span> / 20일 <span class="down">-24.6%</span> / 60일 <span class="down">-34.4%</span></li>
+<li>MA5 1,092,200원 / MA20 1,174,450원 / MA60 1,462,233원 → MA20 이격 <span class="down">-5.5%</span> · MA60 이격 <span class="down">-24.1%</span></li>
+<li>52주 고 2,987,000원 / 저 525,000원 → 고점 대비 <span class="down">-62.8%</span> · 20일 고 1,398,000원 / 저 1,030,000원</li>
+<li>후행 PER 18.83 / PBR 6.46 (EPS 58,955원 · BPS 171,751원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 43,226.2억 (5일 30,697.7억)</li>
+<li>외국인 순매수 5일 589.8억 / 20일 -72,672.9억 · 기관 5일 -3,464.2억 / 20일 611.0억 · 개인 20일 -2,260.3억</li>
+<li>개별주식선물: ⚡ 상장 (A50612) → 레버리지 가능</li>
+<li>공매도 비중: 당일 0.00% (공매도 0주 · 0.0억) · 5일 평균 1.15% / 20일 평균 2.47% → 감소 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 7.12% (11/04) · 판정: 특이 없음 · 잔고는 KIS 미제공(거래량 비중 기준, 41영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 1,400,000원 (<span class="up">+26.1%</span>) ÷ 하방 940,000원 (−15.3%) = <strong>1:1.71</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 15.3% = <strong>자산의 3.3%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 3.3%</strong></li>
+<li>유동성 참고: 20일 ADV 43,226.2억 · 1일 소화 한도는 ADV의 10%(4322.62억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 15.3% · ATR14 66,643원 (손절폭/ATR 2.6배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 15.3% = ATR14 × 2.6배 → <strong>느슨(⚠️ 3×ATR 초과 또는 12%↑)</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 1,010,035원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:2.90</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p class="note">출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</p>
+<p>&lt;!-- hub:enrich:end --&gt;</p>
+<p><span id="card-000660"></span>📋 결정카드 — SK하이닉스(000660) 판정: 관망 선물: 有 현재가: 1,110,000원 진입: 1,010,000~1,050,000원 (지정가형, 도달 시 · KOSPI 20일선 회복 전 대기) 손절: 940,000원 목표: 1차 1,400,000원 (2차 1,800,000원) 손익비: 1:3.2 기간: 스윙 8~16주 촉매: 2027-01말 4Q26 잠정실적 · HBM4 양산 · CES 2027 반증: 4Q26 연결 영업이익 &lt; 70조이면 논지 폐기 / 종가 940,000원 이탈 시 청산 지수조건: KOSPI 20일선 회복 후 요구승률: 24% (=1÷(1<span class="up">+3.2</span>)) vs 최근 실제 16% 직전카드: 2026-11-23 관망 → 손절 유지·목표 미도달 검증: ✅5 ⚠️2 ❌0 | 손절 거리 1.5배 · 손익비 1:3.2(구간 상단)/1:1.7(현재가) · 요구 승률 24% vs 최근 16% · 비중 상한 4.8%</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
