@@ -1,0 +1,115 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>이엘씨 — 종목</title><style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--up:#ff6b6b;--dn:#6aa8ff;--s1:#c98500;--s2:#9085e9;--s3:#b4bac4}
+*{box-sizing:border-box}
+body{font:15px/1.6 -apple-system,'Apple SD Gothic Neo',system-ui,'Segoe UI',sans-serif;max-width:1400px;margin:0 auto;padding:20px 14px 60px;color:var(--tx);background:var(--bg)}
+a{color:inherit;text-decoration:underline;text-decoration-color:#4a5262;text-underline-offset:3px}
+a:hover{text-decoration-color:var(--tx)}
+.head{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 20px;margin-bottom:12px}
+h1{font-size:22px;margin:0 0 2px;letter-spacing:-.3px}
+h2{font-size:16px;margin:24px 0 8px}
+.sub{color:var(--mut);font-size:13px}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.nav a{background:var(--card2);padding:6px 12px;border-radius:9px;text-decoration:none;font-size:13.5px;border:1px solid var(--bd)}
+.nav a.on{border-color:var(--tx)}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.stat{background:var(--card2);border:1px solid var(--bd);border-radius:9px;padding:5px 11px;font-size:12.5px;color:var(--mut)}
+.stat b{color:var(--tx);font-size:14px;font-weight:600}
+.box{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 16px;margin-bottom:12px}
+.box ul{margin:4px 0;padding-left:18px}
+.box li{margin:3px 0;font-size:14px}
+.tw{overflow:auto;border:1px solid var(--bd);border-radius:12px;background:var(--card);max-height:80vh}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:12.5px;white-space:nowrap}
+th,td{padding:6px 8px;border-bottom:1px solid var(--bd);text-align:right}
+th{position:sticky;top:0;background:var(--card2);color:var(--mut);font-weight:600;font-size:11.5px;line-height:1.35;cursor:pointer;z-index:2;user-select:none}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--card);z-index:1}
+th:first-child{z-index:3;background:var(--card2)}
+td.l,th.l{text-align:left}
+td.w{white-space:normal;min-width:260px;max-width:460px;text-align:left;color:var(--mut);font-size:12.5px}
+tr.hid{display:none}
+.up{color:var(--up)}.dn{color:var(--dn)}.mut{color:var(--mut)}
+.bdg{display:inline-block;font-size:11px;line-height:1.5;padding:0 6px;border-radius:6px;border:1px solid var(--bd);color:var(--mut);margin-left:5px}
+.bdg.c{color:var(--tx);border-color:#5a6373}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{background:var(--card);border:1px solid var(--bd);color:var(--mut);padding:4px 11px;border-radius:18px;font-size:12.5px;cursor:pointer;user-select:none}
+.chip.on{border-color:var(--tx);color:var(--tx)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:820px){.grid2{grid-template-columns:1fr}body{padding:12px 8px 50px}td:first-child .bdg{display:none}}
+.chart{position:relative;min-height:200px}
+.chart svg{display:block}
+.chart .grid{stroke:var(--bd);stroke-width:1}
+.chart .ax{fill:var(--mut);font-size:11px}
+.chart .cross{stroke:var(--mut);stroke-width:1;stroke-dasharray:3 3}
+.tip{position:absolute;top:6px;left:50px;background:var(--card2);border:1px solid var(--bd);border-radius:8px;padding:6px 9px;font-size:12px;pointer-events:none;white-space:nowrap}
+.lg{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--mut);margin:2px 0 6px}
+.sw{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:5px}
+.foot{color:var(--mut);font-size:12.5px;margin-top:18px;line-height:1.7}
+.foot b{color:var(--tx);font-weight:600}
+h3{font-size:13.5px;margin:14px 0 6px;color:var(--mut);font-weight:600}
+.base{color:var(--mut);font-size:12.5px;margin:1px 0 7px}
+.box li.ev{font-size:14.5px}
+.tw.fit{max-height:none}
+code{font-size:12px;background:var(--card2);padding:1px 4px;border-radius:4px}
+.agent h3{margin:10px 0 4px;color:var(--tx)}
+.agent ul{margin:2px 0 6px}
+.agent h4{font-size:13px;margin:10px 0 2px;color:var(--mut);font-weight:600}
+.agent p{margin:4px 0}
+td.w2{white-space:normal;min-width:170px;max-width:330px;text-align:left;font-size:12.5px}
+.warn{border-color:#8a6a2a}
+tr.grp td{background:var(--card2);color:var(--mut);font-size:12px;padding:4px 8px}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px;margin:8px 0}
+.kv>div{background:var(--card2);border:1px solid var(--bd);border-radius:9px;padding:8px 11px;font-size:12.5px;color:var(--mut)}
+.kv b{color:var(--tx);font-size:14px;font-weight:600}
+.doc{max-width:900px}
+.doc h2{font-size:17px;margin:28px 0 8px;padding-top:6px;border-top:1px solid var(--bd)}
+.doc h3{font-size:14.5px;color:var(--tx);margin:16px 0 6px}
+.doc p,.doc li{font-size:14.5px;line-height:1.75}
+.doc ul,.doc ol{padding-left:20px;margin:4px 0 10px}
+.doc blockquote{margin:8px 0;padding:6px 12px;border-left:3px solid var(--bd);color:var(--mut);font-size:13.5px}
+.doc table{white-space:normal;font-size:13px}
+.doc td,.doc th{text-align:left}
+details{margin:6px 0}
+details>summary{cursor:pointer;color:var(--mut);font-size:13.5px;padding:4px 0}
+details[open]>summary{color:var(--tx)}
+.tag{display:inline-block;font-size:10.5px;line-height:1.5;padding:0 5px;border-radius:5px;border:1px solid var(--bd);color:var(--mut);margin-left:4px;vertical-align:1px;white-space:nowrap}
+.ins .call{font-size:16.5px;font-weight:600;line-height:1.55;margin:2px 0 6px}
+.ins h4{font-size:13px;margin:12px 0 2px;color:var(--mut);font-weight:600}
+.ins p{margin:4px 0;font-size:14px}
+.ins details{border-top:1px solid var(--bd);margin:0;padding:7px 0}
+.ins>details:first-child{border-top:0;padding-top:0}
+.ins details>summary{color:var(--tx);font-size:14px;padding:1px 0;line-height:1.6}
+.ins details details{border-top:0;padding:2px 0}
+.ins details details>summary{color:var(--mut);font-size:12.5px}
+.st{display:inline-block;font-size:12px;line-height:1.6;padding:0 8px;border-radius:7px;border:1px solid #5a6373;margin:0 6px 0 6px;white-space:nowrap}
+li>.st:first-child{margin-left:0}
+.st.up{color:var(--up);border-color:var(--up)}.st.dn{color:var(--dn);border-color:var(--dn)}.st.mut{color:var(--mut);border-color:var(--bd)}
+</style></head><body><div class="nav"><a href="sectors.html">섹터 지도</a><a href="sectors-registry.html">분류 검토</a><a href="index.html">허브 전체 목록</a></div><div class="head"><h1>이엘씨 <span class="mut" style="font-size:15px">041520</span></h1><div class="sub"><a href="sectors-general.html">일반(미분류)</a> · 미분류 · 종가 11,290 (2026-11-30) · 시총 1,376억</div><div class="stats"><div class="stat">1일 <b class="up">+5.4%</b></div><div class="stat">5일 <b class="up">+13.0%</b></div><div class="stat">20일 <b class="dn">-3.6%</b></div><div class="stat">60일 <b class="up">+0.4%</b></div><div class="stat">250일 <b class="up">+64.3%</b></div><div class="stat">섹터 대비(20일) <b class="dn">-3.5%p</b></div><div class="stat">52주 고점 대비 <b>-14%</b></div></div></div><h2>에이전트 판단</h2><div class="box ins"><b>판정 없음</b> — 증권사 추정치가 없어 판정하지 않는다. 자리는 네 칸에 들지 않는다(배수 가운데).<ul><li class="mut">이엘씨(미분류): 종가 11,290원 · 시총 1,376억. 1일 +5.4% · 20일 -3.6% · 60일 +0.4% · 120일 +25.4%, 52주 고점 대비 -14%. 섹터 평균 대비 20일 -3.5%p · 60일 +7.8%p</li><li class="mut">이엘씨 실적: 최근 4분기 합계 영업이익 108억(한 분기 전의 합계 36억 대비 +198.6%)</li><li class="mut">이엘씨 배수: 시총 ÷ 최근 4분기 영업이익 12.8배 — 자기 과거 43개월 가운데 아래에서 56% 위치(중앙값 10.1배 · 최저 4.3배 · 최고 46.4배). 자기 중앙값 배수로 보면 지금 시총은 영업이익 136억에 해당한다(최근 4분기 대비 +26%)</li><li class="mut">이엘씨 자리: 네 칸에 들지 않는다(배수 가운데) — 추정치 없음</li><li class="mut">이엘씨 허브 카드(2026-11-30, 관심): 기준가 10,710원 · 손절 8,500원 · 목표 12,100원</li></ul></div><h2>허브 카드</h2><div class="tw fit"><table><thead><tr><th class="l">판정</th><th class="l">작성일</th><th>기준가</th><th>손절가</th><th>목표가</th><th>허브 현재가</th><th>기준가 대비</th><th>작성 뒤<br>(기준일까지)</th><th>섹터 대비</th><th class="l">구분</th></tr></thead><tbody><tr><td class="l">관심</td><td class="l">2026-11-30</td><td data-v="10710">10,710</td><td data-v="8500">8,500</td><td data-v="12100">12,100</td><td data-v="11290">11,290</td><td class="up" data-v="0.05415">+5.4%</td><td class="mut" data-v="">-</td><td class="mut" data-v="">-</td><td class="l">-</td></tr></tbody></table></div><div class="base">서우테크놀로지 &#x27;스트립그라인더&#x27; 매출이 2026년 연결 영업흑전(9M 영업이익 99.6억, OPM 20%)을 이끈 &#x27;실체 있는&#x27; 턴어라운드. 다만 ①선물 미상장→레버리지 불가(현물 스윙만) ②하락장(KOSPI 20일선 아래) ③저유동성(20일 평균 거래대금 2.3억)  <a href="20261130-081539-이엘씨-041520-첨단패키징-그라인더.html">허브 리포트 열기</a></div><div class="grid2"><div class="box"><h2 style="margin-top:0">주가 · 섹터 · 코스피 (시작 = 100)</h2><div class="lg"><span><span class="sw" style="background:var(--s1)"></span>이엘씨</span><span><span class="sw" style="background:var(--s2)"></span>일반(미분류)(동일가중)</span><span><span class="sw" style="background:var(--s3)"></span>코스피</span></div><div class="chart" id="c1"></div></div><div class="box"><h2 style="margin-top:0">상대강도 — 종목 ÷ 섹터 (시작 = 100)</h2><div class="base">올라가면 섹터보다 강하고 내려가면 약하다.</div><div class="chart" id="c2"></div></div></div><h2>기대와 밸류에이션</h2><div class="base">시총 ÷ 최근 4분기 영업이익(3Q26까지) 12.8배 — 2017-03 이후 월말 43개 가운데 아래에서 56% 위치(범위 4.3~46.4배, 가운데 10.1배). 과거 시총은 기준일 시총 × 수정주가 비율로 어림했다.</div><div class="base">자리: 네 칸에 들지 않는다 — 배수 위치가 가운데다. 실적 +198.6% · 배수 위치 56% · 추정치 없음.</div><div class="foot"><b>읽는 법.</b> 수익률은 주가 기준일까지다. 허브 현재가는 허브가 장중에 갱신한 값이라 기준일 종가와 다를 수 있다. 이 화면은 허브 종목과 A등급 섹터 종목은 매일, 그 밖의 종목은 판정·분류가 바뀐 날과 매주 금요일에 다시 올린다 — 위의 종가 날짜가 이 화면의 기준일이다. 에이전트 분류·순차 점검·주장은 섹터 에이전트가 만든 것이고 허브 결정카드의 판정을 바꾸지 않는다.</div><script>var D={"days":[20251121,20251124,20251125,20251126,20251127,20251128,20251201,20251202,20251203,20251204,20251205,20251208,20251209,20251210,20251211,20251212,20251215,20251216,20251217,20251218,20251219,20251222,20251223,20251224,20251226,20251229,20251230,20260102,20260105,20260106,20260107,20260108,20260109,20260112,20260113,20260114,20260115,20260116,20260119,20260120,20260121,20260122,20260123,20260126,20260127,20260128,20260129,20260130,20260202,20260203,20260204,20260205,20260206,20260209,20260210,20260211,20260212,20260213,20260219,20260220,20260223,20260224,20260225,20260226,20260227,20260303,20260304,20260305,20260306,20260309,20260310,20260311,20260312,20260313,20260316,20260317,20260318,20260319,20260320,20260323,20260324,20260325,20260326,20260327,20260330,20260331,20260401,20260402,20260403,20260406,20260407,20260408,20260409,20260410,20260413,20260414,20260415,20260416,20260417,20260420,20260421,20260422,20260423,20260424,20260427,20260428,20260429,20260430,20260504,20260506,20260507,20260508,20260511,20260512,20260513,20260514,20260515,20260518,20260519,20260520,20260521,20260522,20260526,20260527,20260528,20260529,20260601,20260602,20260604,20260605,20260608,20260609,20260610,20260611,20260612,20260615,20260616,20260617,20260618,20260619,20260622,20260623,20260624,20260625,20260626,20260629,20260630,20260701,20260702,20260703,20260706,20260707,20260708,20260709,20260710,20260713,20260714,20260715,20260716,20260720,20260721,20260722,20260723,20260724,20260727,20260728,20260729,20260730,20260731,20260803,20260804,20260805,20260806,20260807,20260810,20260811,20260812,20260813,20260814,20260818,20260819,20260820,20260821,20260824,20260825,20260826,20260827,20260828,20260831,20260901,20260902,20260903,20260904,20260907,20260908,20260909,20260910,20260911,20260914,20260915,20260916,20260917,20260918,20260921,20260922,20260923,20260928,20260929,20260930,20261001,20261002,20261006,20261007,20261008,20261012,20261013,20261014,20261015,20261016,20261019,20261020,20261021,20261022,20261023,20261026,20261027,20261028,20261029,20261030,20261102,20261103,20261104,20261105,20261106,20261109,20261110,20261111,20261112,20261113,20261116,20261117,20261118,20261119,20261120,20261123,20261124,20261125,20261126,20261127,20261130],"px":[100.0,101.9,102.34,105.27,103.95,104.98,103.66,112.45,110.69,110.69,111.42,111.86,108.49,108.35,109.66,109.52,109.37,106.3,106.73,106.44,106.44,103.51,104.39,105.71,105.42,103.95,104.69,105.27,106.44,106.3,105.27,104.69,103.81,101.02,103.81,102.78,103.07,99.41,99.85,102.49,98.24,96.78,98.39,102.78,102.49,101.02,100.59,100.44,96.63,97.51,98.1,96.78,95.61,103.07,102.93,110.25,113.91,112.01,112.74,112.74,115.23,118.16,122.25,126.5,121.82,115.08,108.05,112.3,112.45,107.61,110.98,114.2,112.45,113.18,113.32,115.96,120.06,119.47,120.79,120.79,130.01,132.21,129.14,130.31,125.48,125.04,134.11,126.21,131.77,130.89,131.63,132.65,136.9,149.78,149.63,152.71,155.34,157.54,159.0,156.22,169.55,164.86,163.84,169.99,166.18,179.5,188.73,184.77,193.27,174.52,175.84,175.7,172.33,171.89,170.72,182.72,173.5,179.94,180.23,177.45,183.02,183.46,174.67,162.52,152.56,145.83,134.7,136.31,134.11,131.77,121.52,130.16,130.75,139.82,140.85,134.7,131.48,133.97,132.36,131.77,130.6,117.13,118.74,117.57,118.01,121.52,122.99,126.35,120.35,117.28,121.23,119.91,118.45,118.89,123.72,119.91,122.99,128.7,129.58,130.45,129.87,135.29,134.7,128.4,136.16,129.43,119.33,122.99,135.43,139.82,153.59,160.47,159.59,158.71,166.03,166.76,169.4,167.64,186.53,182.28,181.84,175.55,163.84,159.74,161.05,160.76,161.05,163.25,164.57,164.57,166.91,161.49,163.69,172.18,166.18,174.23,172.33,173.94,168.96,171.16,171.3,177.31,179.36,183.6,182.14,184.33,183.02,184.33,184.92,189.02,190.63,191.07,186.38,188.73,183.16,184.48,184.19,174.23,178.04,178.33,171.45,176.28,171.3,169.4,166.03,168.08,172.04,168.08,162.23,171.45,169.84,170.28,167.64,166.03,163.1,170.13,172.62,172.91,177.45,155.93,154.03,159.3,158.57,147.88,146.27,146.27,146.27,145.68,156.81,165.3],"sec":[100.0,99.65,99.88,102.33,102.73,104.74,104.74,105.84,107.33,107.94,107.14,107.16,107.09,108.7,109.6,109.54,108.6,106.62,105.67,104.35,106.01,106.71,105.52,105.65,105.45,106.84,106.29,106.85,108.12,107.76,107.28,107.06,108.02,107.76,107.2,106.52,107.39,106.98,107.7,109.92,109.59,110.97,112.42,113.99,115.16,115.93,118.26,117.86,115.1,117.63,118.03,115.96,113.56,116.41,116.84,117.83,118.69,119.14,120.67,120.92,121.41,121.7,121.42,120.4,119.77,116.35,103.93,112.11,114.25,110.3,113.58,115.26,115.96,117.29,116.72,117.7,118.95,117.73,119.27,114.5,115.91,118.19,118.07,117.97,115.16,112.12,116.68,112.6,113.82,112.86,110.94,114.32,113.46,115.35,115.44,117.68,119.46,120.96,121.65,122.97,122.86,123.61,123.25,124.87,125.84,124.81,123.34,121.98,121.67,118.12,117.99,119.43,115.85,113.56,111.49,112.7,109.23,107.14,105.85,102.88,105.59,109.7,109.33,107.08,104.74,101.15,97.14,95.63,95.02,93.24,86.73,90.37,90.31,92.75,94.45,95.55,96.48,98.22,96.25,92.48,89.97,85.3,87.22,86.16,83.33,88.25,87.37,88.81,86.5,86.65,86.46,86.81,83.77,82.49,85.63,82.78,81.33,84.53,82.97,80.15,80.79,81.11,84.89,82.5,83.96,80.43,76.08,76.77,81.09,82.88,86.55,88.13,87.85,88.28,90.86,92.07,92.0,91.86,93.94,92.09,90.1,91.19,88.19,89.0,89.86,90.34,90.43,90.93,90.71,89.93,88.04,87.0,88.71,88.8,88.74,89.49,89.79,89.77,89.0,89.08,89.42,91.1,91.39,90.57,91.97,93.14,94.9,95.11,96.52,98.2,97.92,98.51,97.03,95.45,91.69,90.51,90.34,85.44,89.07,91.04,90.55,91.8,90.51,90.27,88.72,89.3,90.55,87.97,85.7,86.89,85.47,86.08,83.97,80.26,80.91,83.57,85.42,84.21,84.23,82.2,80.88,82.64,84.86,81.51,80.04,82.46,80.8,81.71,87.54,90.89],"kospi":[100.0,99.81,100.12,102.79,103.47,101.9,101.74,103.68,104.75,104.55,106.4,107.83,107.53,107.31,106.68,108.15,106.16,103.79,105.27,103.67,104.34,106.56,106.85,106.63,107.17,109.53,109.37,111.84,115.68,117.45,118.11,118.14,119.02,120.02,121.78,122.57,124.51,125.63,127.29,126.8,127.42,128.53,129.5,128.45,131.96,134.19,135.5,135.58,128.45,137.24,139.39,134.01,132.07,137.5,137.59,138.96,143.31,142.92,147.34,150.74,151.72,154.92,157.89,163.69,162.05,150.31,132.19,144.91,144.94,136.3,143.58,145.59,144.9,142.41,144.03,146.38,153.77,149.57,150.03,140.29,144.14,146.43,141.71,141.15,136.96,131.12,142.18,135.83,139.55,141.45,142.6,152.4,149.95,152.05,150.75,154.88,158.08,161.58,160.69,161.4,165.79,166.56,168.06,168.06,171.67,172.35,173.64,171.25,180.03,191.64,194.38,194.59,203.0,198.36,203.57,207.13,194.46,195.06,188.71,187.09,202.83,203.66,208.85,213.55,212.43,219.97,228.08,228.42,224.21,211.78,194.24,210.13,200.63,201.49,210.82,221.79,226.47,230.05,235.23,234.93,236.54,212.91,219.84,231.76,218.29,217.86,219.98,215.49,198.48,209.91,208.95,198.7,188.07,189.24,194.02,176.65,177.95,189.05,177.01,169.11,175.12,176.41,184.18,173.64,175.33,156.33,146.97,145.16,171.17,162.39,165.03,171.24,163.4,162.43,163.49,164.68,170.74,176.82,181.09,178.29,167.94,177.84,179.41,173.8,174.99,176.69,179.39,176.19,176.99,177.4,170.32,170.75,173.55,181.54,180.48,183.0,182.54,179.33,173.47,171.99,174.35,174.28,178.92,181.86,182.13,183.76,178.8,178.31,177.46,180.92,181.76,180.14,176.58,171.96,165.68,156.63,155.94,144.14,147.1,149.69,144.1,148.85,143.61,144.04,141.94,146.33,156.04,154.09,148.72,152.06,146.6,147.51,139.72,131.31,130.25,135.97,139.5,138.65,137.3,132.37,128.94,131.51,133.34,126.39,122.2,129.92,121.91,122.27,127.57,135.5],"rs":[100.0,102.26,102.46,102.87,101.19,100.23,98.97,106.25,103.13,102.55,103.99,104.39,101.31,99.68,100.05,99.98,100.71,99.7,101.0,102.0,100.41,97.0,98.93,100.06,99.97,97.3,98.49,98.52,98.45,98.65,98.13,97.79,96.1,93.75,96.84,96.49,95.98,92.92,92.71,93.24,89.64,87.21,87.52,90.17,89.0,87.14,85.06,85.22,83.95,82.9,83.11,83.46,84.19,88.54,88.09,93.57,95.97,94.02,93.43,93.24,94.91,97.09,100.68,105.07,101.71,98.91,103.96,100.17,98.42,97.56,97.71,99.08,96.97,96.5,97.09,98.52,100.93,101.48,101.27,105.49,112.16,111.86,109.38,110.46,108.96,111.52,114.94,112.09,115.77,115.98,118.65,116.03,120.66,129.85,129.62,129.77,130.04,130.24,130.7,127.04,138.0,133.37,132.93,136.13,132.06,143.82,153.02,151.48,158.85,147.75,149.03,147.12,148.75,151.36,153.13,162.13,158.84,167.95,170.27,172.48,173.33,167.24,159.76,151.77,145.66,144.17,138.67,142.54,141.14,141.32,140.11,144.03,144.78,150.75,149.13,140.97,136.28,136.4,137.52,142.48,145.16,137.32,136.14,136.46,141.62,137.7,140.77,142.27,139.13,135.35,140.22,138.13,141.4,144.13,144.48,144.85,151.22,152.25,156.18,162.76,160.75,166.8,158.68,155.64,162.17,160.92,156.85,160.21,167.01,168.7,177.46,182.08,181.66,179.78,182.73,181.12,184.13,182.5,198.56,197.94,201.82,192.51,185.78,179.48,179.22,177.95,178.09,179.53,181.42,183.0,189.58,185.62,184.52,193.9,187.27,194.69,191.93,193.76,189.84,192.14,191.57,194.63,196.26,202.72,198.04,197.91,192.86,193.81,191.59,192.48,194.68,193.96,192.08,197.73,199.76,203.82,203.89,203.92,199.89,195.88,189.34,192.03,189.26,187.66,187.14,188.22,189.99,191.07,189.3,197.32,198.71,197.82,199.64,206.87,201.58,203.58,202.08,205.33,210.67,189.7,190.44,192.76,186.86,181.43,182.75,177.38,181.03,178.29,179.13,181.87]};window.addEventListener("load",function(){lineChart("c1",D.days,[{n:"이엘씨",c:"#c98500",v:D.px},{n:"섹터",c:"#9085e9",v:D.sec},{n:"코스피",c:"#b4bac4",v:D.kospi,dash:1,w:1.5}],{label:"주가와 섹터, 코스피"});lineChart("c2",D.days,[{n:"종목 ÷ 섹터",c:"#c98500",v:D.rs}],{label:"상대강도"});});</script><div class="foot">'오늘의 판단'과 주간 리뷰의 해석은 LLM 이 번호 붙은 사실만 보고 쓴 의견이고, 그 밖의 계산은 전부 룰이다. 의견 전용 — 허브 결정카드의 판정은 바꾸지 않는다. 빌드 2026-11-30 18:28 · atlas v0.3.0</div><script>
+function sortTable(th){var t=th.closest('table'),tb=t.tBodies[0],i=Array.prototype.indexOf.call(th.parentNode.children,th);
+ var cur=th.getAttribute('data-asc'),txt=(i===0||th.classList.contains('l')),asc=(cur===null)?txt:(cur!=='1');Array.prototype.forEach.call(th.parentNode.children,function(x){x.removeAttribute('data-asc')});th.setAttribute('data-asc',asc?'1':'0');
+ var rows=Array.prototype.slice.call(tb.rows);rows.sort(function(a,b){var x=a.cells[i].getAttribute('data-v'),y=b.cells[i].getAttribute('data-v');
+  if(x===null)x=a.cells[i].textContent;if(y===null)y=b.cells[i].textContent;var nx=parseFloat(x),ny=parseFloat(y);
+  var ex=(x===''||isNaN(nx)),ey=(y===''||isNaN(ny));if(ex&&ey)return String(x).localeCompare(String(y),'ko')*(asc?1:-1);if(ex)return 1;if(ey)return -1;return (nx-ny)*(asc?1:-1)});
+ rows.forEach(function(r){tb.appendChild(r)})}
+document.addEventListener('click',function(e){var th=e.target.closest('th');if(th&&th.closest('table.sortable'))sortTable(th);
+ var c=e.target.closest('.chip');if(c){var g=c.parentNode;Array.prototype.forEach.call(g.children,function(x){x.classList.remove('on')});c.classList.add('on');
+  var k=c.getAttribute('data-k'),v=c.getAttribute('data-v'),t=document.getElementById(g.getAttribute('data-t'));
+  Array.prototype.forEach.call(t.tBodies[0].rows,function(r){r.classList.toggle('hid',!(v==='*'||r.getAttribute('data-'+k)===v))})}});
+function fd(d){d=String(d);return d.slice(2,4)+'-'+d.slice(4,6)+'-'+d.slice(6,8)}
+function lineChart(id,days,series,opt){var el=document.getElementById(id);if(!el||!days||days.length<2)return;opt=opt||{};
+ function draw(){var W=el.clientWidth||680,H=opt.h||230,L=46,R=14,T=10,B=22,all=[];
+  series.forEach(function(s){s.v.forEach(function(x){if(x!=null)all.push(x)})});if(!all.length)return;
+  var mn=Math.min.apply(null,all),mx=Math.max.apply(null,all),pad=(mx-mn)*0.06||1;mn-=pad;mx+=pad;
+  function X(i){return L+(W-L-R)*i/(days.length-1)}function Y(v){return T+(H-T-B)*(1-(v-mn)/(mx-mn))}
+  var f=opt.fmt||function(v){return v.toFixed(0)},s='<svg width="'+W+'" height="'+H+'" role="img" aria-label="'+(opt.label||'')+'">';
+  for(var g=0;g<=3;g++){var v=mn+(mx-mn)*g/3,y=Y(v);s+='<line class="grid" x1="'+L+'" x2="'+(W-R)+'" y1="'+y+'" y2="'+y+'"/><text class="ax" x="'+(L-6)+'" y="'+(y+4)+'" text-anchor="end">'+f(v)+'</text>'}
+  [0,Math.floor((days.length-1)/2),days.length-1].forEach(function(i,k){s+='<text class="ax" x="'+X(i)+'" y="'+(H-6)+'" text-anchor="'+(k==0?'start':k==1?'middle':'end')+'">'+fd(days[i])+'</text>'});
+  series.forEach(function(se){var d='';se.v.forEach(function(v,i){if(v==null)return;d+=(d?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1)});
+   s+='<path d="'+d+'" fill="none" stroke="'+se.c+'" stroke-width="'+(se.w||2)+'"'+(se.dash?' stroke-dasharray="5 4"':'')+' stroke-linejoin="round"/>'});
+  s+='<line class="cross" id="'+id+'-x" y1="'+T+'" y2="'+(H-B)+'" x1="0" x2="0" style="display:none"/></svg><div class="tip" id="'+id+'-tip" style="display:none"></div>';
+  el.innerHTML=s;var cx=document.getElementById(id+'-x'),tip=document.getElementById(id+'-tip');
+  el.onmousemove=function(e){var r=el.getBoundingClientRect(),x=e.clientX-r.left,i=Math.round((x-L)/(W-L-R)*(days.length-1));if(i<0)i=0;if(i>days.length-1)i=days.length-1;
+   cx.setAttribute('x1',X(i));cx.setAttribute('x2',X(i));cx.style.display='';var h='<b>'+fd(days[i])+'</b>';
+   series.forEach(function(se){if(se.v[i]!=null)h+='<br><span class="sw" style="background:'+se.c+'"></span>'+se.n+' '+f(se.v[i])});tip.innerHTML=h;tip.style.display='';
+   tip.style.left=(X(i)>W/2?X(i)-tip.offsetWidth-10:X(i)+10)+'px'};
+  el.onmouseleave=function(){cx.style.display='none';tip.style.display='none'}}
+ draw();var tm;window.addEventListener('resize',function(){clearTimeout(tm);tm=setTimeout(draw,150)})}
+</script></body></html>
