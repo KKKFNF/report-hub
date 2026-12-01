@@ -1,0 +1,106 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SK하이닉스(000660) — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261201-090941-SK하이닉스-000660.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-watch">🟡 관심 · 눌림 대기 ⓘ</span><span class="tip"><div class="tp-h">🟡 관심 · 눌림 대기 — 판정 방식: 자동판정(한줄 결론 기준)</div><div class="tp-r"><b>기준</b> 결론에 &#x27;추격 금지/자제/부적합·진입 부적합&#x27;이 있지만 눌림·분할·조건부 재진입 같은 대안 구간이 제시된 경우, 또는 손익비가 1:2 미만이거나 &#x27;확인 후 대응·대기&#x27; 등 유보 문구가 있는 경우. = 지금은 아니고, 카드의 진입 구간·조건 충족 시.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 추격 금지 / 관망 / 눌림 대기 · 손익비 1:2.5</div><div class="tp-c"><b>결론 발췌</b> 자사주 매입 2배 확대·3차 매입 가능성은 수급 버팀목이지만 &#x27;미래 매수세 당겨오기&#x27;(메르 본인 평가)라 구조적 호재 아님 → 현재가 추격 금지, 눌림 대기 관망. 근거: 11/30부터 SK하이닉스 자사주 매입을 하루 25만주→70만주(8,500억원)로 2배 확대, 예정분이 1월 중순→12/17경 조기 종료 전망. 12/17 이후 2026회계연도 잔여 10조원 규모 3차 자사주 매입 개시 가능성. 증안펀드 10.76조 출자 11/30 납입 시작 등 시장안정 수급이 동시 가동.</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(자동판정): 추격 금지 · 관망 · 눌림 대기</span><h1>SK하이닉스(000660)</h1>
+<div class="meta">📊 mer · 2026-12-01 09:09 · 코드 000660</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (KIS 12-01 09:09)</div><div class="kpi-v">1,269,000원</div></div><div class="kpi"><div class="kpi-l">시총</div><div class="kpi-v">896.9조</div></div><div class="kpi"><div class="kpi-l">PER (후행)</div><div class="kpi-v">21.52</div></div><div class="kpi"><div class="kpi-l">PBR (후행)</div><div class="kpi-v">7.39</div></div><div class="kpi kpi-good"><div class="kpi-l">손익비</div><div class="kpi-v">1:2.5</div></div></div><div class="decision"><span class="dc fut-y">⚡ 선물 有 · 레버리지 가능</span><span class="dc">손익비 1:2.5</span><span class="dc-src">자동추출</span></div></div>
+
+<div class="body"><h1>SK하이닉스(000660) — 메르: 자사주 매입 가속 + 3차 매입 가능성</h1>
+<p><strong>한줄 결론:</strong> 자사주 매입 2배 확대·3차 매입 가능성은 수급 버팀목이지만 &#x27;미래 매수세 당겨오기&#x27;(메르 본인 평가)라 구조적 호재 아님 → 현재가 추격 금지, 눌림 대기 <strong>관망</strong>.</p>
+<p><strong>근거:</strong> 11/30부터 SK하이닉스 자사주 매입을 하루 25만주→70만주(8,500억원)로 2배 확대, 예정분이 1월 중순→12/17경 조기 종료 전망. 12/17 이후 2026회계연도 잔여 10조원 규모 3차 자사주 매입 개시 가능성. 증안펀드 10.76조 출자 11/30 납입 시작 등 시장안정 수급이 동시 가동.</p>
+<p><strong>반증:</strong> 메르 본인이 &quot;자사주 가속은 미래 매수세를 현재로 당겨오는 것이지 새 매수세가 아니다, 시간벌기&quot;로 선을 그음. 현재가 1,281,000은 5일 <span class="up">+10.6%</span> 급등·당일 <span class="up">+3.56%</span>로 20일 저점 대비 <span class="up">+27.7%</span> 지점, 60일선(1,466,400) 아래. 직전 11/6 카드 손절가 1,090,000이 5거래일 전 이탈 이력.</p>
+<p>&lt;!-- hub:enrich:begin --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-01 09:09 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 1,269,000원 (<span class="up">+2.6%</span>) · 시총 896.93조 · 5일 <span class="up">+9.7%</span> / 20일 <span class="down">-9.2%</span> / 60일 <span class="down">-21.3%</span></li>
+<li>MA5 1,140,000원 / MA20 1,174,400원 / MA60 1,458,633원 → MA20 이격 <span class="up">+8.1%</span> · MA60 이격 <span class="down">-13.0%</span></li>
+<li>52주 고 2,987,000원 / 저 525,000원 → 고점 대비 <span class="down">-57.5%</span> · 20일 고 1,396,000원 / 저 1,030,000원</li>
+<li>후행 PER 21.52 / PBR 7.39 (EPS 58,955원 · BPS 171,751원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 46,253.6억 (5일 40,773.3억)</li>
+<li>외국인 순매수 5일 16,434.5억 / 20일 -51,811.8억 · 기관 5일 -12,358.0억 / 20일 -5,606.2억 · 개인 20일 -21,387.0억</li>
+<li>개별주식선물: ⚡ 상장 (A50612) → 레버리지 가능</li>
+<li>공매도 비중: 당일 0.00% (공매도 0주 · 0.0억) · 5일 평균 1.68% / 20일 평균 2.37% → 감소 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 7.12% (11/04) · 판정: 특이 없음 · 잔고는 KIS 미제공(거래량 비중 기준, 41영업일)</li>
+</ul>
+<p class="note">출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</p>
+<p>&lt;!-- hub:enrich:end --&gt;</p>
+<h2 id="결정카드">📋 결정카드</h2>
+<p>① 결론: 관망(눌림 대기) — 현재가 1,281,000 추격 불가 ② 근거: 자사주 매입 2배 확대(11/30~)·3차 매입(10조) 가능성·증안펀드 가동 = 수급 버팀목 ③ 반증: 메르도 &quot;시간벌기&quot;로 평가, 구조적 호재 아님 · 급등분 반납 위험 ④ 진입: 1,050,000~1,100,000 (눌림/20일선 1,183k 하단 지지 확인) ⑤ 손절: 980,000 (구간 상단 대비 <span class="down">-10.9%</span>, 일중 변동폭 7.1%의 1.5배) ⑥ 목표: 1,400,000 (60일선 복귀) · 선물매도 점검: S1 반등국면이라 &#x27;선물매도&#x27; 불가, 매도관심까지만 ⑦ 손익비: 1:2.5 (구간 상단 1,100,000 기준) / 현재가 기준 1:0.4 ⑧ 비중: 상한 4.6%(손실예산 0.5%÷손절폭 10.9%), Bear 손실한도 9.2% — 보수적 ⑨ 기간/트리거: 12/17 2차 매입 종료→3차 개시 공시 확인 시 재평가 ⑩ 무효화: 920,000(Bear, 급등분 반납·3차 매입 지연) 이탈 또는 자사주 종료 후 수급 공백</p>
+<p><strong>지수조건:</strong> 현재 국면 &#x27;없음&#x27;(60일선 아래) · 베타 1.56 — KOSPI 20일선(5,122) 이탈 시 선물헤지 고려 <strong>요구승률:</strong> 손익비 2.5 → 손익분기 29% vs 같은국면(반등) 구간지정가 실적 목표먼저 38% (관망이라 추격 보류) <strong>직전카드:</strong> 11/30 08:17 관망(손절 940,000 유지·목표 미도달), 11/6 카드 손절가 1,090,000 5거래일 전 이탈 <strong>검증:</strong> ✅5 ⚠️2 ❌0 (손절 1.5배·손익비 1:2.5·요구승률 29%vs최근 14%·비중상한 4.6%)</p>
+<p class="note">보유: 선물 60계약 평단 2,049,000(현재 -37%)·1차손절 1,108,400. 신규진입 아닌 보유분 관리 관점 — 자사주 수급은 하방 완충, 추가 매수는 눌림 확인 후.</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
