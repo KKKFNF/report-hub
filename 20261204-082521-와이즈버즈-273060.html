@@ -1,0 +1,180 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>와이즈버즈(273060) — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261204-082521-와이즈버즈-273060.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-watch">🟡 관심 · 눌림 대기 ⓘ</span><span class="tip"><div class="tp-h">🟡 관심 · 눌림 대기 — 판정 방식: 결정카드(에이전트 명시)</div><div class="tp-r"><b>기준</b> 결론에 &#x27;추격 금지/자제/부적합·진입 부적합&#x27;이 있지만 눌림·분할·조건부 재진입 같은 대안 구간이 제시된 경우, 또는 손익비가 1:2 미만이거나 &#x27;확인 후 대응·대기&#x27; 등 유보 문구가 있는 경우. = 지금은 아니고, 카드의 진입 구간·조건 충족 시.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 관심 · 손익비 1:2.47</div><div class="tp-c"><b>결론 발췌</b> 3Q26 분기최대 실적(영익 37억·OPM 27.3%)과 CB 전액 소각(오버행 제거)은 실체가 맞으나, 12/3 상한가로 52주 신고가·1개월 +80% 급등 직후라 현재가 추격은 손익비 1:0.4로 부적합 → 관심(눌림 4,300~4,600원 대기), 1차 목표 6,300원(추정)·밸류파인더 적정 7,600원(추정). 선물 無로 현물 스윙만 가능. ⓪ 실전 기준 (scorecard.py --brief, 2026-12-03 일봉) • 시장 국면: 반등(KOSPI 5,518 · 20일선 5,094 위 · 60일선 5,928 아래) / 20일 +2.5% · 일간 변동성 3.7% • 종목 일중 변동폭(14일) 11.5% → 손절 하한 = 진입…</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(결정카드): 관심</span><h1>와이즈버즈(273060)</h1>
+<div class="meta">📊 benine · 2026-12-04 08:25 · 코드 273060</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (리포트시점)</div><div class="kpi-v">5,590원</div></div><div class="kpi"><div class="kpi-l">손익비(진입가)</div><div class="kpi-v">1:2.47</div></div><div class="kpi"><div class="kpi-l">손익비(현재가)</div><div class="kpi-v">1:0.38</div></div><div class="kpi"><div class="kpi-l">목표가</div><div class="kpi-v">6,300원</div></div></div><div class="decision"><span class="dc fut-n">현물만 · 선물 無</span><span class="dc">진입 4,300~4,600원 (눌림 도달 시 지정가, 3회 분할)</span><span class="dc dn">손절 3,700원</span><span class="dc up">목표 6,300원</span><span class="dc">손익비 진입 1:2.47 · 현재가 1:0.38 <span class="tt" tabindex="0"><span class="flag miss">⚠️ 본문 1:1.89</span><span class="tip"><div class="tp-h">본문 손익비와 계산 불일치</div><div class="tp-r">리포트 본문은 1:1.89로 적었지만 진입·손절·목표로 계산하면 1:2.47다. 허브는 계산값을 쓴다.</div></span></span></span><span class="dc">기간 스윙 4~10주</span><span class="dc-src">결정카드</span></div><div class="dc-l">📅 촉매: 2027-03-31경 2026 사업보고서(4Q 실적·CB효과) / 밸류업 이행 공시</div><div class="dc-l">🛑 반증: 4Q26 연결 영업이익 &lt; 25억 → 청산 / 종가 3,700원 이탈 → 손절</div></div>
+
+<div class="body"><p>🚀 정밀 리서치 — 와이즈버즈(273060)  ※선물 無(개별주식선물 미상장, 현물만·레버리지 불가)</p>
+<p>📌 한줄 결론: 3Q26 분기최대 실적(영익 37억·OPM 27.3%)과 CB 전액 소각(오버행 제거)은 실체가 맞으나, 12/3 상한가로 52주 신고가·1개월 <span class="up">+80%</span> 급등 직후라 현재가 추격은 손익비 1:0.4로 부적합 → <strong>관심(눌림 4,300~4,600원 대기)</strong>, 1차 목표 6,300원(추정)·밸류파인더 적정 7,600원(추정). 선물 無로 현물 스윙만 가능.</p>
+<p>⓪ 실전 기준 (scorecard.py --brief, 2026-12-03 일봉)</p>
+<ul>
+<li>시장 국면: 반등(KOSPI 5,518 · 20일선 5,094 위 · 60일선 5,928 아래) / 20일 <span class="up">+2.5%</span> · 일간 변동성 3.7%</li>
+<li>종목 일중 변동폭(14일) 11.5% → 손절 하한 = 진입 상단에서 17.3%(1.5배) 이상 아래 / 60일 베타 0.34(저베타)</li>
+<li>1회 손실예산: 자산의 0.5%(고변동 레짐) — 비중 = 손실예산 ÷ 손절폭, Bear 손실한도·집중50%·이벤트전25% 중 최소값</li>
+<li>최근 관심·매수 카드 사후실적(발행 09-09~12-01, 20거래일): 구간 지정가 목표먼저 13%/손절먼저 82% · 지수대비 32%/42% · 같은 국면(반등) 구간지정가 목표먼저 38%/손절먼저 50%(n=8)</li>
+<li>시나리오 기저율: 20일 뒤 Bear가 이하 46% · Base가 이상 20% · 손익분기 승률 1.5→40%·2→33%</li>
+<li>이 종목 직전 카드: 없음</li>
+<li>선물매도 점검: 선물 無 → 해당 없음</li>
+</ul>
+<p>① 포착 신호</p>
+<ul>
+<li>회전율 약 2.6%(5일 평균 거래대금 14.2억 / 시총 549억) — 급등기 거래 폭증(20일 평균 4.9억 대비 2.9배) [실측: enrich.py 2026-12-04]</li>
+<li>추세: MA 정배열 O(현재가 5,590 &gt; MA5 4,809 &gt; MA20 3,816 &gt; MA60 3,745) / 20일 <span class="up">+77.5%</span> · 5일 <span class="up">+34.7%</span> · 12/3 상한가(<span class="up">+29.9%</span>) / 현재가 = 52주 최고가 5,590원(저점 608원 대비 9.2배) → 명백한 고점권·초과열 [실측: KIS·enrich.py]</li>
+</ul>
+<p>② 사업·급등사유</p>
+<ul>
+<li>주력: 디지털 광고대행(연결). ⓐ와이즈버즈 — 메타·구글 RTB 매체 기반 온라인 광고대행(Adwitt 솔루션) ⓑ자회사 애드이피션시 — 네이버 검색·디스플레이·영상 광고대행(파워링크·브랜드검색·쇼핑검색 등) ⓒ자체 광고서버 &#x27;NEST ADS&#x27; 공급(AI 광고 플랫폼). 전방=광고주 마케팅 예산, 플랫폼=메타·구글·네이버 의존 [실측: 분기보고서 2026.09 접수 20261111000395].</li>
+<li>사업부문 비중(2026 3Q 누적, 별도): 마케팅사업 89.0% / AI 광고 플랫폼 10.99% / 임대 0.01% [실측: dart_biz 동 접수번호].</li>
+<li>급등사유 — 3중 복합(검증): ⓐ[사실] 11/30 CB(전환사채) 만기전 취득·소각 공시 2건 [실측: 접수 20261130900864·20261130900851], 동시에 기업가치제고계획(밸류업) 자율공시 [접수 20261130900974] → 오버행(잠재 희석 물량) 제거·재무부담 완화. ⓑ[사실] 12/2 메타 AI 영상솔루션 &#x27;드림 렌더&#x27; 국내 파트너 합류 보도 [인용: 파이낸스투데이 2026-12-02]. ⓒ[테마/기대] 12/3 상한가는 &#x27;양자내성암호 로드맵&#x27; 테마로 케이사인 상한가에 와이즈버즈·퀀텀레일 등이 함께 묶여 급등 [인용: 금강일보 2026-12-03] — 와이즈버즈 자체 양자 사업 근거는 미확인, 테마 묶임 성격.</li>
+</ul>
+<p>→ 요약: 실적·CB소각은 실체, 당일 상한가의 상당부분은 테마 동조(양자내성암호)·밸류파인더/그로쓰리서치 리포트 발간에 따른 기대 유입이 섞인 복합 급등. 실체(실적·오버행 제거)와 테마(양자)를 구분해서 볼 것.</p>
+<p>③ 실적 (DART 연결 실측)</p>
+<p><img src="https://kkkfnf.github.io/report-hub/assets/benine-273060-price-trend.png" alt="주가·멀티플·RS 추이" loading="lazy" style="max-width:100%;height:auto;display:block;margin:12px auto;border:1px solid #223;border-radius:8px"></p>
+<ul>
+<li>연간(연결): [실측: 사업보고서 각 연도]</li>
+<li>2023: 매출 138.6억 · 영익 2.19억(OPM 1.6%) · 순익 8.43억</li>
+<li>2024: 매출 307.9억 · 영익 23.05억(OPM 7.5%) · 순익 21.29억 ← 애드이피션시 인수로 연결 매출 <span class="up">+122%</span></li>
+<li>2025: 매출 455.2억 · 영익 75.75억(OPM 16.6%) · 순익 18.62억 ← 매출 <span class="up">+48%</span>·영익 <span class="up">+229%</span>, 단 순익은 금융비용(약 110억 추정, CB 파생평가·이자 포함)에 잠식돼 세전 19.5억으로 축소</li>
+<li>분기(연결·단일 3개월): [실측: 분기보고서]</li>
+<li>2025 3Q: 매출 104.4억 · 영익 20.95억(20.1%) · 순익 3.84억</li>
+<li>2026 1Q: 매출 118.2억 · 영익 29.09억(24.6%) · 순익 12.21억</li>
+<li>2026 2Q: 매출 127.2억 · 영익 28.61억(22.5%) · 순익 9.91억</li>
+<li>2026 3Q: 매출 135.3억 · 영익 36.88억(27.3%) · 순익 18.99억 ← 분기최대·YoY <span class="up">+76.1%</span>(3Q25 20.95억 대비) [검증: 블로거 &#x27;3Q 37억 <span class="up">+76%</span> OPM27.3%&#x27;와 일치]</li>
+<li>1~3Q26 누적: 영익 94.58억(≈95억, 2025 연간 75.75억 이미 초과) · 순익 41.11억 [검증: 블로거 수치와 일치]</li>
+<li>재무건전성(연결): 2024말 부채 1,342억/자본 477억 = 부채비율 281% → 2025말 1,398억/499억 = 280% → 2026 3Q 1,466억/520.5억 = 282%. 2024 애드이피션시 740억 레버리지 인수(차입+CB)로 고부채 고착. 11/30 CB 소각 후 부채 축소 예상(소각분 반영 전·규모 회계처리에 따라 추정). 영업현금흐름(연결 연간): 2023 -12.7억·2024 <span class="up">+60.9</span>억·2025 -2.8억 — 광고대행 특성상 운전자본(매체비 선지급·정산) 변동 큼 [실측: 현금흐름표]. 이자보상배율: 영업이익 기준 1배 초과이나 금융비용 전체가 영업이익의 다수를 잠식(2025 세전 19.5억 ≪ 영익 75.75억) → CB 상환이 2027년 순익 레벨업의 핵심 [실측 근거].</li>
+</ul>
+<ul>
+<li>시점별 멀티플·RS(hist_valuation.py, 벤치마크 KOSDAQ): [실측]</li>
+<li>2024년 평균 5,717 · PER 133배 · PBR 6.06 · RS −31.8%p</li>
+<li>2025년 평균 4,887 · PER 132배 · PBR 5.74 · RS −13.9%p</li>
+<li>2026 3Q 평균 4,207 · PER 16.2배* · PBR 4.73 · RS −4.9%p</li>
+<li>2026 4Q 평균 3,668 · RS <span class="up">+59.9%</span>p (분기 중 급등 반영)</li>
+</ul>
+<p>※ *연율화 EPS라 변동 큼 / PBR·BPS는 5:1 병합 前 발행주식수 기준이라 현재 PBR과 직접 비교 주의(현재 PBR 약 1.06~1.13, 자본 520억·시총 549억). 해석: 2024~2025 내내 RS 음수(시장 열위)였고 멀티플도 디레이팅됐으나, 2026 하반기 실적 턴어라운드+CB소각으로 4Q 들어 RS <span class="up">+59.9%</span>p 급반전 — 추세적 재평가의 초입일 수 있으나 그 대부분이 최근 1개월에 압축돼 있어 되돌림 위험 공존.</p>
+<p>④ 미래실적·컨센서스</p>
+<ul>
+<li>증권사 정식 컨센서스: 미확인 — 최근 6개월 목표가 제시 리포트 없음(투자의견 NR 3건) [실측: consensus.py 4소스, 2026-12-04].</li>
+<li>수집된 자료(전부 NR·추정):</li>
+<li>밸류파인더 2026-12-03: CB 335억 전액 상환으로 오버행 완전 해소, 2027E PER 4.1배(동사 추정 주가 기준)·극심한 저평가 [인용: fnguide 경유]</li>
+<li>그로쓰리서치 2026-12-01: &#x27;CB 전액 상환, 사라진 희석 부담&#x27; [인용: fnguide 경유]</li>
+<li>한국IR협의회 2025-12-09: 2025E 매출 433억(<span class="up">+40.7%</span>)·영익 64억(<span class="up">+179%</span>) [인용] → 실제 2025 매출 455억·영익 75.75억으로 추정 상회(달성 입증)</li>
+<li>달성가능성 판정: 2026E 실적 — 高. 1~3Q 영익 94.6억으로 이미 2025 연간 초과, 4Q는 광고 성수기(연말 캠페인) → 연 영익 120~130억 가시권(추정). 2027E 순익 레벨업(밸류파인더 EPS 1,018원) — 中. CB 소각에 따른 이자·파생손실 절감 폭이 핵심 변수이며 소각 규모·금융비용 상세는 미확인. 광고경기·플랫폼(메타/구글/네이버) 정책 의존이 하방 변수.</li>
+</ul>
+<p>⑤ 밸류에이션·목표가</p>
+<ul>
+<li>현재(실측): 현재가 5,590원 · 시총 549억 · 발행주식 약 982만주(5:1 병합 후) · PER 29.6배(2025 순익 18.6억 기준) · PBR 약 1.06~1.13 [실측: enrich.py].</li>
+<li>Forward: 2026E 순익 추정 ≈ 56억(1~3Q 41.1억 + 4Q 추정 15억) → EPS 약 570원 → forward PER 약 9.8배 [추정: 산식 노출].</li>
+<li>peer 밴드: 매드업 2026E PER 약 19배, 제일기획·이노션 평균 약 10배 [인용: 블로거 arsjj 2026-12-03, 수치 교차검증 미확인]. 와이즈버즈 forward PER 9.8배는 대형 광고대행 밴드(~10배) 수준 → 순익 기준 특별한 할인 아님. 다만 영업이익 성장률(1~3Q <span class="up">+76%</span>)·고OPM(27%) 감안 시 성장주 관점 저평가 여지.</li>
+<li>자체 목표가(계산식):</li>
+<li>보수 Base: 2026E EPS 570원 × peer PER 10배 = 5,700원(≈현재가) [추정]</li>
+<li>2027 레벨업 반영: 밸류파인더 2027E EPS 1,018원 [인용·추정] × PER 6.2배 = 6,300원(1차 목표) / × PER 7.5배 = 7,600원(밸류파인더 적정가, 2차 목표) [인용 병기]</li>
+<li>결론: 2026 순익 기준으론 현재가가 이미 적정~약간 고평가, 상승여력은 &#x27;2027 이익 레벨업+CB효과&#x27;를 선반영해야 열림. 즉 현재가는 기대 선반영 구간. 자체 1차 목표 6,300원(<span class="up">+12.7%</span>)·2차 7,600원(<span class="up">+36.0%</span>, 밸류파인더 추정).</li>
+</ul>
+<p>⑥ 진입전략·손익비 (선물 無 → 현물 스윙만)</p>
+<ul>
+<li>지지/저항: 저항=52주 신고가 5,590(당일 상한가 상단, 돌파 미확인) / 지지=12/3 상한가 갭·직전 매물대 4,300~4,600, MA20 3,816, MA60 3,745, 20일 전저점 3,220. 현재가는 저항 꼭대기.</li>
+<li>손익비(진입 구간 상단 4,600 기준): 상승 to 1차 6,300 = <span class="up">+37.0%</span> ÷ 하락 to 손절 3,700 = −19.6% = <strong>1:1.89</strong> / 현재가 5,590 추격 시 1:0.42(상승 <span class="up">+12.7%</span> ÷ 하락 −33.8%) → 현재가 추격은 명백 부적합 / 손익분기 승률 34.6%(=1÷2.89) vs 같은 국면(반등) 최근 실제 목표먼저 38%(n=8) — 경계선 통과.</li>
+<li>손절: 3,700원 = 진입 상단 4,600 대비 −19.6% = 일중 변동폭 11.5%의 1.70배(하한 1.5배 충족, MA60 아래로 추세 훼손 레벨).</li>
+<li>진입 조건(지정가형): 눌림 4,300~4,600원 도달 시 분할(3회, 각 1/3) 매수 — 급등 직후 되돌림을 기다리는 대기 관점. 눌림 없이 오르면: 종가가 5,590원(신고가) 안착·거래 유지 확인 후에만 소량 추격(손절 4,900원), 그 외 추격 안 함.</li>
+<li>선물매도 점검: 해당 없음(선물 無 — 개별주식선물 미상장, kis_futures_check 확인).</li>
+</ul>
+<p>⑧ 산업·바텀업 실적 모델 (광고대행 = 취급고×수수료율 구조)</p>
+<ul>
+<li>구조: 매출 ≈ 광고 취급고(집행액) × 실질 수수료율. 와이즈버즈는 &#x27;순액(net) 매출&#x27; 인식 — 2025 별도 광고대행 순액매출 158억(비중 91%) [실측: dart_biz 접수 20260313001171]. AI 광고 플랫폼(NEST ADS)은 2026 3Q 누적 비중 11.0%로 확대(2025 8.8%) — 고마진 플랫폼 믹스 개선이 OPM 27%의 동력.</li>
+<li>9-7 간이 바텀업(연결 영업이익, 분기):</li>
+<li>Bear(광고경기 둔화·믹스 정체): 4Q26 매출 QoQ −5% 약 129억 × OPM 19% = 영익 약 24억</li>
+<li>Base(성수기 효과·믹스 유지): 4Q26 매출 QoQ <span class="up">+5%</span> 약 142억 × OPM 25% = 영익 약 36억</li>
+<li>Bull(성수기+플랫폼 확대): 4Q26 매출 QoQ <span class="up">+12%</span> 약 152억 × OPM 28% = 영익 약 43억</li>
+<li>민감도: OPM ±3%p = 4Q 영익 ±약 4억</li>
+<li>결론 문장: <strong>4Q26 연결 영업이익 ≥ 40억이면 논지 유지·추가매수 검토, &lt; 25억이면 성장 둔화로 논지 훼손·비중 축소</strong>(이 값을 결정카드 반증에 반영).</li>
+</ul>
+<p>⑦ 촉매·반증·이벤트 대응</p>
+<ul>
+<li>촉매 캘린더(날짜 확정): 2026 사업보고서(4Q 실적 포함) 법정기한 2027-03-31경 / CB 소각 재무효과는 2026 사업보고서·향후 공시에서 확인 / 기업가치제고(밸류업) 이행 공시 [접수 20261130900974].</li>
+<li>반증 조건 3개(수치→행동): ① 4Q26 연결 영업이익 &lt; 25억 → 논지 훼손·전량 청산 ② 종가 3,700원 이탈 → 손절·청산 ③ CB 소각 규모가 공시상 잔여 CB/차입 상당분 미해소로 확인 → 오버행 논지 재검토.</li>
+<li>이벤트 매트릭스: 4Q 실적 [서프(≥43억)/인라인(36억)/쇼크(&lt;25억)] × 당일 [갭상승→분할익절·추격자제 / 보합→1차목표 유지 / 갭하락→반증②③ 점검 후 청산].</li>
+<li>확률가중 시나리오(진입 상단 4,600 기준):</li>
+<li>Bear 40%(기저율 46% → 하향 조정, 근거: CB소각으로 하방 일부 방어): 3,200원(급등분 반납·박스 하단) / 기대 −30.4%</li>
+<li>Base 40%: 6,300원(2027E 레벨업 일부 반영) / <span class="up">+37.0%</span></li>
+<li>Bull 20%: 7,600원(밸류파인더 적정가) / <span class="up">+65.2%</span></li>
+<li>기대수익률(i, 시나리오 가격): 0.4×(−30.4) + 0.4×37.0 + 0.2×65.2 = <span class="up">+15.7%</span> / (ii, 손절 적용, 반등국면 기저율 목표 38%·손절 50%): 0.38×37.0 − 0.50×19.6 = <span class="up">+4.3%</span></li>
+<li>수급·유동성: 외국인 20일 <span class="up">+1.59%</span>·5일 <span class="up">+1.15%</span>(순매수 전환), 기관 20일 <span class="up">+0.02%</span>·개인 20일 −2.5% [실측: enrich.py]. 20일 평균 거래대금 4.9억 → 1일 체결 상한(ADV 10%) 약 0.49억(평상시)·급등기 5일 평균 14.2억 기준 약 1.4억 — 소형주 유동성 제약, 분할 필수.</li>
+<li>거래 제약·오버행(R9): 공매도 20일 평균 1.05%·특이 없음(11/09 최대 20.99%는 소멸) [실측: enrich.py]. 투자경고·거래정지·관리종목 지정 해당 없음(미확인 없음, KIS·공시 기준). 오버행: CB — 11/30 만기전 취득·소각 공시로 제거(실측 접수 2건), 잔여 CB/BW는 분기보고서상 추가 확인 필요(미확인). 은행차입 약 100억 잔존·부동산 근저당 설정 보도 [인용: 블로거, DART 교차 미확인].</li>
+<li>컨센서스 방향(R10): 정식 컨센 미확인 → 목표가는 자체 추정 EPS 사용(③ 런레이트 기반), 하향 반영 없음.</li>
+<li>포지션 사이징(자산 대비 %): 손실예산 0.5% ÷ 손절폭 19.6% = 2.6% / Bear 손실한도(0.5%×3=1.5% ÷ Bear 하락폭 30.4%) = 4.9% / 집중 50% / 이벤트 전 25% 중 최소값 = <strong>자산의 약 2.6%</strong>(고변동 레짐·소형주 유동성 고려 보수적).</li>
+</ul>
+<p>⚠️ 리서치 참고용, 매수/매도 강요 아님. 블로거(arsjj)·밸류파인더·그로쓰리서치 의견은 &#x27;추정/NR&#x27;로 표기, 실측 못한 값은 &#x27;미확인&#x27;. 개인 의견 참고용.</p>
+<p>[미확인 목록] 증권사 정식 목표가·컨센서스 / CB 소각 정확 규모(335억 vs 360억 보도 상이)·소각 후 잔여 사채·금융비용 상세 / 이자보상배율 정밀값(순이자비용 분리) / 은행차입 100억·근저당 237억(블로거 주장, DART 미교차) / 2026 분기 영업현금흐름 단일분기값(컬럼 해석 유의) / peer PER 밴드 1차출처 / 12/3 상한가 거래대금 실값 / 양자내성암호 사업 실체. [출처 목록] DART 분기보고서 20261111000395 · 사업보고서 20260313001171 · CB취득소각 20261130900864·20261130900851 · 밸류업 20261130900974 / enrich.py·hist_valuation.py·consensus.py·dart_biz.py·kis_futures_check.py 2026-12-04 / 금강일보·파이낸스투데이·이데일리 2026-11-30~12-03 / 블로거 arsjj 2026-12-03. [검산] 분기합 영익 1~3Q26 29.09<span class="up">+28.61</span><span class="up">+36.88</span>=94.58억 ≈ 누적 95억 ✓ / 순익 12.21<span class="up">+9.91</span><span class="up">+18.99</span>=41.11억 ✓ / 3Q26 YoY 36.88/20.95−1=<span class="up">+76.1%</span> ✓ / 손익비 (6300−4600)/(4600−3700)=1.89 헤더·본문 일치 ✓.</p>
+<p>📋 결정카드 판정: 관심 선물: 無 현재가: 5,590원 진입: 4,300~4,600원 (눌림 도달 시 지정가, 3회 분할) 손절: 3,700원 목표: 1차 6,300원 (2차 7,600원) 손익비: 1:1.89 기간: 스윙 4~10주 촉매: 2027-03-31경 2026 사업보고서(4Q 실적·CB효과) / 밸류업 이행 공시 반증: 4Q26 연결 영업이익 &lt; 25억 → 청산 / 종가 3,700원 이탈 → 손절 지수조건: 없음(반등 국면·베타 0.34) 요구승률: 34.6% (=1÷(1<span class="up">+1.89</span>)) vs 최근 실제 38%(반등 국면 구간지정가) 직전카드: 없음 검증: ✅5 ⚠️1 ❌0 | 손절 거리 1.7배 · 손익비 1:1.9(구간 상단)/1:0.4(현재가) · 요구 승률 35% vs 최근 14%(반등 국면 38%로 경계선 통과) · 비중 상한 2.6%</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
