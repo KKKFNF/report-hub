@@ -1,0 +1,239 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>세아제강지주 — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261205-121333-세아제강지주.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-watch">🟡 관심 · 눌림 대기 ⓘ</span><span class="tip"><div class="tp-h">🟡 관심 · 눌림 대기 — 판정 방식: 결정카드(에이전트 명시)</div><div class="tp-r"><b>기준</b> 결론에 &#x27;추격 금지/자제/부적합·진입 부적합&#x27;이 있지만 눌림·분할·조건부 재진입 같은 대안 구간이 제시된 경우, 또는 손익비가 1:2 미만이거나 &#x27;확인 후 대응·대기&#x27; 등 유보 문구가 있는 경우. = 지금은 아니고, 카드의 진입 구간·조건 충족 시.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 관심 · 손익비 1:2.43</div><div class="tp-c"><b>결론 발췌</b> 극단적 저PBR(0.21)+3Q 북미 강관 서프라이즈로 &#x27;내년 빅사이클&#x27; 베팅 매력은 있으나 FY26 컨센 하향·선물 유동성 전무·2Q 적자 전력으로 지금 추격은 부적합 — 눌림 대기 &#x27;관심&#x27;. 진입 102,000~106,000 / 손절 97,000 / 1차 목표 121,000, 손익비 1:1.7(현재가 기준 1:1.0). ⓪ 실전 기준 [실측: scorecard.py --brief 2026-12-04 · 표본 542건] • 시장 국면: 반등(KOSPI 5,242 · 20일선 5,103 위 · 60일선 5,899 아래) · 20일 +3.6% → &#x27;매수&#x27; 가능하나 지수 60일선 아래라 추세장 아님 • 종목 일중 변동폭(14일) 5.5% →…</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(결정카드): 관심</span><h1>세아제강지주</h1>
+<div class="meta">📊 benine · 2026-12-05 12:13 · 코드 003030</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (KIS 12-05 12:13)</div><div class="kpi-v">108,800원</div></div><div class="kpi"><div class="kpi-l">시총</div><div class="kpi-v">4,506억</div></div><div class="kpi"><div class="kpi-l">PER (후행)</div><div class="kpi-v">7.12</div></div><div class="kpi"><div class="kpi-l">PBR (후행)</div><div class="kpi-v">0.21</div></div><div class="kpi"><div class="kpi-l">손익비(진입가)</div><div class="kpi-v">1:2.43</div></div><div class="kpi"><div class="kpi-l">손익비(현재가)</div><div class="kpi-v">1:1.03</div></div><div class="kpi"><div class="kpi-l">목표가</div><div class="kpi-v">121,000원</div></div></div><div class="decision"><span class="dc fut-y">⚡ 선물 有 · 레버리지 가능</span><span class="dc">진입 102,000~106,000원 (눌림 도달 시 지정가 분할, 각 1/2)</span><span class="dc dn">손절 97,000원</span><span class="dc up">목표 121,000원</span><span class="dc">손익비 진입 1:2.43 · 현재가 1:1.03 <span class="tt" tabindex="0"><span class="flag miss">⚠️ 본문 1:1.7</span><span class="tip"><div class="tp-h">본문 손익비와 계산 불일치</div><div class="tp-r">리포트 본문은 1:1.7로 적었지만 진입·손절·목표로 계산하면 1:2.43다. 허브는 계산값을 쓴다.</div></span></span></span><span class="dc">기간 스윙 4~8주</span><span class="dc-src">결정카드</span></div><div class="dc-l">📅 촉매: 2027Q1 4Q26 실적(컨센 영업익 702억) · 2027-03 주총 배당 확정</div><div class="dc-l">🛑 반증: 4Q26 연결 영업이익 &lt; 400억이면 논지 폐기·청산 / 종가 97,000원 이탈 시 청산</div></div>
+
+<div class="body"><p>🚀 정밀 리서치 — 세아제강지주(003030) ※선물 有(유동성 미달)</p>
+<p>📌 한줄 결론: 극단적 저PBR(0.21)<span class="up">+3</span>Q 북미 강관 서프라이즈로 &#x27;내년 빅사이클&#x27; 베팅 매력은 있으나 FY26 컨센 하향·선물 유동성 전무·2Q 적자 전력으로 지금 추격은 부적합 — 눌림 대기 &#x27;관심&#x27;. 진입 102,000~106,000 / 손절 97,000 / 1차 목표 121,000, 손익비 1:1.7(현재가 기준 1:1.0).</p>
+<p>⓪ 실전 기준 [실측: scorecard.py --brief 2026-12-04 · 표본 542건]</p>
+<ul>
+<li>시장 국면: 반등(KOSPI 5,242 · 20일선 5,103 위 · 60일선 5,899 아래) · 20일 <span class="up">+3.6%</span> → &#x27;매수&#x27; 가능하나 지수 60일선 아래라 추세장 아님</li>
+<li>종목 일중 변동폭(14일) 5.5% → 손절 하한 = 진입 상단에서 8.3%(1.5배) 이상 · 60일 베타 0.34(저베타) · 20일 평균 거래대금 17억(낮음)</li>
+<li>1회 손실예산: 자산의 0.5%(고변동 레짐)</li>
+<li>최근 카드 사후(발행~20거래일): 구간 지정가 목표 먼저 13%/손절 먼저 82%, 지수 대비 44%/-, 같은 국면(반등) 구간 지정가 38%/50% · 시나리오 Bear가 이하 46%·Base가 이상 20%</li>
+<li>직전 카드 점검(이 종목):</li>
+<li>2026-11-08 관심 · 진입 94,000~99,800 · 손절 90,500 · 목표 128,000 → 이후 최저 95,100·최고 113,000 · 손절 유지·목표 미도달</li>
+<li>그 전 10-10·10-24 관심은 10/29 손절 이탈(26거래일 전, 20일 밖) → R8 재발행 제약 해당 없음</li>
+<li>이번에 달라진 사실: 3Q 영업익 서프라이즈(11/13 발표, 컨센 414억→905억) · 배당성향 50% 상향(10/21)</li>
+<li>선물매도 점검: S0 유동성 미달(명목 0억·미결제 0계약) + S1 반등 국면 + S2 현재가 60일선 위 → 3중 미충족, 선물매도 카드 없음</li>
+</ul>
+<p>① 포착 신호</p>
+<ul>
+<li>블로거(비나인 &#x27;베인&#x27; changed_value) 스크랩 발굴 — 거래대금 자동포착 아닌 테마·논지 리포트. 최근 20일 종가 <span class="up">+8.7%</span>(100,100→108,800), 12/3 <span class="up">+8.4%</span> 급등 후 12/4 <span class="down">-3.1%</span> 조정 [실측: KIS 일봉]</li>
+<li>추세: 현재가 108,800 &gt; MA5 106,620 &gt; MA20 102,365, MA60 103,317 돌파 — 단기 정배열 초입 / 연속상승 아님(변동 큼) [실측: KIS 2026-12-04]</li>
+<li>52주 저 91,000(10/29) 대비 <span class="up">+19.6%</span>, 수정주가 연중 고점(2Q 평균 18만대)에서 반토막난 자리의 반등</li>
+</ul>
+<p>② 사업·논지 검증</p>
+<ul>
+<li>주력: 강관 90.1%(배관·유정용(OCTG)·구조용, Oil&amp;Gas·데이터센터·건축), 판재(컬러강판) 8.8%, 투자(배당·용역) 1.1% [실측: 분기보고서 2026.09 접수 20261113001565]. 미국 법인(SeAH STEEL USA) 비중이 수익의 핵심.</li>
+<li>블로거 5대 논지 교차검증:</li>
+</ul>
+<p>① 미국 강관가 재상승 — ✅ 뒷받침: 다올투자(11/19) &quot;2028년까지 미국 내 강관 가격·판매량 증가 전망&quot; [인용: 비즈니스포스트 2026-11-19]. 단 국내 강관은 약세(스틸데일리 12/3 &quot;공급價 오르고 주문은 줄고 이중고&quot;, 12월 강관 BSI 뒷걸음) — 미국과 국내 디커플링. ② SPR 방출 한계→유가·시추 — △ 매크로 변수, 실측 불가. 철강금속신문(9/18) &quot;유가 상승 시 수익성 개선&quot; 정도의 방향성만 확인 [인용: 철강금속신문 2026-09-18]. ③ 북미 에너지 인프라·메이저 CAPEX→강관 발주 — △ 3Q 호실적의 &quot;북미·데이터센터 수요&quot;로 일부 실체화 [인용: 스트레이트뉴스 2026-11-04]. ④ 유럽 풍력→세아윈드 수주 — △ 양면: IB토마토(11/23) &quot;세아윈드 풍력 계약에 숨통&quot; vs 인사이트코리아(12/2) &quot;英 풍력 적자 끊어낸다&quot;(아직 적자) · 빅데이터뉴스(9/21) &quot;세아윈드 재무부담, 순차입금 2.5년 만에 4배&quot; [인용]. 수주 기회는 있으나 현재는 적자·현금소진원. ⑤ 지주사 거버넌스 — ✅ 부분 확인: 배당성향 50% 상향 공식화(블로터 10/21) [인용: 블로터 2026-10-21]. EB 조기매입·자사주 소각·감액배당·기업가치제고 공시 &#x27;내년초 예정&#x27;은 블로거 주장으로 DART 미확인 → [추정·미확인].</p>
+<ul>
+<li>판단: 테마가 아니라 3Q 실적(영업익 933억·<span class="up">+134%</span> YoY, 분할 이래 분기 최대 매출)이라는 실체가 있는 상승. 다만 &#x27;내년 빅사이클&#x27;은 아직 컨센·증권사 전망(추정) 단계.</li>
+</ul>
+<p>③ 실적 (DART 연결 실측 [접수 20260316000062·20261113001565])</p>
+<ul>
+<li>연간 매출/영업이익/OPM:</li>
+<li>2023: 3조9,133억 / 5,909억 / 15.1% (미국 OCTG 슈퍼사이클 피크)</li>
+<li>2024: 3조6,751억 / 2,116억 / 5.8% (정상화)</li>
+<li>2025: 3조7,596억 / 2,058억 / 5.5%</li>
+<li>분기(단독·연결) 매출/영업이익/OPM:</li>
+<li>2026 1Q: 9,919억 / <span class="up">+266</span>억 / 2.7%</li>
+<li>2026 2Q: 1조1,669억 / -508억 / <span class="down">-4.4%</span> (적자 — 재고·단가 하락 추정)</li>
+<li>2026 3Q: 1조2,336억 / <span class="up">+905</span>억 / 7.3% (서프라이즈, 컨센 414억 대비 <span class="up">+118.6%</span>) [실측: brief·DART, 뉴스 933억은 집계차]</li>
+<li>2Q 적자→3Q 급반등으로 분기 실적 변동성 극심. 순이익은 FY26 컨센 -361억(적자) — 영업익 흑자에도 세아윈드 지분법손실·금융비용·외환으로 순손실 [추정: fnguide 컨센].</li>
+<li>재무건전성: 부채비율 2023 81.7%→2024 109.0%→2025 121.2%→2026 3Q 143.2% 상승(세아윈드·미국 투자로 차입 확대). 자본은 2025 2.73조→3Q 2.54조 감소. 순차입금 2.5년 4배(뉴스). 이자보상배율·영업현금흐름 [미확인].</li>
+<li>시점별 밸류·RS [실측: hist_valuation.py, 벤치마크 KOSDAQ]:</li>
+<li>2022: 평균주가 141,854 · PER 2.1 · PBR 0.29 · RS <span class="up">+79.9%</span>p</li>
+<li>2023: 177,431 · PER 2.5 · PBR 0.30 · RS <span class="up">+47.3%</span>p</li>
+<li>2024: 195,915 · PER 18.5 · PBR 1.42(※BPS 집계 이상치) · RS <span class="down">-0.7%</span>p</li>
+<li>2025: 196,445 · PER 12.5 · PBR 0.29 · RS <span class="down">-61.6%</span>p</li>
+<li>2026 1Q/2Q/3Q/4Q PBR: 0.21 / 0.27 / 0.17 / n/a · RS <span class="up">+39.7</span>/-30.4/<span class="up">+10.9</span>/<span class="up">+17.7%</span>p</li>
+<li>해석: 순이익 변동 심해 PBR을 주 지표로. PBR 0.17~0.30 밴드에서 현재 0.21(밴드 하단). 2025 심한 디레이팅(RS <span class="down">-61.6%</span>p) 뒤 2026 들어 반등·시장 초과(최근 RS +). 재평가는 아직 초기.</li>
+</ul>
+<p>④ 미래실적·컨센서스 [실측: consensus.py 2026-12-05, fnguide+naver]</p>
+<ul>
+<li>목표가 컨센 190,000원(1건, <span class="up">+74.6%</span>) · 투자의견 NR(최근 리포트 다수 목표가 미제시)</li>
+<li>FY26E: 매출 4조5,495억 / 영업익 888억 / 순이익 -361억 / EPS -14,584</li>
+<li>FY27E: 매출 5조563억 / 영업익 3,209억 / 순이익 1,247억 / EPS 38,270 / PER 2.8배</li>
+<li>FY28E: 매출 5조7,229억 / 영업익 4,285억 / EPS 52,081 / PER 2.1배</li>
+<li>2026Q4 컨센: 매출 1조2,164억 / 영업익 702억</li>
+<li>★컨센 방향(R10): FY26 영업익 컨센 1년간 2,350→1,619→1,058→888억 지속 하향 중. 반면 FY27은 3,209억으로 레벨점프 — &#x27;올해 바닥, 내년 사이클&#x27; 구조. FY27 컨센은 미국 강관가 전제라 하향 리스크 상존.</li>
+<li>달성 가능성: FY26 888억 = 中(3Q까지 누적 약 663억, 4Q 702억 컨센은 3Q 런레이트로는 도전적). FY27 3,209억 = 中(미국 사이클 지속이 전제, 추정기관 1곳뿐이라 신뢰도 낮음).</li>
+</ul>
+<p>⑤ 밸류에이션·목표가</p>
+<ul>
+<li>현재 PER 7.1 / PBR 0.21 [실측: KIS, BPS 510,476 · EPS 15,274]</li>
+<li>Peer(2025 연결) [실측: peer_finder.py]: 자회사 세아제강(306200) PER 9.9·PBR 0.27 / 와이지원 PBR 0.96 / HD한국조선 PBR 1.30. 지주사 할인으로 003030이 자회사보다 더 저평가.</li>
+<li>자체 목표가 산식(PBR 밴드):</li>
+<li>1차 121,000원 = BPS 510,476 × PBR 0.24(2025·2022~23 호황 밴드 하단 회귀) — 최근 100일 저항선과 일치</li>
+<li>2차 130,000원 = BPS × 0.255(자회사 세아제강 0.27 접근)</li>
+<li>증권사 목표 190,000원(PBR 0.37, FY27 EPS 기준 PER 5배)은 사이클 Full-swing 가정 → Bull 영역, 보수적으로 밴드 상단만 1차 목표로.</li>
+</ul>
+<p>⑥ 진입전략·손익비</p>
+<ul>
+<li>지지: MA20 102,365 · MA60 103,317 · 전저 99,100(11/23) · 52주저 91,000(10/29) / 저항: 121,000(100일 고)·130,000</li>
+<li>손익비(진입 상단 106,000 기준): 상승여력 14.2%(→121,000) ÷ 하락폭 8.5%(→97,000) = 1:1.7 / 현재가(108,800) 기준 1:1.0 / 손익분기 승률 37% vs 최근 실제 14%(전체)·지수 대비 44%·같은 국면(반등) 38% → 같은 국면 실적이 요구승률에 근접, 저PBR·3Q 모멘텀이 보강 근거</li>
+<li>손절: 97,000원 = 진입 상단 대비 <span class="down">-8.5%</span> = 일중 변동폭의 1.5배(하한) · 전저 99,100·52주저 91,000 사이, 지지 이탈 확인 손절</li>
+<li>진입 조건(지정가형): 102,000~106,000원 눌림 도달 시 분할(각 1/2). 눌림 없이 오르면: 121,000 종가 돌파 시에만 소액 추격(손절 112,000), 그 전 추격 안 함</li>
+<li>(선물 有) 실측 [futures_quote.py 2026-12-05]: 근월물 A0N612 만기 4거래일→차근월 A0N701 사용·최종거래일 2027-01-14(D-29거래일) / 선물가 112,700(베이시스 <span class="up">+3.58%</span>) / 20일 평균 명목 거래대금 0.0억·당일 0계약·미결제 0계약 → 1일 체결 상한 0억 / 유동성 판정 &#x27;미달&#x27; / 증거금률 현물 30%</li>
+<li>★선물매도 점검(한 줄): 해당 없음 — S0 선물 유동성 미달(명목 0억) + S1 반등 국면 + S2 현재가 60일선 위, 3중 미충족</li>
+<li>★레버리지 경고: 선물 유동성 사실상 전무(거래 0계약). 레버리지 스윙은 체결·롤오버 불가 수준 → 현물 중심으로만 접근, 선물 베팅 부적합.</li>
+</ul>
+<p>⑧ 산업·제품 바텀업 모델 (§9-7)</p>
+<ul>
+<li>9-1 제품: 강관 90.1%(4조2,510억·3Q누적) / 판재 8.8% / 투자 1.1% [실측: 분기보고서 2026.09]</li>
+<li>9-4 단가: 강관 1,346천원/톤(2025)→1,437(3Q26, <span class="up">+6.8%</span>) 상승 · 원재료 HR코일 수입 749→911천원(<span class="up">+21.6%</span>) — 단가 전가 진행 중이나 원가 상승도 동반 [실측: 사업·분기보고서]</li>
+<li>9-3 경쟁/점유: 미국 OCTG·에너지강관 시장, 글로벌 TAM·세아 점유율 [미확인 — stockeasy 403]. 국내 강관 peer 세아제강(306200, 자회사).</li>
+<li>9-7 바텀업 FY27 영업이익 시나리오:</li>
+<li>Bear(미국 강관가 약세 전환, FY26 수준 지속): 1,500억 / PBR 0.18</li>
+<li>Base(완만 사이클+데이터센터 수요, 컨센): 3,200억 / PBR 0.23</li>
+<li>Bull(블로거 빅사이클+OCTG 인상+세아윈드 흑전): 4,300억(FY28 컨센 수준) / PBR 0.26</li>
+<li>민감도: 강관 단가 ±10% → 영업익 약 ±1,000억(매출 5조·강관 90% 기준), 미국 점유 ±변동이 핵심</li>
+<li>★결론 문장: 4Q26 연결 영업이익 ≥ 700억(컨센)이면 &#x27;강관 사이클 진입&#x27; 논지 유지·추가매수 검토, &lt; 400억이면 3Q 서프라이즈가 일회성 → 논지 재검토·청산.</li>
+</ul>
+<p>⑦ 촉매·반증·이벤트</p>
+<ul>
+<li>촉매 캘린더(날짜 확정만):</li>
+<li>2027-01-14: 선물 A0N701 최종거래일(만기) — 현물 접근이면 무관</li>
+<li>2027Q1 중순(추정): 4Q26·FY26 실적 발표(컨센 4Q 영업익 702억), 법정기한 사업보고서 2027-03-31</li>
+<li>2027-03 주총: FY26 배당 확정(배당성향 50% 적용 여부)</li>
+<li>기업가치제고 공시 &#x27;내년초&#x27; [블로거 추정·미확인]</li>
+<li>반증 조건 3개(수치→행동):</li>
+</ul>
+<ol>
+<li>4Q26 연결 영업이익 &lt; 400억이면 3Q 호실적 일회성 판정 → 전량 청산</li>
+<li>종가 97,000원 이탈 시 전량 청산(손절)</li>
+<li>FY27 영업익 컨센이 3개월 내 추가 10% 이상 하향(3,209→2,888 이하)이면 비중 절반 축소</li>
+</ol>
+<ul>
+<li>이벤트 매트릭스(4Q 실적):</li>
+<li>쇼크(&lt;400억)×갭하락 → 청산 / ×보합·갭상승 → 보유분 절반 축소</li>
+<li>인라인(~700억)×갭하락 → 손절선까지 보유 / ×갭상승 → 1차 목표 분할익절</li>
+<li>서프(&gt;900억)×갭상승 → 2차 목표 130,000까지 보유</li>
+<li>확률가중 시나리오(진입 상단 106,000 기준):</li>
+<li>Bear 35%: 91,000원(PBR 0.18·52주저, 사이클 기대 소멸) — 기저율 46%에서 하향, 근거: PBR 0.21 밴드 하단이라 추가 하방 제한</li>
+<li>Base 45%: 118,000원(PBR 0.23, 반등 고점권)</li>
+<li>Bull 20%: 135,000원(PBR 0.26, FY27 사이클 선반영)</li>
+<li>기대수익(시나리오 가격): 0.35×(<span class="down">-14.2%</span>)<span class="up">+0.45</span>×(<span class="up">+11.3%</span>)<span class="up">+0.20</span>×(<span class="up">+27.4%</span>) = <span class="up">+5.6%</span></li>
+<li>기대수익(손절 적용, 같은 국면 기저율): 0.38×14.2% − 0.50×8.5% = <span class="up">+1.2%</span></li>
+<li>수급·유동성: 외국인 지분율 9.01% · 20일 평균 거래대금 17억 → 1일 체결 상한(10%) 1.7억(매우 낮음, 분할·소액 필수) · 외국인/기관 20일 순매수 [미확인]</li>
+<li>거래 제약·오버행(R9): 시장경보 00(없음)·관리종목 N·거래정지 N·신용가능 Y·증거금 30% [실측: KIS]. 미상환 EB(교환사채) — 블로거 &#x27;EB 조기매입&#x27; 언급으로 존재 추정이나 잔액·전환가 [미확인]. 진행 유상증자·보호예수 [미확인].</li>
+<li>컨센 방향(R10): FY26 영업익 1년간 <span class="down">-62%</span>(2,350→888억) 하향 → 목표가에 FY26 적자 EPS는 미반영, PBR 밴드로 목표 산출(위 ⑤)</li>
+<li>포지션 사이징: 자산의 5.9%(손실예산 0.5% ÷ 손절폭 8.5%) — 집중 50%·이벤트 전 25%·Bear 손실 한도 10.6% 중 최소값 [실측: scorecard.py]</li>
+</ul>
+<p>⚠️ 리서치 참고용, 매수/매도 강요 아님. 블로거·단일 증권사 추정치는 &#x27;추정&#x27; 명시. 실측 못한 값은 &#x27;미확인&#x27;. [미확인 목록] 이자보상배율·영업현금흐름 · 미국 OCTG TAM·세아 점유율(stockeasy 403) · 외국인/기관 20일 순매수 · 미상환 EB 잔액·전환가 · 기업가치제고 공시 시점 [출처] DART 접수 20260316000062·20261113001565 · KIS OpenAPI 2026-12-04/05 · consensus.py(fnguide·naver) · 다올투자(비즈니스포스트 2026-11-19) · 블로터 2026-10-21 · 스트레이트뉴스/매일일보 2026-11-04 · IB토마토 2026-11-23 [검산] 3Q누적 영업익(1Q266-2Q508<span class="up">+3</span>Q905=663억) ≈ 분기합 / 손익비 헤더·본문 1:1.7 일치 / 시나리오 확률합 100%(35<span class="up">+45</span><span class="up">+20</span>)</p>
+<p>&lt;!-- hub:enrich:begin --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-05 12:13 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 108,800원 (<span class="down">-3.1%</span>) · 시총 4,506억 · 5일 <span class="up">+2.8%</span> / 20일 <span class="up">+8.7%</span> / 60일 <span class="up">+3.1%</span></li>
+<li>MA5 106,620원 / MA20 102,365원 / MA60 103,317원 → MA20 이격 <span class="up">+6.3%</span> · MA60 이격 <span class="up">+5.3%</span></li>
+<li>52주 고 260,000원 / 저 91,000원 → 고점 대비 <span class="down">-58.2%</span> · 20일 고 112,300원 / 저 96,700원</li>
+<li>후행 PER 7.12 / PBR 0.21 (EPS 15,274원 · BPS 510,476원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 17.2억 (5일 17.0억)</li>
+<li>외국인 순매수 5일 9.5억 / 20일 14.7억 · 기관 5일 -4.4억 / 20일 5.7억 · 개인 20일 -20.2억</li>
+<li>개별주식선물: ⚡ 상장 (A0N612) → 레버리지 가능</li>
+<li>공매도 비중: 당일 0.50% (공매도 76주 · 0.1억) · 5일 평균 0.54% / 20일 평균 7.28% → 감소 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 25.74% (11/10) · 판정: 공매도 압력 높음(20일 평균 5%↑) · 잔고는 KIS 미제공(거래량 비중 기준, 43영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 121,000원 (<span class="up">+11.2%</span>) ÷ 하방 97,000원 (−10.8%) = <strong>1:1.03</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 7%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 10.8% = <strong>자산의 4.6%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 4.6%</strong></li>
+<li>유동성 참고: 20일 ADV 17.2억 · 1일 소화 한도는 ADV의 10%(1.72억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 10.8% · ATR14 5,721원 (손절폭/ATR 2.1배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 10.8% = ATR14 × 2.1배 → <strong>적정</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 97,920원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:1.12</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p class="note">출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</p>
+<p>&lt;!-- hub:enrich:end --&gt;</p>
+<p><span id="card-003030"></span>📋 결정카드 — 세아제강지주(003030) 판정: 관심 선물: 有 현재가: 108,800원 진입: 102,000~106,000원 (눌림 도달 시 지정가 분할, 각 1/2) 손절: 97,000원 목표: 1차 121,000원 (2차 130,000원) 손익비: 1:1.7 기간: 스윙 4~8주 촉매: 2027Q1 4Q26 실적(컨센 영업익 702억) · 2027-03 주총 배당 확정 반증: 4Q26 연결 영업이익 &lt; 400억이면 논지 폐기·청산 / 종가 97,000원 이탈 시 청산 지수조건: 없음 (반등 국면·베타 0.34) 요구승률: 37% (=1÷(1<span class="up">+1.7</span>)) vs 최근 실제 14%(전체)·지수 대비 44%·같은 국면 38% 직전카드: 2026-11-08 관심 → 손절 유지·목표 미도달 검증: ✅5 ⚠️2 ❌0 | 손절 거리 1.5배 · 손익비 1:1.7(구간 상단)/1:1.0(현재가) · 요구 승률 37% vs 최근 14% · 비중 상한 5.9%</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
