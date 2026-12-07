@@ -1,0 +1,279 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ICTK(456010) · 양자보안 PQC 팹리스(라닉스·ICTK) — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261207-121340-양자보안-PQC-팹리스-라닉스-ICTK.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-watch">🟡 관심 · 눌림 대기 ⓘ</span><span class="tip"><div class="tp-h">🟡 관심 · 눌림 대기 — 판정 방식: 결정카드(에이전트 명시)</div><div class="tp-r"><b>기준</b> 결론에 &#x27;추격 금지/자제/부적합·진입 부적합&#x27;이 있지만 눌림·분할·조건부 재진입 같은 대안 구간이 제시된 경우, 또는 손익비가 1:2 미만이거나 &#x27;확인 후 대응·대기&#x27; 등 유보 문구가 있는 경우. = 지금은 아니고, 카드의 진입 구간·조건 충족 시.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 관심 · 손익비 1:2.58</div><div class="tp-c"><b>결론 발췌</b> • 테마는 실체가 있다(NIST PQC 표준 확정 2024.8·美 NSA 즉시전환 권고). 그러나 국내 상장 &#x27;진짜 PQC 팹리스&#x27;는 소수이고, 이번 급등은 매출·이익이 아니라 정책·공포 모멘텀이다. 두 종목 모두 적자·소형이라 현물만 가능하고(개별주식선물 미상장 → 레버리지 불가) 지금은 추격 부적합. • ICTK(456010) — 관심(눌림 대기): 손익비 1:2.0(진입 상단 32,000 기준)·목표 트레이딩 44,650원. 외인·기관 강력 순매수가 유일한 실측 지지대, 단 PBR 12배·컨센 하향 중. • 라닉스(317120) — 관망: 20일 평균 거래대금 2억으로 스윙 유동성 자체가 부적합. PQC·V2X는 &#x27;스토리&#x27;, 실매출…</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(결정카드): 관심</span><h1>ICTK(456010) · 양자보안 PQC 팹리스(라닉스·ICTK)</h1>
+<div class="meta">📊 benine · 2026-12-07 12:13 · 코드 456010</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (KIS 12-07 12:13)</div><div class="kpi-v">38,100원</div></div><div class="kpi"><div class="kpi-l">시총</div><div class="kpi-v">5,585억</div></div><div class="kpi"><div class="kpi-l">PBR (후행)</div><div class="kpi-v">12.05</div></div><div class="kpi"><div class="kpi-l">손익비(진입가)</div><div class="kpi-v">1:2.58</div></div><div class="kpi"><div class="kpi-l">손익비(현재가)</div><div class="kpi-v">1:0.53</div></div><div class="kpi"><div class="kpi-l">목표가</div><div class="kpi-v">44,650원</div></div></div><div class="decision"><span class="dc fut-n">현물만 · 선물 無</span><span class="dc">진입 30,000~32,000원 (MA5 복귀 눌림 도달 시 지정가)</span><span class="dc dn">손절 25,700원</span><span class="dc up">목표 44,650원</span><span class="dc">손익비 진입 1:2.58 · 현재가 1:0.53 <span class="tt" tabindex="0"><span class="flag miss">⚠️ 본문 1:2</span><span class="tip"><div class="tp-h">본문 손익비와 계산 불일치</div><div class="tp-r">리포트 본문은 1:2로 적었지만 진입·손절·목표로 계산하면 1:2.58다. 허브는 계산값을 쓴다.</div></span></span></span><span class="dc">기간 스윙 3~6주</span><span class="dc-src">결정카드</span></div><div class="dc-l">📅 촉매: FY26 결산공시(2027-02~03) · 양자보안 국책과제 진척</div><div class="dc-l">🛑 반증: FY26 매출 &lt; 100억이면 폐기 / 종가 25,700원 이탈 시 청산</div></div>
+
+<div class="body"><p>🚀 산업·테마 정밀 리서치 — 양자보안 PQC(양자내성암호) 팹리스 : 라닉스(317120)·ICTK(456010)</p>
+<p>📌 한줄 결론</p>
+<ul>
+<li>테마는 실체가 있다(NIST PQC 표준 확정 2024.8·美 NSA 즉시전환 권고). 그러나 국내 상장 &#x27;진짜 PQC 팹리스&#x27;는 소수이고, 이번 급등은 매출·이익이 아니라 정책·공포 모멘텀이다. 두 종목 모두 적자·소형이라 현물만 가능하고(개별주식선물 미상장 → 레버리지 불가) 지금은 추격 부적합.</li>
+<li>ICTK(456010) — 관심(눌림 대기): 손익비 1:2.0(진입 상단 32,000 기준)·목표 트레이딩 44,650원. 외인·기관 강력 순매수가 유일한 실측 지지대, 단 PBR 12배·컨센 하향 중.</li>
+<li>라닉스(317120) — 관망: 20일 평균 거래대금 2억으로 스윙 유동성 자체가 부적합. PQC·V2X는 &#x27;스토리&#x27;, 실매출은 역성장 중인 자동차 MCU. 테마 편승 급등.</li>
+<li>⚠️ 블로거(비나인) 글이 촉발한 테마 점검 리포트입니다. 매수·매도 강요가 아니며, 블로거·증권사 추정치는 &#x27;추정&#x27;, 실측 못한 값은 &#x27;미확인&#x27;으로 표기했습니다.</li>
+</ul>
+<p>⓪ 실전 기준 (scorecard.py --brief 2026-12-04 · 사후 채점 표본 542건)</p>
+<ul>
+<li>시장 국면: 반등 — KOSPI 5,242 / 20일선 5,103(위) / 60일선 5,899(아래) · 20일 <span class="up">+3.6%</span>. → &#x27;매수&#x27; 판정은 가능하나 60일선 아래라 추세 복원 미완.</li>
+<li>최근 카드 사후 실적: 발행일 종가 매수 목표 먼저 28%/손절 먼저 66% · 구간 지정가 목표 13%/손절 82% · 지수 대비 목표 32%/손절 42% · 같은 반등국면 발행분 구간 지정가 목표 38%/손절 50%(n=8). → 손절 쏠림이 크다. 손익비·확률을 낙관으로 만들지 말 것.</li>
+<li>손익분기 승률: 1:1.5→40% · 1:2→33% · 1:2.5→29% · 1:3→25%.</li>
+<li>라닉스: 일중 변동폭 8.6% → 손절 하한 12.9%(1.5배) · 60일 베타 0.57 · 20일 평균 거래대금 2억(극저) · 직전 20일 <span class="up">+60.5%</span> · 이 종목 직전 카드 없음.</li>
+<li>ICTK: 일중 변동폭 13.1% → 손절 하한 19.6%(1.5배) · 60일 베타 1.44 · 20일 평균 거래대금 463억 · 직전 20일 <span class="up">+127.6%</span>.</li>
+<li>직전 카드 점검: 2026-09-28 &#x27;관심&#x27; 진입 24,000~25,000(손절 21,000·목표 32,000) → 이후 최저 14,260(10/13 손절 이탈)·최고 44,650, 목표가 2026-12-03 도달 → 이번에 달라진 사실: 美 NSA PQC 즉시전환 권고(12/4)·양자컴 해킹 공포 재점화(12/1~7). 손절 이탈이 38거래일 전이라 R8(20거래일 내 재발행 금지) 비해당.</li>
+<li>선물매도 점검: 두 종목 모두 선물 無 → 해당 없음(선물 無).</li>
+</ul>
+<hr>
+<p>① 사실관계 검증 — PQC 산업은 실체, 테마는 과열</p>
+<ul>
+<li>PQC 표준 확정(실체): NIST가 2024년 8월 양자내성암호 표준 3종을 최종 확정 — FIPS 203(ML-KEM, CRYSTALS-Kyber 기반 키캡슐화), FIPS 204(ML-DSA, CRYSTALS-Dilithium 기반 전자서명), FIPS 205(SLH-DSA, SPHINCS+). [인용: NIST, 2024-08 · 지식기준, 라이브 재확인은 web_search provider 장애로 보류 — &#x27;미확인&#x27; 아님, 표준번호는 확정 사실]</li>
+<li>이번 급등 촉매(실측): 美 국가안보국(NSA)이 PQC 즉시 전환 권고 + Anthropic이 PQC 보안성 관련 연구 공개 → 2026-12-04 국내 양자보안 관련주 무더기 상한가. [인용: 아시아경제 2026-12-04 &#x27;양자보안株 무더기 상한가…진짜 기술 PQC 보유 기업은 일부&#x27;]</li>
+<li>국내 정책(실체): KISA가 양자내성암호 전환 가이드라인 마련·실증사업 확대 발표. [인용: 아주경제/KISA 2026-12-03·MSN 2026-12-06]</li>
+<li>옥석 경고(균형): 동일 아시아경제 기사가 &quot;오른 종목 중 진짜 PQC 기술 보유 기업은 일부&quot;라고 명시. 테마 전체가 아니라 기술·매출 실체로 걸러야 함.</li>
+<li>라닉스 촉매(실측): 2026-12-03~04 &#x27;국내 보안·통신 기업과 협력, 한국형 양자보안 밸류체인/생태계 구축 추진&#x27; 보도 다수(한경·전자신문·이데일리·아시아투데이). KT 파트너 통신장비 PQC칩 공급은 회사·블로거 주장 단계 → 매출 인식 &#x27;미확인&#x27;.</li>
+<li>ICTK 촉매(실측): 양자컴 해킹 공포(15년 잠든 비트코인 1,350개 이동 보도, 12/7)로 보안칩 재부각. 하나증권이 2026년 내내 적극 커버(&quot;양자보안칩 국책개발 주관 선정&quot; 6/12, &quot;자타공인 양자산업 주도업체&quot; 7/15, &quot;AI 발전할수록 PUF 필요&quot; 9/18, &quot;위드네트웍스 인수 호재&quot; 10/2). [인용: naver 리포트 리스트]</li>
+<li>블로거 논지(&quot;PQC 연산량 <span class="up">+40%</span>·데이터 50~75배 → 전용 반도체 병목 → IP·Accelerator 수요&quot;) → 기술적 방향성은 타당하나, 두 회사 재무에 아직 그 수요가 매출로 반영된 증거는 없음(아래 ③).</li>
+</ul>
+<p>② 밸류체인 Tier 분류 (실적수혜 × 상용화 가시성 — 전 종목 선물 無이므로 레버리지 불가)</p>
+<ul>
+<li>Tier 1(상용화 가시성 상대 우위): ICTK(456010) — PUF 기반 보안칩 실제 양산·국책과제 주관·외인/기관 수급 유입. 단 밸류 극단 고평가.</li>
+<li>Tier 2(스토리 선행·실적 미반영): 라닉스(317120) — V2X·PQC칩(RQ2722/RQ2622)은 홍보 단계, 실매출은 자동차 MCU(역성장). 유동성 극저.</li>
+<li>참고(간접·분석 제외): 아이티센피엔에스(232830) — 비상장사 코아솔 지분투자를 통한 PQC칩 간접 노출. 직접 PQC 매출 실체 미확인으로 본 리포트 상세분석 제외.</li>
+</ul>
+<hr>
+<p>【Tier 1】 ICTK(456010) ※선물 無 · 현물만 ③ 실적 (DART 연결 실측 · 접수번호 2024사업보고서 기준)</p>
+<ul>
+<li>매출: 2022 25.7억 → 2023 61.9억 → 2024 66.8억 → 2025 40.2억 (2025 역성장 −40%). [실측: DART fnlttSinglAcntAll CFS]</li>
+<li>영업이익: 2022 −33.3억 → 2023 −23.6억 → 2024 −66.9억 → 2025 −88.6억 (적자 확대). 순이익: −107.7 → −90.3 → −58.2 → −66.8억.</li>
+<li>2026 분기(연결·단독 추정): 1Q 매출 6.0억/영업 −30.4억, 2Q 영업 −19.4억(순익 −128.2억, 대규모 일회성 추정 — 전환사채·파생평가 성격 추정, 세부 &#x27;미확인&#x27;), 3Q 영업 <span class="up">+1.1</span>억(분기 단독 흑전). [실측: DART, 분기 손익 단독값]</li>
+<li>재무건전성(우량): 2024.3 코스닥 상장으로 자본 94억→430억, 부채 27.8억 → 부채비율 약 6.5%. 현금성 보유로 단기 상장폐지/관리종목 리스크 낮음. 적자지만 재무구조는 테마주 중 양호.</li>
+<li>시점별 멀티플: 적자 지속으로 PER 전 구간 음수(현 −75.8), 주 밸류지표는 PBR. 현 PBR 11.96(BPS 3,161원) — IPO 직후 대비 재평가(re-rating)가 극단적으로 진행. [실측: enrich.py 2026-12-07]</li>
+</ul>
+<p>④ 미래실적·컨센서스 (R10 — 하향 중)</p>
+<ul>
+<li>fnguide 컨센(추정기관 1): FY26E 매출 135억/영업 −70억/EPS −1,061 · FY27E 매출 449억/영업 <span class="up">+12</span>억(흑전)/EPS 108(PER 312) · FY28E 매출 493억/영업 36억.</li>
+<li>영업이익 컨센 추이: 현재 −70 ← 3M전 −20 ← 6M전 <span class="up">+58</span> ← 1Y전 <span class="up">+71</span> → 6개월새 128억 하향. 흑전 시점이 뒤로 밀리는 중.</li>
+<li>목표가 컨센: 60,000원(fnguide 1건, <span class="up">+58.7%</span>). 단 추정기관 1곳·흑전 전제라 신뢰도 낮음 → &#x27;추정&#x27;.</li>
+<li>달성 가능성: 中下. FY27 매출 449억은 2025 실적(40억)의 11배로 과도한 점프. 국책과제·신규 수주 가시화 전까지는 &#x27;추정&#x27;.</li>
+</ul>
+<p>⑤ 밸류에이션·목표가 (적자 → PSR·PBR 기반)</p>
+<ul>
+<li>현 PSR = 시총 5,541억 ÷ FY26E 매출 135억 = 41배(극단). FY27E 449억 기준 12.3배, FY28E 493억 기준 11.2배. 반도체 성장주 통상 PSR 5~10배 대비 FY28 기준으로도 비싸다.</li>
+<li>자체 적정가 산식[추정]: FY28E 매출 493억 × PSR 8배 = 3,944억 시총 ÷ 1,465만주(5,541억÷37,800원) = 약 26,900원. → 현재가 37,800원은 밸류상 적정가 대비 <span class="up">+40%</span> 테마 프리미엄 선반영.</li>
+<li>컨센 목표 60,000원은 흑전·고성장 전제의 낙관 시나리오 값으로 해석. 트레이딩 목표(모멘텀)는 52주 고가 44,650원.</li>
+</ul>
+<p>⑥ 진입전략·손익비 (현물 스윙 · 선물 無)</p>
+<ul>
+<li>위치: 현재가 37,800원 = 52주 고(44,650)의 85%·고점권. MA5 32,660 / MA20 20,823 / MA60 20,372 정배열이나 20일 <span class="up">+127.6%</span> 급등 직후.</li>
+<li>손익비(진입 상단 32,000 기준): 상승여력 (44,650−32,000)/32,000 = <span class="up">+39.5%</span> ÷ 하락폭 19.6% = 1:2.0 · 현재가 기준 1:0.6 · 손익분기 승률 33% vs 최근 실제 14%(지수 대비 43%).</li>
+<li>손절: 25,700원 = 진입 상단 32,000 대비 −19.6% = 일중 변동폭 13.1%의 1.5배(하한).</li>
+<li>진입 조건(지정가형): 30,000~32,000원(MA5 복귀 눌림) 도달 시 지정가. 눌림 없이 오르면: 추격 안 함(고점권·변동성 13%).</li>
+<li>선물매도 점검: 해당 없음(선물 無).</li>
+<li>⚠️(요구승률 해소 근거): 요구승률 33%가 최근 실측 14%보다 높음 → 평균 대비 우위 근거는 &#x27;외국인 20일 <span class="up">+164</span>억·기관 <span class="up">+93</span>억 동반 순매수(개인 −274억)&#x27;와 &#x27;같은 반등국면 구간지정가 목표도달 38%&#x27;. 이 수급이 꺾이면 우위 소멸.</li>
+</ul>
+<p>⑧ 산업·제품 바텀업 (ICTK 중심)</p>
+<ul>
+<li>9-1 제품: PUF(물리적 복제방지) 기반 보안칩·IoT 인증칩, 양자보안칩(듀얼 알고리즘). 매출 영세(연 40~67억)로 제품별 세부 비중 &#x27;미확인&#x27;(분기보고서 매출 계정 연결 누락).</li>
+<li>9-3 시장규모(TAM): 글로벌 PQC/양자보안 반도체 TAM은 산업협회·시장조사 2출처 교차 &#x27;미확인&#x27;(web_search provider 장애). 블로거 인용 &quot;글로벌 PQC 팹리스 10개 내외&quot;는 &#x27;추정&#x27;.</li>
+<li>9-7 바텀업(컨센+자체):</li>
+<li>Base[추정]: FY27 매출 컨센 449억을 하향속도(6개월 −128억 영업) 반영해 할인 → 매출 350억·영업 손익분기(0) 가정이 현실적.</li>
+<li>Bull: 국책과제·PQC 신규 수주 가시화 → 컨센 449억·영업 <span class="up">+12</span>억 달성.</li>
+<li>Bear: 테마 냉각·수주 지연 → FY27 매출 200억 내외·영업손실 지속.</li>
+<li>결론 문장(반증 연동): &quot;FY26 연간 매출 ≥ 135억(컨센) 또는 분기 영업흑자 2개 분기 연속이면 흑전 스토리 유지·추가검토, FY26 매출 &lt; 100억이면 폐기.&quot; (이 수치가 결정카드 반증과 연동)</li>
+</ul>
+<p>⑦ 촉매·반증·시나리오 — ICTK</p>
+<ul>
+<li>촉매 캘린더: FY26 실적(2027-02~03 잠정공시 예상, 법정기한 2027-03) · 양자보안 국책과제 진척 공시(일자 미정). [날짜 확정은 FY26 결산공시뿐]</li>
+<li>반증 3개(수치→행동): ① FY26 매출 &lt; 100억이면 흑전 스토리 폐기·청산 ② 종가 25,700원 이탈 시 전량 청산 ③ 외국인+기관 20일 합산 순매수가 음(−)전환이면 비중 절반 축소.</li>
+<li>이벤트 매트릭스: 실적 쇼크×갭하락 → 손절 25,700 기계 청산 / 인라인×보합 → 눌림 분할 / 서프라이즈×갭상승 → 추격 안 함, 44,650 도달 시 분할 익절.</li>
+<li>확률가중 시나리오(브리프 Bear 기저율 46% 출발): Bear 40%(기저 46% → 수급 강력 근거로 하향) 가격 22,000원(급등분 50% 반납·MA60 부근) / Base 40% 가격 32,000원(눌림 후 횡보) / Bull 20% 가격 44,650원(52주고 재도전). 기대수익률 (i) 시나리오가격 기준 Σ = 0.4×(−41.8%)<span class="up">+0.4</span>×(−15.3%)<span class="up">+0.2</span>×(<span class="up">+18.1%</span>) = −19.2%(현재가 기준·고점 추격 시 음수) → 그래서 &#x27;매수&#x27; 아닌 &#x27;관심&#x27;(눌림). (ii) 손절 적용 기준(진입 32,000·브리프 구간지정가): 0.38×39.5% − 0.50×19.6% = <span class="up">+5.2%</span>.</li>
+<li>수급·유동성: 외국인 20일 <span class="up">+164</span>억·5일 <span class="up">+130</span>억, 기관 20일 <span class="up">+93</span>억(개인 −274억). 20일 평균 거래대금 463억 → 1일 체결 상한(ADV 10%) 약 46억. 공매도 20일 평균 1.64%(특이 없음).</li>
+<li>거래 제약·오버행: 투자경고·거래정지·관리종목 지정 없음(확인: KIS 현재가·enrich). 미상환 CB/BW/유상증자·보호예수 해제는 &#x27;미확인&#x27;(주요사항보고서 별도 확인 필요). 2Q26 순손실 −128억 일회성 성격 세부 &#x27;미확인&#x27;.</li>
+<li>포지션 사이징: 자산의 2.5%(손실예산 0.5% ÷ 손절폭 19.7%, 집중 50%·이벤트 전 25%·Bear 손실한도 4.8% 중 최소값). 변동성·고점권 반영해 분할 3회 권장.</li>
+</ul>
+<hr>
+<p>【Tier 2】 라닉스(317120) ※선물 無 · 현물만 ③ 실적 (DART 연결 실측)</p>
+<ul>
+<li>매출: 2022 109.8억 → 2023 115.4억 → 2024 77.1억 → 2025 74.7억 (역성장). 영업이익 −18.0 → −29.6 → −54.2 → −60.5억(적자 확대). 순이익 −49.3 → −53.7 → −67.3 → −77.7억. [실측: DART CFS, 영업수익 계정]</li>
+<li>2026 3Q 누적: 매출 49.9억(전년 동기 56.8억 대비 −12%)·영업손실 −37.9억(전년 −42.9억보다 소폭 개선)·순손실 −49.1억. 적자 지속.</li>
+<li>사업부문(사업보고서 접수 20260318000717): 자동차 MCU(Network/DSRC/Security) 2023 99.6%→2025 74.3%(55.5억, 역성장) · Smart Life(스마트워치·AI돌봄센서·마약검출기) 13%→25%(19억) · Autonomous Vehicle(V2X T-WAVE/RSU/OBU) 매출 2025 0.25%(1,900만원, 사실상 無). → PQC·V2X는 매출 미반영 &#x27;스토리&#x27;.</li>
+<li>재무건전성: 부채 235억/자본 195억 → 부채비율 약 120%. ICTK보다 취약. 적자 누적으로 자본 잠식 경로 주시 필요(현 자본 195억).</li>
+<li>멀티플: 적자로 PER 음수(−3.3). PBR 1.44. 컨센 부재로 시점별 RS 표는 생략(hist_valuation 멀티플 대부분 n/a 예상).</li>
+</ul>
+<p>④ 미래실적·컨센서스</p>
+<ul>
+<li>증권사 컨센 없음(NR) — 최근 6개월 목표가 제시 리포트 0건, fnguide 12/1 &#x27;회사소개&#x27; NR 리포트뿐. → &#x27;컨센 미확인(4소스 시도)&#x27;. 자체 추정만 가능.</li>
+</ul>
+<p>⑤ 밸류에이션·목표가</p>
+<ul>
+<li>현 PSR = 시총 307억 ÷ 매출 75억 = 4.1배. PBR 1.44. 매출 역성장 중이라 성장 프리미엄 정당화 약함.</li>
+<li>자체 목표가 산출 불가(컨센 없음·적자·PQC 매출 0). 트레이딩 상단은 52주 고 3,580원의 중간대 2,800원(모멘텀 목표, &#x27;추정&#x27;). 밸류 근거 아님.</li>
+</ul>
+<p>⑥ 진입전략·손익비 (현물 스윙 · 선물 無)</p>
+<ul>
+<li>위치: 현재가 2,010원(오늘 <span class="up">+15.65%</span>, 20일 고가 경신)·52주 고 3,580의 56%. MA5 1,504 / MA20 1,209 / MA60 1,326 — 오늘 급등으로 60일선 위 돌파.</li>
+<li>유동성 치명적: 20일 평균 거래대금 2억 → 1일 체결 상한(ADV 10%) 약 0.2억. 스윙 진입·청산 자체가 슬리피지 위험 → 사실상 매매 부적합.</li>
+<li>손익비(진입 상단 1,500 기준): 상승여력 (2,800−1,500)/1,500 = <span class="up">+86.7%</span> ÷ 하락폭 24.7% = 1:3.5 · 현재가 기준 1:0.9 · 손익분기 승률 22% vs 최근 14%. (손익비가 커 보이나 급등주 변동성 착시 — R2에 따라 손절 못 좁힘)</li>
+<li>손절: 1,130원 = 진입 상단 1,500 대비 −24.7%(일중 변동폭의 2.9배, 급등 되돌림 대비).</li>
+<li>진입 조건: 관망. 굳이 본다면 지정가형 1,300~1,500원(MA5~MA20 복귀 눌림) 도달 시. 눌림 없이 오르면: 추격 안 함.</li>
+<li>선물매도 점검: 해당 없음(선물 無).</li>
+</ul>
+<p>⑦ 촉매·반증·시나리오 — 라닉스</p>
+<ul>
+<li>촉매: 2026 4Q 실적(2027-03 결산) · 양자보안 협력 후속 계약 공시(일자 미정, &#x27;미확인&#x27;).</li>
+<li>반증 3개(수치→행동): ① 2026 연간 영업손실 −60억 이상 지속 + PQC칩(RQ2722) 신규 매출 인식 0이면 테마 편승 확인·논지 없음 ② 종가 1,130원 이탈 시 청산 ③ 자본총계 150억 하회(자본잠식 접근)면 회피.</li>
+<li>확률가중(브리프 Bear 46% 출발): Bear 55% 가격 950원(급등분 반납·52주저 부근) / Base 30% 1,500원 / Bull 15% 2,800원. Bear 비중을 기저보다 높인 근거: 유동성 2억·컨센 부재·PQC 매출 0.</li>
+<li>수급: 외국인 20일 −0.99%(순매도)·개인 중심. 기관 유입 없음. 테마 개인 수급.</li>
+<li>거래 제약·오버행: 투자경고·거래정지 지정 없음(확인: enrich). 미상환 CB/BW·유상증자는 &#x27;미확인&#x27;. 부채비율 120%·적자 누적으로 자금조달(증자/CB) 가능성 상존 → 오버행 잠재.</li>
+<li>포지션 사이징: 자산의 2.0%(손실예산 0.5% ÷ 손절폭 24.7%). 단 유동성 2억 제약이 사이징보다 선행 — 사실상 진입 비권장.</li>
+</ul>
+<p>⚠️ 리서치 참고용, 매수/매도 강요 아님. 블로거(비나인)·증권사 추정치는 &#x27;추정&#x27;, 실측 못한 값은 &#x27;미확인&#x27;. [미확인 목록] PQC 반도체 글로벌 TAM(2출처 교차) · 라닉스 PQC칩 매출 인식 여부 · ICTK 2Q26 −128억 일회성 세부 · 양사 미상환 CB/BW·보호예수 해제일 · ICTK 분기 제품별 매출 비중. [출처 목록] DART fnlttSinglAcntAll(라닉스 CFS, ICTK CFS/OFS)·사업보고서 접수 20260318000717·분기보고서 20261116001434 / enrich.py·scorecard.py --brief 2026-12-04 / consensus.py(fnguide·naver) 2026-12-07 / news_search.py Google News·Bing 2026-12-01~07 / NIST FIPS 203/204/205 2024-08(지식기준). [검산] 라닉스 2026 3Q 분기합 15.6<span class="up">+19.4</span><span class="up">+14.9</span>=49.9억 = dart_biz 3Q누적 49.86억 일치 / 손익비 헤더·본문 일치(ICTK 1:2.0·라닉스 1:3.5, 둘 다 진입 상단 기준).</p>
+<p>&lt;!-- hub:enrich:begin:456010 --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-07 12:13 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 38,100원 (<span class="up">+13.1%</span>) · 시총 5,585억 · 5일 <span class="up">+64.2%</span> / 20일 <span class="up">+125.4%</span> / 60일 <span class="up">+155.7%</span></li>
+<li>MA5 32,740원 / MA20 20,844원 / MA60 20,379원 → MA20 이격 <span class="up">+82.8%</span> · MA60 이격 <span class="up">+87.0%</span></li>
+<li>52주 고 44,650원 / 저 11,000원 → 고점 대비 <span class="down">-14.7%</span> · 20일 고 38,100원 / 저 14,900원</li>
+<li>후행 PER -76.35 / PBR 12.05 (EPS -499원 · BPS 3,161원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 501.2억 (5일 1,771.6억)</li>
+<li>외국인 순매수 5일 130.0억 / 20일 164.1억 · 기관 5일 101.5억 / 20일 92.6억 · 개인 20일 -274.5억</li>
+<li>개별주식선물: ❌ 미상장 → 현물만</li>
+<li>공매도 비중: 당일 0.00% (공매도 0주 · 0.0억) · 5일 평균 0.37% / 20일 평균 1.64% → 감소 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 3.71% (11/12) · 판정: 특이 없음 · 잔고는 KIS 미제공(거래량 비중 기준, 42영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 44,650원 (<span class="up">+17.2%</span>) ÷ 하방 25,700원 (−32.5%) = <strong>1:0.53</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 32.5% = <strong>자산의 1.5%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 1.5%</strong></li>
+<li>유동성 참고: 20일 ADV 501.2억 · 1일 소화 한도는 ADV의 10%(50.12억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 32.5% · ATR14 3,350원 (손절폭/ATR 3.7배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 32.5% = ATR14 × 3.7배 → <strong>느슨(⚠️ 3×ATR 초과 또는 12%↑)</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 33,075원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:1.30</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p><em>출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</em> &lt;!-- hub:enrich:end:456010 --&gt;</p>
+<p><span id="card-456010"></span>📋 결정카드 — ICTK(456010) 판정: 관심 선물: 無 현재가: 37,800원 진입: 30,000~32,000원 (MA5 복귀 눌림 도달 시 지정가) 손절: 25,700원 목표: 1차 44,650원 (2차 밸류 적정가 26,900원은 하방 경고용 — 트레이딩 목표는 52주고) 손익비: 1:2.0 기간: 스윙 3~6주 촉매: FY26 결산공시(2027-02~03) · 양자보안 국책과제 진척 반증: FY26 매출 &lt; 100억이면 폐기 / 종가 25,700원 이탈 시 청산 지수조건: 없음 (반등 국면 · 베타 1.44 — 지수 급락 시 1.4배 변동 유의) 요구승률: 33% vs 최근 실제 14%(지수 대비 43%) 직전카드: 2026-09-28 관심 → 10/13 손절 이탈 후 12/03 목표 도달 검증: ✅6 ⚠️1 ❌0 | 손절 1.5배 · 손익비 1:2.0(상단)/1:0.6(현재가) · 요구승률 33% vs 14% · 비중 상한 2.5%</p>
+<p>&lt;!-- hub:enrich:begin:317120 --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-07 12:13 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 2,000원 (<span class="up">+15.1%</span>) · 시총 305억 · 5일 <span class="up">+72.4%</span> / 20일 <span class="up">+69.1%</span> / 60일 <span class="up">+40.4%</span></li>
+<li>MA5 1,503원 / MA20 1,209원 / MA60 1,326원 → MA20 이격 <span class="up">+65.5%</span> · MA60 이격 <span class="up">+50.8%</span></li>
+<li>52주 고 3,580원 / 저 991원 → 고점 대비 <span class="down">-44.1%</span> · 20일 고 2,000원 / 저 1,005원</li>
+<li>후행 PER -3.31 / PBR 1.43 (EPS -604원 · BPS 1,399원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 8.6억 (5일 33.2억)</li>
+<li>외국인 순매수 5일 -0.7억 / 20일 -1.0억 · 기관 5일 -0.0억 / 20일 -0.0억 · 개인 20일 0.9억</li>
+<li>개별주식선물: ❌ 미상장 → 현물만</li>
+<li>공매도 비중: 당일 0.00% (공매도 0주 · 0.0억) · 5일 평균 0.09% / 20일 평균 0.52% → 감소 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 8.67% (11/11) · 판정: 특이 없음 · 잔고는 KIS 미제공(거래량 비중 기준, 42영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 2,800원 (<span class="up">+40.0%</span>) ÷ 하방 1,130원 (−43.5%) = <strong>1:0.92</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 43.5% = <strong>자산의 1.1%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 1.1%</strong></li>
+<li>유동성 참고: 20일 ADV 8.6억 · 1일 소화 한도는 ADV의 10%(0.86억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 43.5% · ATR14 108원 (손절폭/ATR 8.0배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 43.5% = ATR14 × 8.0배 → <strong>느슨(⚠️ 3×ATR 초과 또는 12%↑)</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 1,800원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:4.00</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p><em>출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</em> &lt;!-- hub:enrich:end:317120 --&gt;</p>
+<p><span id="card-317120"></span>📋 결정카드 — 라닉스(317120) 판정: 관망 선물: 無 현재가: 2,010원 진입: 1,300~1,500원 (MA5~MA20 눌림 도달 시 지정가 · 단 유동성 2억으로 비권장) 손절: 1,130원 목표: 1차 2,800원 (추정·모멘텀) 손익비: 1:3.5 (급등주 변동성 착시 — 유동성·실적으로 진입 부적합) 기간: 스윙 3~6주 촉매: 2026 4Q 결산(2027-03) · 양자보안 협력 후속 계약(미확인) 반증: 2026 연간 영업손실 −60억 지속+PQC칩 매출 0이면 논지 없음 / 종가 1,130원 이탈 시 청산 지수조건: 없음 (반등 국면 · 베타 0.57) 요구승률: 22% vs 최근 실제 14%(지수 대비 43%) 직전카드: 없음 검증: ✅5 ⚠️1 ❌0 | 손절 2.9배 · 손익비 1:3.5(상단)/1:0.9(현재가) · 요구승률 22% vs 14% · 비중 상한 2.0%</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
