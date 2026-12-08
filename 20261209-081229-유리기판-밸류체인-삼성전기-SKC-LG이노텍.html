@@ -1,0 +1,339 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>삼성전기(009150) · 유리기판 밸류체인(삼성전기·SKC·LG이노텍) — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261209-081229-유리기판-밸류체인-삼성전기-SKC-LG이노텍.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-watch">🟡 관심 · 눌림 대기 ⓘ</span><span class="tip"><div class="tp-h">🟡 관심 · 눌림 대기 — 판정 방식: 결정카드(에이전트 명시)</div><div class="tp-r"><b>기준</b> 결론에 &#x27;추격 금지/자제/부적합·진입 부적합&#x27;이 있지만 눌림·분할·조건부 재진입 같은 대안 구간이 제시된 경우, 또는 손익비가 1:2 미만이거나 &#x27;확인 후 대응·대기&#x27; 등 유보 문구가 있는 경우. = 지금은 아니고, 카드의 진입 구간·조건 충족 시.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 관심 · 손익비 1:2.25</div><div class="tp-c"><b>결론 발췌</b> • 유리기판은 &#x27;실체 있는 기대감&#x27;이다 — 장비·소재 고객검증(2026~27), 완제품 양산 2028~2030+. 지금 주가를 움직이는 건 유리기판 매출이 아니라 MLCC·FC-BGA(AI서버 기판) 슈퍼사이클이며, 유리기판은 옵션가치다. • 삼성전기(009150): 관심 — 유리기판 순수 노출 중 재무체력·본업 모멘텀이 가장 탄탄. 손익비 1:1.6(진입상단)/1:0.9(현재가), 자체 목표가 1,120,000원(1차)·컨센 평균 2,038,000원. 현재가(968,000)가 진입 구간 위라 눌림 대기. • LG이노텍(011070): 관심 — forward PER 11.7배 밸류 매력 + 기판 재평가 옵션, 단 FY26 영업이익 컨센 …</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(결정카드): 관심</span><h1>삼성전기(009150) · 유리기판 밸류체인(삼성전기·SKC·LG이노텍)</h1>
+<div class="meta">📊 benine · 2026-12-09 08:12 · 코드 009150</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (KIS 12-09 08:12)</div><div class="kpi-v">968,000원</div></div><div class="kpi"><div class="kpi-l">시총</div><div class="kpi-v">72.3조</div></div><div class="kpi"><div class="kpi-l">PER (후행)</div><div class="kpi-v">106.39</div></div><div class="kpi"><div class="kpi-l">PBR (후행)</div><div class="kpi-v">7.66</div></div><div class="kpi"><div class="kpi-l">손익비(진입가)</div><div class="kpi-v">1:2.25</div></div><div class="kpi"><div class="kpi-l">손익비(현재가)</div><div class="kpi-v">1:0.88</div></div><div class="kpi"><div class="kpi-l">목표가</div><div class="kpi-v">1,120,000원</div></div></div><div class="decision"><span class="dc fut-y">⚡ 선물 有 · 레버리지 가능</span><span class="dc">진입 870,000~920,000원 (도달 시 지정가 분할 3회)</span><span class="dc dn">손절 795,000원</span><span class="dc up">목표 1,120,000원</span><span class="dc">손익비 진입 1:2.25 · 현재가 1:0.88 <span class="tt" tabindex="0"><span class="flag miss">⚠️ 본문 1:1.6</span><span class="tip"><div class="tp-h">본문 손익비와 계산 불일치</div><div class="tp-r">리포트 본문은 1:1.6로 적었지만 진입·손절·목표로 계산하면 1:2.25다. 허브는 계산값을 쓴다.</div></span></span></span><span class="dc">기간 스윙 4~8주</span><span class="dc-src">결정카드</span></div><div class="dc-l">📅 촉매: 4Q26 실적발표(~2027-01 하순) · 글라셈 라인 2027 하반기 가동 · CES 2027-01</div><div class="dc-l">🛑 반증: 4Q26 연결 영업이익 &lt; 7,000억이면 논지 폐기·축소 / 종가 795,000원 이탈 시 청산 / 글라셈 가동 지연 공시</div></div>
+
+<div class="body"><p>🚀 산업 정밀 리서치 — 유리기판(Glass Substrate) 밸류체인 + 한국 Tier1 (삼성전기 009150·SKC 011790·LG이노텍 011070) ※3사 전부 선물 有</p>
+<p>출처 트리거: 블로그 &#x27;[산업 공부] 유리기판&#x27; (blyjjj, 2026-12-08, m.blog.naver.com/blyjjj/224508654629) — 블로거 의견·참고용. 아래는 공시·뉴스·DART·KIS 실측으로 교차검증한 3인칭 리서치이며 매수/매도 강요가 아니다.</p>
+<p>📌 한줄 결론</p>
+<ul>
+<li>유리기판은 &#x27;실체 있는 기대감&#x27;이다 — 장비·소재 고객검증(2026~27), 완제품 양산 2028~2030+. 지금 주가를 움직이는 건 유리기판 매출이 아니라 MLCC·FC-BGA(AI서버 기판) 슈퍼사이클이며, 유리기판은 옵션가치다.</li>
+<li>삼성전기(009150): 관심 — 유리기판 순수 노출 중 재무체력·본업 모멘텀이 가장 탄탄. 손익비 1:1.6(진입상단)/1:0.9(현재가), 자체 목표가 1,120,000원(1차)·컨센 평균 2,038,000원. 현재가(968,000)가 진입 구간 위라 눌림 대기.</li>
+<li>LG이노텍(011070): 관심 — forward PER 11.7배 밸류 매력 + 기판 재평가 옵션, 단 FY26 영업이익 컨센 3개월 <span class="down">-32%</span> 급하향이 발목. 손익비 1:2.3(진입상단)/1:1.6(현재가).</li>
+<li>SKC(011790): 관망 — 유리기판(앱솔릭스) 최선두 노출이나 본체는 FY26 영업적자·컨센 하향 중. 2027 흑전 턴어라운드 확인 전 진입 부적합.</li>
+</ul>
+<hr>
+<p>⓪ 실전 기준 (scorecard.py --brief, 일봉 2026-12-08)</p>
+<ul>
+<li>시장 국면: 반등(KOSPI 5,328 · 20일선 5,118 위 · 60일선 5,841 아래) — 하락국면 아님 → &#x27;매수&#x27; 판정 가능하나 20일선 회복 초기라 추격 주의.</li>
+<li>1회 손실예산: 자산의 0.5%(변동성 레짐 &#x27;고변동&#x27;, RV20 59% 92분위).</li>
+<li>최근 카드 사후 실적(335건, 20거래일): 발행일 종가 매수 목표먼저 28%/손절먼저 66% · 구간 지정가 14%/81% · 지수 대비(헤지 가정) 32%/42%. 같은 &#x27;반등&#x27; 국면 발행분(n=10): 발행일 종가 매수 목표먼저 60%/손절먼저 30%.</li>
+<li>종목별 변동성·베타·직전카드는 각 종목 ⑥·결정카드에 명기.</li>
+<li>선물매도 점검(3사 공통): S1 시장국면이 &#x27;반등&#x27;이라 &#x27;선물매도&#x27; 카드 불가 → 전부 매수/관망 관점. (상세 ⑥)</li>
+</ul>
+<hr>
+<p>① 사실관계 검증 — 유리기판은 어디까지 왔나 (실체 vs 기대)</p>
+<ul>
+<li>촉발: NVIDIA 차세대 AI 패키징에 유리기판 검토 보도 + 日 가세. 유리의 열팽창계수(CTE)가 실리콘에 근접해 대면적 패키지 휨·열변형·미세배선에서 유기(ABF)기판 대비 유리하다는 구조적 장점이 근거 [인용: 블로그 blyjjj 2026-12-08 / 업계 통설].</li>
+<li>실체(날짜·출처 있는 공시·뉴스):</li>
+<li>[인용: 마켓인 2026-12-03] 삼성전기, 유리기판 합작사 &#x27;글라셈&#x27; 공식 출범·양산 채비. (본문 블로그 기재: 삼성전기 지분 66.2%·총출자 4,821억·2027 하반기 가동 — 지분/출자액은 블로그·보도 &#x27;추정&#x27;, 삼성전기 공시 원문 접수번호 미확인.)</li>
+<li>[인용: 비즈니스포스트 2026-12-02] 삼성전기 미국서 반도체 유리기판 핵심특허 취득, 2028년 양산 위해 평택 설비투자 돌입.</li>
+<li>[인용: 헤럴드경제 2026-12-05] 日도 뛰어든 유리기판 양산 경쟁…삼성전기·LG이노텍 선점 채비.</li>
+<li>[인용: KIPOST 2026-12-03] 日 DNP 3,500억 규모 TGV 유리기판 첫 양산 투자, 2028년 라인 가동.</li>
+<li>[인용: 테크월드 2026-12-07] HBM·GPU 확산에 반도체 소재 2031년 827억달러 전망(유리기판 포함 소재 TAM).</li>
+<li>판정: 테마성 &#x27;루머&#x27;가 아니라 합작사 설립·특허·설비투자 공시가 붙은 실체 있는 진행이다. 단 완제품 양산 매출은 2028~2030+이고 2026~27은 장비·소재 고객검증(Critical Validation Period) 구간 → 현 실적 기여 ≒ 0. 초기 Glass Core도 유기소재 병용, TSMC CoPoS 310×310mm 패널 등 공정 병목(TGV·Metallization·RDL·Inspection) 미해결. ∴ 주가 정당화는 유리기판이 아니라 기존 본업(MLCC·FC-BGA·카메라) 실적으로 해야 한다.</li>
+</ul>
+<hr>
+<p>② 실적 분석 — 삼성전기(009150) [실측: DART 분기보고서 2026.09 접수 20261116001915 / 사업보고서 2025.12 접수 20260310003071] (연결)</p>
+<ul>
+<li>사업부문 매출비중(2026 3Q 누계 10.43조, <span class="up">+24%</span> YoY):</li>
+<li>컴포넌트(MLCC 등): 4.94조(47.4%) · 2025년 5.20조(46.0%)</li>
+<li>패키지솔루션(반도체패키지기판/FC-BGA): 2.44조(23.4%) · 2025년 2.30조(20.3%) ← 비중·단가 상승 (FC-BGA 평균판가 <span class="up">+28.1%</span> YoY)</li>
+<li>광학솔루션(카메라모듈): 3.05조(29.3%) · 2025년 3.81조(33.7%)</li>
+<li>MLCC 평균판가 <span class="up">+21.4%</span> YoY → AI서버·전장향 믹스 개선이 이익의 핵심. 유리기판은 패키지솔루션 &#x27;미래&#x27; 항목(현 매출 기여 미미, 옵션).</li>
+<li>이익 추세(컨센·실측 혼합): 2025 매출 11.31조(<span class="up">+9.9%</span>). 3Q26 영업이익 서프라이즈 — 컨센 6,453억 대비 <span class="up">+7.1%</span>(실제 약 6,910억, OPM≈20%) [브리프 실적판정 &#x27;surprise&#x27;, 발표 2026-10-28]. 4Q26E 영업이익 컨센 8,647억(OPM 21%대).</li>
+<li>시점별 밸류에이션·RS [실측: hist_valuation.py, 벤치마크 KOSDAQ]:</li>
+<li>2022: 평균 146,884 · PER 11.3 · PBR 1.52 · RS <span class="up">+0.5%</span>p</li>
+<li>2023: 144,878 · PER 25.9 · PBR 1.54 · RS <span class="down">-5.1%</span>p</li>
+<li>2024: 140,539 · PER 15.5 · PBR 1.82 · RS <span class="up">+1.1%</span>p</li>
+<li>2025: 163,827 · PER 17.4 · PBR 1.62 · RS <span class="up">+72.5%</span>p (대형 초과)</li>
+<li>2026 2Q: 1,255,877 · PER 149.8* · PBR 11.6 · RS <span class="up">+409.3%</span>p (극단 재평가)</li>
+<li>2026 3Q: 1,401,694 · PBR 12.98 · RS <span class="down">-23.4%</span>p / 4Q(현재): PBR 7.66 · RS <span class="down">-19.5%</span>p</li>
+<li>해석: 2025~26 상반기 역사적 re-rating(PBR 1.6→11.6배) 후 하반기 급격한 de-rating(PBR 7.66배로 반납). RS가 시장을 크게 이겼다가 최근 2개 분기 열위 전환 → 주가는 실적 상향(긍정)과 멀티플 축소(부정)가 줄다리기 중.</li>
+<li>재무건전성: PBR 7.66·BPS 126,302원. (부채비율·이자보상배율·영업현금흐름 세부수치 이번 조회분 미확보 → &#x27;미확인&#x27;, 다음 사업보고서 재무제표로 보강 필요. 다만 ROE 컨센 FY26 16.8%→FY27 28.8%로 수익성 개선.)</li>
+</ul>
+<p>[SKC·LG이노텍 실적 요약]</p>
+<ul>
+<li>SKC(011790, 연결): FY26E 매출 2.43조·영업이익 -1,087억(적자)·순이익 -3,180억·EPS -7,591 [컨센 fnguide]. 영업이익 컨센 하향 중(현 -1,087 ← 3M전 -688 ← 6M전 -604). 본업 동박(SK넥실리스) 가격 부진이 적자 주범, 유리기판(앱솔릭스)은 2028 로드맵 옵션 [인용: 메리츠 2026-11-13 &#x27;2028년 유리기판 로드맵&#x27;]. PBR 3.03·적자라 PER n/a.</li>
+<li>LG이노텍(011070, 연결): FY26E 매출 24.22조·영업이익 8,717억·EPS 26,845(fwd PER 11.7). 영업이익 컨센 3개월 <span class="down">-32%</span> 급하향(현 8,717 ← 3M전 12,757). 3Q 환율·모바일(애플) 비중 부담. PBR 1.29로 역사적 저평가권. 기판(FC-BGA)·유리기판은 성장축 옵션 [인용: 신영 2026-11-26 &#x27;카메라 밖 재평가의 열쇠=기판&#x27;].</li>
+</ul>
+<hr>
+<p>③·④ 미래실적·컨센서스 [실측: consensus.py 2026-12-09, fnguide/naver/hankyung 수집]</p>
+<p>■ 삼성전기(009150) 현재가 968,000</p>
+<ul>
+<li>목표가 컨센 평균 2,038,000원(최고 3,000,000 KB / 최저 1,300,000 신영 · 25건) · 상승여력 <span class="up">+110.5%</span> · Buy 25/NR 7.</li>
+<li>연간 컨센(억원): FY26E 매출 144,341·영업이익 22,721·EPS 22,498(PER 43) / FY27E 194,673·47,960·49,187(PER 19.7) / FY28E 255,789·73,629·75,400(PER 12.8).</li>
+<li>영업이익 컨센 추이(상향): FY26 현재 22,721 ← 3M전 19,468 ← 6M전 15,886 — 추정치 상향 중(긍정, R10).</li>
+<li>최근 리포트: KB 3,000,000(유지,12/01) · 미래에셋 2,800,000(유지) · 현대차 1,650,000(하향) · 키움/다올/iM 1,500,000(하향) · SK 1,350,000(하향) · 신영 1,300,000(신규). → 이익추정은 올리는데 목표가는 내리는 멀티플 디레이팅 국면(양극화).</li>
+<li>달성가능성: 中~高. FY26 영업이익 2.27조는 3Q 서프라이즈<span class="up">+4</span>Q 8,647억 런레이트로 달성 가시권(高). FY27 4.80조는 AI서버 기판 리드타임 40주 장기화(현대차 12/01)가 뒷받침하나 멀티플 변동성 큼(中).</li>
+</ul>
+<p>■ LG이노텍(011070) 현재가 315,000</p>
+<ul>
+<li>목표가 컨센 평균 1,003,529원이나 &#x27;최신 10개사 평균 871,000&#x27;·&#x27;외부집계 719,474&#x27;로 하향 반영이 현실적. 최근: 미래 1,100,000(유지) · 신한 610,000 · SK 420,000(하향) · 신영 410,000(신규). 상승여력(현실치 719,474 기준) <span class="up">+128%</span>.</li>
+<li>연간 컨센: FY26E 영업이익 8,717억(EPS 26,845·PER 11.7) / FY27E 10,700(PER 9.2) / FY28E 13,578(PER 7.3). 단 영업이익 컨센 3M <span class="down">-32%</span> 급하향 → R10에 따라 목표가엔 할인 EPS 적용.</li>
+<li>달성가능성: 中. 저PER은 매력이나 컨센 급하향·환율·애플 의존이 리스크.</li>
+</ul>
+<p>■ SKC(011790) 현재가 74,100</p>
+<ul>
+<li>목표가 컨센 평균 102,500원(135,000 메리츠 / 71,000 유안타 Hold) · 상승여력 <span class="up">+38%</span>. FY26 영업적자, FY27 흑전(<span class="up">+582</span>억) 기대이나 컨센 하향 중.</li>
+<li>달성가능성: 低~中. 흑전은 동박 ASP 인상률에 전적으로 좌우(SK증권 10/29). 유리기판 매출화는 2028+.</li>
+</ul>
+<hr>
+<p>⑤ 밸류에이션·목표가 (자체 산식)</p>
+<p>■ 삼성전기: 현 PBR 7.66 / fwd PER 43(FY26)·19.7(FY27). 2026 상반기 PBR 11.6배 극단에서 7.66배로 반납했으나 과거밴드(1.5~1.8배) 대비 여전히 높음 → &#x27;실적 성장(ROE 17→29%)을 멀티플로 선반영&#x27; 국면.</p>
+<ul>
+<li>자체 1차 목표가 = FY27 EPS 49,187 × 보수적 PER 23배(AI기판 피어·성장 반영, 컨센 FY27 PER 19.7 + 프리미엄) ≈ 1,131,000원 → 라운드 1,120,000원.</li>
+<li>산식 노출: 49,187 × 23 = 1,131,301. / 증권사 평균 2,038,000은 FY28 EPS 75,400 × 27배 수준(유리기판·FC-BGA 풀반영)이라 2027 이후 시나리오. 자체값은 가시권 FY27 기준이라 보수적.</li>
+</ul>
+<p>■ LG이노텍: fwd PER 11.7(FY26). 할인 EPS(컨센 <span class="down">-32%</span> 급하향 반영) = FY27 EPS 컨센을 보수화해 약 33,000원 가정 × PER 12배 ≈ 396,000원 → 1차 목표 390,000원. 증권사 외부집계 719,474(FY27~28 풀밸류). ■ SKC: 적자로 PER 무의미, PBR 3.03. 유안타 71,000(26F BPS 기준)~메리츠 135,000(유리기판 로드맵) 밴드. 흑전·유리기판 가시성 전 자체 목표가 산정 유보(&#x27;미확인&#x27;).</p>
+<hr>
+<p>⑥ 진입전략·손익비 (선물 레버리지 반영)</p>
+<p>■ 삼성전기(009150) — 선물 有(근월물 A23612)</p>
+<ul>
+<li>위치: 968,000 / MA20 873,200(위) / MA60 1,156,917(아래) · 52주 249,000~2,417,000(고점 대비 <span class="down">-60%</span>, 60일 고점 대비 <span class="down">-43%</span>) · 60일 베타 1.67.</li>
+<li>손익비(진입 상단 920,000 기준): 상방 (1,120,000-920,000)/920,000=<span class="up">+21.7%</span> ÷ 하방 (920,000-795,000)/920,000=<span class="down">-13.6%</span> = 1:1.6 / 현재가 기준 1:0.9 / 손익분기 승률 38% vs 최근 실제 14%(지수 대비 43%, 반등국면 구간지정가 38%).</li>
+</ul>
+<p>→ 요구승률 38%는 전체 평균 실측(14%)보다 높지만, 같은 &#x27;반등&#x27; 국면·구간지정가 실측(38%)과 동률이고 지수 대비(43%)보다 낮아 성립. 현재가 기준 손익비 0.9 &lt; 1이라 &#x27;지금 추격 매수&#x27;는 부적합 → 눌림 대기(관심).</p>
+<ul>
+<li>손절 795,000 = 진입 상단 대비 <span class="down">-13.6%</span> = 일중 변동폭 8.8%의 1.5배(하한 충족) · 전저점 740,000 위.</li>
+<li>진입 조건(지정가형): 870,000~920,000원 도달 시 분할(3회, 각 1/3). 눌림 없이 오르면: 1,060,000원(20일 고점) 종가 돌파 시에만 소량 추격(손절 920,000), 아니면 추격 안 함.</li>
+<li>선물(실측 futures_quote.py): 사용 월물 A23701·최종거래일 2027-01-14(D-26거래일, 근월물 A23612는 만기 1거래일 → 차근월물 사용) / 선물 971,000(베이시스 <span class="up">+0.31%</span>)·괴리율 <span class="up">+0.22%</span> / 미결제 21,056계약(명목 2,044억) · 20일 평균 명목 82.4억/일·1일 체결 상한 8.2억 / 유동성 판정 통과 / 증거금률 미확인.</li>
+<li>선물매도 점검: 해당 없음 — S1 시장국면 &#x27;반등&#x27;(하락국면 아님)이라 &#x27;선물매도&#x27; 불가. 근거는 F3(11-14 롱 카드 손절 이탈)·공매도 20일 5.5% 존재하나 S1 미충족으로 카드 미작성(매도 보려면 KOSPI 20일선 이탈 후).</li>
+</ul>
+<p>■ LG이노텍(011070) — 선물 有(근월물 ABY612)</p>
+<ul>
+<li>위치: 315,000 / MA20 291,375(위) / MA60 392,191(아래) · 60일 고점 대비 <span class="down">-52%</span> · 베타 1.30.</li>
+<li>손익비(진입 상단 305,000): 상방 (390,000-305,000)/305,000=<span class="up">+27.9%</span> ÷ 하방 (305,000-268,000)/305,000=<span class="down">-12.1%</span> = 1:2.3 / 현재가 기준 1:1.6 / 손익분기 승률 30% vs 최근 14%(지수 대비 43%).</li>
+<li>손절 268,000 = 진입 상단 <span class="down">-12.1%</span> = 일중 변동폭 7.5%의 1.6배 · 20일 저가 255,500 위.</li>
+<li>진입 조건(지정가형): 290,000~305,000원 눌림 분할(3회). 눌림 없이 오르면 334,000(20일 고점) 종가 돌파 시 소량 추격(손절 305,000), 아니면 추격 안 함.</li>
+<li>선물(futures_quote 미실행분): 근월물 ABY612 사용, 유동성·베이시스 미확인 → 레버리지 전 호가 두께 직접 확인 권고.</li>
+<li>선물매도 점검: 해당 없음(S1 반등 국면 + S2 60일선 아래지만 F/A 근거 2개 미달).</li>
+</ul>
+<p>■ SKC(011790) — 선물 有(근월물 AEJ612) · 판정 관망</p>
+<ul>
+<li>위치: 74,100 / MA20 70,190(위) / MA60 82,052(아래) · 60일 고점 대비 <span class="down">-35%</span> · 베타 1.14.</li>
+<li>관망 사유: FY26 영업적자 + 컨센 하향 + 유리기판 매출화 2028+ → 실적 반증 임계 자체가 불확실. 턴어라운드(동박 ASP 인상·앱솔릭스 수주) 확인 전 진입 부적합.</li>
+<li>참고 관심전환 구간(진입 아님): 64,000~68,000원(MA20·전저점 눌림), 손절 60,000(일중 6.6%의 1.8배), 1차 목표 88,000. 손익비 1:2.5(구간상단)/1:1.0(현재가).</li>
+<li>선물매도 점검: 해당 없음(S1 반등 국면).</li>
+</ul>
+<hr>
+<p>⑧ 산업·제품 바텀업 모델 (§9 — 삼성전기 패키지솔루션/FC-BGA 중심, 유리기판은 2028+ 옵션)</p>
+<p>9-1 제품 분해(삼성전기, 2026 3Q 누계, 연결) [실측 DART 20261116001915]: 컴포넌트 4.94조(47.4%)·패키지솔루션 2.44조(23.4%)·광학 3.05조(29.3%). 9-2 고객·납품: 최대주주 삼성전자(센서IC 매입처이자 전방), AI서버 ASIC/GPU 고객 FC-BGA 공급. 구체 고객명·비중 비공개(&#x27;미확인&#x27;). 9-3 시장·경쟁: 유리기판 TAM — 반도체 소재 2031년 827억달러 전망[인용 테크월드 2026-12-07, 유리기판 세부 분리치 미확인=단일출처]. 경쟁: Intel(글라스코어 선행), 삼성전기(글라셈), SKC/앱솔릭스(북미 조지아 선행 양산), LG이노텍, 日 DNP(2028 TGV 양산)·이비덴·신코. 점유율 미확정(&#x27;미확인&#x27;, 양산 전). 9-4 단가: FC-BGA 평균판가 <span class="up">+28.1%</span> YoY, MLCC <span class="up">+21.4%</span> YoY [실측 DART]. 유리기판 단가 미형성. 9-5 CAPA: 패키지솔루션 810천㎡(2025)·생산 565천㎡ [실측]. 글라셈 유리기판 라인 2027 하반기 가동(블로그·보도 &#x27;추정&#x27;). 9-6 전방: AI서버 기판 리드타임 40주 장기화[인용 현대차 2026-12-01], 이비덴 2조엔 증설[인용 KB 2026-12-01] → 기판 슈퍼사이클 장기화 시그널. 9-7 바텀업(삼성전기 전사 영업이익, 억원):</p>
+<ul>
+<li>Bear: FY26 영업이익 ~20,000 / 4Q26 ~7,000 (믹스 둔화·환율) — 산식: 4Q 매출 3.8조×OPM 18%.</li>
+<li>Base: FY26 22,721(컨센) / 4Q26 8,647 (OPM 21%) — 컨센 런레이트.</li>
+<li>Bull: FY26 ~24,000 / 4Q26 ~9,200 (SK증권 4Q 9,204·iM 9,158) — MLCC 믹스+기판 강세.</li>
+<li>민감도: FC-BGA 단가 ±10% → 패키지 영업이익 약 ±1,000억/분기. 유리기판 매출 0 가정(FY26~27).</li>
+<li>결론 문장(반증 연동): &quot;4Q26 연결 영업이익 ≥ 8,600억(Base)이면 논지 유지·추가매수 검토, &lt; 7,000억(Bear)이면 논지 폐기.&quot;</li>
+</ul>
+<hr>
+<p>⑦ 촉매·반증·이벤트 대응</p>
+<ul>
+<li>촉매 캘린더(날짜 확정): 4Q26 실적발표(삼성전기·LG이노텍·SKC 약 2027-01 하순, 법정기한 기준) · CES 2027(2027-01 초, AI패키징 코멘트) · 글라셈 유리기판 라인 2027 하반기 가동(지연 여부 공시 체크).</li>
+<li>반증 조건 3개(삼성전기):</li>
+</ul>
+<p>1) 4Q26 연결 영업이익 &lt; 7,000억 발표 시 논지 훼손·비중 축소 / ≥ 8,600억이면 유지·추가매수 검토. 2) 종가 795,000원 이탈 시 해당 롱 전량 청산(손절). 3) 글라셈 2027 하반기 가동 &#x27;지연·중단&#x27; 공시 시 유리기판 옵션가치 제거(멀티플 재산정).</p>
+<ul>
+<li>이벤트 매트릭스(삼성전기): 실적 [쇼크(&lt;7,000억)×갭하락→손절·관망 / 인라인(7,000~8,600)×보합→진입구간 유지 / 서프(&gt;9,000억)×갭상승→1,060,000 종가 돌파 시 추격].</li>
+<li>확률가중 시나리오(삼성전기, 브리프 Bear 기저율 45% 출발):</li>
+<li>Bear 40%(기저율 45%→40%, 근거: FY26 영업이익 컨센 상향 중 22,721←19,468): 가격 740,000(급등분 반납·전저점).</li>
+<li>Base 42%: 1,120,000(FY27 EPS 49,187×PER 23).</li>
+<li>Bull 18%: 1,400,000(기판 슈퍼사이클 재가속, PBR 재확장). 합 100%.</li>
+<li>기대수익률(현재가 968,000 기준, 시나리오): 0.40×(740/968-1)<span class="up">+0.42</span>×(1120/968-1)<span class="up">+0.18</span>×(1400/968-1)= <span class="down">-9.4%</span><span class="up">+6.6%</span><span class="up">+8.0%</span> = <span class="up">+5.2%</span>. (손절 적용 기준: 목표 선도달 38%×<span class="up">+21.7%</span> − 손절 선도달 50%×<span class="down">-13.6%</span> ≈ <span class="up">+8.2%</span>-6.8% = <span class="up">+1.4%</span> — 마진 얇음 → 반드시 눌림 진입.)</li>
+<li>수급·유동성(삼성전기): 외국인 20일 <span class="up">+61</span>억·기관 20일 <span class="up">+1,070</span>억·개인 -1,035억 / 20일 평균 거래대금 8,405억 → 1일 체결 상한(ADV 10%) 약 840억. 공매도 20일 평균 5.5%(최대 17.8% 11/16, 감소세).</li>
+<li>거래 제약·오버행(R9): 시장조치(투자경고·거래정지·관리종목 등) 지정 &#x27;미확인(KIND 미조회)&#x27; / 미상환 CB·BW·유상증자·보호예수 &#x27;미확인(주요사항보고서 미조회)&#x27; — 대형주 특성상 희박하나 미검증.</li>
+<li>컨센서스 방향(R10): 삼성전기 영업이익 상향(목표가는 하향=멀티플 디레이팅) / LG이노텍·SKC 영업이익 하향 → LG이노텍 목표가에 할인 EPS 적용(⑤).</li>
+<li>포지션 사이징(자산 대비 %): 삼성전기 손실예산 0.5%÷손절폭 13.6%=3.7%(집중 50%·이벤트전 25% 중 최소값=3.7%) / LG이노텍 4.1% / SKC(관망) 미적용. 레버리지(선물)는 이 명목 비중 내에서만, 50% 집중·고변동 레짐 감안 분할.</li>
+</ul>
+<p>⚠️ 리서치 참고용, 매수/매도 강요 아님. 블로거·단일 증권사 의견은 &#x27;추정/인용&#x27;으로 표기. 지분율·출자액·TAM 세부·재무건전성 수치는 &#x27;미확인&#x27;. [미확인 목록] 글라셈 지분 66.2%·출자 4,821억 공시 접수번호 / 삼성전기 부채비율·이자보상배율·영업현금흐름 / 유리기판 단독 TAM·점유율 / LG이노텍·SKC 선물 유동성(futures_quote 미실행) / 거래제약·오버행(KIND·주요사항보고서 미조회). [출처] DART 20261116001915·20260310003071 / consensus.py·stockeasy_consensus.py 2026-12-09 / KIS futures_quote.py / 뉴스 마켓인·비즈니스포스트·헤럴드경제·KIPOST·테크월드 2026-12-02~08. [검산] 분기합/연간: 3Q누계 10.43조 = 사업부 합(4.94<span class="up">+2.44</span><span class="up">+3.05</span>=10.43) ✓ / 손익비 산식 헤더·본문 일치 ✓ / 시나리오 확률합 100% ✓.</p>
+<hr>
+<p>&lt;!-- hub:enrich:begin:009150 --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-09 08:12 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 968,000원 (<span class="up">+0.0%</span>) · 시총 72.30조 · 5일 <span class="down">-2.7%</span> / 20일 <span class="up">+4.9%</span> / 60일 <span class="down">-30.9%</span></li>
+<li>MA5 984,000원 / MA20 875,800원 / MA60 1,148,700원 → MA20 이격 <span class="up">+10.5%</span> · MA60 이격 <span class="down">-15.7%</span></li>
+<li>52주 고 2,417,000원 / 저 249,000원 → 고점 대비 <span class="down">-60.0%</span> · 20일 고 1,060,000원 / 저 754,000원</li>
+<li>후행 PER 106.39 / PBR 7.66 (EPS 9,099원 · BPS 126,302원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 8,140.2억 (5일 8,493.1억)</li>
+<li>외국인 순매수 5일 -1,748.5억 / 20일 61.3억 · 기관 5일 431.2억 / 20일 1,069.9억 · 개인 20일 -1,034.9억</li>
+<li>개별주식선물: ⚡ 상장 (A23612) → 레버리지 가능</li>
+<li>공매도 비중: 당일 0.00% (공매도 0주 · 0.0억) · 5일 평균 4.20% / 20일 평균 5.50% → 감소 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 17.79% (11/16) · 판정: 공매도 압력 높음(20일 평균 5%↑) · 잔고는 KIS 미제공(거래량 비중 기준, 43영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 1,120,000원 (<span class="up">+15.7%</span>) ÷ 하방 795,000원 (−17.9%) = <strong>1:0.88</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 17.9% = <strong>자산의 2.8%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 2.8%</strong></li>
+<li>유동성 참고: 20일 ADV 8,140.2억 · 1일 소화 한도는 ADV의 10%(814.02억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 17.9% · ATR14 68,071원 (손절폭/ATR 2.5배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 17.9% = ATR14 × 2.5배 → <strong>느슨(⚠️ 3×ATR 초과 또는 12%↑)</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 865,892원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:1.49</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p><em>출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</em> &lt;!-- hub:enrich:end:009150 --&gt;</p>
+<p><span id="card-009150"></span>📋 결정카드 — 삼성전기(009150) 판정: 관심 선물: 有 현재가: 968,000원 진입: 870,000~920,000원 (도달 시 지정가 분할 3회) 손절: 795,000원 목표: 1차 1,120,000원 (2차 1,300,000원) 손익비: 1:1.6 기간: 스윙 4~8주 촉매: 4Q26 실적발표(~2027-01 하순) · 글라셈 라인 2027 하반기 가동 · CES 2027-01 반증: 4Q26 연결 영업이익 &lt; 7,000억이면 논지 폐기·축소 / 종가 795,000원 이탈 시 청산 / 글라셈 가동 지연 공시 지수조건: 없음(베타 1.67 — 하락 전환 시 지수선물 헤지 병행) 요구승률: 38% (=1÷(1<span class="up">+1.6</span>)) vs 최근 실제 14%(지수 대비 43%·반등국면 구간지정가 38%) 직전카드: 2026-11-14 관심 → 손절 815,000 이탈(11-17)·목표 1,075,000 도달(12-03) · 신규사실로 재발행(글라셈 출범 12-03) 검증: ✅5 ⚠️2 ❌0 | 손절 거리 1.5배 · 손익비 1:1.6(구간 상단)/1:0.9(현재가) · 요구 승률 38% vs 최근 14% · 비중 상한 3.7%</p>
+<p>&lt;!-- hub:enrich:begin:011070 --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-09 08:12 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 315,000원 (<span class="up">+0.0%</span>) · 시총 7.45조 · 5일 <span class="up">+1.3%</span> / 20일 <span class="up">+7.5%</span> / 60일 <span class="down">-43.4%</span></li>
+<li>MA5 317,000원 / MA20 291,375원 / MA60 392,192원 → MA20 이격 <span class="up">+8.1%</span> · MA60 이격 <span class="down">-19.7%</span></li>
+<li>52주 고 1,788,000원 / 저 226,000원 → 고점 대비 <span class="down">-82.4%</span> · 20일 고 334,000원 / 저 255,500원</li>
+<li>후행 PER 21.85 / PBR 1.29 (EPS 14,419원 · BPS 243,532원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 509.3억 (5일 499.0억)</li>
+<li>외국인 순매수 5일 182.5억 / 20일 199.2억 · 기관 5일 -52.1억 / 20일 -50.3억 · 개인 20일 -114.0억</li>
+<li>개별주식선물: ⚡ 상장 (ABY612) → 레버리지 가능</li>
+<li>공매도 비중: 당일 0.00% (공매도 0주 · 0.0억) · 5일 평균 6.92% / 20일 평균 9.08% → 감소 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 16.58% (11/12) · 판정: 공매도 압력 높음(20일 평균 5%↑) · 잔고는 KIS 미제공(거래량 비중 기준, 43영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 390,000원 (<span class="up">+23.8%</span>) ÷ 하방 268,000원 (−14.9%) = <strong>1:1.60</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 14.9% = <strong>자산의 3.4%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 3.4%</strong></li>
+<li>유동성 참고: 20일 ADV 509.3억 · 1일 소화 한도는 ADV의 10%(50.93억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 14.9% · ATR14 19,714원 (손절폭/ATR 2.4배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 14.9% = ATR14 × 2.4배 → <strong>느슨(⚠️ 3×ATR 초과 또는 12%↑)</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 283,500원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:2.38</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p><em>출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</em> &lt;!-- hub:enrich:end:011070 --&gt;</p>
+<p><span id="card-011070"></span>📋 결정카드 — LG이노텍(011070) 판정: 관심 선물: 有 현재가: 315,000원 진입: 290,000~305,000원 (도달 시 지정가 분할 3회) 손절: 268,000원 목표: 1차 390,000원 (2차 430,000원) 손익비: 1:2.3 기간: 스윙 4~8주 촉매: 3Q 이후 환율·기판 재평가 · 4Q26 실적발표(~2027-01 하순) 반증: FY26 연결 영업이익 컨센(8,717억) 추가 하향·분기 적자 전환 시 폐기 / 종가 268,000원 이탈 시 청산 지수조건: 없음(베타 1.30) 요구승률: 30% (=1÷(1<span class="up">+2.3</span>)) vs 최근 실제 14%(지수 대비 43%) 직전카드: 없음 검증: ✅5 ⚠️1 ❌0 | 손절 거리 1.6배 · 손익비 1:2.3(구간 상단)/1:1.6(현재가) · 요구 승률 30% vs 최근 14% · 비중 상한 4.1%</p>
+<p>&lt;!-- hub:enrich:begin:011790 --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-09 08:12 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 74,100원 (<span class="up">+0.0%</span>) · 시총 3.68조 · 5일 <span class="up">+3.6%</span> / 20일 <span class="down">-2.4%</span> / 60일 <span class="down">-19.5%</span></li>
+<li>MA5 72,980원 / MA20 70,190원 / MA60 81,745원 → MA20 이격 <span class="up">+5.6%</span> · MA60 이격 <span class="down">-9.4%</span></li>
+<li>52주 고 184,400원 / 저 60,800원 → 고점 대비 <span class="down">-59.8%</span> · 20일 고 75,900원 / 저 62,600원</li>
+<li>후행 PER -3.82 / PBR 3.03 (EPS -19,393원 · BPS 24,423원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 88.0억 (5일 72.3억)</li>
+<li>외국인 순매수 5일 72.8억 / 20일 144.6억 · 기관 5일 -1.2억 / 20일 0.1억 · 개인 20일 -128.3억</li>
+<li>개별주식선물: ⚡ 상장 (AEJ612) → 레버리지 가능</li>
+<li>공매도 비중: 당일 0.00% (공매도 0주 · 0.0억) · 5일 평균 5.05% / 20일 평균 11.58% → 감소 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 23.32% (11/19) · 판정: 공매도 압력 높음(20일 평균 5%↑) · 잔고는 KIS 미제공(거래량 비중 기준, 43영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 88,000원 (<span class="up">+18.8%</span>) ÷ 하방 60,000원 (−19.0%) = <strong>1:0.99</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 19.0% = <strong>자산의 2.6%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 2.6%</strong></li>
+<li>유동성 참고: 20일 ADV 88.0억 · 1일 소화 한도는 ADV의 10%(8.80억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 19.0% · ATR14 4,289원 (손절폭/ATR 3.3배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 19.0% = ATR14 × 3.3배 → <strong>느슨(⚠️ 3×ATR 초과 또는 12%↑)</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 66,690원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:1.88</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p><em>출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</em> &lt;!-- hub:enrich:end:011790 --&gt;</p>
+<p><span id="card-011790"></span>📋 결정카드 — SKC(011790) 판정: 관망 선물: 有 현재가: 74,100원 진입: 64,000~68,000원 (관심전환 구간 — 흑전·앱솔릭스 수주 확인 전 진입 부적합) 손절: 60,000원 목표: 1차 88,000원 (2차 102,000원) 손익비: 1:2.5 기간: 스윙 6~12주(턴어라운드 확인 후) 촉매: 동박 ASP 인상률 · 4Q26 실적(흑전 여부) · 앱솔릭스 유리기판 수주 반증: FY27 영업이익 흑전 지연(분기 영업적자 지속)·동박 ASP 인상 무산 시 폐기 / 종가 60,000원 이탈 시 청산 지수조건: 없음(베타 1.14) 요구승률: 29% (=1÷(1<span class="up">+2.5</span>)) vs 최근 실제 14%(지수 대비 43%) 직전카드: 없음 검증: ✅5 ⚠️1 ❌0 | 손절 거리 1.8배 · 손익비 1:2.5(구간 상단)/1:1.0(현재가) · 요구 승률 29% vs 최근 14% · 비중 상한 4.2%</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
