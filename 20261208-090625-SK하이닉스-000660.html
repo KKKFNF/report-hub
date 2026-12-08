@@ -1,0 +1,145 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SK하이닉스(000660) — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261208-090625-SK하이닉스-000660.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-buy">🟢 매수 추천 ⓘ</span><span class="tip"><div class="tp-h">🟢 매수 추천 — 판정 방식: 자동판정(한줄 결론 기준)</div><div class="tp-r"><b>기준</b> 결론에 명시적 매수 문구(매수추천·비중확대·진입 유효·최선호 등)가 있거나, 결론의 손익비가 1:2 이상이면서 &#x27;추격 금지/자제/부적합·눌림 대기·조건부&#x27; 같은 유보 문구가 전혀 없을 때. = 현재가가 카드 진입 구간 안(하단 -3%~상단 +1%)이고 손익비 1:2 이상일 때만 유지. 손절 이탈·목표 도달·기간 만료 카드는 아래 별도 섹션으로 빠진다.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 신규 매수 · 손익비 1:2</div><div class="tp-c"><b>결론 발췌</b> 뉴욕 공장 철회는 낸드 하락 사이클 초입의 capex 방어라는 긍정면이 있으나, 다롄공장 장비 규제·낸드 현물가 급락은 중기 역풍 — 선물 보유 중, 신규 매수는 관망. 근거(사실) - 솔리다임, 12/3 뉴욕주 오나이다카운티에 59조원 규모 공장 건설 협상 철수 통보(로이터). 연말 착공 시한+세액공제 157억달러 혜택 못 맞춤. - 512Gb TLC 낸드 현물가 10/19 이후 6주간 -31.9%. 트렌드포스 2027 1Q 계약가 0~5%↓, 2Q부터 하락 사이클 전망. - YMTC가 26년 3Q 세계 낸드 비트 16%로 3위. 다롄공장이 하이닉스 낸드의 40%, 삼성 시안이 30%+ 담당.</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(자동판정): 신규 매수</span><h1>SK하이닉스(000660)</h1>
+<div class="meta">📊 mer · 2026-12-08 09:06 · 코드 000660</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (KIS 12-08 09:06)</div><div class="kpi-v">1,201,000원</div></div><div class="kpi"><div class="kpi-l">시총</div><div class="kpi-v">848.9조</div></div><div class="kpi"><div class="kpi-l">PER (후행)</div><div class="kpi-v">20.37</div></div><div class="kpi"><div class="kpi-l">PBR (후행)</div><div class="kpi-v">6.99</div></div><div class="kpi"><div class="kpi-l">손익비(현재가)</div><div class="kpi-v">1:2.15</div></div><div class="kpi"><div class="kpi-l">목표가</div><div class="kpi-v">1,440,000원</div></div></div><div class="decision"><span class="dc fut-y">⚡ 선물 有 · 레버리지 가능</span><span class="dc dn">손절 1,090,000원</span><span class="dc up">목표 1,440,000원</span><span class="dc">손익비 현재가 1:2.15</span><span class="dc-src">자동추출</span></div></div>
+
+<div class="body"><h1>SK하이닉스(000660) — 메르: 솔리다임 미국 공장 철회 &amp; 낸드 사이클</h1>
+<p><strong>한줄 결론: 뉴욕 공장 철회는 낸드 하락 사이클 초입의 capex 방어라는 긍정면이 있으나, 다롄공장 장비 규제·낸드 현물가 급락은 중기 역풍 — 선물 보유 중, 신규 매수는 관망.</strong></p>
+<p><strong>근거(사실)</strong></p>
+<ul>
+<li>솔리다임, 12/3 뉴욕주 오나이다카운티에 59조원 규모 공장 건설 협상 철수 통보(로이터). 연말 착공 시한+세액공제 157억달러 혜택 못 맞춤.</li>
+<li>512Gb TLC 낸드 현물가 10/19 이후 6주간 <span class="down">-31.9%</span>. 트렌드포스 2027 1Q 계약가 0~5%↓, 2Q부터 하락 사이클 전망.</li>
+<li>YMTC가 26년 3Q 세계 낸드 비트 16%로 3위. 다롄공장이 하이닉스 낸드의 40%, 삼성 시안이 30%+ 담당.</li>
+</ul>
+<p><strong>반증·리스크</strong></p>
+<ul>
+<li>착공 철회는 3년 뒤 양산 부담을 던 것 → 하락 사이클 진입 전이면 현금흐름엔 오히려 플러스.</li>
+<li>메르 추정: 2027 다롄 유지 허가가 빡빡하면 중국공장 Exit plan 필요(확정 아님).</li>
+</ul>
+<p>&lt;!-- hub:enrich:begin --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-08 09:06 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 1,201,000원 (<span class="down">-2.7%</span>) · 시총 848.87조 · 5일 <span class="down">-4.7%</span> / 20일 <span class="down">-0.9%</span> / 60일 <span class="down">-35.3%</span></li>
+<li>MA5 1,263,200원 / MA20 1,182,700원 / MA60 1,419,150원 → MA20 이격 <span class="up">+1.5%</span> · MA60 이격 <span class="down">-15.4%</span></li>
+<li>52주 고 2,987,000원 / 저 525,000원 → 고점 대비 <span class="down">-59.8%</span> · 20일 고 1,337,000원 / 저 1,030,000원</li>
+<li>후행 PER 20.37 / PBR 6.99 (EPS 58,955원 · BPS 171,751원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 44,836.2억 (5일 42,498.9억)</li>
+<li>외국인 순매수 5일 -8,373.5억 / 20일 -14,799.0억 · 기관 5일 -11,743.8억 / 20일 -37,194.3억 · 개인 20일 -52,360.1억</li>
+<li>개별주식선물: ⚡ 상장 (A50612) → 레버리지 가능</li>
+<li>공매도 비중: 당일 0.00% (공매도 0주 · 0.0억) · 5일 평균 4.95% / 20일 평균 3.17% → 증가 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 7.99% (12/07) · 판정: 특이 없음 · 잔고는 KIS 미제공(거래량 비중 기준, 42영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 1,440,000원 (<span class="up">+19.9%</span>) ÷ 하방 1,090,000원 (−9.2%) = <strong>1:2.15</strong>  ← 1:2 이상</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 9.2% = <strong>자산의 5.4%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 5.4%</strong></li>
+<li>유동성 참고: 20일 ADV 44,836.2억 · 1일 소화 한도는 ADV의 10%(4483.62억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 9.2% · ATR14 73,286원 (손절폭/ATR 1.5배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 9.2% = ATR14 × 1.5배 → <strong>적정</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 1,080,900원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:1.99</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p class="note">출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</p>
+<p>&lt;!-- hub:enrich:end --&gt;</p>
+<h2 id="결정카드">📋 결정카드</h2>
+<ul>
+<li>① 종목/현재가: SK하이닉스(000660) · 1,202,000원(<span class="down">-2.59%</span>, 선물 有 A50612)</li>
+<li>② 판정: <strong>관망</strong>(보유 선물은 유지, 신규 진입 대기)</li>
+<li>③ 진입(관망): 1,130,000~1,180,000원(20일선 눌림 확인 시)</li>
+<li>④ 손절: 1,050,000원(진입 상단 <span class="down">-11.0%</span>, 변동폭 1.5배)</li>
+<li>⑤ 1차 목표: 1,440,000원</li>
+<li>⑥ 선물매도 점검: S1 반등국면→&#x27;선물매도&#x27; 불가, &#x27;매도관심&#x27;까지만(매도지수조건 KOSPI 20일선 이탈 후)</li>
+<li>⑦ 손익비: 1:2.0(구간 상단)/1:1.6(현재가)</li>
+<li>⑧ 비중 상한: 자산의 4.5%(손실예산 0.5%÷손절폭 11.0%)</li>
+<li>⑨ 기간/트리거: 낸드 계약가 반등 or 다롄 유지허가 확정까지 관망</li>
+<li>⑩ 근거/반증: 근거=NY capex 방어+하락사이클 회피 / 반증=현물가 <span class="down">-32%</span>·YMTC 추격·다롄 규제</li>
+<li>⓪ 베타 1.53(KOSPI)</li>
+</ul>
+<p>지수조건: 현재 &#x27;없음&#x27;(반등 국면), 매도 전환 시 KOSPI 20일선 이탈 후. 요구 승률: 손익비 2.0 → 33% 필요 vs 최근 실제 13%(지수대비 43%) → 이 수치가 &#x27;관망&#x27; 판정의 핵심 근거. 직전 카드: 2026-12-06 관망(손절 유지) · 11-06 카드 손절 1,090,000 10거래일 전 이탈(신규 호재 없어 관망 유지). 검증: ✅4 ⚠️3 ❌0 — 손절 1.5배·손익비 1:2.0·요구승률 33%&gt;실제 13%·비중상한 4.5%.</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
