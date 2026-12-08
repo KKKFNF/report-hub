@@ -1,0 +1,261 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>와이지-원(019210) 26.3Q 딥리서치 — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261209-081556-와이지-원-019210-26-3Q-딥리서치.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-watch">🟡 관심 · 눌림 대기 ⓘ</span><span class="tip"><div class="tp-h">🟡 관심 · 눌림 대기 — 판정 방식: 결정카드(에이전트 명시)</div><div class="tp-r"><b>기준</b> 결론에 &#x27;추격 금지/자제/부적합·진입 부적합&#x27;이 있지만 눌림·분할·조건부 재진입 같은 대안 구간이 제시된 경우, 또는 손익비가 1:2 미만이거나 &#x27;확인 후 대응·대기&#x27; 등 유보 문구가 있는 경우. = 지금은 아니고, 카드의 진입 구간·조건 충족 시.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 관심 · 손익비 1:3.4</div><div class="tp-c"><b>결론 발췌</b> 2026년 판가 40% 인상 + 저가 비축재고로 OPM이 10%→19%대로 점프한 &#x27;원가-판가 시차 호황&#x27;. 트레일링 PER 16배는 비싸 보이나 2026 런레이트 기준 포워드 PER 4~5배·PBR 0.97배로 재무지표는 싸다. 단 3Q 영업현금흐름 -846억·부채비율 209%가 증명하듯 현금은 운전자본에 묶여 있고, 2027년 비싼 텅스텐이 원가에 본격 반영되면 마진 되돌림이 핵심 리스크. 주가는 28,500원 급등 후 11,000원대로 조정·반등 국면. 관심(눌림 대기) — 1차 목표 14,000원, 손익비 1:2.4(진입 상단 기준)·현재가 기준 1:1.9. 블로거 의견·참고용. ⓪ 실전 기준 (scorecard --brief 2…</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(결정카드): 관심</span><h1>와이지-원(019210) 26.3Q 딥리서치</h1>
+<div class="meta">📊 benine · 2026-12-09 08:15 · 코드 019210</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (KIS 12-09 08:15)</div><div class="kpi-v">11,140원</div></div><div class="kpi"><div class="kpi-l">시총</div><div class="kpi-v">4,143억</div></div><div class="kpi"><div class="kpi-l">PER (후행)</div><div class="kpi-v">16.38</div></div><div class="kpi"><div class="kpi-l">PBR (후행)</div><div class="kpi-v">0.97</div></div><div class="kpi"><div class="kpi-l">손익비(진입가)</div><div class="kpi-v">1:3.4</div></div><div class="kpi"><div class="kpi-l">손익비(현재가)</div><div class="kpi-v">1:1.86</div></div><div class="kpi"><div class="kpi-l">목표가</div><div class="kpi-v">14,000원</div></div></div><div class="decision"><span class="dc fut-n">현물만 · 선물 無</span><span class="dc">진입 10,300~10,900원 (눌림 도달 시 지정가 2회 분할 / 눌림 없이 11,500 종가 돌파 시만 1/</span><span class="dc dn">손절 9,600원</span><span class="dc up">목표 14,000원</span><span class="dc">손익비 진입 1:3.4 · 현재가 1:1.86 <span class="tt" tabindex="0"><span class="flag miss">⚠️ 본문 1:2.4</span><span class="tip"><div class="tp-h">본문 손익비와 계산 불일치</div><div class="tp-r">리포트 본문은 1:2.4로 적었지만 진입·손절·목표로 계산하면 1:3.4다. 허브는 계산값을 쓴다.</div></span></span></span><span class="dc">기간 스윙 6~12주</span><span class="dc-src">결정카드</span></div><div class="dc-l">📅 촉매: 2027.2월 4Q·연간 실적 / 2027.2~3월 서운 2공장 가동 / 2027 1Q 텅스텐 원가 해소 시점</div><div class="dc-l">🛑 반증: 4Q26 연결 영업이익 &lt; 80억(OPM&lt;4%) 전량청산 / 종가 9,600 이탈 청산 / 2027 1Q OPM &lt; 12% 비중절반</div></div>
+
+<div class="body"><p>🚀 정밀 리서치 — 와이지-원(019210) ※선물 無(개별주식선물 미상장 → 현물 스윙만, 레버리지 불가)</p>
+<p>📌 한줄 결론: 2026년 판가 40% 인상 + 저가 비축재고로 OPM이 10%→19%대로 점프한 &#x27;원가-판가 시차 호황&#x27;. 트레일링 PER 16배는 비싸 보이나 2026 런레이트 기준 포워드 PER 4~5배·PBR 0.97배로 재무지표는 싸다. 단 3Q 영업현금흐름 -846억·부채비율 209%가 증명하듯 현금은 운전자본에 묶여 있고, 2027년 비싼 텅스텐이 원가에 본격 반영되면 마진 되돌림이 핵심 리스크. 주가는 28,500원 급등 후 11,000원대로 조정·반등 국면. <strong>관심(눌림 대기) — 1차 목표 14,000원, 손익비 1:2.4(진입 상단 기준)·현재가 기준 1:1.9</strong>. 블로거 의견·참고용.</p>
+<p>⓪ 실전 기준 (scorecard --brief 2026-12-08 · 사후채점 표본 549건)</p>
+<ul>
+<li>시장 국면: <strong>반등(KOSPI 20일선 위·60일선 아래)</strong> — KOSPI 5,328 / 20일 5,118 / 60일 5,841 · KOSPI 20일 <span class="up">+1.7%</span> · 일간 변동성 3.5%</li>
+<li>종목 일중 변동폭(14일) 7.7% → <strong>손절 하한 = 진입 상단에서 11.6%(1.5배) 이상 아래</strong> · 참고 상한 23.1%(3배) · 60일 베타 0.95 · 20일 평균 거래대금 46억 · 직전 20일 <span class="up">+10.1%</span> · 60일 고점 대비 <span class="down">-20.7%</span></li>
+<li>1회 손실예산: 자산의 0.5% (변동성 레짐 &#x27;고변동&#x27;, RV20 59% 92분위)</li>
+<li>최근 카드 사후 실적(발행 2026-09-09~12-08): 발행일 종가 매수 목표먼저 28%/손절먼저 66% · 구간 지정가 목표먼저 14%/손절먼저 81% · 지수 대비 목표먼저 32%/손절먼저 42% · <strong>같은 &#x27;반등&#x27; 국면 구간지정가 목표먼저 38%/손절먼저 50%(n=8)</strong> · Bear가 이하 실제 45%(보고서 평균 Bear 30%)</li>
+<li>직전 카드 점검(이 종목):</li>
+<li>직전: 2026-11-23 12:11 <strong>관심</strong> · 진입 8,300~8,700(확인형, KOSPI 20일) · 손절 7,550 · 목표 11,000</li>
+<li>이후 실제: 최저 8,310 · 최고 11,860 · 손절 유지 · <strong>목표 11,000 도달 2026-12-02(성공)</strong></li>
+<li>이번에 달라진 사실: 주가가 직전 목표(11,000)를 이미 넘어 현재 11,140 — 추격 부담 구간. 3Q 실적(11/14 분기보고서)·2035 7조 비전 인터뷰(12/03) 반영 (출처: DART 20261116000953, 경기일보 2026-12-03)</li>
+<li>선물매도 점검: <strong>선물 無 → 해당 없음</strong></li>
+</ul>
+<p>① 포착 신호</p>
+<ul>
+<li>거래대금 46억(20일 평균) / 시총 4,143억 → 회전율 ≈ 1.1%/일 · 20일 평균 대비 당일 거래 보통</li>
+<li>추세: MA5 11,028 · MA20 9,933 · MA60 10,996 → 현재가 11,140은 <strong>세 이평선 위(MA60 막 회복)</strong>, 단기 정배열 초입 / 20일 <span class="up">+11.1%</span> 반등 / 60일 <span class="down">-14.6%</span>(아직 중기 하락 되돌림 국면) → 위치 = 급등-급락 후 중단 &#x27;반등 초입&#x27;</li>
+</ul>
+<p>② 사업·급등사유</p>
+<ul>
+<li><strong>사업</strong>: 절삭공구(엔드밀·드릴 등 Round Tool + 인서트 Insert Tool) 단일 사업부문 제조·판매. 해외매출 비중 <strong>약 92%</strong>, 국내생산 수출율 86%, 26개국 33개 법인 [인용: 경기일보 2026-12-03 송호근 회장 인터뷰]. 전방: 자동차·항공우주·조선·기계·방산 [인용: 블로거 chlbest 2026-12-08, 비중은 블로거 추정 — 자동차15·항공10·조선10, DART 미공시].</li>
+<li><strong>&quot;세계 1위&quot; 구분</strong>: 라운드툴(엔드밀) 글로벌 선두권은 회사·블로거 주장이고, 전체 절삭공구 시장 세계 1위·매출 7조는 <strong>2035년 목표</strong>(현재 달성 아님) [인용: 경기일보 2026-12-03]. → 정성 주장이므로 &#x27;현재 1위&#x27;로 읽지 말 것.</li>
+<li><strong>급등/주가 사유(실체 검증)</strong>: 테마성 급등이 아니라 <strong>실적 레벨업 + 비전 모멘텀</strong>. ①2026년 초경제품 판가 약 40% 인상이 손익계산서에 반영되며 OPM 10%→19%대로 점프(아래 ③ DART 실측). ②&quot;원자재값(텅스텐) 급등 시 비축재고가 효자&quot;라는 구조를 언론도 확인 [인용: 리드경제 2026-03-12 &#x27;원자재값 6배 뛰자…와이지원, 재고가 효자로&#x27;]. ③2035 7조·세계1위 비전 인터뷰(12/03)로 센티먼트 보강. → <strong>사유는 실체 있음</strong>. 다만 호황의 원천(판가↑ + 저가 재고 소진)이 2027년 비싼 텅스텐 반영으로 역전될 수 있어 &#x27;지속성&#x27;이 쟁점.</li>
+</ul>
+<p>③ 실적 (DART 연결 실측 — 접수 20260318000988 / 20261116000953)</p>
+<ul>
+<li>연간 매출/영업이익/OPM/순이익(연결, 억원):</li>
+<li>2022: 5,498 / 726 / 13.2% / 334</li>
+<li>2023: 5,532 / 547 / 9.9% / 244</li>
+<li>2024: 5,750 / 558 / 9.7% / 170</li>
+<li>2025: 6,394 / 665 / 10.4% / 253  [실측: 사업보고서]</li>
+<li>2026 분기(연결, 억원 · 당기 3개월):</li>
+<li>1Q: 매출 2,078 / 영업이익 388 / OPM 18.7% / 순이익 257 / 매출총이익률(GPM) 38.3%</li>
+<li>2Q: 매출 2,133 / 영업이익 477 / OPM 22.4% / 순이익 304 / GPM 43.6%</li>
+<li>3Q: 매출 2,135 / 영업이익 374 / OPM 17.5% / 순이익 206 / GPM 38.3%</li>
+<li><strong>9M 누적: 매출 6,346 / 영업이익 1,240 / OPM 19.5% / 순이익(연결) 767 / 지배순익 771</strong>  [실측: 분기보고서 20261116000953]</li>
+<li>검산: 1Q<span class="up">+2</span>Q<span class="up">+3</span>Q 매출 6,346=누적 ✓ / 영업이익 388<span class="up">+477</span><span class="up">+374</span>=1,239≈1,240 ✓</li>
+<li><strong>방향성</strong>: 9M26 매출 6,346억은 2025 연간(6,394)에 9개월 만에 근접(YoY +약 32% 추정), 9M 영업이익 1,240억은 2025 연간(665)의 1.9배 → <strong>구조적 실적 레벨업</strong>. 단 QoQ로는 2Q(OPM 22.4%)가 피크, 3Q 17.5%로 하락.</li>
+<li><strong>블로거 GPM 논지 검증(실측 교차)</strong>: 1Q→2Q GPM 상승(38.3→43.6%)·2→3Q 하락(43.6→38.3%)은 매출이 2,133→2,135로 거의 불변인데 매출원가가 1,203→1,317억(<span class="up">+114</span>억)으로 늘어난 것이 주원인 → 블로거의 &#x27;2→3Q는 원재료 투입액 증가&#x27; 설명과 <strong>일치</strong>.</li>
+<li><strong>현금흐름(블로거 OCF 논지 검증)</strong>: 영업활동현금흐름 누적 1Q <span class="up">+81</span>억 → 2Q말 -38억 → <strong>3Q말 -884억</strong>(3Q 단일 분기 -846억). 블로거 주장(-884억/-846억)과 <strong>정확히 일치</strong> [실측]. 원인 = 재고자산 급증 + 운전자본. 영업이익은 흑자인데 현금은 재고·원재료 선취로 유출.</li>
+<li><strong>재무건전성</strong>:</li>
+<li>재고자산: 2025말 4,434억 → 3Q26 6,687억 (<strong><span class="up">+2,253</span>억, <span class="up">+51%</span></strong>) → 블로거 &#x27;원재료 약 8개월분 선취&#x27;와 정합</li>
+<li>매입채무: 2025말 700억 → 2Q 1,587억 → 3Q 1,273억</li>
+<li><strong>부채비율: 2024 166.6% → 2025 170.8% → 1Q 180.7% → 2Q 197.7% → 3Q 208.9%</strong> → 블로거 &#x27;200%+&#x27; <strong>일치</strong> [실측]. 증설·재고 비축을 차입으로 조달하며 레버리지 상승.</li>
+<li>이자보상배율·EV/EBITDA: 이자비용 세부 미집계로 <strong>미확인(정밀)</strong>. 단 영업이익 흑자·OCF 적자 조합이라 차입 상환은 외부조달 의존.</li>
+</ul>
+<ul>
+<li>시점별 밸류에이션·RS (hist_valuation.py 실측, 벤치마크 KOSDAQ):</li>
+<li>2022: 평균 7,620 · PER 7.4 · PBR 0.70 · RS <span class="up">+18.6%</span>p</li>
+<li>2023: 평균 6,259 · PER 8.6 · PBR 0.62 · RS <span class="down">-29.0%</span>p</li>
+<li>2024: 평균 5,568 · PER 11.8 · PBR 1.08 · RS <span class="up">+11.9%</span>p</li>
+<li>2025: 평균 5,494 · PER 7.5 · PBR 0.62 · RS <span class="down">-31.3%</span>p</li>
+<li>2026 1Q: 평균 8,957 · PER 3.2* · PBR 0.94 · RS <span class="up">+131.3%</span>p</li>
+<li>2026 2Q: 평균 16,184 · PER 9.9* · PBR 1.57 · RS <span class="up">+90.3%</span>p</li>
+<li>2026 3Q: 평균 16,861 · PER 22.5* · PBR 1.72 · RS <span class="down">-32.3%</span>p</li>
+<li>2026 4Q: 평균 10,542 · PER n/a · PBR n/a · RS <span class="up">+6.1%</span>p</li>
+</ul>
+<p>(*=누적EPS 연율화, 순익 분기변동 커 PBR을 주 지표로)</p>
+<ul>
+<li><strong>해석</strong>: 2026 상반기 주가는 지수를 131%p·90%p 압도하는 폭발적 re-rating(PBR 0.6→1.7배) → 3Q 들어 실적 피크아웃 인식으로 RS <span class="down">-32%</span>p 급반전·PBR 1.72→현재 0.97로 디레이팅. 현재 PBR 0.97은 과거밴드(0.6~1.7) 중단, 2026 고점 대비로는 정상화. RS는 시장을 추세적으로 이기지 못하고 변동성만 큰 상태.</li>
+</ul>
+<p>④ 미래실적·컨센서스</p>
+<ul>
+<li>증권사 컨센서스(fnguide 집계, 추정기관 1곳 — 커버리지 희박):</li>
+<li>목표가 <strong>16,600원</strong>(1건, fnguide) · 현재가 대비 <strong><span class="up">+49.0%</span></strong> · 투자의견 4.00/5</li>
+<li>FY26E 매출 8,581 / 영업이익 1,181 / 순이익 590 / EPS 1,600 / PER 7.0</li>
+<li>FY27E 매출 9,386 / 영업이익 1,369 / EPS 1,710 / PER 6.5</li>
+<li>FY28E 매출 10,300 / 영업이익 1,620 / EPS 2,420</li>
+<li>2026Q4 컨센 매출 2,224 / 영업이익 171 (naver)</li>
+<li><strong>영업이익 컨센 추이: 현재 1,181 ← 3개월 전 1,910 (하향 <span class="down">-38%</span>)</strong></li>
+<li>최근 리포트: 2026-10-22 IBK투자증권 &#x27;다시 날 세운다&#x27;(목표가 미표시) · 2026-08-19 유안타증권 &#x27;2Q 실적의 내재적 의미&#x27;(목표가 미표시) [출처: naver 집계]</li>
+<li>★스탁이지 원문: HTTP 403으로 미수집</li>
+<li><strong>컨센 신뢰도 경고(R10)</strong>: FY26E 영업이익 컨센 1,181억은 <strong>이미 발표된 9M 실적 1,240억보다 낮음</strong> → fnguide 수치는 stale/오류 소지. 9M 실적 + 4Q 컨센(171억)을 더하면 FY26 영업이익 실질 <strong>≈ 1,400억</strong>이 합리적. 따라서 목표가·밸류는 컨센 EPS가 아니라 <strong>실측 9M 런레이트</strong>를 1차 앵커로, 컨센 하향분(2027 마진 되돌림 우려)을 Base에 반영.</li>
+<li><strong>달성 가능성 판정: 中</strong> — 2026 호실적은 이미 확정(9M 실측). 쟁점은 2027 지속성: ①서운(계양) 2공장 증설 가동 2027.2~3월·CAPA 30~40%↑ [인용: 블로거, 공시 직접 미확인 → 반증 트리거로 관리] ②텅스텐 원가 2027 1Q부터 부담 해소 전망 [인용: 블로거/주담]. 두 전제가 맞으면 FY27 컨센(OP 1,369) 달성 가능, 틀리면(원가 반영 지연·판가 되돌림) OPM이 과거 10%대로 회귀.</li>
+</ul>
+<p>⑤ 밸류에이션·목표가</p>
+<ul>
+<li>현재(11,140원 · 37.19백만주 · 시총 4,143억): <strong>PBR 0.97배</strong>(BPS 11,486) · 트레일링 PER 16.4배(2025 지배EPS 680) · <strong>포워드 PER ≈ 4.0~5.0배</strong>(2026 지배순익 9M 771억 연율화 ≈ 1,028억, EPS ≈ 2,765 → PER 4.0; 보수적 FY26 지배 900억 가정 시 EPS 2,420·PER 4.6)</li>
+<li>peer/밴드: 글로벌 공구 peer(OSG, 케나메탈 Kennametal)는 통상 PER 12~18·EV/EBITDA 8~10배 수준 [인용: 일반 업계 레인지, 개별 실측 미확인]. YG-1 포워드 PER 4~5배는 <strong>절대적으로는 저평가</strong>지만, (a)OCF 적자·부채 209% (b)2027 마진 되돌림 리스크로 <strong>디스카운트가 정당화되는 구간</strong>. 과거 자기 PBR밴드 0.6~1.7배 중 현재 0.97 = 중단.</li>
+<li><strong>자체 목표가 산식</strong>:</li>
+<li>Base EPS: FY26 지배순익 호황을 2027에 100% 유지 불가 가정 → FY27 정상화 지배순익 650억(컨센 640 근접) → EPS 1,748원. 적정 PBR 1.1배 × BPS 약 12,800(2026말 추정) = <strong>14,080원</strong>, 혹은 PER 8배 × 1,748 = 13,980원 → <strong>1차 목표 14,000원(<span class="up">+25.7%</span>)</strong></li>
+<li>2차 목표: 증권사 컨센 <strong>16,600원</strong>(판가 유지 + 2027 원가 해소 + 서운 물량 반영 시)</li>
+<li>하단(Bear): 마진 과거 10%대 회귀 + 디레이팅 → PBR 0.7배 × BPS 12,000 ≈ 8,400, 또는 급등 전 박스 하단·20일 저점 8,510 → <strong>Bear 8,500원</strong></li>
+</ul>
+<p>⑥ 진입전략·손익비 (현물 스윙 전용 — 선물 無)</p>
+<ul>
+<li>지지/저항: 지지 MA20 9,933·20일 저점 8,510·심리 8,500(급등 전 박스) / 저항 MA60 10,996(막 회복)·직전 고점권 11,860·심리 14,000 / 52주 고 28,500(현재가는 고점 대비 <span class="down">-60.9%</span>, 저 4,985 대비 <span class="up">+123%</span>)</li>
+<li><strong>손익비(진입 상단 10,900 기준)</strong>: 상방 (14,000-10,900)/10,900 = <strong><span class="up">+28.4%</span></strong> ÷ 하방 (10,900-9,600)/10,900 = <strong>-11.9%</strong> = <strong>1:2.4</strong> / 현재가(11,140) 기준 1:1.9(상방 25.7% ÷ 하방 13.8%) / 손익분기 승률 = 1÷(1<span class="up">+2.4</span>) = <strong>29.4%</strong></li>
+<li>요구승률 비교(⚠️ 해소): 전체 결판 카드 목표먼저 14%·지수대비 43%지만, <strong>같은 &#x27;반등&#x27; 국면 구간지정가 n=8에서 목표먼저 38%</strong>(브리프)가 이 카드에 맞는 기저율. 29.4% &lt; 38% → 진입 타당. 추가로 이 종목 직전 카드(11/23)가 목표 11,000 도달에 성공해 평균보다 나은 사례 근거 보유.</li>
+<li><strong>손절: 9,600원</strong> = 진입 상단(10,900) 대비 <span class="down">-11.9%</span> = 일중 변동폭의 1.55배(하한 1.5배 충족) · MA20(9,933) 아래 구조 이탈 레벨</li>
+<li><strong>진입 조건(지정가형)</strong>: 10,300~10,900원 눌림 도달 시 2회 분할(각 1/2) · 눌림 없이 오르면 → <strong>11,500원 종가 돌파 확인 시에만 소량(계획의 1/3) 추격(손절 10,300), 아니면 추격 안 함</strong>(현재가 11,140 추격은 직전 목표 상단이라 비권장)</li>
+<li>(선물) <strong>해당 없음 — 개별주식선물 미상장</strong>(kis_futures_check 2026-12-09 ❌019210). 레버리지·공매도 헤지 불가, <strong>현물 스윙만 가능</strong>. 고변동(RV20 92분위)·부채 209% 종목을 현물로 담으므로 50% 고집중은 금물 — 사이징 상한 엄수(⑦).</li>
+<li><strong>선물매도 점검: 해당 없음(선물 無)</strong></li>
+</ul>
+<p>⑧ 산업·제품 바텀업 실적 모델 (§9)</p>
+<ul>
+<li>9-1 제품 분해(연결, DART 접수 20260318000988): 절삭공구 단일부문. 2025 생산능력 Round Tool 89,665천개(가동률 <strong>64.0%</strong>)·Insert Tool 36,733천개(가동률 <strong>46.6%</strong>) → <strong>가동률 여유 큼</strong>(증설 없이도 물량 확대 여지). 2026 3Q말 생산량 Round 69,320·Insert 27,549천개(연율화 시 CAPA 근접).</li>
+<li>9-2 고객·납품: 해외매출 92%·26개국 33법인의 분산 구조 → 특정 고객 집중 리스크 낮음(개별 고객비중 DART 미공시 → 미확인). 다품종·글로벌 딜러망 판매.</li>
+<li>9-3 시장규모·경쟁(교차 미흡 → 일부 추정): 글로벌 절삭공구 TAM <strong>약 30조원(추정)</strong>, YG-1 매출 6,400억 → 전체 점유율 <strong>약 2%(추정 역산)</strong>. 엔드밀/라운드툴 세그먼트에선 선두권(회사 주장). 글로벌 경쟁자: Sandvik(Coromant)·IMC(ISCAR, 버크셔 계열)·Kennametal·OSG·Mitsubishi·Kyocera. → &#x27;세계 1위&#x27;는 <strong>세그먼트 한정 또는 2035 목표</strong>로 한정 해석. [출처 2개 교차 못함 → 단일/추정]</li>
+<li>9-4 단가·원가: 2026 초경제품 <strong>판가 약 40% 인상</strong> [인용: 블로거]. 원재료 텅스텐(CARBIDE/HSS) 가격 <strong>급등 4배 → 현재 3배 수준 정체</strong>(블로거) / &#x27;원자재 6배&#x27; 표현도 언론 확인 [인용: 리드경제 2026-03-12]. 가격구조: 판가 인상은 선반영, 원가는 저가 비축재고 소진 중이라 <strong>시차 호황</strong>. 2027 1Q부터 비싼 텅스텐 원가 반영 ↔ 판가 유지가 마진 분기점.</li>
+<li>9-5 CAPA·증설: <strong>인천 서운(계양) 2공장 증설, 가동 2027.2~3월, CAPA 30~40%↑</strong> [인용: 블로거 — 공시 직접 미확인]. 현 가동률(Round 64%·Insert 47%)에 증설분까지 더하면 2027~28 물량 레버리지 기대, 단 가동 초기 감가상각·고정비로 OPM 희석 가능.</li>
+<li>9-6 전방 수요: 자동차·항공·조선·방산 등 2차산업 전반. 전방 CAPEX 수치 미확인 → 블로거 비중 인용 수준.</li>
+<li>9-7 바텀업 실적 모델 (연결, FY27E 기준):</li>
+<li>Bear: 매출 6,800억 × OPM 10.5%(과거회귀, 텅스텐 원가 본격반영·판가 일부 되돌림) = 영업이익 <strong>≈ 714억</strong>, 지배순익 ≈ 380억, EPS ≈ 1,020 → 가격 8,500원</li>
+<li>Base: 매출 7,400억 × OPM 14%(판가 유지·원가 부분반영) = 영업이익 <strong>≈ 1,036억</strong>, 지배순익 ≈ 650억, EPS ≈ 1,748 → 가격 14,000원</li>
+<li>Bull: 매출 8,000억 × OPM 18%(판가 유지+텅스텐 해소+서운 물량) = 영업이익 <strong>≈ 1,440억</strong>, 지배순익 ≈ 900억, EPS ≈ 2,420 → 가격 16,600~19,000원</li>
+<li>민감도: OPM ±4%p(원가반영 속도)가 영업이익을 ±약 300억 흔듦 = 밸류 스윙의 핵심변수. 서운 가동 1분기 지연 시 FY27 물량효과 분기 이연.</li>
+<li>컨센 대조: FY27 컨센 OP 1,369억은 본 Bull(1,440)과 Base(1,036) 사이 상단 → 컨센은 판가유지+원가해소를 낙관 반영.</li>
+<li><strong>결론 문장: 다음 분기(4Q26, 2027.2월경 발표) 연결 영업이익 ≥ 160억(OPM≈7%+)이면 원가전가 유지로 논지 유효·추가매수 검토, &lt; 80억(OPM&lt;4%)이면 텅스텐 원가쇼크 현실화로 논지 폐기·청산.</strong> (3Q는 이미 374억으로 확인)</li>
+<li>9-8 미확인 목록: 고객별 비중·수주잔고·서운 투자액/공시번호·텅스텐 현물가 시계열·이자비용/EV·IMC 지분 최신 공시.</li>
+</ul>
+<p>⑦ 촉매·반증·이벤트 대응</p>
+<ul>
+<li>촉매 캘린더(날짜 확정만):</li>
+<li>2027.2월경: 2026 4Q·연간 실적(연결) 발표 — OPM·텅스텐 원가 반영 확인 최대 분기점</li>
+<li>2027.2~3월: 서운 2공장 가동 예정(블로거) — 가동·가동률 공시/IR 확인 필요</li>
+<li>2027 1Q: 텅스텐 원가부담 해소 전망 시점(블로거/주담)</li>
+<li>반증 조건 3개(수치→행동):</li>
+</ul>
+<ol>
+<li>4Q26 연결 영업이익 &lt; 80억(OPM&lt;4%) → 원가쇼크 현실화, <strong>전량 청산</strong></li>
+<li>종가 <strong>9,600원 이탈</strong> → 구조 붕괴, <strong>전량 청산</strong></li>
+<li>2027 1Q 연결 OPM &lt; 12% → 판가 전가력 훼손, <strong>비중 절반 축소</strong></li>
+</ol>
+<ul>
+<li>이벤트 매트릭스(4Q26 실적 기준):</li>
+<li>쇼크(&lt;80억) × 갭하락 → 청산 / 보합·갭상승 → 반등에 비중 축소</li>
+<li>인라인(80~160억) × 갭하락 → 손절선까지 보유 / 갭상승 → 홀드</li>
+<li>서프라이즈(≥171억 컨센상회) × 갭상승 → 2차 목표 16,600 추적 / 갭하락 → 분할 홀드</li>
+<li>확률가중 시나리오(브리프 기저율 Bear 실제 45% 출발):</li>
+<li>Bear 35%: 급등분 반납·마진 회귀 → <strong>8,500원</strong> [기저율 45% → 35%로 하향, 근거: 9M 실적이 이미 확정돼 연간 쇼크 가능성은 제한적·현재가 이미 고점 대비 <span class="down">-61%</span> 조정 반영]</li>
+<li>Base 45%: FY27 정상화 → <strong>14,000원</strong></li>
+<li>Bull 20%: 판가유지+원가해소+서운 물량 → <strong>16,600원</strong></li>
+<li>기대수익률(i)시나리오 가격: 0.35×(<span class="down">-23.7%</span>)<span class="up">+0.45</span>×(<span class="up">+25.7%</span>)<span class="up">+0.20</span>×(<span class="up">+49.0%</span>) = <strong><span class="up">+13.1%</span></strong>(현재가 11,140 기준)</li>
+<li>기대수익률(ii)손절 적용(진입 상단 10,900·브리프 같은국면 기저율 목표38%/손절50%): 0.38×28.4% − 0.50×11.9% = <strong><span class="up">+4.8%</span></strong></li>
+<li>Bear 8,500 vs 손절 9,600: Bear가 손절의 <span class="down">-11.5%</span> 아래(R4 충족)</li>
+<li>수급·유동성: 외국인 5일 <span class="down">-4.6%</span>·20일 <span class="up">+0.0%</span> / 기관 5일 <span class="up">+9.6%</span>·20일 <span class="up">+13.4%</span>(기관 순매수 우위) / 개인 20일 <span class="down">-14.6%</span> · 20일 평균 거래대금 46억 → <strong>1일 체결 상한(ADV 10%) ≈ 4.6억</strong>(현물 분할매수로 소화 가능 규모)</li>
+<li>거래 제약·오버행(R9): 시장경보·거래정지·관리종목 <strong>해당 없음</strong>(KIS 투자유의 inv_days=30 표기는 변동성 참고치, 지정 아님) · 미상환 CB/BW/EB·진행 유상증자 <strong>확인 범위 내 없음</strong>(분기보고서 20261116000953) · <strong>최대주주 주식담보: 송호근 외 특수관계인 36.72% 중 주식담보계약·연부연납 납세담보 설정됨</strong>(2024-12-26 대량보유 보고) → 담보 반대매매 꼬리위험 존재 · IMC(ISCAR, 버크셔 계열) 2대주주 14.98%는 <strong>블로거 인용, DART 최신 대량보유 목록 미표출 → 미확인</strong></li>
+<li>컨센서스 방향(R10): FY26 영업이익 컨센 3개월 <span class="down">-38%</span>(1,910→1,181) 하향 — 단 9M 실측(1,240)이 컨센을 상회해 데이터 신뢰도 낮음 → 목표가는 컨센 EPS 대신 FY27 정상화 EPS 1,748(할인 반영) 사용</li>
+<li>포지션 사이징(자산 대비 %만): 손실예산 0.5% ÷ 손절폭 11.9% = <strong>4.2%</strong> / Bear 손실한도 1.5% ÷ Bear 하락폭 22%(진입상단 대비) = 6.8% / 집중상한 50% / 이벤트 전(4Q 실적) 25% → <strong>최소값 4.2% 채택</strong>. 선물 미상장·고변동·부채 209% 감안 시 50% 고집중 부적합, 3~4%대 소량 분할 권고.</li>
+</ul>
+<p>⚠️ 리서치 참고용, 매수/매도 강요 아님. 블로거(chlbest)·단일 증권사 추정치는 &#x27;추정/인용&#x27;이며 사실 아님. 실측 못한 값은 &#x27;미확인&#x27;. [미확인 목록] 이자보상배율·EV/EBITDA / IMC 지분 최신공시 / 서운공장 투자액·공시번호 / 고객별 비중·수주잔고 / 텅스텐 현물가 시계열 / peer 개별 멀티플 [출처 목록] DART 사업보고서 20260318000988·분기보고서 20261116000953·대량보유 2024-12-26 / 경기일보 2026-12-03 / 리드경제 2026-03-12 / fnguide·naver 컨센(2026-12-09 수집) / 블로거 chlbest 2026-12-08 [검산] 분기합 매출 6,346=9M누적 ✓ / 영업이익 388<span class="up">+477</span><span class="up">+374</span>=1,239≈1,240 ✓ / OCF 1Q<span class="up">+81</span>·H1-38·9M-884(3Q-846) 블로거 일치 ✓ / 손익비 헤더 1:2.4 = 본문 28.4÷11.9 ✓ / 시나리오 확률 35<span class="up">+45</span><span class="up">+20</span>=100 ✓</p>
+<p>&lt;!-- hub:enrich:begin --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-09 08:15 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 11,140원 (<span class="up">+0.0%</span>) · 시총 4,143억 · 5일 <span class="up">+3.4%</span> / 20일 <span class="up">+11.1%</span> / 60일 <span class="down">-14.6%</span></li>
+<li>MA5 11,028원 / MA20 9,933원 / MA60 10,996원 → MA20 이격 <span class="up">+12.2%</span> · MA60 이격 <span class="up">+1.3%</span></li>
+<li>52주 고 28,500원 / 저 4,985원 → 고점 대비 <span class="down">-60.9%</span> · 20일 고 11,410원 / 저 8,510원</li>
+<li>후행 PER 16.38 / PBR 0.97 (EPS 680원 · BPS 11,486원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 45.0억 (5일 35.8억)</li>
+<li>외국인 순매수 5일 -4.6억 / 20일 0.0억 · 기관 5일 9.6억 / 20일 13.4억 · 개인 20일 -14.6억</li>
+<li>개별주식선물: ❌ 미상장 → 현물만</li>
+<li>공매도 비중: 당일 0.00% (공매도 0주 · 0.0억) · 5일 평균 1.39% / 20일 평균 3.48% → 감소 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 16.59% (11/12) · 판정: 특이 없음 · 잔고는 KIS 미제공(거래량 비중 기준, 43영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 14,000원 (<span class="up">+25.7%</span>) ÷ 하방 9,600원 (−13.8%) = <strong>1:1.86</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 13.8% = <strong>자산의 3.6%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 3.6%</strong></li>
+<li>유동성 참고: 20일 ADV 45.0억 · 1일 소화 한도는 ADV의 10%(4.50억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 13.8% · ATR14 674원 (손절폭/ATR 2.3배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 13.8% = ATR14 × 2.3배 → <strong>느슨(⚠️ 3×ATR 초과 또는 12%↑)</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 10,026원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:2.57</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p class="note">출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</p>
+<p>&lt;!-- hub:enrich:end --&gt;</p>
+<p><span id="card-019210"></span>📋 결정카드 — 와이지-원(019210) 판정: 관심 선물: 無 현재가: 11,140원 진입: 10,300~10,900원 (눌림 도달 시 지정가 2회 분할 / 눌림 없이 11,500 종가 돌파 시만 1/3 소량 추격) 손절: 9,600원 목표: 1차 14,000원 (2차 16,600원) 손익비: 1:2.4 기간: 스윙 6~12주 촉매: 2027.2월 4Q·연간 실적 / 2027.2~3월 서운 2공장 가동 / 2027 1Q 텅스텐 원가 해소 시점 반증: 4Q26 연결 영업이익 &lt; 80억(OPM&lt;4%) 전량청산 / 종가 9,600 이탈 청산 / 2027 1Q OPM &lt; 12% 비중절반 지수조건: 없음 (반등 국면·60일 베타 0.95) 요구승률: 29.4% (=1÷(1<span class="up">+2.4</span>)) vs 최근 실제 38%(반등국면 구간지정가) 직전카드: 2026-11-23 관심 → 목표 11,000 도달(2026-12-02 성공) 검증: ✅5 ⚠️2 ❌0 | 손절 거리 1.5배 · 손익비 1:2.4(구간 상단)/1:1.9(현재가) · 요구 승률 30% vs 최근 14%(반등국면 38%) · 비중 상한 4.2%</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
