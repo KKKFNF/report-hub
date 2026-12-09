@@ -1,6 +1,6 @@
 {
  "version": "1.0.0",
- "count": 548,
+ "count": 550,
  "rows": [
   {
    "code": "032820",
@@ -16440,6 +16440,66 @@
    "rel": "중립: 카드 판정과 뚜렷한 상충 없음 (카드 판정: 관심)",
    "snapshot": "DART 연결 FY2023·FY2024·FY2025·TTM(3Q26) · FY2023 사업보고서 20240322000331 · KIS enrich 2026-12-09 08:15 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-09 08:22",
    "report": "20261209-081556-와이지-원-019210-26-3Q-딥리서치",
+   "date": "20261209"
+  },
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "ver": "v1",
+   "fit": 2,
+   "total": 6,
+   "bucket": "mid",
+   "mean": 0.6,
+   "summary": "산출 6/6 · 가치·품질 부분 적합 · 상황 비우호",
+   "v": {
+    "buffett": "부적합",
+    "munger": "보류",
+    "druckenmiller": "부적합",
+    "graham": "적합",
+    "piotroski": "보류",
+    "greenblatt": "적합"
+   },
+   "s": {
+    "buffett": 0.27,
+    "munger": 0.5,
+    "druckenmiller": 0.43,
+    "graham": 0.71,
+    "piotroski": 0.67,
+    "greenblatt": 1.0
+   },
+   "rel": "중립: 카드 판정과 뚜렷한 상충 없음 (카드 판정: 관망)",
+   "snapshot": "DART 연결 FY2023·FY2024·FY2025·TTM(3Q26) · FY2023 사업보고서 20240312000736 · KIS enrich 2026-12-09 09:38 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-09 09:50",
+   "report": "20261209-093837-삼성전자-005930",
+   "date": "20261209"
+  },
+  {
+   "code": "005380",
+   "name": "현대차",
+   "ver": "v1",
+   "fit": 0,
+   "total": 6,
+   "bucket": "lo",
+   "mean": 0.36,
+   "summary": "산출 6/6 · 가치·품질 미달 · 상황 비우호",
+   "v": {
+    "buffett": "부적합",
+    "munger": "보류",
+    "druckenmiller": "부적합",
+    "graham": "보류",
+    "piotroski": "부적합",
+    "greenblatt": "부적합"
+   },
+   "s": {
+    "buffett": 0.33,
+    "munger": 0.53,
+    "druckenmiller": 0.29,
+    "graham": 0.57,
+    "piotroski": 0.22,
+    "greenblatt": 0.23
+   },
+   "rel": "중립: 카드 판정과 뚜렷한 상충 없음 (카드 판정: 관심)",
+   "snapshot": "DART 연결 FY2023·FY2024·FY2025·TTM(3Q26) · FY2023 사업보고서 20240313001451 · KIS enrich 2026-12-09 09:39 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-09 09:51",
+   "report": "20261209-093919-현대차-005380",
    "date": "20261209"
   }
  ]
