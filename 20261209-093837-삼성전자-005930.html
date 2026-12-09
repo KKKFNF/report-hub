@@ -1,0 +1,127 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>삼성전자(005930) — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261209-093837-삼성전자-005930.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-avoid">⚪ 관망 · 회피 ⓘ</span><span class="tip"><div class="tp-h">⚪ 관망 · 회피 — 판정 방식: 결정카드(에이전트 명시)</div><div class="tp-r"><b>기준</b> 결론에 &#x27;매력 낮음/없음·회피&#x27;가 있거나, &#x27;진입 부적합·관망&#x27;이면서 대안 진입 구간이 전혀 없는 경우. = 진입 부적합.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 관망 · 손익비 1:3.35</div><div class="tp-c"><b>결론 발췌</b> 블로거(10X)의 &#x27;12월 삼성전자 분할 매집&#x27; 아이디어는 연말배당·내년초 신규 주주환원·오너 증여세 마무리라는 캘린더 기대에 기댄 참고 의견으로, 새 공시·실적·수주가 아니다. 직전 카드 손절가(180,000원)가 11거래일 전 이탈됐고 그 뒤 새 사실이 없어 실전 규칙상 판정은 &#x27;관망&#x27;. 손익비는 구간 상단 1:2.3이나 요구승률 30%가 최근 실제 목표 선도달률 14%를 크게 웃돈다. ⓪ 실전 기준(브리프): 시장 국면 반등(KOSPI 5,328·20일선 5,118 위·60일선 5,841 아래), 60일 베타 1.23. 일중 변동폭(14일) 5.7% → 손절 하한 = 진입 상단 −8.5%. 1회 손실예산 0.5%(고변동 레짐). 최…</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(결정카드): 관망</span><h1>삼성전자(005930)</h1>
+<div class="meta">📊 10x · 2026-12-09 09:38 · 코드 005930</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (KIS 12-09 09:38)</div><div class="kpi-v">182,850원</div></div><div class="kpi"><div class="kpi-l">시총</div><div class="kpi-v">1,069.0조</div></div><div class="kpi"><div class="kpi-l">PER (후행)</div><div class="kpi-v">27.86</div></div><div class="kpi"><div class="kpi-l">PBR (후행)</div><div class="kpi-v">2.86</div></div><div class="kpi"><div class="kpi-l">손익비(진입가)</div><div class="kpi-v">1:3.35</div></div><div class="kpi"><div class="kpi-l">손익비(현재가)</div><div class="kpi-v">1:1.19</div></div><div class="kpi"><div class="kpi-l">목표가</div><div class="kpi-v">210,000원</div></div></div><div class="decision"><span class="dc fut-y">⚡ 선물 有 · 레버리지 가능</span><span class="dc">진입 168,000~175,000원 (도달 시 지정가 / 눌림 없이 오르면 추격 안 함)</span><span class="dc dn">손절 160,000원</span><span class="dc up">목표 210,000원</span><span class="dc">손익비 진입 1:3.35 · 현재가 1:1.19 <span class="tt" tabindex="0"><span class="flag miss">⚠️ 본문 1:2.3</span><span class="tip"><div class="tp-h">본문 손익비와 계산 불일치</div><div class="tp-r">리포트 본문은 1:2.3로 적었지만 진입·손절·목표로 계산하면 1:3.35다. 허브는 계산값을 쓴다.</div></span></span></span><span class="dc">기간 스윙 4~8주</span><span class="dc-src">결정카드</span></div><div class="dc-l">📅 촉매: 12월 연말배당 기준일, 내년초 주주환원 정책 발표(날짜 미확정)</div><div class="dc-l">🛑 반증: 종가 160,000원 이탈 시 청산 / 분기 영업이익 역성장 확정 시 폐기</div></div>
+
+<div class="body"><p>📌 한줄 결론: 블로거(10X)의 &#x27;12월 삼성전자 분할 매집&#x27; 아이디어는 연말배당·내년초 신규 주주환원·오너 증여세 마무리라는 캘린더 기대에 기댄 참고 의견으로, 새 공시·실적·수주가 아니다. 직전 카드 손절가(180,000원)가 11거래일 전 이탈됐고 그 뒤 새 사실이 없어 실전 규칙상 판정은 &#x27;관망&#x27;. 손익비는 구간 상단 1:2.3이나 요구승률 30%가 최근 실제 목표 선도달률 14%를 크게 웃돈다.</p>
+<p>⓪ 실전 기준(브리프): 시장 국면 반등(KOSPI 5,328·20일선 5,118 위·60일선 5,841 아래), 60일 베타 1.23. 일중 변동폭(14일) 5.7% → 손절 하한 = 진입 상단 −8.5%. 1회 손실예산 0.5%(고변동 레짐). 최근 카드 사후 실적: 구간 지정가 목표 먼저 14% / 손절 먼저 81%, 지수 대비 목표 32%.</p>
+<ul>
+<li>직전 카드 점검: 2026-11-30 관망(진입 168,000~175,000·손절 160,000·목표 240,000) → 이후 최저 180,300·최고 210,500, 손절 유지·목표 미도달. 11-11 카드 손절 180,000은 11거래일 전 이탈. 이번에 달라진 사실: 없음(블로거 캘린더 해석뿐).</li>
+</ul>
+<p>① 근거: 현재가 183,100원(<span class="down">-2.1%</span>), 60일 고점 대비 <span class="down">-36%</span>. 12월 연말배당 기준일, 내년초 신규 주주환원 정책 발표 가능성, 오너 증여세 이슈 마무리 시점이 겹친다는 것이 블로거의 매집 논리(추정). 메모리 업황은 바닥 통과 시도이나 내년 어닝 YoY 성장률 둔화·높은 가격대 개인 매물대 부담은 블로거도 인정(추정).</p>
+<p>② 밸류/수급: PER 27.9·PBR 2.86. 외국인 5일 -3,056억(20일 <span class="up">+2,808</span>억), 기관 20일 <span class="up">+7,838</span>억, 개인 20일 -1.05만억. 공매도 20일 평균 2.12%(감소, 특이 없음).</p>
+<p>반증: ① 종가 160,000원 이탈 시 논지 폐기·청산. ② 2026 4Q 또는 2027 1Q 연결 영업이익이 직전 분기 대비 역성장 확정되고 멀티플 디레이팅 동반 시 매집 논리 폐기. ③ 20일선(190,275원) 2주 이상 회복 실패 시 대기 유지.</p>
+<p>⚠️ 리서치 참고용. 블로거 의견은 &#x27;추정&#x27;이며 매수 강요 아님. 요구승률 30%&gt;실제 14%는 종목이 평균을 이길 근거가 수치로 확인되기 전까지 &#x27;관망&#x27; 사유.</p>
+<p>&lt;!-- hub:enrich:begin --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-09 09:38 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 182,850원 (<span class="down">-2.2%</span>) · 시총 1,068.99조 · 5일 <span class="down">-6.4%</span> / 20일 <span class="down">-11.2%</span> / 60일 <span class="down">-32.0%</span></li>
+<li>MA5 189,040원 / MA20 189,470원 / MA60 222,057원 → MA20 이격 <span class="down">-3.5%</span> · MA60 이격 <span class="down">-17.7%</span></li>
+<li>52주 고 374,500원 / 저 102,700원 → 고점 대비 <span class="down">-51.2%</span> · 20일 고 208,000원 / 저 170,700원</li>
+<li>후행 PER 27.86 / PBR 2.86 (EPS 6,564원 · BPS 63,997원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 31,523.1억 (5일 27,390.0억)</li>
+<li>외국인 순매수 5일 -3,055.8억 / 20일 2,807.7억 · 기관 5일 5,959.6억 / 20일 7,837.6억 · 개인 20일 -10,514.0억</li>
+<li>개별주식선물: ⚡ 상장 (A11612) → 레버리지 가능</li>
+<li>공매도 비중: 당일 0.00% (공매도 0주 · 0.0억) · 5일 평균 1.14% / 20일 평균 2.12% → 감소 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 4.11% (11/20) · 판정: 특이 없음 · 잔고는 KIS 미제공(거래량 비중 기준, 43영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 210,000원 (<span class="up">+14.8%</span>) ÷ 하방 160,000원 (−12.5%) = <strong>1:1.19</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 12.5% = <strong>자산의 4.0%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 4.0%</strong></li>
+<li>유동성 참고: 20일 ADV 31,523.1억 · 1일 소화 한도는 ADV의 10%(3152.31억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 12.5% · ATR14 9,157원 (손절폭/ATR 2.5배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 12.5% = ATR14 × 2.5배 → <strong>느슨(⚠️ 3×ATR 초과 또는 12%↑)</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 169,114원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:1.98</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p class="note">출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</p>
+<p>&lt;!-- hub:enrich:end --&gt;</p>
+<p><span id="card-005930"></span>📋 결정카드 — 삼성전자(005930) 판정: 관망 선물: 有 현재가: 183,100원 진입: 168,000~175,000원 (도달 시 지정가 / 눌림 없이 오르면 추격 안 함) 손절: 160,000원 목표: 1차 210,000원 (2차 240,000원) 손익비: 1:2.3 기간: 스윙 4~8주 촉매: 12월 연말배당 기준일, 내년초 주주환원 정책 발표(날짜 미확정) 반증: 종가 160,000원 이탈 시 청산 / 분기 영업이익 역성장 확정 시 폐기 지수조건: 없음 (베타 1.23) 요구승률: 30% (=1÷(1<span class="up">+2.3</span>)) vs 최근 실제 14% 직전카드: 2026-11-30 관망 → 손절 유지·목표 미도달(진행 중) 검증: ✅5 ⚠️2 ❌0 · 손절 1.5배 · 손익비 1:2.3(상단)/1:1.2(현재가) · 요구승률 30% vs 14% · 비중 상한 5.8%</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
