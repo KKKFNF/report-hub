@@ -1,6 +1,6 @@
 {
  "version": "1.0.0",
- "count": 551,
+ "count": 559,
  "rows": [
   {
    "code": "032820",
@@ -16530,6 +16530,246 @@
    "rel": "중립: 카드 판정과 뚜렷한 상충 없음 (카드 판정: 관심)",
    "snapshot": "DART 연결 FY2023·FY2024·FY2025·TTM(3Q26) · FY2023 사업보고서 20240319000234 · KIS enrich 2026-12-10 12:11 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-10 12:20",
    "report": "20261210-121155-휴머노이드-감속기-에스피지-네오오토",
+   "date": "20261210"
+  },
+  {
+   "code": "053800",
+   "name": "안랩",
+   "ver": "v1",
+   "fit": 1,
+   "total": 6,
+   "bucket": "lo",
+   "mean": 0.55,
+   "summary": "산출 5/6 · 가치·품질 부분 적합 · 상황 중립",
+   "v": {
+    "buffett": "부적합",
+    "munger": "적합",
+    "druckenmiller": "보류",
+    "graham": "보류",
+    "piotroski": "데이터부족",
+    "greenblatt": "부적합"
+   },
+   "s": {
+    "buffett": 0.4,
+    "munger": 0.93,
+    "druckenmiller": 0.58,
+    "graham": 0.57,
+    "piotroski": null,
+    "greenblatt": 0.29
+   },
+   "rel": "중립: 카드 판정과 뚜렷한 상충 없음 (카드 판정: 관망)",
+   "snapshot": "DART 연결 FY2023·FY2024·FY2025·TTM(3Q26) · FY2023 사업보고서 20240320000804 · KIS enrich 2026-12-10 16:14 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-10 16:20",
+   "report": "20261210-161429-보안주-섹터-안랩-지니언스-사이버-팬데믹",
+   "date": "20261210"
+  },
+  {
+   "code": "263860",
+   "name": "지니언스",
+   "ver": "v1",
+   "fit": 1,
+   "total": 6,
+   "bucket": "lo",
+   "mean": 0.61,
+   "summary": "산출 5/6 · 가치·품질 부분 적합 · 상황 중립",
+   "v": {
+    "buffett": "보류",
+    "munger": "적합",
+    "druckenmiller": "보류",
+    "graham": "보류",
+    "piotroski": "부적합",
+    "greenblatt": "데이터부족"
+   },
+   "s": {
+    "buffett": 0.6,
+    "munger": 0.9,
+    "druckenmiller": 0.64,
+    "graham": 0.57,
+    "piotroski": 0.33,
+    "greenblatt": null
+   },
+   "rel": "중립: 카드 판정과 뚜렷한 상충 없음 (카드 판정: 관망)",
+   "snapshot": "DART 연결 FY2023·FY2024·FY2025·TTM(3Q26) · FY2023 사업보고서 20240313000662 · KIS enrich 2026-12-10 16:14 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-10 16:21",
+   "report": "20261210-161429-보안주-섹터-안랩-지니언스-사이버-팬데믹",
+   "date": "20261210"
+  },
+  {
+   "code": "445180",
+   "name": "퓨릿",
+   "ver": "v1",
+   "fit": 2,
+   "total": 6,
+   "bucket": "mid",
+   "mean": 0.54,
+   "summary": "산출 5/6 · 가치·품질 부분 적합 · 상황 비우호",
+   "v": {
+    "buffett": "적합",
+    "munger": "적합",
+    "druckenmiller": "부적합",
+    "graham": "보류",
+    "piotroski": "보류",
+    "greenblatt": "데이터부족"
+   },
+   "s": {
+    "buffett": 0.72,
+    "munger": 0.75,
+    "druckenmiller": 0.26,
+    "graham": 0.5,
+    "piotroski": 0.44,
+    "greenblatt": null
+   },
+   "rel": "중립: 카드 판정과 뚜렷한 상충 없음 (카드 판정: 관심)",
+   "snapshot": "DART 연결 FY2023·FY2024·FY2025·TTM(3Q26) · FY2023 사업보고서 20240315000824 · KIS enrich 2026-12-10 16:15 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-10 16:22",
+   "report": "20261210-161506-반도체-신너-밸류체인-퓨릿-이엔에프-한국알콜",
+   "date": "20261210"
+  },
+  {
+   "code": "102710",
+   "name": "이엔에프테크놀로지",
+   "ver": "v1",
+   "fit": 0,
+   "total": 6,
+   "bucket": "lo",
+   "mean": 0.43,
+   "summary": "산출 5/6 · 가치·품질 미달 · 상황 중립",
+   "v": {
+    "buffett": "부적합",
+    "munger": "보류",
+    "druckenmiller": "보류",
+    "graham": "부적합",
+    "piotroski": "보류",
+    "greenblatt": "데이터부족"
+   },
+   "s": {
+    "buffett": 0.26,
+    "munger": 0.56,
+    "druckenmiller": 0.45,
+    "graham": 0.43,
+    "piotroski": 0.44,
+    "greenblatt": null
+   },
+   "rel": "중립: 카드 판정과 뚜렷한 상충 없음 (카드 판정: 관심)",
+   "snapshot": "DART 연결 FY2023·FY2024·FY2025·TTM(3Q26) · FY2023 사업보고서 20240318000888 · KIS enrich 2026-12-10 16:15 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-10 16:22",
+   "report": "20261210-161506-반도체-신너-밸류체인-퓨릿-이엔에프-한국알콜",
+   "date": "20261210"
+  },
+  {
+   "code": "017890",
+   "name": "한국알콜",
+   "ver": "v1",
+   "fit": 2,
+   "total": 6,
+   "bucket": "mid",
+   "mean": 0.56,
+   "summary": "산출 6/6 · 가치·품질 부분 적합 · 상황 비우호",
+   "v": {
+    "buffett": "부적합",
+    "munger": "보류",
+    "druckenmiller": "부적합",
+    "graham": "적합",
+    "piotroski": "보류",
+    "greenblatt": "적합"
+   },
+   "s": {
+    "buffett": 0.38,
+    "munger": 0.51,
+    "druckenmiller": 0.32,
+    "graham": 1.0,
+    "piotroski": 0.44,
+    "greenblatt": 0.68
+   },
+   "rel": "중립: 카드 판정과 뚜렷한 상충 없음 (카드 판정: 관심)",
+   "snapshot": "DART 연결 FY2023·FY2024·FY2025·TTM(3Q26) · FY2023 사업보고서 20240320000268 · KIS enrich 2026-12-10 16:15 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-10 16:23",
+   "report": "20261210-161506-반도체-신너-밸류체인-퓨릿-이엔에프-한국알콜",
+   "date": "20261210"
+  },
+  {
+   "code": "058610",
+   "name": "에스피지",
+   "ver": "v1",
+   "fit": 0,
+   "total": 6,
+   "bucket": "lo",
+   "mean": 0.29,
+   "summary": "산출 6/6 · 가치·품질 미달 · 상황 비우호",
+   "v": {
+    "buffett": "부적합",
+    "munger": "보류",
+    "druckenmiller": "부적합",
+    "graham": "부적합",
+    "piotroski": "부적합",
+    "greenblatt": "부적합"
+   },
+   "s": {
+    "buffett": 0.2,
+    "munger": 0.48,
+    "druckenmiller": 0.41,
+    "graham": 0.36,
+    "piotroski": 0.22,
+    "greenblatt": 0.09
+   },
+   "rel": "중립: 카드 판정과 뚜렷한 상충 없음 (카드 판정: 관심)",
+   "snapshot": "DART 연결 FY2023·FY2024·FY2025·TTM(3Q26) · FY2023 사업보고서 20240319000234 · KIS enrich 2026-12-10 16:18 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-10 16:23",
+   "report": "20261210-161810-휴머노이드-로봇-부품-수혜주-에스피지-삼성전기-레인보우",
+   "date": "20261210"
+  },
+  {
+   "code": "009150",
+   "name": "삼성전기",
+   "ver": "v1",
+   "fit": 0,
+   "total": 6,
+   "bucket": "lo",
+   "mean": 0.42,
+   "summary": "산출 6/6 · 가치·품질 미달 · 상황 중립",
+   "v": {
+    "buffett": "부적합",
+    "munger": "보류",
+    "druckenmiller": "보류",
+    "graham": "보류",
+    "piotroski": "부적합",
+    "greenblatt": "부적합"
+   },
+   "s": {
+    "buffett": 0.28,
+    "munger": 0.48,
+    "druckenmiller": 0.47,
+    "graham": 0.64,
+    "piotroski": 0.33,
+    "greenblatt": 0.29
+   },
+   "rel": "중립: 카드 판정과 뚜렷한 상충 없음 (카드 판정: 관심)",
+   "snapshot": "DART 연결 FY2023·FY2024·FY2025·TTM(3Q26) · FY2023 사업보고서 20240329002895 · KIS enrich 2026-12-10 16:18 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-10 16:24",
+   "report": "20261210-161810-휴머노이드-로봇-부품-수혜주-에스피지-삼성전기-레인보우",
+   "date": "20261210"
+  },
+  {
+   "code": "277810",
+   "name": "레인보우로보틱스",
+   "ver": "v1",
+   "fit": 0,
+   "total": 6,
+   "bucket": "lo",
+   "mean": 0.15,
+   "summary": "산출 6/6 · 가치·품질 미달 · 상황 비우호",
+   "v": {
+    "buffett": "부적합",
+    "munger": "부적합",
+    "druckenmiller": "부적합",
+    "graham": "부적합",
+    "piotroski": "부적합",
+    "greenblatt": "부적합"
+   },
+   "s": {
+    "buffett": 0.0,
+    "munger": 0.06,
+    "druckenmiller": 0.45,
+    "graham": 0.14,
+    "piotroski": 0.22,
+    "greenblatt": 0.0
+   },
+   "rel": "중립: 카드 판정과 뚜렷한 상충 없음 (카드 판정: 관망)",
+   "snapshot": "DART 연결 FY2023·FY2024·FY2025·TTM(3Q26) · FY2023 사업보고서 20240321001029 · KIS enrich 2026-12-10 16:18 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-10 16:25",
+   "report": "20261210-161810-휴머노이드-로봇-부품-수혜주-에스피지-삼성전기-레인보우",
    "date": "20261210"
   }
  ]
