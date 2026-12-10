@@ -1,0 +1,219 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>루닛(328130) — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261211-080942-루닛-328130.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-watch">🟡 관심 · 눌림 대기 ⓘ</span><span class="tip"><div class="tp-h">🟡 관심 · 눌림 대기 — 판정 방식: 결정카드(에이전트 명시)</div><div class="tp-r"><b>기준</b> 결론에 &#x27;추격 금지/자제/부적합·진입 부적합&#x27;이 있지만 눌림·분할·조건부 재진입 같은 대안 구간이 제시된 경우, 또는 손익비가 1:2 미만이거나 &#x27;확인 후 대응·대기&#x27; 등 유보 문구가 있는 경우. = 지금은 아니고, 카드의 진입 구간·조건 충족 시.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 관심 · 손익비 1:3.06</div><div class="tp-c"><b>결론 발췌</b> 바닥(9/8천원) 두 배 반등으로 60일선 위 복귀했으나 현재가 17,080원은 직전 고점(20,200원) 되돌림 자리라 추격 부적합. 적자 지속·CB 희석·공매도 20일평균 6.8% 리스크가 크므로 &#x27;관심(눌림 조건부 대기)&#x27;. 손익비 1:2.0(진입 상단 16,000원 기준)·현재가 기준 1:1.0, 자체 1차 목표가 20,200원(PSR 13배×FY27E 매출 1,218억 산식으로는 약 21,300원). 매수/매도 강요 아님, 블로거·증권사 의견은 &#x27;참고용&#x27;. ⓪ 실전 기준 (scorecard.py --brief 2026-12-10 · 사후 채점 556건 — 지어내지 않음) • 시장 국면: 반등(KOSPI 5,351 · 20일선 5…</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(결정카드): 관심</span><h1>루닛(328130)</h1>
+<div class="meta">📊 benine · 2026-12-11 08:09 · 코드 328130</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (KIS 12-11 08:09)</div><div class="kpi-v">17,080원</div></div><div class="kpi"><div class="kpi-l">시총</div><div class="kpi-v">1.3조</div></div><div class="kpi"><div class="kpi-l">PBR (후행)</div><div class="kpi-v">7.78</div></div><div class="kpi"><div class="kpi-l">손익비(진입가)</div><div class="kpi-v">1:3.06</div></div><div class="kpi"><div class="kpi-l">손익비(현재가)</div><div class="kpi-v">1:0.98</div></div><div class="kpi"><div class="kpi-l">목표가</div><div class="kpi-v">20,200원</div></div></div><div class="decision"><span class="dc fut-n">현물만 · 선물 無</span><span class="dc">진입 16,000~14,900원 (도달 시 2회 분할 지정가)</span><span class="dc dn">손절 13,900원</span><span class="dc up">목표 20,200원</span><span class="dc">손익비 진입 1:3.06 · 현재가 1:0.98 <span class="tt" tabindex="0"><span class="flag miss">⚠️ 본문 1:2</span><span class="tip"><div class="tp-h">본문 손익비와 계산 불일치</div><div class="tp-r">리포트 본문은 1:2로 적었지만 진입·손절·목표로 계산하면 1:3.06다. 허브는 계산값을 쓴다.</div></span></span></span><span class="dc">기간 스윙 4~8주</span><span class="dc-src">결정카드</span></div><div class="dc-l">📅 촉매: 4Q26 실적(2027-02 전후 잠정)·FDA 유방암예측 허가 재신청 결과(시점 미공개)</div><div class="dc-l">🛑 반증: 4Q26 연결 영업손실 &lt; -120억이면 논지 폐기·전량 청산 / 종가 13,900원 이탈 시 손절</div></div>
+
+<div class="body"><p>🚀 정밀 리서치 — 루닛(328130) ※선물 無</p>
+<p>📌 한줄 결론: 바닥(9/8천원) 두 배 반등으로 60일선 위 복귀했으나 현재가 17,080원은 직전 고점(20,200원) 되돌림 자리라 추격 부적합. 적자 지속·CB 희석·공매도 20일평균 6.8% 리스크가 크므로 &#x27;관심(눌림 조건부 대기)&#x27;. 손익비 1:2.0(진입 상단 16,000원 기준)·현재가 기준 1:1.0, 자체 1차 목표가 20,200원(PSR 13배×FY27E 매출 1,218억 산식으로는 약 21,300원). 매수/매도 강요 아님, 블로거·증권사 의견은 &#x27;참고용&#x27;.</p>
+<p>⓪ 실전 기준 (scorecard.py --brief 2026-12-10 · 사후 채점 556건 — 지어내지 않음)</p>
+<ul>
+<li>시장 국면: 반등(KOSPI 5,351 · 20일선 5,113 위 · 60일선 5,786 아래) · 20일 <span class="up">+0.2%</span> · 일간 변동성 3.5% → 하락 국면 아님, &#x27;매수&#x27; 가능하나 60일선 아래라 추세 미완성</li>
+<li>종목 변동성: 일중 변동폭(14일) 8.6% → 손절 하한 = 진입 상단에서 12.9%(1.5배) 이상 [현재가 17,080 기준 14,882원 이하] · 60일 베타 0.24(KOSDAQ, 저베타) · 20일 평균 거래대금 322억 · 직전 20일 <span class="up">+12.0%</span> · 60일 고점 대비 <span class="down">-15.4%</span></li>
+<li>1회 손실예산: 자산의 0.5%(고변동 레짐)</li>
+<li>최근 카드 사후 실적(2026-09-09~12-10): 발행일 종가 매수 목표먼저 28%/손절먼저 65% · 구간 지정가 목표먼저 14%/손절먼저 81% · 지수 대비 목표먼저 32%/손절먼저 41% · 같은 국면(반등) 구간 지정가 목표먼저 38%/손절먼저 50%(n=8) · Bear가 이하 44%</li>
+<li>직전 카드 점검(3줄):</li>
+<li>2026-11-14 &#x27;관심&#x27; | 현재가 15,250 · 진입 14,300~11,300(눌림 3회) · 손절 14,000 · 목표 16,840</li>
+<li>이후 실제: 최저 14,650(진입구간 미도달) · 최고 20,200 · 손절 유지 · 목표 2026-11-25 도달</li>
+<li>이번에 달라진 사실: 2026-12-09~10 AI 유방암 위험예측 솔루션 美 FDA 허가 재신청 소식 + 의료AI 테마 강세로 2일간 <span class="up">+18%</span> 재급등(출처: 브릿지경제·CBC뉴스 2026-12-10), 11/04 477억 CB 차환으로 재무부담 완화</li>
+<li>선물매도 점검: 해당 없음(선물 無)</li>
+</ul>
+<p>① 포착 신호</p>
+<ul>
+<li>현재가 17,080원(2026-12-11 08:02 KIS) · 시총 1조2,717억 · 20일 평균 거래대금 322억(자금유입 양호) · 당일 공매도 0%지만 20일 평균 6.77%·20일 최대 13.54%(12/09)로 공매도 압력 높음</li>
+<li>추세: MA5 16,242 / MA20 16,451 / MA60 13,754 — 현재가가 세 이평선 위, 60일선 상향 돌파 상태(정배열 초입). ret5 <span class="up">+7.1%</span> · ret20 <span class="up">+13.7%</span> · ret60 <span class="up">+99.5%</span>(바닥 두 배). 52주 고점 49,800 대비 <span class="down">-65.7%</span>, 저점 8,180 대비 <span class="up">+108.8%</span></li>
+<li>수급: 외국인 20일 <span class="up">+132.9</span>억·5일 <span class="up">+78.4</span>억(순매수), 기관 20일 <span class="up">+43.2</span>억, 개인 20일 -173.4억 [실측: KIS enrich 2026-12-11]</li>
+</ul>
+<p>② 사업·급등사유</p>
+<ul>
+<li>사업(딥러닝 의료AI, 2013 설립): 두 축 — ⓐCancerScreening(유방암 검진, 매출 비중 92.9%: 2026 3Q누적 SW 88.25%+기타 4.68%): Lunit INSIGHT(흉부 CXR·유방 MMG/DBT/Risk) + 2024.5 인수한 볼파라(Volpara, 現 Lunit International) 플랫폼(Analytics/Patient Hub/Risk Pathways/Scorecard/Live/Quiver). ⓑOncology(루닛 SCOPE 디지털 병리 PD-L1/IO Pan Cancer 등, 비중 7.1%로 축소). 해외 매출 비중 92%(출처: 아이알팜 2026-11-13) [실측: DART 사업보고서 20260323001574·분기보고서 20261112000294]</li>
+<li>최근 급등 실제 사유(검증): 블로거가 꼽은 볼파라 시너지·JP모건·아반자르가 아니라, 직접 트리거는 2026-12-09~10 &#x27;AI 유방암 위험도 예측 솔루션 美 FDA 허가 재신청&#x27; 공개 + 의료AI 테마 강세다 [인용: 브릿지경제 2026-12-10, CBC뉴스 2026-12-10, msn/Bing News 2026-12-09]. 이는 &#x27;승인&#x27;이 아니라 &#x27;재신청(재도전)&#x27; 단계 — 기대감이지 확정 실체가 아님. VI 발동 동반 급등으로 수급 과열 흔적</li>
+<li>블로거 논지 교차검증: ②CB 리파이낸싱은 사실 — 2026-11-04 477억 CB 발행(기존 고금리 대환, 만기보장수익률 절반), 볼파라 인수 CB 81% 정리 [인용: IT조선·데일리팜·헬로티 2026-11-04~05]. 단 &#x27;빚 메우기 악순환·현금 걱정&#x27;이라는 비판 보도도 병존(매경헬스·바이오북미디어). ①볼파라 영업망 450건 계약·3150개 기관 여력, ③2027.1.11 JP모건·2027 1Q 아반자르(AZ·다이치산쿄 다트로웨이 ADC) 글로벌 최초 AI 동반진단 임상3상 결과, ④루닛스코프 파트너십 16개는 모두 공시·뉴스로 직접 교차확인 실패 → &#x27;미확인(블로거 주장)&#x27;. 특히 아반자르 동반진단 임상3상 일정은 뉴스 0건(news_search 90일)</li>
+</ul>
+<p>③ 실적 (DART 실측 · 연결)</p>
+<ul>
+<li>매출: 2023년 250.8억 → 2024년 541.8억 → 2025년 831.3억(제품별 합계) → 2026 3Q누적 679.8억(YoY <span class="up">+13%</span>, 미래에셋 리뷰). 고성장 지속</li>
+<li>영업손실(확대): 2023년 -422.2억 → 2024년 -679.5억 → 2025년 -831.0억 [실측: CIS, 사업보고서 20260323001574]. 단 분기 추세는 개선 — 2026 3Q 단일분기 영업손실 -106.9억(13분기 중 최소 적자, 반증 임계 -130 대비 inline) [실측: 분기보고서 20261112000294]</li>
+<li>순손실: 2025년 -473.9억(2024 -826.9억 대비 축소 — 볼파라 관련 평가손익 일회성 제거 영향으로 추정). 결손금 누적 -4,965.9억(2026 3Q)</li>
+<li>재무건전성: 부채비율 2025말 169%(부채 2,324.8억/자본 1,374.3억) → 2026 3Q말 59.1%(부채 1,605.8억/자본 2,718.9억)로 대폭 개선(증자·CB 차환). 이자보상배율 N/A(영업적자)</li>
+<li>★현금소진·런웨이(적자기업 핵심): 현금성자산 2024말 523.7억 → 2025말 141.1억(급감, 위험 구간) → 2026 3Q말 854.3억(증자·CB로 회복) [실측]. 영업활동현금흐름 2025 -551.8억, 2026 3Q누적 -260.1억(분기 약 -86.7억, 전년 -419.8억 대비 유출 축소). 단순 런웨이 = 854.3억 ÷ 분기 86.7억 ≈ 9.8분기(약 2.5년). 투자유출(3Q누적 -206.1억) 포함 시 더 짧음. 재무활동 3Q누적 <span class="up">+1,195.1</span>억(CB 차환·증자)으로 당장의 상환절벽은 완화됐으나 구조적 적자라 추가 자금조달(=희석) 가능성 상존</li>
+<li>시점별 밸류에이션·RS [hist_valuation.py 실측, 벤치마크 KOSDAQ]:</li>
+<li>2023년 평균 27,017원 · PBR 2.95배 · RS <span class="up">+459.0%</span>p(폭발적 초과)</li>
+<li>2024년 평균 25,180원 · PBR 4.35배 · RS <span class="up">+3.2%</span>p</li>
+<li>2025년 평균 22,944원 · PBR 4.91배 · RS <span class="down">-72.1%</span>p(시장 크게 하회·디레이팅 진입)</li>
+<li>2026 1Q 평균 18,636 · PBR 4.39배 · RS <span class="down">-32.0%</span>p / 2Q 16,662 · PBR 1.48배 · RS <span class="down">-17.3%</span>p / 3Q 9,758 · PBR 1.06배 · RS <span class="up">+4.6%</span>p(밸류 바닥)</li>
+<li>2026 4Q 평균 14,520 · RS <span class="up">+72.1%</span>p(바닥 확인 후 시장 폭 상회)</li>
+<li>해석: 2023 고멀티플(PBR 2.9→4.9배 re-rating) → 2025 적자확대로 디레이팅·RS <span class="down">-72%</span>p 참패 → 2026 3Q PBR 1.06배 바닥에서 4Q RS <span class="up">+72%</span>p 급반전. 현재는 &#x27;디레이팅 끝·바닥 반등&#x27; 국면이나 적자라 PER n/a, PBR·PSR로만 평가해야 함</li>
+</ul>
+<p>④ 미래실적·컨센서스 [consensus.py 4소스, 목표가 제시 리포트 0건·전부 Not Rated]</p>
+<ul>
+<li>연간 컨센(억원): FY26E 매출 1,004 / 영업이익 -444 / 순이익 -874 · FY27E 매출 1,218 / 영업이익 -259 · FY28E 매출 1,378 / 영업이익 -154 [fnguide+naver]</li>
+<li>분기 컨센: 2026Q4 매출 325 / 영업이익 -31 / 순이익 -202 [naver]</li>
+<li>컨센 방향(R10): 영업이익 컨센 당해FY -444 ← 6M전 -292 → 적자 전망이 오히려 확대(하향). 3M전 데이터 없음. 즉 시장은 FY26 적자를 더 키워 잡았다 → 목표가에 적자축소 속도 과대평가 금지</li>
+<li>블로거 전망 vs 컨센: 블로거 &#x27;2027 영업적자 -390억·2028 -350억, BEP 매출 1,100~1,200억&#x27;은 컨센(FY27 -259·FY28 -154)보다 보수적. BEP 시점은 컨센 FY27 매출 1,218억이 블로거 BEP 하단과 겹치나 영업이익은 여전히 적자 → &#x27;매출 BEP 근접 ≠ 영업 흑전&#x27;. 흑자전환 시점 컨센 미확인(FY28까지 적자)</li>
+<li>달성 가능성: 매출 성장(YoY <span class="up">+13</span>~22%)은 볼파라 영업망 크로스셀·해외비중 92% 런레이트로 &#x27;中~高&#x27;. 흑자전환은 &#x27;FY28에도 적자&#x27; 컨센 기준 &#x27;低&#x27;(수년 더 소요). 투자의견 NR 5건으로 증권사가 밸류 책정 자체를 보류 중 — 밸류 불확실성 신호</li>
+</ul>
+<p>⑤ 밸류에이션·목표가</p>
+<ul>
+<li>현재 멀티플: PER n/a(적자) · PBR 약 4.7배(시총 12,717억/총자본 2,718.9억) ~ 7.8배(지배지분·enrich 기준, BPS 산정 방식차로 혼재) · PSR 15.3배(FY25 831억)·12.7배(FY26E 1,004억)·10.4배(FY27E 1,218억)</li>
+<li>peer: 의료AI(뷰노 등) 모두 적자·고PSR 그룹이라 PER 비교 불가. 루닛 자체 PBR 밴드(2023~2025 2.9~4.9배, 2026 3Q 바닥 1.06배)가 더 유효한 잣대</li>
+<li>자체 목표가 산식(PSR 기준) [추정]:</li>
+<li>주식수 ≈ 7,446만주(시총 12,717억÷17,080원)</li>
+<li>Base: FY27E 매출 1,218억 × 적정 PSR 13배 = 시총 15,834억 ÷ 7,446만주 ≈ 21,300원</li>
+<li>Bull: × PSR 16배 = 26,100원 / Bear: FY26E 1,004억 × PSR 8배 = 10,800원</li>
+<li>1차 목표 20,200원(최근 전고=저항, 자체 Base 21,300원보다 보수적 채택). 증권사 목표가 병기 불가(전부 NR, &#x27;컨센 목표가 미확인&#x27;)</li>
+</ul>
+<p>⑥ 진입전략·손익비 (선물 無 — 현물 스윙만)</p>
+<ul>
+<li>위치: 현재가 17,080원은 MA20(16,451)·MA60(13,754) 위, 직전 고점 20,200원과 60일선 사이 중간. 52주 고점 대비 <span class="down">-65.7%</span>(고점권 아님)이나 2일 <span class="up">+18%</span> 급등 직후라 단기 과열</li>
+<li>지지: MA20 16,451 / MA60 13,754 / 심리 15,000 · 저항: 전고 20,200 / 심리 18,560(20일 고가)</li>
+<li>손익비(진입 상단 16,000원 기준): 상승여력 (20,200-16,000)/16,000 = <span class="up">+26.3%</span> ÷ 하락폭 (16,000-13,900)/16,000 = <span class="down">-13.1%</span> = 1:2.0 / 현재가 17,080 기준 1:1.0(추격 부적합) / 손익분기 승률 33%(=1÷(1<span class="up">+2.0</span>)) vs 최근 실제 구간 지정가 15%·반등 국면 38%(브리프)</li>
+<li>⚠️ 해소 근거(수치): 전체 구간 지정가 목표 선도달률 15%는 요구승률 33%에 미달하나, 현재와 같은 &#x27;반등 국면&#x27; 발행분은 구간 지정가 목표 선도달 38%로 요구승률 33%를 상회 → 국면 조건부로 &#x27;관심&#x27; 유지. 단 하락 전환 시 즉시 관망</li>
+<li>손절: 13,900원 = 진입 상단 16,000 대비 <span class="down">-13.1%</span> = 일중 변동폭 8.6%의 1.5배(하한 충족). MA60(13,754) 바로 위</li>
+<li>진입 조건(지정가형): 16,000~14,900원 도달 시 2회 분할(각 1/2). 눌림 없이 오르면 → 추격 안 함(현재가 추격은 손익비 1:1.0이라 부적합, 20,200원 종가 돌파 재확인 시에만 소량 추격 검토)</li>
+<li>선물 점검: 해당 없음(개별주식선물 미상장 — kis_futures_check 재확인). 레버리지 불가·현물만 가능</li>
+<li>포지션 사이징: 자산의 3.8%(손실예산 0.5% ÷ 손절폭 13.1%) — 후보 중 최소값(집중 50%·이벤트전 25%·Bear손실한도 5.3%). 금액·수량 없이 % 로만</li>
+</ul>
+<p>⑧ 산업·제품 바텀업 실적 모델 (§9)</p>
+<ul>
+<li>9-1 제품 분해 [실측: DART 20261112000294, 2026 3Q누적 679.8억]: CancerScreening SW 599.9억(88.25%)·기타 31.8억(4.68%) → CS 합계 92.9% / Oncology 용역 46.3억(6.80%)·기타 1.9억(0.27%). 전년 대비 CS 비중 확대(볼파라 유방암 검진 SW 주도), Oncology(스코프) 비중 12.2%→7.1% 축소</li>
+<li>9-2 고객·납품: 해외 매출 비중 92%(아이알팜 2026-11-13). SW 라이선스/구독(SaaS) 구조라 &#x27;물량×단가&#x27;보다 &#x27;검진기관 수×기관당 매출(ARPU)&#x27; 모델. 블로거 주장 &#x27;볼파라 영업망 450건 계약·3150개 기관 여력&#x27;은 IR·공시 직접 확인 실패(미확인). 개별 공급가는 영업기밀로 DART 미공시</li>
+<li>9-3 시장규모·경쟁: 글로벌 유방촬영 AI/검진SW TAM은 산업리포트 2출처 교차 미확보 → 미확인. 경쟁: 유방AI(iCAD, Densitas, 볼파라=자사 편입), 병리AI(Paige, PathAI 등). &#x27;글로벌 1세대·유일&#x27; 정성 주장은 점유율 숫자 미확보로 미확인</li>
+<li>9-4 단가 이력: DART &#x27;가격은 국가·병원규모별 상이, 영업기밀로 미공시&#x27; → 단가 추세 미확인. 원재료: SW 특성상 원재료 없음(하드웨어 탑재 납품분만 원가) [실측]</li>
+<li>9-5 CAPA/수주: SW 기업으로 생산능력·가동률 &#x27;해당없음&#x27;(DART). 수주잔고 표 미공시</li>
+<li>9-7 바텀업 모델 (SW 매출·OPM 기준, 억원) [추정: 산식]:</li>
+<li>Bear: FY27 매출 1,050(성장 둔화) · OPM <span class="down">-35%</span> · 영업이익 -368</li>
+<li>Base: FY27 매출 1,218(컨센) · OPM <span class="down">-21%</span> · 영업이익 -259(컨센)</li>
+<li>Bull: FY27 매출 1,350(볼파라 크로스셀 가속) · OPM <span class="down">-8%</span> · 영업이익 -108</li>
+<li>분기 배분: 4Q26 매출 325(컨센, 연말 라이선스 계절성 집중)·영업이익 -31 / 2027은 상고하저 완화형</li>
+<li>민감도: 매출 ±10% × OPM ±5%p → FY27 영업이익 Bear -400대 ~ Bull -50대. 흑전은 매출 1,400억+ &amp; OPM 0% 동시 충족 필요(블로거 BEP 1,100~1,200억은 &#x27;영업이익 BEP&#x27;가 아니라 &#x27;매출 규모&#x27; 언급으로 해석)</li>
+<li>★결론 문장: 4Q26 연결 영업손실이 -60억보다 양호(적자축소 지속)하면 논지 유지·분할매수 검토, -120억보다 악화(적자 재확대)하면 논지 폐기 — 이 값을 결정카드 &#x27;반증&#x27;에 연동</li>
+</ul>
+<p>⑦ 촉매·반증·이벤트 대응</p>
+<ul>
+<li>촉매 캘린더(날짜 확정): 2026-11-14 3분기보고서 접수 완료(다음 정기공시=2026 사업보고서 법정기한 2027-03말) · 블로거 주장 2027-01-11 JP모건 헬스케어 컨퍼런스·2027 1Q 아반자르 임상3상 결과는 날짜 공시 미확인(미확인 이벤트, 참고용) · FDA 유방암예측 솔루션 허가 재신청 결과(시점 미공개)</li>
+<li>반증 조건 3개(수치→행동): ⓐ4Q26 연결 영업손실 &lt; -120억(적자 재확대)이면 논지 폐기·전량 청산 / ⓑ종가 13,900원 이탈 시 전량 청산(손절) / ⓒ현금성자산이 다음 분기 500억 아래로 감소 + 신규 대규모 유상증자 공시 시 희석 리스크로 청산</li>
+<li>이벤트 매트릭스: [FDA 승인/임상 서프] × 갭상승 → 전고 20,200 돌파 확인 후 분할 / [인라인] × 보합 → 진입구간 대기 / [쇼크·재신청 반려] × 갭하락 → 진입 보류·관망</li>
+<li>확률가중 시나리오(브리프 기저율 Bear 44%에서 출발):</li>
+<li>Bear 42%(기저율 44% → 소폭↓, 근거: 외국인 순매수·바닥 반등 수급): 가격 11,500원(PSR 8배·급등분 반납·FDA 기대 소멸)</li>
+<li>Base 38%: 20,200원(전고·PSR 13배 Base)</li>
+<li>Bull 20%(기저율 Bull 13% → ↑, 근거: FDA·파트너십 모멘텀): 26,000원</li>
+<li>기대수익률 (i)시나리오 가격 기준(현재가 17,080 대비): 0.42×(<span class="down">-32.7%</span>)<span class="up">+0.38</span>×(<span class="up">+18.3%</span>)<span class="up">+0.20</span>×(<span class="up">+52.2%</span>) = <span class="down">-13.7%</span><span class="up">+7.0%</span><span class="up">+10.4%</span> = <span class="up">+3.7%</span>(현재가 추격 시 미미) → 진입구간 16,000 이하 매수가 전제</li>
+<li>(ii)손절 적용 기준(진입 상단, 브리프 반등국면 기저율): 목표 선도달 38%×(<span class="up">+26.3%</span>) − 손절 선도달 50%×(<span class="down">-13.1%</span>) = <span class="up">+10.0%</span> − 6.6% = <span class="up">+3.4%</span></li>
+<li>수급·유동성: 외국인 20일 <span class="up">+132.9</span>억·기관 <span class="up">+43.2</span>억(동반 순매수, A2 숏근거 불성립) · 20일 평균 거래대금 322억 → 1일 체결 상한(ADV 10%) 약 32억</li>
+<li>거래 제약·오버행(R9): 투자주의·경고·단기과열·거래정지·관리종목 지정 &#x27;없음&#x27;(KIS 조회·KIND 미발견). 신용·증거금 특이 &#x27;미확인&#x27;. ★오버행=CB: 2024.5 볼파라 인수 CB 중 81% 정리, 2026-11-04 477억 신규 CB 발행(고금리 대환)[인용: IT조선·데일리팜 2026-11-04]. 잔여 CB 전환가·전환청구 개시일은 주요사항보고서 세부 미확인 → 희석 리스크 상존(미확인). 공매도 20일 평균 6.77%·최대 13.54%</li>
+<li>포지션 사이징: 자산의 3.8%(⑥과 동일, 카드 검증 &#x27;비중 상한&#x27; 일치)</li>
+</ul>
+<p>⚠️ 리서치 참고용, 매수/매도 강요 아님. 증권사(컨센)·블로거 추정치는 &#x27;추정/주장&#x27;. 실측 못한 값은 &#x27;미확인&#x27;. [미확인 목록] 볼파라 450건 계약·3150기관 여력 / 아반자르 임상3상 일정·JP모건 2027-01-11 참가 날짜 / 루닛스코프 파트너십 16개·상업화 3개 / 글로벌 TAM·점유율 / 제품 단가 이력 / 잔여 CB 전환가·전환청구 개시일 / FY28 이후 흑자전환 시점 / BPS 산정(지배 vs 총자본 PBR 4.7~7.8배 혼재) [출처 목록] DART 사업보고서 20260323001574·분기보고서 20261112000294 / KIS enrich 2026-12-11 / consensus.py(fnguide+naver) / news_search(브릿지경제·CBC·IT조선·데일리팜·헬로티·매경헬스·아이알팜 2026-11~12) / scorecard.py --brief 2026-12-10 [검산] 2026 3Q누적 제품별 합계 679.81억 = 부문합계 ✓ / 부채비율 1,605.8/2,718.9=59.1% ✓ / 손익비 (20,200-16,000)/(16,000-13,900)=2,00 ✓ 헤더·본문 일치 / 시나리오 확률합 42<span class="up">+38</span><span class="up">+20</span>=100% ✓</p>
+<p>&lt;!-- hub:enrich:begin --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-11 08:09 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 17,080원 (<span class="up">+0.0%</span>) · 시총 1.27조 · 5일 <span class="up">+7.1%</span> / 20일 <span class="up">+13.7%</span> / 60일 <span class="up">+99.5%</span></li>
+<li>MA5 16,242원 / MA20 16,452원 / MA60 13,754원 → MA20 이격 <span class="up">+3.8%</span> · MA60 이격 <span class="up">+24.2%</span></li>
+<li>52주 고 49,800원 / 저 8,180원 → 고점 대비 <span class="down">-65.7%</span> · 20일 고 18,560원 / 저 14,700원</li>
+<li>후행 PER -22.47 / PBR 7.78 (EPS -760원 · BPS 2,196원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 294.1억 (5일 188.9억)</li>
+<li>외국인 순매수 5일 78.4억 / 20일 132.9억 · 기관 5일 3.7억 / 20일 43.2억 · 개인 20일 -173.4억</li>
+<li>개별주식선물: ❌ 미상장 → 현물만</li>
+<li>공매도 비중: 당일 0.00% (공매도 0주 · 0.0억) · 5일 평균 6.28% / 20일 평균 6.77% → 보합 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 13.54% (12/09) · 판정: 공매도 압력 높음(20일 평균 5%↑) · 잔고는 KIS 미제공(거래량 비중 기준, 45영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 20,200원 (<span class="up">+18.3%</span>) ÷ 하방 13,900원 (−18.6%) = <strong>1:0.98</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 18.6% = <strong>자산의 2.7%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 2.7%</strong></li>
+<li>유동성 참고: 20일 ADV 294.1억 · 1일 소화 한도는 ADV의 10%(29.41억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 18.6% · ATR14 1,329원 (손절폭/ATR 2.4배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 18.6% = ATR14 × 2.4배 → <strong>느슨(⚠️ 3×ATR 초과 또는 12%↑)</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 15,087원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:1.57</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p class="note">출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</p>
+<p>&lt;!-- hub:enrich:end --&gt;</p>
+<p><span id="card-328130"></span>📋 결정카드 — 루닛(328130) 판정: 관심 선물: 無 현재가: 17,080원 진입: 16,000~14,900원 (도달 시 2회 분할 지정가) 손절: 13,900원 목표: 1차 20,200원 (2차 24,000원) 손익비: 1:2.0 기간: 스윙 4~8주 촉매: 4Q26 실적(2027-02 전후 잠정)·FDA 유방암예측 허가 재신청 결과(시점 미공개) 반증: 4Q26 연결 영업손실 &lt; -120억이면 논지 폐기·전량 청산 / 종가 13,900원 이탈 시 손절 지수조건: 없음(반등 국면·베타 0.24) 요구승률: 33% (=1÷(1<span class="up">+2.0</span>)) vs 최근 실제 15%(반등 국면 38%) 직전카드: 2026-11-14 관심 → 목표 20,200 도달(11/25)·손절 유지 검증: ✅6 ⚠️1 ❌0 | 손절 거리 1.5배 · 손익비 1:2.0(구간 상단)/1:1.0(현재가) · 요구 승률 33% vs 최근 15%(반등국면 38%로 해소) · 비중 상한 3.8%</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
