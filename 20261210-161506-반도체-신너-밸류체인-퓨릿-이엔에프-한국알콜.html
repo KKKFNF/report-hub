@@ -1,0 +1,384 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>퓨릿(445180) · 반도체 신너 밸류체인(퓨릿·이엔에프·한국알콜) — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261210-161506-반도체-신너-밸류체인-퓨릿-이엔에프-한국알콜.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-watch">🟡 관심 · 눌림 대기 ⓘ</span><span class="tip"><div class="tp-h">🟡 관심 · 눌림 대기 — 판정 방식: 결정카드(에이전트 명시)</div><div class="tp-r"><b>기준</b> 결론에 &#x27;추격 금지/자제/부적합·진입 부적합&#x27;이 있지만 눌림·분할·조건부 재진입 같은 대안 구간이 제시된 경우, 또는 손익비가 1:2 미만이거나 &#x27;확인 후 대응·대기&#x27; 등 유보 문구가 있는 경우. = 지금은 아니고, 카드의 진입 구간·조건 충족 시.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 관심 · 손익비 1:2.67</div><div class="tp-c"><b>결론 발췌</b> • 퓨릿(445180): 밸류체인 &#x27;제약공정(병목)&#x27;이자 증설 수혜 핵심이나, 2027 3Q 가동까지 시차가 길고 거래대금 3억으로 유동성 극악 → 관심(깊은 눌림만), 손익비 1:2.0, 자체목표 8,000~9,500원 • 이엔에프테크놀로지(102710): 밸류체인 최대 캐시카우·유일 컨센 커버, 3Q 인라인·OPM 14%대 → 관심(눌림), 손익비 1:1.7, 자체목표 52,000원(증권사 평균 66,667원) • 한국알콜(017890): PBR 0.57 최저평가·자사주 매입 진행 → 관심(저가 재평가), 손익비 1:1.5, 자체목표 16,500원 • 셋 다 개별주식선물 미상장 = 레버리지 불가, 현물 스윙만. 시장은 반등국면이나 6…</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(결정카드): 관심</span><h1>퓨릿(445180) · 반도체 신너 밸류체인(퓨릿·이엔에프·한국알콜)</h1>
+<div class="meta">📊 benine · 2026-12-10 16:15 · 코드 445180</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (KIS 12-10 16:15)</div><div class="kpi-v">7,170원</div></div><div class="kpi"><div class="kpi-l">시총</div><div class="kpi-v">1,236억</div></div><div class="kpi"><div class="kpi-l">손익비(진입가)</div><div class="kpi-v">1:2.67</div></div><div class="kpi"><div class="kpi-l">손익비(현재가)</div><div class="kpi-v">1:1.01</div></div><div class="kpi"><div class="kpi-l">목표가</div><div class="kpi-v">8,000원</div></div></div><div class="decision"><span class="dc fut-n">현물만 · 선물 無</span><span class="dc">진입 6,700~6,900원 (도달 시 지정가·3회 분할)</span><span class="dc dn">손절 6,350원</span><span class="dc up">목표 8,000원</span><span class="dc">손익비 진입 1:2.67 · 현재가 1:1.01 <span class="tt" tabindex="0"><span class="flag miss">⚠️ 본문 1:2</span><span class="tip"><div class="tp-h">본문 손익비와 계산 불일치</div><div class="tp-r">리포트 본문은 1:2로 적었지만 진입·손절·목표로 계산하면 1:2.67다. 허브는 계산값을 쓴다.</div></span></span></span><span class="dc">기간 스윙 6~12주 (증설은 2027, 단기는 밸류·수급)</span><span class="dc-src">결정카드</span></div><div class="dc-l">📅 촉매: 4Q26 실적(2027-03-31 법정기한) · 예산 신공장 2027 3Q 가동</div><div class="dc-l">🛑 반증: 4Q26 별도 영업이익 &lt; 42억이면 논지 약화 / 종가 6,350원 이탈 시 전량 청산</div></div>
+
+<div class="body"><p>🚀 정밀 리서치 — 반도체 신너 밸류체인: 퓨릿·이엔에프테크놀로지·한국알콜 (선물 全無 · 현물만)</p>
+<p>⚠️ 리서치 참고용 — 매수/매도 강요 아님. 비나인 블로그(rhsk75, 2026-12-10)는 외부 블로거 의견(참고용)이며, 아래 수치는 DART·KIS·증권사 컨센으로 교차검증했다. 블로거 주장과 실측이 다른 부분은 그대로 구분 표기했다.</p>
+<p>★코드 정정: 의뢰 메모의 &quot;퓨릿 332570&quot;은 오류다. 332570은 PS일렉트로닉스(전력증폭기·서버)이고, 퓨릿의 실제 종목코드는 445180이다 [실측: DART 회사코드DB corp_code.sqlite]. 본 리포트·결정카드·아카이브는 445180 기준.</p>
+<p>📌 한줄 결론</p>
+<ul>
+<li>퓨릿(445180): 밸류체인 &#x27;제약공정(병목)&#x27;이자 증설 수혜 핵심이나, 2027 3Q 가동까지 시차가 길고 거래대금 3억으로 유동성 극악 → 관심(깊은 눌림만), 손익비 1:2.0, 자체목표 8,000~9,500원</li>
+<li>이엔에프테크놀로지(102710): 밸류체인 최대 캐시카우·유일 컨센 커버, 3Q 인라인·OPM 14%대 → 관심(눌림), 손익비 1:1.7, 자체목표 52,000원(증권사 평균 66,667원)</li>
+<li>한국알콜(017890): PBR 0.57 최저평가·자사주 매입 진행 → 관심(저가 재평가), 손익비 1:1.5, 자체목표 16,500원</li>
+<li>셋 다 개별주식선물 미상장 = 레버리지 불가, 현물 스윙만. 시장은 반등국면이나 60일선 아래·VKOSPI 49.8 고변동 → 비중 축소 전제.</li>
+</ul>
+<hr>
+<p>⓪ 실전 기준 (scorecard.py --brief 2026-12-10, 사후채점 표본 555건)</p>
+<ul>
+<li>시장 국면: 반등 — KOSPI 5,351 (20일선 5,113 위 · 60일선 5,786 아래) · 20일 <span class="up">+0.2%</span> · 일간변동성 3.5% · VKOSPI 49.76(고변동) → 매수판정은 가능하나 지수조건 &#x27;없음&#x27;+베타 표기</li>
+<li>1회 손실예산: 자산의 0.5% (고변동 레짐)</li>
+<li>종목 변동성·베타: 퓨릿 일중폭 5.1%/β0.91 · 이엔에프 7.1%/β1.16 · 한국알콜 4.9%/β0.57</li>
+<li>최근 카드 사후실적(발행후 20거래일, n=340): 발행일종가 매수 목표먼저 28%/손절먼저 65% · 구간지정가 목표먼저 14%/손절먼저 81% · 지수대비 32%/41% · 같은국면(반등) 지정가 목표먼저 38%/손절먼저 50%</li>
+<li>직전 카드: 퓨릿·한국알콜 없음 / 이엔에프 2026-10-27 관심(진입 36,500~39,100·손절 36,000·목표 52,000) → 이후 최저 34,600(11-06 손절이탈, 24거래일 전)·최고 50,900, 목표 미도달. 이번 달라진 사실: 3Q 실적 인라인(11-16)·주가 45,600 회복, 손절이탈이 20거래일 밖이라 신규카드 가능(R8)</li>
+<li>실적 판정: 이엔에프 2026Q3 inline (컨센 OP 251억 대비 <span class="up">+1.6%</span>)</li>
+<li>선물매도 점검: 세 종목 모두 선물 無 → 선물매도 카드 없음(해당 없음)</li>
+</ul>
+<hr>
+<p>① 포착 신호 (밸류체인 수급, 2026-12-10 종가 [실측: KIS])</p>
+<ul>
+<li>퓨릿 7,240원(<span class="down">-0.4%</span>) · 회전율 낮음(거래대금 3억/시총 1,248억) · MA20 7,213≈현, MA60 7,934 위(하락추세) · 20일 <span class="down">-6.2%</span>·60일 <span class="down">-7.3%</span> · 52주 5,990~13,400(고점 대비 <span class="down">-46%</span>)</li>
+<li>이엔에프 45,600원(<span class="down">-2.6%</span>) · 거래대금 20일평균 49.8억(당일 107억 급증) · MA20 41,605·MA60 42,812 위(정배열 전환) · 20일 <span class="up">+8.4%</span>·60일 <span class="up">+10.3%</span> · 외국인 20일 -138억/기관 <span class="up">+286</span>억 · 공매도 당일 14.5%(압력 높음)</li>
+<li>한국알콜 15,150원(<span class="down">-0.9%</span>) · 거래대금 10억 · MA20 14,347·MA60 14,924 근처 · 외국인 11일연속 순매수·자사주 286,675주(42.5억) 취득완료(12/9) · 52주 9,980~16,960</li>
+</ul>
+<p>② 사업·테마 구조 (블로그 논지 vs 실측)</p>
+<ul>
+<li>그룹 수직계열화: 케이씨엔에이(비상장)→한국알콜→퓨릿·이엔에프. 신너(포토공정 RRC·EBR용 용제) 밸류체인 [블로그·참고]</li>
+<li>역할: 한국알콜(초산부틸·초산에틸 합성) → 퓨릿(PGME/PGMEA/EEP/EL 합성·정제·재생) → 이엔에프(식각·신너·현상·박리 믹싱, 완제품) → 삼성전자·SK하이닉스·동진쎄미켐 [블로그·참고]</li>
+<li>전방 사실: 삼성 평택 P4 가동·P5 투자, SK하이닉스 용인클러스터 → 신너 수요는 웨이퍼 투입·포토 횟수에 연동(구조적 수요 성장은 사실, 단 &#x27;테마 기대&#x27;와 &#x27;2027 증설 실현&#x27; 사이 시차 존재) [블로그·일반공지사항]</li>
+<li>급등사유 검증: 퓨릿 자체는 뉴스·급등 없음(수급 미미, 하락추세). 이엔에프·한국알콜은 외국인 연속 순매수가 포착 신호(AI·HBM 반도체 소재주 순환매) [실측: news_search.py]. &#x27;밸류체인 테마&#x27;는 블로거 분석글 발이며 당일 급등 이벤트는 아님.</li>
+</ul>
+<hr>
+<p>③ 실적 (DART 실측)</p>
+<p>[퓨릿 445180 · 별도(OFS)] 접수 20260312000650(사업)·20261116000234(3Q)</p>
+<ul>
+<li>매출: 2023 1,204.6억 → 2024 1,225.4억 → 2025 1,425.5억 (3년 <span class="up">+18.3%</span>)</li>
+<li>영업이익: 2023 128.4억(OPM 10.7%) → 2024 139.6억(11.4%) → 2025 172.2억(12.1%) — 꾸준한 마진 개선</li>
+<li>2026 분기(별도 3개월): 1Q 377.7억/59.6억(15.8%) · 2Q 448.8억/64.9억(14.5%) · 3Q 474.1억/60.3억(12.7%)</li>
+<li>9M26 누적: 매출 1,300.5억 · OP 184.8억(OPM 14.2%) — 전년 동기 대비 증익</li>
+<li>Q3&#x27;25 369.2억/52.5억 → Q3&#x27;26 매출 <span class="up">+28.4%</span>·OP <span class="up">+14.9%</span> YoY</li>
+<li>사업부문: 반도체케미컬 비중 2025 76.1%→2026 3Q누적 81.6%(반도체 집중 심화)</li>
+<li>재무: 자본 1,202.9억·부채 195.8억 → 부채비율 16.3%(26 3Q, 별도) — 매우 건전, 증설 자체조달 여력</li>
+<li>검산: 9M 분기합 377.7<span class="up">+448.8</span><span class="up">+474.1</span>=1,300.6 ≈ 누적 1,300.5 ✓</li>
+</ul>
+<p>[이엔에프 102710 · 연결(CFS)]</p>
+<ul>
+<li>매출: 2023 5,747.6억 → 2024 5,824.3억 → 2025 6,709.0억</li>
+<li>영업이익: 2023 247.0억(4.3%) → 2024 593.3억(10.2%) → 2025 780.8억(11.6%) — OPM 2년새 <span class="up">+7.3%</span>p 구조적 개선</li>
+<li>2026 분기(연결 3개월): 1Q 1,708.7억/249.2억(14.6%) · 2Q 1,790.1억/272.5억(15.2%) · 3Q 1,935.9억/254.9억(13.2%)</li>
+<li>9M26: 매출 5,434.7억 · OP 776.6억(OPM 14.3%) · Q3&#x27;26 YoY 매출 <span class="up">+12.5%</span>·OP <span class="up">+15.9%</span></li>
+<li>재무: 자본 4,998.6억·부채 2,552.1억 → 부채비율 51.1%(26 3Q) 건전</li>
+<li>밸류 추이: PER trailing 12.5 / PBR 1.46 [실측 KIS]</li>
+</ul>
+<p>[한국알콜 017890 · 연결(CFS)]</p>
+<ul>
+<li>매출: 2023 4,382.7억 → 2024 4,210.1억 → 2025 4,238.8억 (정체)</li>
+<li>영업이익: 2023 218.8억(5.0%) → 2024 274.3억(6.5%) → 2025 318.2억(7.5%) — 마진 개선 뚜렷</li>
+<li>2026 분기(연결): 1Q 1,089.8억/106.7억(9.8%) · 2Q 1,286.5억/172.3억(13.4%) · 3Q 1,265.4억/104.9억(8.3%)</li>
+<li>9M26: 매출 3,641.7억 · OP 383.9억(OPM 10.5%) — 전년비 대폭 개선</li>
+<li>재무: 자본 6,275억·부채 1,182억 → 부채비율 18.8% · BPS 26,443원 · PBR 0.57 [실측 KIS]</li>
+</ul>
+<ul>
+<li>시점별 멀티플·RS 표(hist_valuation): 본 리포트 미산출 → [미확인 목록] 등재. 대신 현재 PER/PBR과 포워드 멀티플, 52주 밴드로 ④/⑤에서 재평가 여부 해석.</li>
+</ul>
+<hr>
+<p>④ 미래실적·컨센서스 [실측: consensus.py 4소스 2026-12-10]</p>
+<p>[퓨릿 445180] — 증권사 목표가 없음(NR, 커버리지 희박)</p>
+<ul>
+<li>연간 컨센(fnguide): FY26E 매출 1,691억·OP 227억·순익 195억(EPS 1,134) / FY27E 1,859/245/205 / FY28E 2,035/280/235</li>
+<li>분기 컨센(naver): 2026Q4 매출 435억·OP 54억</li>
+<li>OP 컨센 추이: 227 ← 6M전 215 (소폭 상향)</li>
+<li>최근 리포트: iM증권 2025-12-03 nr &quot;반도체 케미컬 국산화 스페셜리스트&quot;, 2025 매출 1,430억(<span class="up">+16.7%</span>)/OP 178억(<span class="up">+27.3%</span>) 추정 [인용: hankyung]</li>
+<li>달성가능성: 9M 실측 OP 184.8억 → FY26 OP 235~240억 추정[추정: 9M 184.8+Q4 54] ≥ 컨센 227 → 달성가능성 高. 단 2027 신공장 매출(1,500→2,000억)은 2028 본격화라 FY26·27엔 미반영, &#x27;기대값&#x27;은 時差 리스크(中)</li>
+</ul>
+<p>[이엔에프 102710] — 커버 활발</p>
+<ul>
+<li>목표가: 평균 66,667원(상상인 70,000 BUY / 신한 60,000 매수 / naver·fnguide 집계 66,000), 현재가 대비 <span class="up">+46.2%</span> [인용: consensus.py]</li>
+<li>연간 컨센(fnguide, 추정기관 4): FY26E 매출 7,505억·OP 939억·순익 636억(EPS 4,457) / FY27E 8,750/1,213/862(EPS 6,035) / FY28E 9,805/1,470/1,059</li>
+<li>분기 컨센: 2026Q4 매출 2,056억·OP 169억·순익 114억</li>
+<li>OP 컨센 추이: 939 ← 3M전 970 ← 6M전 823 (최근 소폭 하향, R10 반영)</li>
+<li>최근 리포트: 상상인 2026-11-17 &quot;3Q 매출 1,936억(<span class="up">+12.5%</span>)·OP 255억(<span class="up">+15.9%</span>), 매출 부합·OP 소폭 하회, 목표 70,000 유지&quot; / 신한 2026-11-18 &quot;성장 시차 견디는 시간, 목표 60,000&quot; [인용: fnguide·hankyung]</li>
+<li>달성가능성: 9M OP 776.6억 → FY26 OP 940억엔 Q4 163억 필요(컨센 169 근접) → 달성가능성 高</li>
+</ul>
+<p>[한국알콜 017890] — 컨센 희박 (목표가 집계 부족)</p>
+<ul>
+<li>커버리지 제한적, 목표가 컨센 미확인(4소스 시도). 9M OP 383.9억 런레이트 → FY26 OP ~500억대 추정[추정] · 자사주 매입이 수급·EPS 지지. 달성가능성 中(추정 자체값)</li>
+</ul>
+<hr>
+<p>⑤ 밸류에이션·목표가</p>
+<p>[퓨릿 445180]</p>
+<ul>
+<li>현재: mcap 1,248억 · PER fwd 6.4배(FY26E EPS 1,134) · PBR 약 1.04배(별도 BPS ~6,977원) [실측·추정]</li>
+<li>peer 이엔에프 fwd PER 10.2배 대비 퓨릿 6.4배는 디스카운트(소형·유동성·커버 부재 반영). 성장성(2027 증설) 감안 적정 8~9배</li>
+<li>자체 목표가: 8.5배 × FY26E EPS 1,134 = 9,639원 [추정: 8.5×1,134]. 보수적 1차 8,000원(8배 FY26E 근방·직전 저항), 2차 9,500원</li>
+<li>증권사 목표가: 없음(NR) → 자체값만</li>
+</ul>
+<p>[이엔에프 102710]</p>
+<ul>
+<li>현재: PER trailing 12.5 / fwd FY26E 10.2(EPS 4,457)·FY27E 7.6(6,035) / PBR 1.46 [실측]</li>
+<li>적정멀티플: 성장 소재주 10~11배. 10.5배 × FY27E EPS 6,035 = 63,368원 [추정]. 보수 1차 52,000원(직전 고점권·11.7배 FY26E), 2차 60,000원</li>
+<li>증권사 평균 66,667원 병기 — 자체 보수값(52,000)은 증권사·FY27 기준값보다 낮게 설정(눌림 진입 전제)</li>
+</ul>
+<p>[한국알콜 017890]</p>
+<ul>
+<li>현재: PER 10.6 / PBR 0.57 [실측] — 자산가치 대비 극저평가(순현금성 재무·BPS 26,443)</li>
+<li>자체 목표가: PBR 0.65배 × BPS 26,443 = 17,188원 [추정], 또는 PER 11배×추정EPS. 1차 16,500원(52주고 16,960 근방), 2차 18,000원</li>
+</ul>
+<hr>
+<p>⑥ 진입전략·손익비 (세 종목 모두 선물 無 → 현물 스윙만)</p>
+<p>[퓨릿 445180] 현재가 7,240원</p>
+<ul>
+<li>지지 6,670(20일저)·5,990(52주저) / 저항 7,760(20일고)·7,934(MA60) / 하락추세(MA60 아래)</li>
+<li>진입(관심·지정가형): 6,700~6,900원 도달 시 3회 분할(각 1/3). 눌림 없이 오르면: 8,000원 종가 돌파 시 소액 추격(손절 7,400), 아니면 추격 안 함</li>
+<li>손절: 6,350원 = 진입상단(6,900) 대비 <span class="down">-8.0%</span> = 일중변동폭 5.1%의 1.6배(하한 1.5배 충족)</li>
+<li>손익비(진입상단 6,900 기준): 상승여력 <span class="up">+15.9%</span>(→8,000) ÷ 하락폭 8.0% = 1:2.0 / 현재가 기준 1:0.9 / 손익분기 승률 33% vs 최근 실제 14%(같은국면 38%)</li>
+<li>★유동성 경고: 20일 평균 거래대금 3억 → 1일 체결 상한(ADV 10%) 0.3억. 50% 집중은 물리적 불가, 비중 상한 자산의 6.3%로 제약. 분할·장기 분산 매집 필수</li>
+<li>선물매도 점검: 해당 없음(선물 無)</li>
+</ul>
+<p>[이엔에프 102710] 현재가 45,600원</p>
+<ul>
+<li>지지 41,605(MA20)·42,812(MA60)·35,900(20일저) / 저항 46,850(20일고)·52,000·65,000(52주고)</li>
+<li>진입(관심·지정가형): 42,000~43,500원(MA20~MA60 눌림) 도달 시 3회 분할. 눌림 없이 오르면: 46,850 종가 돌파 시 추격은 손익비 악화로 비권장, 47,000 종가 돌파 시만 소액</li>
+<li>손절: 38,500원 = 진입상단(43,500) 대비 <span class="down">-11.5%</span> = 일중변동폭 7.1%의 1.6배(하한 충족)</li>
+<li>손익비(진입상단 43,500 기준): 상승여력 <span class="up">+19.5%</span>(→52,000) ÷ 하락폭 11.5% = 1:1.7 / 현재가 기준 1:0.9 / 손익분기 승률 37% vs 최근 실제 14%(같은국면 38%)</li>
+<li>비중 상한 자산의 4.4%(손절폭 11.5% 반영). 공매도 14.5% 높아 변동성 유의</li>
+<li>선물매도 점검: 해당 없음(선물 無)</li>
+</ul>
+<p>[한국알콜 017890] 현재가 15,150원</p>
+<ul>
+<li>지지 14,347(MA20)·14,924(MA60)·13,200(20일저) / 저항 15,600(20일고)·16,960(52주고)</li>
+<li>진입(관심·지정가형): 14,000~14,400원 도달 시 3회 분할. 눌림 없이 오르면: 15,600 종가 돌파 시 소액 추격(손절 14,300), 아니면 대기</li>
+<li>손절: 13,000원 = 진입상단(14,400) 대비 <span class="down">-9.7%</span> = 일중변동폭 4.9%의 2.0배(하한 충족)</li>
+<li>손익비(진입상단 14,400 기준): 상승여력 <span class="up">+14.6%</span>(→16,500) ÷ 하락폭 9.7% = 1:1.5 / 현재가 기준 1:0.6 / 손익분기 승률 40% vs 최근 실제 15%</li>
+<li>자사주 매입이 하방 지지. 저베타(0.57)로 지수 방어적. 비중 상한 자산의 5.1%</li>
+<li>선물매도 점검: 해당 없음(선물 無)</li>
+</ul>
+<hr>
+<p>⑧ 산업·제품 바텀업 모델 (대표: 퓨릿 445180 — 밸류체인 제약공정)</p>
+<p>9-1 제품분해(2025, 반도체케미컬 1,084.6억) [블로그·사업보고서]</p>
+<ul>
+<li>PGME 342.2억(31.6%) · PGMEA 262.9억(24.2%) · EEP 235.3억(21.7%) · EL 226.4억(20.9%)</li>
+<li>판매경로: PGME/PGMEA → 이엔에프 → SK하이닉스 / EEP → DOW→동진→삼성 / EL → 동진→삼성</li>
+</ul>
+<p>9-2 고객·납품: 퓨릿 내부거래매출비율 60.2%(이엔에프향), 한국알콜 52.7%(이엔에프향) → 밸류체인 의존도 高. PGME/PGMEA는 이엔에프 내 점유율 90%+(사실상 독점 공급) [블로그·추정]</p>
+<p>9-3 시장규모·경쟁: 글로벌 신너 TAM·점유율은 출처 1개(블로그 추정)뿐 → 교차검증 미확보, [미확인]. 블로그 주장 &#x27;한국알콜 초산부틸 국내유일·점유율 50%+&#x27;, &#x27;퓨릿 EL 네덜란드 Corbion 독점 깨고 국산화&#x27; → 정성 주장, 경쟁사 CAPA·점유율 숫자 미확보 [미확인]</p>
+<p>9-4 단가·원가 [실측 DART]</p>
+<ul>
+<li>반도체케미컬 단가: 2,754(23)→2,864(24)→2,920(25)→3,352원/kg(26 3Q) = 판가 전가 성공(<span class="up">+14.8%</span> YoY)</li>
+<li>원재료: PGME 1,419(25)→1,886(26 3Q)·PGMEA 1,613→2,039 상승 → 원가압박 but 판가 상승폭이 상회(스프레드 유지)</li>
+</ul>
+<p>9-5 CAPA·가동률 [실측 DART]</p>
+<ul>
+<li>단일부문 CAPA 65,000MT, 가동률 76.9%(2025)→81.07%(26 3Q 분기환산)</li>
+<li>★블로그 &quot;반도체케미컬 부문 가동률 100%(병목)&quot; vs DART 단일부문 공시 76.9/81% → 블로거는 반도체 세부라인만 본 추정, 전사 공시는 80%대. 과잉해석 주의 [블로그 추정 ≠ 공시]</li>
+<li>증설: 예산 신공장 CAPEX ≈ 자기자본 50%, 2027 3Q 가동·2028 본격. 완공 시 매출 1,500→2,000억 기대(회사) [블로그·회사]</li>
+</ul>
+<p>9-7 바텀업 실적(퓨릿 별도 OP, 억원)</p>
+<ul>
+<li>FY26E: Bear 215 / Base 235 / Bull 250 (산식: 9M 실측 184.8 + Q4 Bear 30·Base 50·Bull 65. 컨센 227·Q4컨센 54) → Base가 컨센 소폭 상회</li>
+<li>FY27E: Bear 230 / Base 250 / Bull 280 (신공장 초기, 감가상각 선반영으로 OPM 일시 둔화 가능)</li>
+<li>분기배분: 반도체 계절성 완만, Q4 통상 최대 비수기 아님</li>
+<li>민감도: 반도체단가 ±10% → OP ±약 35억 / 가동률 <span class="up">+5%</span>p(신공장 지연없이) → 매출 +약 80억</li>
+<li>결론 문장: 2026 4Q 별도 영업이익 ≥ 55억(Base)이면 논지 유지·증설 모멘텀 확인, &lt; 42억(Bear)이면 논지 약화·2027 기대선반영 되돌림 → 결정카드 반증과 연동</li>
+</ul>
+<hr>
+<p>⑦ 촉매·반증·시나리오</p>
+<ul>
+<li>촉매 캘린더(날짜 확정): 2026 사업보고서 법정기한 2027-03-31(4Q 실적) / 퓨릿 예산 신공장 2027 3Q 가동 / 삼성 P5·SK 용인 투자 집행(수요)</li>
+<li>반증 조건(수치→행동):</li>
+<li>퓨릿: 4Q26 별도 OP &lt; 42억이면 논지 약화·비중 축소 / 종가 6,350원 이탈 시 전량 청산</li>
+<li>이엔에프: 4Q26 연결 OP &lt; 130억(FY26 940억 경로 이탈)이면 폐기 / 종가 38,500원 이탈 시 청산</li>
+<li>한국알콜: 4Q26 연결 OP &lt; 70억이면 폐기 / 종가 13,000원 이탈 시 청산</li>
+<li>이벤트 매트릭스(실적 발표 시): 쇼크×갭하락→청산 / 인라인×보합→보유 / 서프×갭상승→2차목표 보유, 눌림시 추가</li>
+<li>확률가중 시나리오 (브리프 기저율 Bear 45%에서 출발):</li>
+<li>퓨릿: Bear 35%(6,000원, 급등분 반납·증설 지연) / Base 45%(8,000원) / Bull 20%(9,500원). 기저율 45%→35% 근거: 하락추세지만 밸류 저평가·부채 미미로 급락 여지 제한</li>
+<li>이엔에프: Bear 35%(36,000원, 박스 하단) / Base 45%(52,000원) / Bull 20%(60,000원)</li>
+<li>한국알콜: Bear 35%(12,000원, PBR 0.45) / Base 45%(16,500원) / Bull 20%(18,000원)</li>
+<li>기대수익률(손절 적용, 브리프 구간지정가 기저율 목표 14%·손절 81% 사용): 세 카드 모두 절대기준 음(-), 지수대비(목표 44%)로 봐야 중립~플러스 → 지수 방향 의존 높음(비중 축소 근거)</li>
+<li>수급·유동성: 퓨릿 ADV 3억(1일 체결상한 0.3억·극악) / 이엔에프 49.8억(5.0억) / 한국알콜 10억(1.0억)</li>
+<li>거래 제약·오버행(R9): 세 종목 투자경고·거래정지·관리종목 지정 없음(확인: KIS 현재가·news). 미상환 CB/BW·진행 유상증자 별도 확인 못함 → [미확인]. 퓨릿 증설 CAPEX는 자체·차입 조달 가능성(자본 대비 50%) 모니터링</li>
+<li>컨센 방향(R10): 이엔에프 FY26 OP 컨센 939←970(3M) 소폭 하향 → 목표가 자체값은 FY27 기준 보수 적용. 퓨릿 227←215 상향</li>
+</ul>
+<p>⚠️ 리서치 참고용, 매수/매도 강요 아님. 블로거·증권사 추정치는 &#x27;추정/인용&#x27;으로 구분. 실측 못한 값은 &#x27;미확인&#x27;.</p>
+<p>[미확인 목록] 신너 글로벌 TAM·점유율 교차출처 / 경쟁사 CAPA·점유율 숫자 / 한국알콜 목표가 컨센 / hist_valuation 시점별 RS표 / 미상환 CB·BW·보호예수 / 퓨릿 당기순이익 과거 3개년 상세(컨센 EPS로 대체) [출처 목록] DART 퓨릿 20260312000650·20261116000234 / 이엔에프·한국알콜 fnlttSinglAcnt(11011·11013·11012·11014) / KIS enrich 2026-12-10 / consensus.py(상상인 2026-11-17·신한 2026-11-18·iM 2025-12-03) / 비나인 블로그 rhsk75 2026-12-10(참고) [검산] 퓨릿 9M 분기합 1,300.6≈누적 1,300.5 ✓ / 이엔에프 9M 776.6=249.2<span class="up">+272.5</span><span class="up">+254.9</span> ✓ / 손익비 산식 헤더·본문 일치 ✓ / 시나리오 확률합 100% ✓</p>
+<hr>
+<p>&lt;!-- hub:enrich:begin:445180 --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-10 16:15 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 7,170원 (<span class="down">-1.4%</span>) · 시총 1,236억 · 5일 <span class="down">-4.7%</span> / 20일 <span class="down">-7.1%</span> / 60일 <span class="down">-8.2%</span></li>
+<li>MA5 7,204원 / MA20 7,210원 / MA60 7,933원 → MA20 이격 <span class="down">-0.5%</span> · MA60 이격 <span class="down">-9.6%</span></li>
+<li>52주 고 13,400원 / 저 5,990원 → 고점 대비 <span class="down">-46.5%</span> · 20일 고 7,760원 / 저 6,670원</li>
+<li>후행 PER 0.0 / PBR 0.0 (EPS 0원 · BPS 0원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 3.0억 (5일 2.7억)</li>
+<li>외국인 순매수 5일 -0.5억 / 20일 -0.3억 · 기관 5일 -1.8억 / 20일 -4.8억 · 개인 20일 6.5억</li>
+<li>개별주식선물: ❌ 미상장 → 현물만</li>
+<li>공매도 비중: 당일 0.70% (공매도 401주 · 0.0억) · 5일 평균 2.19% / 20일 평균 3.60% → 감소 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 19.26% (11/13) · 판정: 특이 없음 · 잔고는 KIS 미제공(거래량 비중 기준, 44영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 8,000원 (<span class="up">+11.6%</span>) ÷ 하방 6,350원 (−11.4%) = <strong>1:1.01</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 11.4% = <strong>자산의 4.4%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 4.4%</strong></li>
+<li>유동성 참고: 20일 ADV 3.0억 · 1일 소화 한도는 ADV의 10%(0.30억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 11.4% · ATR14 321원 (손절폭/ATR 2.6배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 11.4% = ATR14 × 2.6배 → <strong>적정</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 6,670원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:1.66</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p><em>출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</em> &lt;!-- hub:enrich:end:445180 --&gt;</p>
+<p><span id="card-445180"></span>📋 결정카드 — 퓨릿(445180) 판정: 관심 선물: 無 현재가: 7,240원 진입: 6,700~6,900원 (도달 시 지정가·3회 분할) 손절: 6,350원 목표: 1차 8,000원 (2차 9,500원) 손익비: 1:2.0 기간: 스윙 6~12주 (증설은 2027, 단기는 밸류·수급) 촉매: 4Q26 실적(2027-03-31 법정기한) · 예산 신공장 2027 3Q 가동 반증: 4Q26 별도 영업이익 &lt; 42억이면 논지 약화 / 종가 6,350원 이탈 시 전량 청산 지수조건: 없음 (β0.91) 요구승률: 33% (=1÷(1<span class="up">+2.0</span>)) vs 최근 실제 14%(같은국면 38%) 직전카드: 없음 검증: ✅5 ⚠️1 ❌0 · 손절 1.6배 · 손익비 1:2.0(상단)/1:0.9(현재) · 비중상한 6.3% · ⚠요구승률은 밸류저평가·부채 16%로 하방 제한 근거</p>
+<p>&lt;!-- hub:enrich:begin:102710 --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-10 16:15 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 45,650원 (<span class="down">-2.5%</span>) · 시총 6,522억 · 5일 <span class="down">-1.0%</span> / 20일 <span class="up">+8.6%</span> / 60일 <span class="up">+10.4%</span></li>
+<li>MA5 45,510원 / MA20 41,608원 / MA60 42,813원 → MA20 이격 <span class="up">+9.7%</span> · MA60 이격 <span class="up">+6.6%</span></li>
+<li>52주 고 65,000원 / 저 33,300원 → 고점 대비 <span class="down">-29.8%</span> · 20일 고 46,850원 / 저 35,900원</li>
+<li>후행 PER 12.56 / PBR 1.46 (EPS 3,635원 · BPS 31,327원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 49.8억 (5일 107.5억)</li>
+<li>외국인 순매수 5일 -193.1억 / 20일 -138.5억 · 기관 5일 271.2억 / 20일 286.1억 · 개인 20일 -144.9억</li>
+<li>개별주식선물: ❌ 미상장 → 현물만</li>
+<li>공매도 비중: 당일 14.51% (공매도 121,466주 · 57.2억) · 5일 평균 8.23% / 20일 평균 7.49% → 보합 · 20일 평균 상회 연속 2일</li>
+<li>공매도 20일 최대 14.51% (12/10) · 판정: 공매도 압력 높음(20일 평균 5%↑) · 잔고는 KIS 미제공(거래량 비중 기준, 44영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 52,000원 (<span class="up">+13.9%</span>) ÷ 하방 38,500원 (−15.7%) = <strong>1:0.89</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 15.7% = <strong>자산의 3.2%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 3.2%</strong></li>
+<li>유동성 참고: 20일 ADV 49.8억 · 1일 소화 한도는 ADV의 10%(4.98억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 15.7% · ATR14 2,868원 (손절폭/ATR 2.5배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 15.7% = ATR14 × 2.5배 → <strong>느슨(⚠️ 3×ATR 초과 또는 12%↑)</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 41,085원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:1.39</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p><em>출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</em> &lt;!-- hub:enrich:end:102710 --&gt;</p>
+<p><span id="card-102710"></span>📋 결정카드 — 이엔에프테크놀로지(102710) 판정: 관심 선물: 無 현재가: 45,600원 진입: 42,000~43,500원 (도달 시 지정가·3회 분할) 손절: 38,500원 목표: 1차 52,000원 (2차 60,000원) 손익비: 1:1.7 기간: 스윙 4~10주 촉매: 4Q26 실적(2027-02월경 잠정) · 증권사 목표 평균 66,667원 반증: 4Q26 연결 영업이익 &lt; 130억이면 폐기 / 종가 38,500원 이탈 시 청산 지수조건: 없음 (β1.16) 요구승률: 37% (=1÷(1<span class="up">+1.7</span>)) vs 최근 실제 14%(같은국면 38%) 직전카드: 2026-10-27 관심 → 손절 이탈(11-06, 24거래일 전)·목표 미도달, 이후 3Q 인라인·주가 회복 검증: ✅6 ⚠️1 ❌0 · 손절 1.6배 · 손익비 1:1.7(상단)/1:0.9(현재) · 비중상한 4.4% · ⚠요구승률은 OPM 14%·컨센 상승여력 46%로 보완</p>
+<p>&lt;!-- hub:enrich:begin:017890 --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-10 16:15 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 15,150원 (<span class="down">-0.9%</span>) · 시총 3,132억 · 5일 <span class="up">+4.8%</span> / 20일 <span class="down">-1.4%</span> / 60일 <span class="up">+3.1%</span></li>
+<li>MA5 14,866원 / MA20 14,347원 / MA60 14,924원 → MA20 이격 <span class="up">+5.6%</span> · MA60 이격 <span class="up">+1.5%</span></li>
+<li>52주 고 16,960원 / 저 9,980원 → 고점 대비 <span class="down">-10.7%</span> · 20일 고 15,600원 / 저 13,200원</li>
+<li>후행 PER 10.59 / PBR 0.57 (EPS 1,431원 · BPS 26,443원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 9.5억 (5일 10.7억)</li>
+<li>외국인 순매수 5일 20.3억 / 20일 13.7억 · 기관 5일 -10.1억 / 20일 -25.6억 · 개인 20일 -13.8억</li>
+<li>개별주식선물: ❌ 미상장 → 현물만</li>
+<li>공매도 비중: 미확인 (KIS 공매도 일별추이 조회 실패)</li>
+<li>공매도 잔고: KIS API 미제공</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 16,500원 (<span class="up">+8.9%</span>) ÷ 하방 13,000원 (−14.2%) = <strong>1:0.63</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 14.2% = <strong>자산의 3.5%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 3.5%</strong></li>
+<li>유동성 참고: 20일 ADV 9.5억 · 1일 소화 한도는 ADV의 10%(0.95억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 14.2% · ATR14 646원 (손절폭/ATR 3.3배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 14.2% = ATR14 × 3.3배 → <strong>느슨(⚠️ 3×ATR 초과 또는 12%↑)</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 13,857원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:1.04</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p><em>출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</em> &lt;!-- hub:enrich:end:017890 --&gt;</p>
+<p><span id="card-017890"></span>📋 결정카드 — 한국알콜(017890) 판정: 관심 선물: 無 현재가: 15,150원 진입: 14,000~14,400원 (도달 시 지정가·3회 분할) 손절: 13,000원 목표: 1차 16,500원 (2차 18,000원) 손익비: 1:1.5 기간: 스윙 4~10주 촉매: 4Q26 실적(2027-03-31 법정기한) · 자사주 매입 효과 반증: 4Q26 연결 영업이익 &lt; 70억이면 폐기 / 종가 13,000원 이탈 시 청산 지수조건: 없음 (β0.57) 요구승률: 40% (=1÷(1<span class="up">+1.5</span>)) vs 최근 실제 15% 직전카드: 없음 검증: ✅5 ⚠️1 ❌0 · 손절 2.0배 · 손익비 1:1.5(상단)/1:0.6(현재) · 비중상한 5.1% · ⚠요구승률은 PBR 0.57·자사주 매입 하방지지로 보완</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
