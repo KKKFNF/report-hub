@@ -1,0 +1,399 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>에스피지(058610) · 휴머노이드 로봇 부품 수혜주(에스피지·삼성전기·레인보우) — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261210-161810-휴머노이드-로봇-부품-수혜주-에스피지-삼성전기-레인보우.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-watch">🟡 관심 · 눌림 대기 ⓘ</span><span class="tip"><div class="tp-h">🟡 관심 · 눌림 대기 — 판정 방식: 결정카드(에이전트 명시)</div><div class="tp-r"><b>기준</b> 결론에 &#x27;추격 금지/자제/부적합·진입 부적합&#x27;이 있지만 눌림·분할·조건부 재진입 같은 대안 구간이 제시된 경우, 또는 손익비가 1:2 미만이거나 &#x27;확인 후 대응·대기&#x27; 등 유보 문구가 있는 경우. = 지금은 아니고, 카드의 진입 구간·조건 충족 시.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 관심 · 손익비 1:2.62</div><div class="tp-c"><b>결론 발췌</b> • 테마 핵심축 = &quot;삼성/테슬라 휴머노이드 공급망 편입&quot;의 실체 vs 기대감. 실체가 가장 단단한 Tier1은 ①에스피지(058610·선물有·삼성·레인보우·美 빅테크 감속기 실명) ②삼성전기(009150·선물有·AI 기판/MLCC 실적 폭증 + 휴머노이드 카메라모듈 옵션)다. • 에스피지: 관심 — 손익비 1:1.9(구간상단)/1:0.7(현재가), 자체 목표 125,000(1차)·150,000(2차). 단 FY26 PER 226배의 &#x27;꿈의 밸류&#x27;, 추격 부적합·눌림 대기. • 삼성전기: 관심 — 손익비 1:2.3(구간상단)/1:1.3(현재가), 자체 목표 1,200,000(1차)·1,500,000(2차). 세 종목 중 실적 베타·RR …</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(결정카드): 관심</span><h1>에스피지(058610) · 휴머노이드 로봇 부품 수혜주(에스피지·삼성전기·레인보우)</h1>
+<div class="meta">📊 benine · 2026-12-10 16:18 · 코드 058610</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (KIS 12-10 16:18)</div><div class="kpi-v">109,100원</div></div><div class="kpi"><div class="kpi-l">시총</div><div class="kpi-v">2.4조</div></div><div class="kpi"><div class="kpi-l">PER (후행)</div><div class="kpi-v">264.81</div></div><div class="kpi"><div class="kpi-l">PBR (후행)</div><div class="kpi-v">9.38</div></div><div class="kpi"><div class="kpi-l">손익비(진입가)</div><div class="kpi-v">1:2.62</div></div><div class="kpi"><div class="kpi-l">손익비(현재가)</div><div class="kpi-v">1:0.72</div></div><div class="kpi"><div class="kpi-l">목표가</div><div class="kpi-v">125,000원</div></div></div><div class="decision"><span class="dc fut-y">⚡ 선물 有 · 레버리지 가능</span><span class="dc">진입 95,000~100,000원 (눌림 도달 시 지정가 분할)</span><span class="dc dn">손절 87,000원</span><span class="dc up">목표 125,000원</span><span class="dc">손익비 진입 1:2.62 · 현재가 1:0.72 <span class="tt" tabindex="0"><span class="flag miss">⚠️ 본문 1:1.9</span><span class="tip"><div class="tp-h">본문 손익비와 계산 불일치</div><div class="tp-r">리포트 본문은 1:1.9로 적었지만 진입·손절·목표로 계산하면 1:2.62다. 허브는 계산값을 쓴다.</div></span></span></span><span class="dc">기간 스윙 4~8주</span><span class="dc-src">결정카드</span></div><div class="dc-l">📅 촉매: CES 2027(1/6~9) 삼성 HR 공개·외부공급 실명 / 4Q26 실적발표(2027-01~02)</div><div class="dc-l">🛑 반증: 4Q26 연결 영업이익 &lt; 30억이면 전량 청산 / 종가 87,000원 이탈 시 청산</div></div>
+
+<div class="body"><p>🤖 산업·테마 정밀 리서치 — 휴머노이드 로봇 부품 수혜주 (에스피지·삼성전기·레인보우로보틱스)</p>
+<p>※ 출처: 네이버블로그 &#x27;arsjj&#x27; 「[산업공부]휴머노이드 로봇(feat.투자아이디어)」(2026-12-10). 블로거 의견은 &#x27;참고용&#x27;이며 매수/매도 강요가 아님. 실측 수치는 [실측] 태그, 추정은 [추정], 인용은 [인용]으로 구분.</p>
+<p>📌 한줄 결론</p>
+<ul>
+<li>테마 핵심축 = &quot;삼성/테슬라 휴머노이드 공급망 편입&quot;의 실체 vs 기대감. 실체가 가장 단단한 Tier1은 ①에스피지(058610·선물有·삼성·레인보우·美 빅테크 감속기 실명) ②삼성전기(009150·선물有·AI 기판/MLCC 실적 폭증 + 휴머노이드 카메라모듈 옵션)다.</li>
+<li>에스피지: 관심 — 손익비 1:1.9(구간상단)/1:0.7(현재가), 자체 목표 125,000(1차)·150,000(2차). 단 FY26 PER 226배의 &#x27;꿈의 밸류&#x27;, 추격 부적합·눌림 대기.</li>
+<li>삼성전기: 관심 — 손익비 1:2.3(구간상단)/1:1.3(현재가), 자체 목표 1,200,000(1차)·1,500,000(2차). 세 종목 중 실적 베타·RR 가장 우수(60일선 <span class="down">-14.7%</span> 조정 후).</li>
+<li>레인보우로보틱스: 관망 — FY26 영업적자·PBR 80배·PSR 극단의 &#x27;PSR 꿈의 밸류&#x27;. 삼성 지분 테마의 상징주이나 레버리지 진입 부적합.</li>
+</ul>
+<p>⓪ 실전 기준 (scorecard.py --brief 2026-12-10 · 사후 채점 표본 555건)</p>
+<ul>
+<li>시장 국면: 반등(KOSPI 5,351 / 20일선 5,113 / 60일선 5,786 — 20일선 위·60일선 아래) · 일간 변동성 3.5% · 20일 <span class="up">+0.2%</span>. → 하락 국면 아님(매수 가능), 다만 60일선 아래라 &#x27;추세 복원 미완&#x27;.</li>
+<li>1회 손실예산: 자산의 0.5% (고변동 레짐) → 비중 = 손실예산 ÷ 손절폭, Bear 손실 한도·집중 50%·이벤트 전 25% 중 최소값.</li>
+<li>최근 관심·매수 카드 사후 실적(발행 9/9~12/9, 20거래일): 발행일 종가 매수 목표먼저 28%/손절먼저 65% · 구간 지정가 목표 14%/손절 81% · 지수 대비 목표 32%/손절 41% · 같은 반등 국면 발행분(n=10) 목표 60%/손절 30%. → 손실의 다수가 시장 방향. 레버리지 비중 축소·지수 헤지 가치 큼.</li>
+<li>종목별 변동성·베타: 에스피지 일중폭 8.1%·베타 1.41(KOSDAQ) / 삼성전기 8.2%·베타 1.68(KOSPI) / 레인보우 8.3%·베타 1.48(KOSDAQ). 모두 고베타 — 지수 하락 시 손실 증폭.</li>
+</ul>
+<hr>
+<p>【산업 개관】 휴머노이드 로봇 부품 재평가 로드맵 ━━━━━━━━━━━━━━━━</p>
+<ul>
+<li>블로거 논지[인용: arsjj 2026-12-10]: 로봇 부품주 본격 재평가는 2027 2Q후반~3Q. 지금~CES 2027(1/6~9)은 &#x27;기대감 1차 구간&#x27;. 옵티머스 대량생산이 2027 4Q면 감속기·롤러스크류 발주·증설이 2~3개 분기 앞서야 하므로 2027 상반기 수주·증설 공시가 트리거. 3Q26 국내로봇 합산매출 5,910억(<span class="up">+30%</span>yoy), 2027 공공구매 1,580억, 삼성 CES 2027 HR(휴머노이드)/HE 공개·외부공급 실명=에스피지 주장.</li>
+<li>검증 포인트: 위 수치·&quot;삼성 외부조달 실명&quot; 등은 블로거·단일 매체 주장이므로 &#x27;사실&#x27;이 아닌 &#x27;기대감&#x27;으로 분류. 실측으로 확인되는 것은 (a)에스피지 美 빅테크 3사 휴머노이드 액추에이터 샘플 공급 보도[인용: 지디넷코리아 2026-12-05] (b)iM증권 &quot;레인보우로보틱스向 감속기 공급&quot; 목표 170,000원[인용: iM증권 2026-12-10] (c)삼성전자 휴머노이드 2030년 자체수요 3,000대 전망·갤럭시 공급망 접목 보도[인용: 로봇신문 2026-12-10]. &#x27;샘플·전망&#x27; 단계이며 양산 수주 공시는 아직 미확인.</li>
+</ul>
+<p>【밸류체인 Tier 분류 — 실적 베타 × 선물 상장여부】 ([실측] kis_futures_check.py 2026-12-10 전종목 재확인) ▶ Tier1 (실적수혜 명확 + 선물有 = 개별주식선물 레버리지 가능)</p>
+<ul>
+<li>에스피지(058610) ✅선물有 A3T612 — 정밀감속기 3종 라인업, 삼성·레인보우·美 빅테크 감속기 공급 실명, 3Q 서프라이즈. ★풀리포트</li>
+<li>삼성전기(009150) ✅선물有 A23612 — AI 서버 MLCC·FC-BGA 슈퍼사이클로 실적 폭증, 북미 휴머노이드 카메라모듈은 옵션. ★풀리포트</li>
+</ul>
+<p>▶ Tier2 (테마수혜 높으나 밸류/실적 부담 + 선물有)</p>
+<ul>
+<li>레인보우로보틱스(277810) ✅선물有 A2W612 — 삼성전자 지분 ~35%·공공구매 수혜 기대. 단 FY26 적자·PBR 80배. ★밸류주의 병기</li>
+<li>로보티즈(108490) ✅선물有 A2X612 — 액추에이터·감속기 국산화.</li>
+</ul>
+<p>▶ Tier3 (부품 수혜 but ❌선물 미상장 = 레버리지 불가, 현물만 가능)</p>
+<ul>
+<li>에스비비테크(389500) ❌선물無 — 하모닉 감속기 반복수주 / 우림피티에스(101170) ❌선물無 — 감속기 / 삼익THK(004380) ❌선물無 — 선형구동(LM가이드) / 대성하이텍(129920) ❌선물無 / KH바텍(060720) ❌선물無.</li>
+</ul>
+<p>▶ 참고(대형주·간접): 삼성SDI(006400 ✅선물有), 현대모비스(012330 ✅선물有) — 로봇 비중 작아 테마 베타 낮음. → 레버리지(개별주식선물) 관점에서 매매 가능한 순수 부품주는 에스피지·레인보우·로보티즈 3종. 에스비비테크·우림피티에스·삼익THK는 테마성 강해도 선물 없어 현물만(레버리지 불가).</p>
+<hr>
+<p>【Ⅰ. 에스피지(058610)】 ※선물 有 ━━━━━━━━━━━━━━━━ ① 사업·급등사유</p>
+<ul>
+<li>1991년 설립 소형 기어드모터(정밀제어 감속모터) 전문. 주력: AC모터·Condenser/Controller·BLDC·표준DC·정밀감속기(유성·SH·SR). 전방: 공장자동화(FA)·반도체/디스플레이 라인·가전·의료기기 [실측: 분기보고서 2026.09 접수 20261113000047].</li>
+<li>급등사유(검증): 美 빅테크 3사 휴머노이드 액추에이터 샘플 공급 보도[인용: 지디넷 2026-12-05], iM증권 &quot;레인보우로보틱스向 감속기 공급·목표 170,000&quot;[인용: iM증권 2026-12-10], 삼성 로봇사업 확대 기대감 급등[인용: 브릿지경제 2026-12-10]. → 감속기 공급 &#x27;실명·샘플&#x27;은 사실, &#x27;옵티머스 양산 수주&#x27;는 기대감(미확인).</li>
+</ul>
+<p>② 실적 (DART 연결 실측) 연간(연결) [실측: 사업보고서]:</p>
+<ul>
+<li>2023: 매출 3,938억 / 영업이익 160억 / OPM 4.1%</li>
+<li>2024: 매출 3,885억 / 영업이익 123억 / OPM 3.2% (매출 <span class="down">-1.3%</span>, 이익 감소)</li>
+<li>2025: 매출 3,417억 / 영업이익 179억 / OPM 5.2% (매출 역성장 지속, 이익률은 회복)</li>
+</ul>
+<p>분기(연결·단일분기) [실측: 분기·반기보고서 2026]:</p>
+<ul>
+<li>1Q26: 808억 / 44.9억 / 5.6%</li>
+<li>2Q26: 887억 / 40.0억 / 4.5%</li>
+<li>3Q26: 824억 / 34.3억 / 4.2% (YoY 매출 <span class="down">-1.9%</span>, 영업이익 <span class="down">-30.5%</span> / 3Q25 840억·49.3억 대비) — 원화강세 FX 역풍이 수익성 훼손[인용: 미래에셋 2026-11-16].</li>
+</ul>
+<p>→ 실적 모멘텀은 둔화(3Q 영업이익 YoY <span class="down">-30.5%</span>). 주가 급등은 &#x27;현재 실적&#x27;이 아니라 &#x27;휴머노이드 감속기 미래 기대&#x27; 반영. 단 3Q26 영업이익 34.3억은 컨센(22억) <span class="up">+55.9%</span> 상회(scorecard 판정 surprise)로 어닝 바닥 통과 신호.</p>
+<p>시점별 밸류에이션·RS (hist_valuation 실측, 벤치마크 KOSDAQ):</p>
+<ul>
+<li>2022 평균 15,556 / PER 17.3 / PBR 1.59 / RS <span class="up">+68.4%</span>p</li>
+<li>2023 평균 29,602 / PER 59.7 / PBR 2.68 / RS <span class="up">+103.3%</span>p</li>
+<li>2024 평균 25,966 / PER 43.9 / PBR 6.86 / RS <span class="down">-12.3%</span>p</li>
+<li>2025 평균 31,938 / PER 77.5 / PBR 2.82 / RS <span class="up">+151.0%</span>p</li>
+<li>2026 1Q 평균 120,658 / PER 193.4 / PBR 10.3 / RS <span class="up">+15.2%</span>p</li>
+<li>2026 3Q 평균 90,465 / PER n/a(적자분기) / PBR 8.07 / RS <span class="up">+38.5%</span>p</li>
+<li>2026 4Q 평균 85,488 / RS <span class="up">+9.2%</span>p</li>
+</ul>
+<p>→ 해석: 2025~2026 PER·PBR 모두 역사적 밴드 최상단으로 급격한 re-rating. RS는 2022·2023·2025 시장 크게 초과(테마 주도주)하나 PER 193~500배대는 실적 아닌 &#x27;꿈의 멀티플&#x27;. 밸류 정당화는 휴머노이드 감속기 양산 실적이 실제 찍혀야 가능.</p>
+<p>③ 미래실적·컨센서스 ([인용] consensus.py 4소스 2026-12-10)</p>
+<ul>
+<li>목표가 컨센 평균 133,000원(최고 170,000 iM 12/10 / 최저 100,000 흥국 11/19) · 현재가 109,300 대비 <span class="up">+21.7%</span> · Buy 5 / NR 2</li>
+<li>FY26E 매출 3,445억 / 영업이익 181억 / EPS 484 / PER 211</li>
+<li>FY27E 매출 3,723억 / 영업이익 227억 / EPS 714 / PER 143</li>
+<li>FY28E 매출 4,110억 / 영업이익 278억 / EPS 921 / PER 111</li>
+<li>4Q26 컨센: 매출 878억 / 영업이익 52억</li>
+<li>영업이익 컨센 추이(FY26): 181 ← 3M전 212 ← 6M전 230 ← 1Y전 285 → 하향 중(R10). 목표가엔 하향 속도 반영한 할인 EPS 적용 필요.</li>
+<li>달성 가능성: 中 — 본업 매출 역성장·원화 역풍. FY26 영업이익 181억 달성은 4Q 52억이 관건. 휴머노이드 감속기 매출은 샘플 단계라 FY27 추정(227억) 상향은 &#x27;양산 수주 공시&#x27; 전까지 보수적(高 아님).</li>
+</ul>
+<p>④ 밸류에이션·목표가</p>
+<ul>
+<li>현 PER 265배(ttm EPS 412) / FY26E 226배 / FY27E 153배 · PBR 9.4배. 과거밴드(PER 17~77배) 대비 극단 고평가 — 로봇 테마 프리미엄.</li>
+<li>자체 목표가 산식[추정]: FY27E EPS 714 × 로봇 프리미엄 멀티플</li>
+<li>Base 175배 × 714 = 124,950 ≈ 125,000원(1차)</li>
+<li>Bull(옵티머스 감속기 양산 수주 가시화) 210배 × 714 = 149,940 ≈ 150,000원(2차) ~ iM 170,000(2028 실적 선반영)</li>
+<li>Bear(테마 냉각, 급등분 반납 박스 하단) ≈ 75,000원</li>
+<li>증권사 목표가 병기: iM 170,000(12/10 상향) / 미래에셋 125,000(12/1 상향) / 흥국 100,000(11/19 신규). 자체 Base 125,000은 미래에셋과 일치.</li>
+</ul>
+<p>⑥ 진입전략·손익비 (선물 레버리지)</p>
+<ul>
+<li>위치: 현재가 109,300(<span class="up">+6.74%</span>), 52주 61,000~165,700. 오늘 20일 신고가. MA5 99,740 / MA20 88,450 / MA60 87,877 — 전부 위, 정배열이나 20일선 대비 <span class="up">+23.6%</span> 이격 과대. 직전 20일 <span class="up">+52.7%</span>·20일 저가 대비 <span class="up">+64.6%</span> → 추격 금지 구간.</li>
+<li>손익비(진입 구간 상단 100,000 기준): 상승여력 25%(→125,000) ÷ 하락폭 13%(→87,000) = 1:1.9 / 현재가 기준 1:0.7 / 손익분기 승률 34% vs 최근 실제 목표 선도달 14%(지수 대비 44%).</li>
+</ul>
+<p>→ ⚠️ 요구승률(34%)이 최근 실제(14%)보다 높음. 상쇄 근거: ①눌림 지정가 진입만(추격 배제) ②오늘 3Q 서프라이즈로 어닝 바닥 통과 ③iM·미래에셋 목표 상향(하향 아님). 그래도 밸류 부담 커 비중은 상한의 절반 이하 권고.</p>
+<ul>
+<li>손절: 87,000원 = 진입 상단 대비 <span class="down">-13.0%</span> = 일중 변동폭(8.1%)의 1.6배(하한 1.5배 충족). MA20/MA60(88,450/87,877) 직하.</li>
+<li>진입 조건: 지정가형 — 95,000~100,000원 도달 시 분할. 눌림 없이 오르면: 추격 안 함(이격 과대).</li>
+<li>선물 실측(futures_quote.py 2026-12-10): 사용 월물 A3T701·최종거래일 2027-01-14(D-25거래일, 근월물 12월물 만기 도래로 차근월물 사용) / 선물 109,000원·베이시스 -300원(<span class="down">-0.27%</span>) / 20일 평균 명목 거래대금 2.3억·1일 체결 상한 0.2억 / 유동성 판정 미달(평균 명목 2.3억&lt;20억·스프레드 1.83%&gt;0.5%) / 증거금률 미확인. → ★선물 유동성 매우 얕음: 레버리지 체결·롤오버 슬리피지 큼, 소량만.</li>
+<li>선물매도 점검: 해당 없음 — S1 반등 국면(KOSPI 20일선 위)·S2 현재가 60일선 <span class="up">+24.4%</span> 위 → &#x27;선물매도&#x27; 불가.</li>
+</ul>
+<p>⑧ 산업·제품 바텀업 모델 (INDUSTRY_MODEL_SPEC §9) 9-1 제품분해(별도 9M26 누적, [실측] 분기보고서 접수 20261113000047): AC모터外 574억(32.8%) / Condenser·Controller 411억(23.5%) / BLDC 386억(22.0%) / 표준DC 149억(8.5%) / 기타(로봇용 감속기 유성·SH·SR, 동력모터, 모션카메라 등) 231억(13.2%). → 로봇용 감속기는 &#x27;기타&#x27;에 묶여 단독 매출 미공시(미확인). 9-2 고객·납품: 주요 매출처 비중 미공시. 뉴스 기반 레인보우로보틱스·美 빅테크 3사(샘플)·삼성(블로거 주장). 고객명·비중 미확인. 9-3 시장규모·경쟁: 휴머노이드 정밀감속기 글로벌 TAM 미확인(단일 신뢰출처 없음). 경쟁: 하모닉드라이브(일본, 하모닉 지배), 국내 에스비비테크·레인보우·로보티즈. &quot;정밀감속기 3종 full 라인업&quot;은 회사 주장[인용: 미래에셋 2026-08-24]. 점유율 미확인. 9-4 단가·원가: 제품단가 표 미공시. 원재료 동선(Magnet Wire) 3Q26 21,790원(제35기 16,038 → <span class="up">+36%</span>)·Diecasting <span class="up">+17%</span> → 원가 상승·OPM 압박 [실측: 분기보고서]. 9-5 CAPA: 표준AC 517,500대·감속기 571,500대(제35기) [실측: 사업보고서]. 휴머노이드 감속기 전용 증설 미확인. 9-7 바텀업(연결, [추정] 컨센 기준):</p>
+<ul>
+<li>Base(FY26): 매출 3,445억 × OPM 5.3% = 영업이익 181억. 4Q26 52억.</li>
+<li>Bull(FY27): 매출 3,723억 × 6.1% = 227억(휴머노이드 감속기 초기 매출 반영).</li>
+<li>Bear(FY24 수준 회귀): 매출 3,700억 × 3.3% = 123억.</li>
+<li>민감도: 휴머노이드 감속기 단가 ±10%·점유율 ±5%p는 현 매출 비중 미미(미확인)로 FY26 영향 제한적, FY27부터 유의미.</li>
+<li>결론 문장: &quot;4Q26 연결 영업이익 ≥ 52억(Base 컨센)이면 논지 유지·추가매수 검토, &lt; 30억이면 논지 폐기.&quot; (결정카드 &#x27;반증&#x27; 연동)</li>
+</ul>
+<p>⑦ 촉매·반증·이벤트</p>
+<ul>
+<li>촉매 캘린더: CES 2027(2027-01-06~09, 삼성 HR/HE 공개·외부공급 실명 확인) / 4Q26 실적발표(잠정 2027-01월말~2월) / 2027 상반기 옵티머스·삼성 감속기 양산 수주 공시 여부.</li>
+<li>반증 3개: ①4Q26 연결 영업이익 &lt; 30억이면 전량 청산 ②종가 87,000원 이탈 시 청산 ③2027 1Q까지 휴머노이드 감속기 양산 수주 공시 미발표 시 테마 프리미엄 축소.</li>
+<li>이벤트 매트릭스: [4Q 서프라이즈 × 갭상승]→분할 익절 / [인라인 × 보합]→보유 / [쇼크 × 갭하락]→손절 준수.</li>
+<li>확률가중 시나리오(브리프 Bear 기저율 45%→42%, 3Q 바닥통과·목표 상향 반영): Bear 42%·75,000(<span class="down">-31%</span>) / Base 40%·125,000(<span class="up">+14%</span>) / Bull 18%·150,000(<span class="up">+37%</span>). 기대수익(시나리오 가격)= 0.42×(<span class="down">-31%</span>)<span class="up">+0.40</span>×(<span class="up">+14%</span>)<span class="up">+0.18</span>×(<span class="up">+37%</span>) = <span class="up">+0.3%</span>. 손절 적용 기준(목표 14%×25% - 손절 86%×13%)= <span class="down">-8.2%</span>. → 현재가 추격은 기대수익 음(-), 반드시 눌림 지정가·소량.</li>
+<li>거래 제약·오버행(R9): 시장경고·거래정지·관리종목 지정 미확인(KIS 특이신호 없음). 미상환 CB/BW·유상증자 진행분 미확인(최근 공시 확인 필요).</li>
+<li>컨센서스 방향: FY26 영업이익 하향 중(181←285). 할인 반영해 Base 멀티플 보수적.</li>
+<li>수급: 외국인 20일 <span class="up">+28</span>억·기관 20일 <span class="up">+473</span>억·개인 -503억 [실측 enrich]. 20일 평균 거래대금 484억 → 현물 1일 체결 상한 48억(선물은 0.2억로 매우 얕음).</li>
+<li>포지션 사이징: 손실예산 0.5% ÷ 손절폭 13.0% = 자산의 3.8%(집중 50%·이벤트 전 25%·Bear 손실한도 6.0% 중 최소값). 선물 유동성 미달이므로 현물 또는 최소 계약 제한.</li>
+</ul>
+<hr>
+<p>【Ⅱ. 삼성전기(009150)】 ※선물 有 ━━━━━━━━━━━━━━━━ ① 사업·급등/조정사유</p>
+<ul>
+<li>MLCC·FC-BGA(반도체 기판)·카메라모듈 글로벌 톱티어. 2026년 AI 서버용 기판·MLCC 슈퍼사이클로 실적 폭증. 휴머노이드는 &#x27;북미 휴머노이드 카메라모듈 양산&#x27;[인용: 블로거·로봇신문 2026-12-10]으로 신규 옵션. → 휴머노이드는 부가 테마, 본류는 AI 반도체 부품.</li>
+<li>최근 주가: 52주 249,000~2,417,000, 현재 974,000. 60일 고점 대비 <span class="down">-42.7%</span> 급조정 후 20일 저가 대비 <span class="up">+31.6%</span> 반등. 조정사유는 기판 멀티플 과열 후 차익실현·목표가 일부 하향.</li>
+</ul>
+<p>② 실적 (DART 연결 실측) 연간(연결) [실측]:</p>
+<ul>
+<li>2023: 매출 8조909억 / 영업이익 6,394억 / OPM 7.2%</li>
+<li>2024: 매출 10조294억 / 영업이익 7,350억 / OPM 7.1%</li>
+<li>2025: 매출 11조314억 / 영업이익 9,133억 / OPM 8.1%</li>
+</ul>
+<p>분기(연결·단일분기) [실측]:</p>
+<ul>
+<li>1Q26: 3조209억 / 2,806억 / 8.7%</li>
+<li>2Q26: 3조457억 / 4,404억 / 12.7%</li>
+<li>3Q26: 3조763억 / 6,910억 / 18.4% (YoY 매출 <span class="up">+30.3%</span>, 영업이익 <span class="up">+165%</span> / 3Q25 2조889억·2,603억 대비) — AI 서버 FC-BGA·고용량 MLCC 가격·믹스 개선.</li>
+</ul>
+<p>→ 실적 모멘텀 강력(3Q OPM 18.4% 분기 신기록). 컨센(6,453억) <span class="up">+7.1%</span> 상회(surprise). 세 종목 중 &#x27;실적이 주가를 받치는&#x27; 유일주.</p>
+<p>시점별 밸류에이션·RS (hist_valuation 실측):</p>
+<ul>
+<li>2024 평균 140,539 / PER 15.5 / PBR 1.82 / RS <span class="up">+1.1%</span>p</li>
+<li>2025 평균 163,827 / PER 17.4 / PBR 1.62 / RS <span class="up">+73.5%</span>p</li>
+<li>2026 1Q 평균 351,508 / PER 26.5 / PBR 3.39 / RS <span class="up">+39.6%</span>p</li>
+<li>2026 2Q 평균 1,255,877 / PER 149.8 / PBR 11.61 / RS <span class="up">+409.3%</span>p (초급등)</li>
+<li>2026 3Q 평균 1,401,694 / PER 169.1 / PBR 12.98 / RS <span class="down">-23.4%</span>p (고점 후 조정)</li>
+<li>2026 4Q 평균 1,077,429 / RS <span class="down">-19.4%</span>p</li>
+</ul>
+<p>→ 해석: 2026년 폭발적 re-rating(PBR 1.6→13배) 후 3~4Q RS 역전(시장 열위)으로 과열 되돌림 중. 현재 974,000은 4Q 평균(1,077,429)보다도 아래 — 멀티플 디레이팅 진행. FY27 EPS 기준으론 PER 19.8배로 매력 구간 진입.</p>
+<p>③ 미래실적·컨센서스 ([인용] consensus.py 2026-12-10)</p>
+<ul>
+<li>목표가 컨센 평균 2,038,000원(최고 3,000,000 KB 12/1 / 최저 1,300,000 신영 11/26) · 현재가 974,000 대비 <span class="up">+109.2%</span> · Buy 25 / NR 7</li>
+<li>FY26E 매출 14조4,341억 / 영업이익 2조2,721억 / EPS 22,498 / PER 42.1</li>
+<li>FY27E 매출 19조4,673억 / 영업이익 4조7,960억 / EPS 49,187 / PER 19.2</li>
+<li>FY28E 매출 25조5,789억 / 영업이익 7조3,629억 / EPS 75,400 / PER 12.6</li>
+<li>4Q26 컨센: 매출 3조9,955억 / 영업이익 8,647억</li>
+<li>영업이익 컨센 추이(FY26): 22,721 ← 3M전 19,468 ← 6M전 15,889 ← 1Y전 11,862 → 강한 상향(R10, 목표가 우호).</li>
+<li>달성 가능성: 高 — 3Q OPM 18.4% 런레이트, AI 서버 리드타임 40주 장기화[인용: 현대차 12/1], 이비덴 2조엔 증설로 기판 슈퍼사이클 장기화[인용: KB 12/1]. 4Q26 8,647억은 3Q(6,910억) 대비 QoQ <span class="up">+25%</span>로 달성 무난.</li>
+</ul>
+<p>④ 밸류에이션·목표가</p>
+<ul>
+<li>현 PER 42배(FY26E) / 19.2배(FY27E) · PBR 7.7배. 2026 과열(PBR 13배) 되돌린 상태. FY27 기준 PER 19.8배는 이익성장률(<span class="up">+111%</span> YoY) 대비 저평가 영역.</li>
+<li>자체 목표가 산식[추정]: FY27E EPS 49,187 × 적정멀티플</li>
+<li>Base 25배 × 49,187 = 1,229,675 ≈ 1,200,000원(1차)</li>
+<li>Bull 30배 × 49,187 = 1,475,610 ≈ 1,500,000원(2차)</li>
+<li>Bear(기판 사이클 둔화·FY26 EPS 22,498 × 32배) ≈ 720,000원</li>
+<li>증권사 목표가 병기: KB 3,000,000(FY28 기반 공격적) / 미래에셋 2,800,000 / 현대차 1,650,000 / 키움·다올·iM 1,500,000 / 신영 1,300,000. 자체 Base 1,200,000은 보수적 하단(컨센 대비 <span class="down">-41%</span>)으로, 증권사 목표가 과도 가능성 대비.</li>
+</ul>
+<p>⑥ 진입전략·손익비 (선물 레버리지)</p>
+<ul>
+<li>위치: 현재가 974,000(<span class="up">+2.85%</span>), 52주 249,000~2,417,000. MA5 962,600·MA20 878,300 위 / MA60 1,142,233 아래(<span class="down">-14.7%</span>) — 단기 반등·중기 하락 교차. 60일선 회복이 추세 전환 확인선.</li>
+<li>손익비(진입 구간 상단 920,000 기준): 상승여력 30.4%(→1,200,000) ÷ 하락폭 13.0%(→800,000) = 1:2.3 / 현재가 기준 1:1.3 / 손익분기 승률 30% vs 최근 실제 14%(지수 대비 44%).</li>
+</ul>
+<p>→ ⚠️ 요구승률(30%)&gt;최근(14%) 상쇄 근거: ①FY26 영업이익 컨센 상향(22,721←11,862, 1년 <span class="up">+92%</span>)으로 추정 방향이 유일하게 우상향 ②FY27 PER 19.8배 밸류 매력 ③3Q 서프라이즈. 그래도 60일선 아래라 비중은 상한의 절반·지수 헤지 병행.</p>
+<ul>
+<li>손절: 800,000원 = 진입 상단 대비 <span class="down">-13.0%</span> = 일중 변동폭(8.2%)의 1.6배. 직전 스윙 저점 740,000 위.</li>
+<li>진입 조건: 지정가형 — 880,000~920,000원 눌림 도달 시 분할. 눌림 없이 60일선(1,142,000) 종가 돌파 시: 돌파 확인 후 추격(손절 870,000 상향).</li>
+<li>선물 실측(futures_quote.py 2026-12-10): 사용 월물 A23701·최종거래일 2027-01-14(D-25, 차근월물) / 선물 967,000원·베이시스 -7,000원(<span class="down">-0.72%</span>) / 20일 평균 명목 거래대금 348.6억·1일 체결 상한 34.9억 / 미결제 명목 4,096억 / 유동성 판정 통과 / 증거금률 미확인. → 선물 유동성 풍부, 레버리지 스윙 적합.</li>
+<li>선물매도 점검: 해당 없음 — S2(60일선 <span class="down">-14.7%</span> 아래)·F3(11/14 롱카드 손절 이탈)는 충족하나 S1 반등 국면(KOSPI 20일선 위)이라 &#x27;선물매도&#x27; 불가. 하락 전환(KOSPI 20일선 이탈) 시에만 매도관심 가능.</li>
+</ul>
+<p>⑧ 산업·제품 바텀업 (요약)</p>
+<ul>
+<li>매출 구성: AI 서버·PC·모바일용 MLCC + FC-BGA(반도체 기판) + 카메라모듈 3대 축. 휴머노이드 카메라모듈은 신규 소량(비중 미확인).</li>
+<li>전방: AI 서버 리드타임 40주 장기화[현대차], 이비덴 2조엔 기판 증설[KB] → FC-BGA 타이트. 삼성전자 휴머노이드 2030년 자체수요 3,000대 전망[로봇신문 12/10]은 장기 옵션.</li>
+<li>바텀업(연결, [추정] 컨센): Base FY26 영업이익 2조2,721억 / 4Q26 8,647억. Bull FY27 4조7,960억. Bear(사이클 둔화) FY26 2조.</li>
+<li>결론 문장: &quot;4Q26 연결 영업이익 ≥ 8,600억(Base 컨센)이면 논지 유지·추가매수 검토, &lt; 6,500억이면 논지 폐기.&quot; (결정카드 &#x27;반증&#x27;)</li>
+</ul>
+<p>⑦ 촉매·반증·이벤트</p>
+<ul>
+<li>촉매: 4Q26 실적발표(2027-01월말) / CES 2027 삼성 휴머노이드 공개 / AI 서버 기판 수주·증설 공시.</li>
+<li>반증 3개: ①4Q26 연결 영업이익 &lt; 6,500억이면 전량 청산 ②종가 800,000원 이탈 시 청산 ③FY27 영업이익 컨센 10% 이상 하향 반전 시 비중 축소.</li>
+<li>이벤트 매트릭스: [4Q 서프라이즈 × 갭상승]→분할 익절·60일선 돌파 확인 시 추가 / [인라인 × 보합]→보유 / [쇼크 × 갭하락]→손절.</li>
+<li>확률가중 시나리오(Bear 기저 45%→38%): Bear 38%·720,000(<span class="down">-26%</span>) / Base 42%·1,200,000(<span class="up">+23%</span>) / Bull 20%·1,500,000(<span class="up">+54%</span>). 기대수익(시나리오)= 0.38×(<span class="down">-26%</span>)<span class="up">+0.42</span>×(<span class="up">+23%</span>)<span class="up">+0.20</span>×(<span class="up">+54%</span>) = <span class="up">+10.5%</span>. 손절 적용 기준(목표 14%×23% - 손절 86%×13%)= <span class="down">-8.0%</span>. → 시나리오 기대수익 양(+)이 세 종목 중 최대.</li>
+<li>거래 제약·오버행: 시장경고·거래정지 미확인(대형주). CB/BW·유증 미확인. 공매도 당일 비중 11.06%(20일 5.94%) — 보통.</li>
+<li>수급: 외국인 5일 -3,458억·20일 -611억(최근 매도), 기관 20일 <span class="up">+2,879</span>억 / 개인 -2,235억 [실측 enrich]. 20일 평균 거래대금 8,220억 → 현물 1일 체결 상한 822억.</li>
+<li>포지션 사이징: 손실예산 0.5% ÷ 손절폭 13.0% = 자산의 3.8%(집중 50%·이벤트 전 25%·Bear 손실한도 6.9% 중 최소값). 선물 레버리지 시 명목금액 기준 동일 한도.</li>
+</ul>
+<hr>
+<p>【Ⅲ. 레인보우로보틱스(277810)】 ※선물 有 — 밸류 주의(관망) ━━━━━━━━━━━━━━━━</p>
+<ul>
+<li>사업: 협동로봇 RB시리즈·4족·휴머노이드 개발. 삼성전자 지분 ~35% 편입 후 성장궤도 진입 기대[인용: 유진투자 2026-11-23]. 공공구매 최대 수혜 기대주(블로거 주장).</li>
+<li>실적/밸류(★꿈의 밸류 경고): PER 7,562배·PBR 80.0배 [실측 enrich]. 컨센 FY26E 매출 516억·영업이익 -58억(적자)·EPS -155 / FY27E 795억·<span class="up">+10</span>억 / FY28E 1,766억·337억 [consensus]. 영업이익 컨센 -58 ← 3M전 <span class="up">+120</span>으로 급격 하향(R10). → 현 시총 10.7조는 FY28 이후 실적을 극단 선반영한 PSR·&#x27;꿈의 밸류&#x27;. 증권사 목표 평균 610,000(최고 650,000 iM / 최저 570,000 유진)로 현재가(552,000) 대비 <span class="up">+10.5%</span>에 불과 — 상방 제한.</li>
+<li>포지션: 현재가 552,000, 52주 300,500~979,000. MA20 479,300·MA60 418,308 위(<span class="up">+31.9%</span>)로 추격 과열. 선물 유동성 통과(20일 명목 38.7억)이나 밸류·적자로 레버리지 롱 부적합.</li>
+<li>선물매도 점검: 해당 없음 — S1 반등 국면·S2 60일선 <span class="up">+31.9%</span> 위 → 숏도 불가.</li>
+<li>판정: 관망 — 테마 상징주이나 적자·PBR 80배·상방 <span class="up">+10%</span>로 손익비 열위(현재가 기준 1:0.6). 눌림(440,000~480,000) 와도 밸류 부담으로 관망 유지, 진입 시 소량·단기 테마 트레이딩 한정.</li>
+</ul>
+<p>⚠️ 본 리포트는 리서치 참고용이며 매수/매도 강요가 아님. 블로거·증권사 추정치는 &#x27;추정&#x27;, 실측 못한 값은 &#x27;미확인&#x27;. [미확인 목록] 에스피지 휴머노이드 감속기 단독 매출·고객 비중·TAM·점유율·증설계획, 삼성/옵티머스 양산 수주 공시, CB/BW·유증 현황(3종), 위탁증거금률, 휴머노이드 카메라모듈 매출비중. [출처 목록] DART 분기보고서(058610 접수 20261113000047)·사업보고서 / consensus.py·hist_valuation.py·enrich.py·futures_quote.py·scorecard.py(KIS·fnguide·naver·hankyung 2026-12-10) / 지디넷 12/5·뉴스핌 12/9·브릿지경제 12/10·로봇신문 12/10 / 블로그 arsjj 2026-12-10. [검산] 에스피지 1Q<span class="up">+2</span>Q<span class="up">+3</span>Q26=808<span class="up">+887</span><span class="up">+824</span>=2,519억(연결 9M)·FY26E 3,445억 런레이트 일치 / 삼성전기 3Q26 6,910억=컨센 6,453억 surprise 일치 / 손익비 산식 헤더·본문 일치.</p>
+<p>&lt;!-- hub:enrich:begin:058610 --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-10 16:18 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 109,100원 (<span class="up">+6.5%</span>) · 시총 2.42조 · 5일 <span class="up">+10.0%</span> / 20일 <span class="up">+66.1%</span> / 60일 <span class="up">+12.7%</span></li>
+<li>MA5 99,700원 / MA20 88,440원 / MA60 87,873원 → MA20 이격 <span class="up">+23.4%</span> · MA60 이격 <span class="up">+24.2%</span></li>
+<li>52주 고 165,700원 / 저 61,000원 → 고점 대비 <span class="down">-34.2%</span> · 20일 고 109,100원 / 저 67,800원</li>
+<li>후행 PER 264.81 / PBR 9.38 (EPS 412원 · BPS 11,633원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 485.8억 (5일 787.2억)</li>
+<li>외국인 순매수 5일 15.8억 / 20일 28.1억 · 기관 5일 10.6억 / 20일 472.6억 · 개인 20일 -502.7억</li>
+<li>개별주식선물: ⚡ 상장 (A3T612) → 레버리지 가능</li>
+<li>공매도 비중: 당일 3.28% (공매도 40,893주 · 44.9억) · 5일 평균 4.73% / 20일 평균 10.16% → 감소 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 31.61% (11/20) · 판정: 공매도 압력 높음(20일 평균 5%↑) · 잔고는 KIS 미제공(거래량 비중 기준, 44영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 125,000원 (<span class="up">+14.6%</span>) ÷ 하방 87,000원 (−20.3%) = <strong>1:0.72</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 20.3% = <strong>자산의 2.5%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 2.5%</strong></li>
+<li>유동성 참고: 20일 ADV 485.8억 · 1일 소화 한도는 ADV의 10%(48.58억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 20.3% · ATR14 7,450원 (손절폭/ATR 3.0배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 20.3% = ATR14 × 3.0배 → <strong>느슨(⚠️ 3×ATR 초과 또는 12%↑)</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 97,925원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:1.42</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p><em>출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</em> &lt;!-- hub:enrich:end:058610 --&gt;</p>
+<p><span id="card-058610"></span>📋 결정카드 — 에스피지(058610) 판정: 관심 선물: 有 현재가: 109,300원 진입: 95,000~100,000원 (눌림 도달 시 지정가 분할) 손절: 87,000원 목표: 1차 125,000원 (2차 150,000원) 손익비: 1:1.9 기간: 스윙 4~8주 촉매: CES 2027(1/6~9) 삼성 HR 공개·외부공급 실명 / 4Q26 실적발표(2027-01~02) 반증: 4Q26 연결 영업이익 &lt; 30억이면 전량 청산 / 종가 87,000원 이탈 시 청산 지수조건: 없음(베타 1.41·고변동, 비중 상한 절반·지수 헤지 권고) 요구승률: 34% (=1÷(1<span class="up">+1.9</span>)) vs 최근 실제 14%(지수 대비 44%) 직전카드: 2026-12-10 관심(진입 95,000~100,000·손절 87,000·목표 125,000) → 손절 유지·진행 중 검증: ✅6 ⚠️1 ❌0 | 손절 1.6배 · 손익비 1:1.9(상단)/1:0.7(현재가) · 요구 34% vs 14% · 비중 상한 3.8%</p>
+<p>&lt;!-- hub:enrich:begin:009150 --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-10 16:18 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 972,000원 (<span class="up">+2.6%</span>) · 시총 72.60조 · 5일 <span class="down">-8.3%</span> / 20일 <span class="up">+9.7%</span> / 60일 <span class="down">-30.6%</span></li>
+<li>MA5 962,200원 / MA20 879,050원 / MA60 1,141,217원 → MA20 이격 <span class="up">+10.6%</span> · MA60 이격 <span class="down">-14.8%</span></li>
+<li>52주 고 2,417,000원 / 저 249,000원 → 고점 대비 <span class="down">-59.8%</span> · 20일 고 1,060,000원 / 저 754,000원</li>
+<li>후행 PER 106.82 / PBR 7.7 (EPS 9,099원 · BPS 126,302원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 8,249.9억 (5일 8,239.2억)</li>
+<li>외국인 순매수 5일 -3,458.3억 / 20일 -611.3억 · 기관 5일 -56.3억 / 20일 2,878.8억 · 개인 20일 -2,235.2억</li>
+<li>개별주식선물: ⚡ 상장 (A23612) → 레버리지 가능</li>
+<li>공매도 비중: 당일 11.04% (공매도 79,237주 · 772.2억) · 5일 평균 6.10% / 20일 평균 5.94% → 보합 · 20일 평균 상회 연속 1일</li>
+<li>공매도 20일 최대 17.79% (11/16) · 판정: 공매도 압력 높음(20일 평균 5%↑) · 잔고는 KIS 미제공(거래량 비중 기준, 44영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 1,200,000원 (<span class="up">+23.5%</span>) ÷ 하방 800,000원 (−17.7%) = <strong>1:1.33</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 17.7% = <strong>자산의 2.8%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 2.8%</strong></li>
+<li>유동성 참고: 20일 ADV 8,249.9억 · 1일 소화 한도는 ADV의 10%(824.99억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 17.7% · ATR14 70,929원 (손절폭/ATR 2.4배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 17.7% = ATR14 × 2.4배 → <strong>느슨(⚠️ 3×ATR 초과 또는 12%↑)</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 865,607원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:2.14</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p><em>출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</em> &lt;!-- hub:enrich:end:009150 --&gt;</p>
+<p><span id="card-009150"></span>📋 결정카드 — 삼성전기(009150) 판정: 관심 선물: 有 현재가: 974,000원 진입: 880,000~920,000원 (눌림 도달 시 지정가 분할) 손절: 800,000원 목표: 1차 1,200,000원 (2차 1,500,000원) 손익비: 1:2.3 기간: 스윙 4~10주 촉매: 4Q26 실적발표(2027-01월말) / CES 2027 삼성 휴머노이드 공개 반증: 4Q26 연결 영업이익 &lt; 6,500억이면 전량 청산 / 종가 800,000원 이탈 시 청산 지수조건: 없음(베타 1.68·고변동, 60일선 아래라 지수 헤지 병행 권고) 요구승률: 30% (=1÷(1<span class="up">+2.3</span>)) vs 최근 실제 14%(지수 대비 44%) 직전카드: 2026-11-14 관심 → 손절(815,000) 2026-11-17 이탈, 이후 12/3 목표 도달·새 사실(12/10 삼성 휴머노이드 보도)로 재발행 검증: ✅5 ⚠️2 ❌0 | 손절 1.6배 · 손익비 1:2.3(상단)/1:1.3(현재가) · 요구 30% vs 14% · 비중 상한 3.8%</p>
+<p>&lt;!-- hub:enrich:begin:277810 --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-10 16:18 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 551,000원 (<span class="up">+4.2%</span>) · 시총 10.69조 · 5일 <span class="down">-7.6%</span> / 20일 <span class="up">+59.5%</span> / 60일 <span class="up">+26.4%</span></li>
+<li>MA5 525,600원 / MA20 479,250원 / MA60 418,292원 → MA20 이격 <span class="up">+15.0%</span> · MA60 이격 <span class="up">+31.7%</span></li>
+<li>52주 고 979,000원 / 저 300,500원 → 고점 대비 <span class="down">-43.7%</span> · 20일 고 596,000원 / 저 339,000원</li>
+<li>후행 PER 7547.95 / PBR 79.87 (EPS 73원 · BPS 6,899원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 1,222.0억 (5일 1,523.6억)</li>
+<li>외국인 순매수 5일 -378.2억 / 20일 -324.0억 · 기관 5일 -365.9억 / 20일 1,710.6억 · 개인 20일 -1,367.1억</li>
+<li>개별주식선물: ⚡ 상장 (A2W612) → 레버리지 가능</li>
+<li>공매도 비중: 당일 7.55% (공매도 26,121주 · 143.9억) · 5일 평균 10.04% / 20일 평균 11.93% → 감소 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 35.19% (11/23) · 판정: 공매도 압력 높음(20일 평균 5%↑) · 잔고는 KIS 미제공(거래량 비중 기준, 44영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 650,000원 (<span class="up">+18.0%</span>) ÷ 하방 400,000원 (−27.4%) = <strong>1:0.66</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 27.4% = <strong>자산의 1.8%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 1.8%</strong></li>
+<li>유동성 참고: 20일 ADV 1,222.0억 · 1일 소화 한도는 ADV의 10%(122.20억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 27.4% · ATR14 42,179원 (손절폭/ATR 3.6배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 27.4% = ATR14 × 3.6배 → <strong>느슨(⚠️ 3×ATR 초과 또는 12%↑)</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 487,732원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:1.56</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p><em>출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</em> &lt;!-- hub:enrich:end:277810 --&gt;</p>
+<p><span id="card-277810"></span>📋 결정카드 — 레인보우로보틱스(277810) 판정: 관망 선물: 有 현재가: 552,000원 진입: 440,000~480,000원 (눌림 도달 시에만 소량·테마 트레이딩 한정) 손절: 400,000원 목표: 1차 650,000원 손익비: 1:2.1 기간: 스윙 3~6주 촉매: CES 2027 삼성 휴머노이드 / FY26 실적발표 반증: FY26 영업적자 지속·FY27 영업이익 컨센 &lt; 0 전환 시 논지 폐기 / 종가 400,000원 이탈 시 청산 지수조건: 없음(베타 1.48·고변동) 요구승률: 32% (=1÷(1<span class="up">+2.1</span>)) vs 최근 실제 14%(지수 대비 44%) 직전카드: 없음 검증: ✅5 ⚠️1 ❌0 | 손절 2.0배 · 손익비 1:2.1(상단)/1:0.6(현재가) · 요구 32% vs 14% · 비중 상한 3.0%</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
