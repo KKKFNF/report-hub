@@ -1,0 +1,217 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>펩트론(087010) — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261212-081419-펩트론-087010.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-avoid">⚪ 관망 · 회피 ⓘ</span><span class="tip"><div class="tp-h">⚪ 관망 · 회피 — 판정 방식: 결정카드(에이전트 명시)</div><div class="tp-r"><b>기준</b> 결론에 &#x27;매력 낮음/없음·회피&#x27;가 있거나, &#x27;진입 부적합·관망&#x27;이면서 대안 진입 구간이 전혀 없는 경우. = 진입 부적합.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 관망 · 손익비 1:2.89</div><div class="tp-c"><b>결론 발췌</b> 관망. 대표이사 주주서한(12/11)은 &#x27;기술이전 임박&#x27;을 공식 확인한 문서가 아니라 릴리 &#x27;독자기술&#x27; 쇼크(12/8~9, 장중 -30%) 뒤 투자심리 진화용 서한이다. 적자·현금소진·EB 풋옵션 오버행이 깔린 전형적 바이너리 촉매주로, 전 MA선 아래 하락추세·컨센 부재 상태라 지금 추격 진입은 부적합. 눌림 관심구간 62,000원, 1차 목표 88,000원(손익비 1:2.9, 현재가 기준 1:1.0), 손절 53,000원. 선물은 유동성 미달(명목 5.2억/일)로 레버리지 부적합. ⓪ 실전 기준 (scorecard.py --brief 2026-12-11 일봉 · 표본 565건) • 시장 국면: 하락(KOSPI 5,064 &lt; 20일선 …</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(결정카드): 관망</span><h1>펩트론(087010)</h1>
+<div class="meta">📊 benine · 2026-12-12 08:14 · 코드 087010</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (KIS 12-12 08:14)</div><div class="kpi-v">70,600원</div></div><div class="kpi"><div class="kpi-l">시총</div><div class="kpi-v">1.6조</div></div><div class="kpi"><div class="kpi-l">PBR (후행)</div><div class="kpi-v">10.78</div></div><div class="kpi"><div class="kpi-l">손익비(진입가)</div><div class="kpi-v">1:2.89</div></div><div class="kpi"><div class="kpi-l">손익비(현재가)</div><div class="kpi-v">1:0.99</div></div><div class="kpi"><div class="kpi-l">목표가</div><div class="kpi-v">88,000원</div></div></div><div class="decision"><span class="dc fut-y">⚡ 선물 有 · 레버리지 가능</span><span class="dc">진입 62,000원 (60,000~63,000 눌림 도달 시 지정가, 관심 관점 참고 — 하락추세라 판정은 관망)</span><span class="dc dn">손절 53,000원</span><span class="dc up">목표 88,000원</span><span class="dc">손익비 진입 1:2.89 · 현재가 1:0.99</span><span class="dc">기간 스윙 4~10주</span><span class="dc-src">결정카드</span></div><div class="dc-l">📅 촉매: 2027-02 4Q26 실적(법정기한 03-31) · 기술이전/루프원 수출계약 공시(날짜 미정) · 2027-08-05 EB 풋옵션 개시</div><div class="dc-l">🛑 반증: 2027-02 발표 4Q26 분기 매출&lt;10억 &amp; 영업손실&gt;-80억 &amp; 계약 미발표 시 폐기 / 종가 53,000원 이탈 시 전량 정리 / 릴리 공동연구 종료·EB 조기상환 청구 공시 시 즉시 회피</div></div>
+
+<div class="body"><p>🚀 정밀 리서치 — 펩트론(087010) ※선물 有</p>
+<p>📌 한줄 결론: 관망. 대표이사 주주서한(12/11)은 &#x27;기술이전 임박&#x27;을 공식 확인한 문서가 아니라 릴리 &#x27;독자기술&#x27; 쇼크(12/8~9, 장중 <span class="down">-30%</span>) 뒤 투자심리 진화용 서한이다. 적자·현금소진·EB 풋옵션 오버행이 깔린 전형적 바이너리 촉매주로, 전 MA선 아래 하락추세·컨센 부재 상태라 지금 추격 진입은 부적합. 눌림 관심구간 62,000원, 1차 목표 88,000원(손익비 1:2.9, 현재가 기준 1:1.0), 손절 53,000원. 선물은 유동성 미달(명목 5.2억/일)로 레버리지 부적합.</p>
+<p>⓪ 실전 기준 (scorecard.py --brief 2026-12-11 일봉 · 표본 565건)</p>
+<ul>
+<li>시장 국면: 하락(KOSPI 5,064 &lt; 20일선 5,101 &lt; 60일선 5,759 · 20일 <span class="down">-4.3%</span>) → R5 &#x27;매수&#x27; 판정 불가</li>
+<li>종목 일중 변동폭(14일) 9.5% → 손절 하한 = 진입 상단에서 14.2%(1.5배) 이상 [현재가 70,600 기준 60,546원 이하] · 60일 베타 0.75(KOSDAQ) · 20일 평균 거래대금 196억 · 직전 20일 <span class="down">-19.8%</span> · 60일 고점 대비 <span class="down">-56.4%</span></li>
+<li>1회 손실예산: 자산의 0.5%(변동성 레짐 &#x27;고변동&#x27;, RV20 57% 상위 92%)</li>
+<li>최근 카드 사후 실적(발행 09-09~12-11, 20거래일): 구간 지정가 목표 먼저 14% / 손절 먼저 81% · 지수 대비 32%/41% · 하락 국면 발행분 구간 지정가 15%/80% · 시나리오 Bear가 이하 실제 44%</li>
+<li>직전 카드: 없음</li>
+<li>선물매도 점검(S0~S2): S0 선물 有(A3H701)이나 유동성 미달(명목 5.2억&lt;20억) / S1 하락 국면 통과 / S2 현재가 70,600 &lt; 60일선 102,327(<span class="down">-31%</span>) 통과 · 숏 기저율 손익비1.5 절대 목표63%/손절35%·지수대비 35%/40% · 근거 F3 해당없음·A3 해당(20·60일선 모두 아래, 60일선 하락)</li>
+</ul>
+<p>① 포착 신호 (트리거: 비나인 블로그 &#x27;대표이사 주주서한 포인트 짚기&#x27;, 2026-12-11)</p>
+<ul>
+<li>회전율: 20일 평균 거래대금 196억 / 시총 16,462억 ≈ 1.2%/일 — 급등 아닌 급락 국면의 고회전(12/9 장중 <span class="down">-30%</span>) [실측: enrich.py 2026-12-11]</li>
+<li>추세: MA 역배열(현재가 70,600 &lt; MA5 73,860 &lt; MA20 85,820 &lt; MA60 103,137) / 5일 <span class="down">-21.8%</span> · 20일 <span class="down">-23.8%</span> · 60일 <span class="down">-49.2%</span> · 52주고 359,000 대비 <span class="down">-80.3%</span>, 52주저 59,600 대비 <span class="up">+18.5%</span> — 전형적 급락 후 저점권, 추세는 여전히 하락</li>
+</ul>
+<p>② 사업·급락사유</p>
+<ul>
+<li>주력: 펩타이드 공학 + 약효지속화 원천기술(독자 SmartDepot 플랫폼) 기반 약효지속성 의약품. 상업화 1호 = 월1회 지속형 류프로렐린 주사제 루프원(LeupONE, 국내+멕시코 품목허가), GMP 대량생산시설 보유. [실측: DART 사업보고서 2025.12 접수 20260318001345]</li>
+<li>매출 구성(별도, 3Q26 누적 44.2억): 연구개발매출(기술평가 용역) 39.0%(17.3억) · 약효지속성의약품(루프원 등) 33.5%(14.8억) · 펩타이드소재 25.0%(11.0억) · 전문의약품 2.5%(1.1억) [실측: 분기보고서 2026.09 접수 20261116001246]</li>
+<li>급락사유(검증): 12/7 프리마켓 <span class="down">-22%</span>, 12/8~9 &#x27;릴리가 자체 장기지속형(독자) 기술을 언급 → 펩트론 기술수출 기대 흔들림&#x27;으로 장중 <span class="down">-30%</span> 폭락 [인용: 한국경제 2026-12-09 &#x27;우리 기술 필요 없다고?…장중 30% 폭락&#x27;, 팜이데일리 2026-12-08 &#x27;릴리 한마디에 흔들린 K바이오&#x27;]. 2년 공동연구 상대가 릴리로 추정되나 회사 공식 확인은 미확인.</li>
+<li>트리거 서한(사실 vs 기대 구분):</li>
+<li>[사실, 회사] 11월 글로벌 제약사 페링(Ferring)과 스마트데포 기술평가 계약 체결(평가 단계, 상업화 계약 아님). 루프원 국내+멕시코 품목허가 완료, 첫 해외 수출계약 &#x27;추진 중&#x27;.</li>
+<li>[회사 표현] 후속 상업화 계약은 &quot;현재까지&quot; 미체결, &quot;양사 의사결정 중&quot;, &quot;일부 기업들과 구체적 협력방안 논의 진전&quot;. → 체결을 공식 확정한 문장은 없음.</li>
+<li>[블로거 추론, 투자권유 아님] &quot;언제 기술이전이 나와도 이상하지 않음&quot;, &quot;루프원도 판권계약 체결 추진&quot;. = 개인 해석. 서한은 쇼크 뒤 진화 성격이 강함.</li>
+</ul>
+<p>③ 실적 (DART 별도 실측 — 펩트론은 연결재무제표 미작성, 전부 별도)</p>
+<p><img src="https://kkkfnf.github.io/report-hub/assets/benine-087010-price-trend.png" alt="주가·지수 추이" loading="lazy" style="max-width:100%;height:auto;display:block;margin:12px auto;border:1px solid #223;border-radius:8px"></p>
+<ul>
+<li>연간(별도): 2023 매출 33.4억/영업익 -158.8억/순손실 -159.2억 → 2024 31.5억/-165.3억/-220.3억 → 2025 56.3억/-212.6억/-138.2억. 매출은 영세(50억 안팎), 영업손실 매년 -150~-210억 지속. [실측: finstate 11011]</li>
+<li>분기(별도 2026): 1Q 매출 19.7억/영업익 -57.8억 → 2Q단독 14.5억/-79.5억 → 3Q단독 10.1억/-69.9억·순손실 -93.1억. 3Q 누적 매출 44.2억(YoY <span class="down">-4.8%</span> vs 3Q25 46.5억)/영업손실 -207.2억(YoY 확대, 3Q25 -155.7억). 매출은 분기마다 축소(19.7→14.5→10.1억), 적자 폭 YoY 확대. [검산: 1Q<span class="up">+2</span>Q단독<span class="up">+3</span>Q단독 = 44.2억 = 3Q누적 ✓]</li>
+<li>재무건전성(3Q26 별도): 자산 1,597.7억 / 자본 1,209.4억 / 부채 388.3억 → 부채비율 32.1%(양호). 단 현금및현금성 126.9억 + 단기금융상품 123.3억 = 가용현금 약 250억. 당기 단기금융상품 485억 감소(현금화)로 운영자금 충당 — 현금소진 진행. 연 영업손실 ~200억 감안 시 자체 런웨이 약 1년. [실측: fnlttSinglAcntAll OFS 2026 3Q]</li>
+<li>★EB 오버행(R9): 10회차 무보증 사모 교환사채 권면 241.77억, 교환가 326,895원(현재가 대비 깊은 OTM → 신주/자사주 희석 사실상 無), 표면·만기이자 0%, 만기 2030-08-05. 단 풋옵션(조기상환청구) 2027-08-05부터 매 3개월 → 주가가 교환가를 한참 밑도는 현 상황이면 2027-08부터 241.77억 현금상환 압력. 그래서 비유동부채 299.6억이 유동부채로 재분류(유동부채 70억→338.7억). 가용현금 250억 vs EB 풋 241.77억 + 연 소진 200억 → 2027년 중 자본조달(유증·사채) 가능성 高. [실측: 주요사항보고서(교환사채권발행결정) 접수 20250728000296]</li>
+</ul>
+<ul>
+<li>시점별 밸류에이션·RS (hist_valuation.py 실측, 벤치마크 KOSDAQ):</li>
+<li>2022년: 평균 8,879원 · PBR 3.45배 · RS <span class="up">+4.1%</span>p</li>
+<li>2023년: 19,086원 · PBR 10.87배 · RS <span class="up">+416.4%</span>p</li>
+<li>2024년: 51,977원 · PBR 7.12배 · RS <span class="up">+205.2%</span>p</li>
+<li>2025년: 210,971원 · PBR 34.52배 · RS <span class="up">+119.5%</span>p</li>
+<li>2026 1Q: 276,288원 · PBR 47.2배 · RS <span class="up">+7.5%</span>p</li>
+<li>2026 2Q: 253,436원 · PBR 45.48배 · RS <span class="down">-22.2%</span>p</li>
+<li>2026 3Q: 155,292원 · PBR 29.83배 · RS <span class="down">-19.6%</span>p</li>
+<li>2026 4Q: 93,870원 · PBR n/a · RS <span class="down">-29.0%</span>p</li>
+</ul>
+<p>한줄 해석: 적자라 PER 전구간 n/a → PBR이 주 밸류지표. 2025~1Q26 PBR 34~47배의 극단적 re-rating(기술이전 기대) 후 2026 내내 디레이팅(47배→현재 10.78배). RS는 2026 2Q부터 지수 대비 매분기 큰 열위(-22·-20·<span class="down">-29%</span>p) — 시장을 추세적으로 지고 있음. 멀티플·RS 모두 기대감 되감기 국면.</p>
+<p>④ 미래실적·컨센서스</p>
+<ul>
+<li>증권사 컨센서스: 미확인(4소스 시도 — stockeasy 403·naver 추정치 없음·fnguide FY없음·한경 12개월 0건). 최근 6개월 목표가 제시 리포트 없음. → 커버리지 공백 종목(기관 추정 부재).</li>
+<li>자체 추정(루프원+소재+기술평가 런레이트): 2026E 매출 55~60억(3Q 누적 44.2억 ×4/3 ≈ 59억) [추정: 누적 연율화], 영업손실 -270~-290억(3Q 누적 -207억 ×4/3) [추정]. 흑자전환 가시성 없음 — 밸류는 전적으로 ⑧ 기술이전/수출계약 옵션가치에 의존.</li>
+<li>달성 가능성: 영업손실 지속은 達 가능성 高(확정적 적자). 기술이전 계약 업프론트/마일스톤 발생 가능성은 中→低(릴리 독자기술 변수·&#x27;양사 의사결정 중&#x27; 표현으로 시점 불투명). 달성가능성 판정 = 低(상업화 계약 기준).</li>
+</ul>
+<p>⑤ 밸류에이션·목표가</p>
+<ul>
+<li>현 PBR 10.78배(BPS 6,550) · PER n/a(적자) · 시총 16,462억. 자기 과거밴드(2022 3.45배 ~ 2026 1Q 47배)의 하단 1/3 수준이나, 바이오 적자기업 절대값으로는 여전히 높음(순자산 1,209억의 13.6배 시총).</li>
+<li>목표가 성격: rNPV/옵션형. 실적 기반 적정주가 산출 불가(적자). 가격은 ①기술이전 계약 현실화 여부 ②루프원 수출계약 ③릴리 공동연구 지속 여부의 바이너리 함수.</li>
+<li>Bull(재평가): 기술이전 업프론트 공시 → MA60(103,000)~PBR 15배(≈98,000) 회복. 1차 목표 88,000(MA20), 2차 103,000(MA60). [추정: 멀티플 회귀]</li>
+<li>Bear(논지 폐기): 릴리 공동연구 종료/계약 무산 + EB 풋 현금압박 → PBR 7배(2024밴드)×BPS 6,550 ≈ 45,850, 라운드 48,000. [추정: PBR 7배×BPS]</li>
+<li>증권사 목표가: 병기 불가(컨센 미확인).</li>
+</ul>
+<p>⑥ 진입전략·손익비 (선물 有)</p>
+<ul>
+<li>지지/저항: 지지 68,300(20일 저가)·59,600(52주저)·53,000(심리) / 저항 85,820(MA20)·99,500(20일 고가)·103,137(MA60). 현재 52주저 <span class="up">+18.5%</span>, 전 이평선 아래 하락추세 지속.</li>
+<li>손익비(진입 상단 62,000 기준): 상승여력 (88,000-62,000)/62,000 = 41.9% ÷ 하락폭 (62,000-53,000)/62,000 = 14.5% = 1:2.9 / 현재가 70,600 기준 상승여력 24.6% ÷ 하락폭 24.9% = 1:1.0 / 손익분기 승률 26%(=1÷(1<span class="up">+2.9</span>)) vs 최근 실제 16%(지수 대비 36%, 브리프). → 현재가 기준 손익비 1:1.0에 불과, 요구승률(26%)도 실제(16%) 상회 → 지금 추격은 부적합.</li>
+<li>손절: 53,000원 = 진입 상단 62,000 대비 <span class="down">-14.5%</span> = 일중 변동폭 9.5%의 1.5배(하한 충족). 52주저 59,600 아래 심리레벨.</li>
+<li>진입 조건: 지정가형 — 60,000~63,000원 눌림 도달 시 1/3 분할(관심). 반등해 오르면: 88,000원 종가 돌파(MA20 회복) 확인 시 추격 진입(손절 80,000), 그 전엔 추격 안 함. ※하락 국면이라 판정은 &#x27;관망&#x27;, 위 구간은 관심 관점 참고치.</li>
+<li>선물(futures_quote.py 실측): 사용 월물 A3H701 · 최종거래일 2027-01-14(만기까지 24거래일) / 선물가 68,500원 · 베이시스 -2,100원(<span class="down">-2.97%</span>, 콘탱고 아닌 백워데이션) · 이론가 68,319 괴리 <span class="up">+0.26%</span> / 20일 평균 명목 거래대금 5.2억·1일 체결 상한 0.5억 / 유동성 판정 미달(명목&lt;20억·스프레드 0.58%&gt;0.5%) / 증거금률 미확인. → 선물 레버리지 스윙 부적합(체결·슬리피지 위험), 매매는 현물 권장.</li>
+<li>선물매도 점검(선물 有 필수 한 줄): 해당 없음 — S0 유동성 미달(명목 5.2억&lt;20억) + S3 근거 부족(사실기반 F 0개, 보조 A3만 충족, 외국인 20일 <span class="up">+198.8</span>억으로 A2 미해당) + 스퀴즈 &#x27;높음&#x27;(공매도 20일 평균 20.81%). 선물매도 카드 쓰지 않음.</li>
+</ul>
+<p>⑧ 산업·제품 바텀업 실적 모델 (약효지속형 플랫폼·루프원) ※ 펩트론은 물량×단가형 제조업이 아니라 플랫폼 기술이전·수출계약형 바이오. 바텀업은 ⒜ 실체 매출(루프원·소재·기술평가) ⒝ 촉매 옵션(기술이전·수출) 2트랙으로 분해.</p>
+<p>9-1 제품 분해(별도, 3Q26 누적 44.2억): 연구개발매출 17.3억(39%)·약효지속성의약품(루프원 등) 14.8억(33.5%)·펩타이드소재 11.0억(25%)·전문의약품 1.1억(2.5%) [실측: 분기보고서 접수 20261116001246] 9-2 고객: 기술평가 용역 매출의 상대 = 페링(11월 계약)·복수 글로벌 제약사(미공개)·2년 공동연구 상대(릴리 추정, 미확인). 루프원 = 국내 판매 + 멕시코 허가처. 고객명·비중 대부분 미공개. 9-3 시장(TAM): GLP-1/펩타이드 지속형 주사제 글로벌 시장은 고성장(비만·당뇨 중심)이나 &#x27;월1회 이상 초장기지속형&#x27; 세그먼트의 TAM·점유율은 출처 2개 교차 미확보 → 미확인. &quot;국내 유일 스마트데포&quot;식 정성주장은 경쟁 CAPA·점유율 숫자로 뒷받침 불가 → 미확인 처리. 9-4 단가: 펩타이드소재 수출단가 2023 $1,767 → 2024 $1,731 → 2025 $2,749(천원 기준) 등 변동. 소재는 영세매출이라 밸류 영향 제한적. 9-5 CAPA: GMP 대량생산시설 보유(상업화 생산능력 확보 주장). 구체 CAPA·가동률 수치 사업보고서 정형표 미확인. 9-7 바텀업/촉매 시나리오 (FY27 기준, 전부 [추정]):</p>
+<ul>
+<li>Bear: 기술이전·수출계약 모두 무산, 실체매출만 55~60억, 영업손실 -250~-280억 지속, EB 풋 현금압박 → 자본조달. 가격 48,000.</li>
+<li>Base: 루프원 1~2개국 수출계약(소규모 업프론트+로열티), 기술이전은 평가단계 지속·미체결. 매출 70~90억, 손실 지속. 가격 62,000~75,000(현 레인지).</li>
+<li>Bull: 스마트데포 기술이전 본계약(업프론트 수백억~+마일스톤) → 손실 상쇄·재평가. 가격 88,000~103,000+.</li>
+<li>결론 문장(반증 임계): &quot;기술이전 본계약(업프론트 매출 인식) 공시 시 논지 유지·재평가. 반대로 2027-02 발표 4Q26 실적에서 기술평가·수출 계약 없이 분기 매출 &lt; 10억·영업손실 &gt; -80억 확대면 현금소진 가속으로 논지 폐기.&quot; 이 임계를 결정카드 &#x27;반증:&#x27;에 동일 기재.</li>
+</ul>
+<p>9-8 미확인: TAM·점유율·경쟁 CAPA·정확한 영업CF·기술이전 상대·딜 규모 — 전부 미확인(IR 문의·차기 사업보고서 필요).</p>
+<p>⑦ 촉매·반증·이벤트 대응</p>
+<ul>
+<li>촉매 캘린더(날짜 확정): 2027-02 중 4Q26/2026 사업보고서 실적(법정기한 2027-03-31 이전) · 2027-01-14 1월물 선물 최종거래일 · 2027-08-05 EB 풋옵션 개시(현금상환 리스크 현실화 시점). 기술이전·수출계약은 날짜 미정(IR상 &#x27;추진 중&#x27;).</li>
+<li>반증 조건 3개(수치→행동):</li>
+</ul>
+<p>1) 2027-02 발표 4Q26 분기 매출 &lt; 10억 &amp; 영업손실 &gt; -80억이고 기술이전/수출계약 미발표 → 논지 폐기·관심 철회. 2) 종가 53,000원 이탈 → 바닥 논지 폐기, 잔여 전량 정리. 3) 릴리 공동연구 공식 종료 또는 EB 조기상환 청구(241.77억) 공시 → 즉시 회피.</p>
+<ul>
+<li>이벤트 매트릭스: [기술이전 발표] × [갭상승] → 88,000 돌파 확인 후 추격 / [무소식 지속] × [보합] → 62,000 눌림만 소량 관심 / [릴리 종료·EB 풋] × [갭하락] → 진입 금지·회피.</li>
+<li>확률가중 시나리오(브리프 기저율 Bear 실제 44% 출발):</li>
+<li>Bear 48%(기저 44% → <span class="up">+4%</span>p, 근거: 릴리 변수+EB 풋+하락추세): 가격 48,000.</li>
+<li>Base 35%: 가격 62,000~70,000(현 레인지 지속).</li>
+<li>Bull 17%(기저 Base이상 실제 19%보다 보수): 가격 88,000~103,000.</li>
+</ul>
+<p>기대수익률 (i)시나리오 가격 기준(현재가 70,600 대비): 0.48×(<span class="down">-32%</span>)<span class="up">+0.35</span>×(<span class="down">-6%</span>)<span class="up">+0.17</span>×(<span class="up">+35%</span>) = <span class="down">-15.5%</span>+(<span class="down">-2.1%</span>)+(<span class="up">+5.9%</span>) = <span class="down">-11.7%</span>. (ii)손절 적용(진입 62,000·브리프 기저율 구간지정가 목표 14%·손절 81%): 0.14×41.9% − 0.81×14.5% = <span class="up">+5.9%</span> − 11.7% = <span class="down">-5.8%</span>. → 두 기준 모두 음(-), 지금 진입 기대수익 마이너스.</p>
+<ul>
+<li>수급·유동성: 외국인 20일 <span class="up">+198.8</span>억·5일 <span class="up">+62.1</span>억(저가 매집) / 기관 20일 -77.6억·5일 -95.8억(이탈) / 개인 20일 -114.3억. 20일 평균 거래대금 196억 → 1일 체결 상한(ADV 10%) 19.6억. [실측: KIS·enrich.py]</li>
+<li>거래 제약·오버행(R9): 시장조치 지정/예고 미확인(KIS 경고·단기과열 플래그 별도 미표기) · 공매도 20일 평균 20.81%(당일 20.23%)로 매우 높음 → 숏 압력 상존. 미상환 EB 10회차 241.77억(교환가 326,895 OTM, 풋 2027-08-05~) = 현금상환형 오버행. 진행 중 유상증자 없음(확인: 주요사항보고 2023~2026 목록). 보호예수·최대주주 담보 미확인.</li>
+<li>컨센서스 방향(R10): 컨센 미확인 → 목표가에 컨센 EPS 미반영, PBR 밴드로 대체.</li>
+<li>포지션 사이징(자산 대비 %): 손실예산 0.5% ÷ 손절폭 14.5% = 3.4% / Bear 손실 한도(0.5%×3 ÷ Bear 하락폭 23%) = 6.6% / 집중상한 50% / 이벤트 전 상한 25% → 최소값 자산의 3.4%. (금액·주식수 금지)</li>
+</ul>
+<p>⚠️ 리서치 참고용, 매수/매도 강요 아님. 블로거·회사 서한의 &#x27;기술이전 임박&#x27;은 미확정 기대감(개인 추론 포함)이며 상업화 계약은 미체결. 증권사 추정 미확인, 실측 못한 값은 &#x27;미확인&#x27;. [미확인 목록] 기술이전 상대·딜 규모 / TAM·점유율·경쟁 CAPA / 정확한 영업현금흐름·CAPA·가동률 / 증권사 컨센·목표가 / 시장조치·보호예수·최대주주 담보 / 릴리 공동연구 지속 여부 [출처 목록] DART 사업보고서 2025.12(20260318001345)·분기보고서 2026.09(20261116001246)·교환사채발행결정(20250728000296)·fnlttSinglAcntAll OFS 2026 3Q / enrich.py·futures_quote.py·scorecard.py 2026-12-11 / 한국경제 2026-12-09·팜이데일리 2026-12-08·데일리메디 2026-12-10 / 비나인 블로그 2026-12-11 [검산] 1Q<span class="up">+2</span>Q단독<span class="up">+3</span>Q단독=44.2억=3Q누적 ✓ / 손익비 산식 헤더·본문 1:2.9(구간)·1:1.0(현재가) 일치 / 시나리오 확률합 48<span class="up">+35</span><span class="up">+17</span>=100% ✓ / 전부 별도(연결 미작성) 라벨 ✓</p>
+<p>&lt;!-- hub:enrich:begin --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-12 08:14 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 70,600원 (<span class="up">+3.4%</span>) · 시총 1.65조 · 5일 <span class="down">-21.8%</span> / 20일 <span class="down">-23.8%</span> / 60일 <span class="down">-49.2%</span></li>
+<li>MA5 73,860원 / MA20 85,820원 / MA60 103,137원 → MA20 이격 <span class="down">-17.7%</span> · MA60 이격 <span class="down">-31.5%</span></li>
+<li>52주 고 359,000원 / 저 59,600원 → 고점 대비 <span class="down">-80.3%</span> · 20일 고 99,500원 / 저 68,300원</li>
+<li>후행 PER -70.6 / PBR 10.78 (EPS -1,000원 · BPS 6,550원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 192.0억 (5일 347.6억)</li>
+<li>외국인 순매수 5일 62.1억 / 20일 198.8억 · 기관 5일 -95.8억 / 20일 -77.6억 · 개인 20일 -114.3억</li>
+<li>개별주식선물: ⚡ 상장 (A3H701) → 레버리지 가능</li>
+<li>공매도 비중: 당일 20.23% (공매도 48,447주 · 33.2억) · 5일 평균 15.04% / 20일 평균 20.81% → 감소 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 45.78% (11/16) · 판정: 공매도 압력 높음(20일 평균 5%↑) · 잔고는 KIS 미제공(거래량 비중 기준, 44영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 88,000원 (<span class="up">+24.6%</span>) ÷ 하방 53,000원 (−24.9%) = <strong>1:0.99</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 24.9% = <strong>자산의 2.0%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 2.0%</strong></li>
+<li>유동성 참고: 20일 ADV 192.0억 · 1일 소화 한도는 ADV의 10%(19.20억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 24.9% · ATR14 7,836원 (손절폭/ATR 2.2배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 24.9% = ATR14 × 2.2배 → <strong>느슨(⚠️ 3×ATR 초과 또는 12%↑)</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 58,846원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:1.48</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p class="note">출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</p>
+<p>&lt;!-- hub:enrich:end --&gt;</p>
+<p><span id="card-087010"></span>📋 결정카드 — 펩트론(087010) 판정: 관망 선물: 有 현재가: 70,600원 진입: 62,000원 (60,000~63,000 눌림 도달 시 지정가, 관심 관점 참고 — 하락추세라 판정은 관망) 손절: 53,000원 목표: 1차 88,000원 (2차 103,000원) 손익비: 1:2.9 기간: 스윙 4~10주 촉매: 2027-02 4Q26 실적(법정기한 03-31) · 기술이전/루프원 수출계약 공시(날짜 미정) · 2027-08-05 EB 풋옵션 개시 반증: 2027-02 발표 4Q26 분기 매출&lt;10억 &amp; 영업손실&gt;-80억 &amp; 계약 미발표 시 폐기 / 종가 53,000원 이탈 시 전량 정리 / 릴리 공동연구 종료·EB 조기상환 청구 공시 시 즉시 회피 지수조건: KOSPI 20일선 회복 후 요구승률: 26% (=1÷(1<span class="up">+2.9</span>)) vs 최근 실제 16%(지수 대비 36%) 직전카드: 없음 검증: ✅4 ⚠️2 ❌0 | 손절 거리 1.5배 · 손익비 1:2.9(구간 상단)/1:1.0(현재가) · 요구 승률 26% vs 최근 16% · 비중 상한 3.4%</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
