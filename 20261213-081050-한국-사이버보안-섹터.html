@@ -1,0 +1,327 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>안랩(053800) · 한국 사이버보안 섹터 — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261213-081050-한국-사이버보안-섹터.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-avoid">⚪ 관망 · 회피 ⓘ</span><span class="tip"><div class="tp-h">⚪ 관망 · 회피 — 판정 방식: 결정카드(에이전트 명시)</div><div class="tp-r"><b>기준</b> 결론에 &#x27;매력 낮음/없음·회피&#x27;가 있거나, &#x27;진입 부적합·관망&#x27;이면서 대안 진입 구간이 전혀 없는 경우. = 진입 부적합.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 관망 · 손익비 1:1.55</div><div class="tp-c"><b>결론 발췌</b> 테마는 &#x27;실체 있는&#x27; 구조적 사이클(과징금·예산·의무공시 전부 사실 확인). 그러나 11종목 전부가 20거래일 +40~118%·MA60 대비 +18~118% 폭등한 블로우오프 구간이고, 지금은 하락 국면(KOSPI 20일선 아래)이다 → 섹터 전체 추격 금지·관망. 대표주 안랩(053800)·지니언스(263860) 모두 눌림(MA20~MA60) 되돌림 전까지 &#x27;관망&#x27;, 섹터 손익비는 추격 시 1:0.2~0.3(현재가)로 &#x27;진입 부적합&#x27;. ⚠️ 본 리포트는 비나인 블로그 글(참고용·블로거 의견)을 출발점으로 한 리서치이며 매수·매도 강요가 아니다. 증권사/블로거 추정치는 &#x27;추정&#x27;으로 표기했고 실측 못한 값은 &#x27;미확인&#x27;으로 남겼다.</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(결정카드): 관망</span><h1>안랩(053800) · 한국 사이버보안 섹터</h1>
+<div class="meta">📊 benine · 2026-12-13 08:10 · 코드 053800</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (KIS 12-13 08:10)</div><div class="kpi-v">215,000원</div></div><div class="kpi"><div class="kpi-l">시총</div><div class="kpi-v">2.4조</div></div><div class="kpi"><div class="kpi-l">PER (후행)</div><div class="kpi-v">44.08</div></div><div class="kpi"><div class="kpi-l">PBR (후행)</div><div class="kpi-v">5.17</div></div><div class="kpi"><div class="kpi-l">손익비(진입가)</div><div class="kpi-v">1:1.55</div></div><div class="kpi"><div class="kpi-l">손익비(현재가)</div><div class="kpi-v">1:-0.17</div></div><div class="kpi"><div class="kpi-l">목표가</div><div class="kpi-v">200,000원</div></div></div><div class="decision"><span class="dc fut-n">현물만 · 선물 無</span><span class="dc">진입 150,000~160,000원 (MA20 되돌림 도달 시 지정가·분할 / 눌림 없이 오르면 추격 안 함)</span><span class="dc dn">손절 126,000원</span><span class="dc up">목표 200,000원</span><span class="dc">손익비 진입 1:1.55 · 현재가 1:-0.17 <span class="tt" tabindex="0"><span class="flag miss">⚠️ 본문 1:2</span><span class="tip"><div class="tp-h">본문 손익비와 계산 불일치</div><div class="tp-r">리포트 본문은 1:2로 적었지만 진입·손절·목표로 계산하면 1:1.55다. 허브는 계산값을 쓴다.</div></span></span></span><span class="dc">기간 스윙 4~8주 (조정 대기)</span><span class="dc-src">결정카드</span></div><div class="dc-l">📅 촉매: 4Q26 실적(2027-03 전후) · 2027.1 정보보호 의무공시 · 2027 예산 집행 1Q</div><div class="dc-l">🛑 반증: 4Q26 연결 영업이익 &lt; 150억이면 논지 약화·관망 / 종가 158,000(MA20) 이탈 시 추세 훼손</div></div>
+
+<div class="body"><p>🚀 정밀 리서치 — 한국 사이버보안 섹터 (비나인 &#x27;보안주 스터디&#x27; 기반) ※ 언급 11종목 전부 개별주식선물 미상장 → 현물 스윙 관점만. 선물매도 규칙(S0~S11) 해당 없음.</p>
+<p>📌 한줄 결론: 테마는 &#x27;실체 있는&#x27; 구조적 사이클(과징금·예산·의무공시 전부 사실 확인). 그러나 11종목 전부가 20거래일 <span class="up">+40</span>~118%·MA60 대비 <span class="up">+18</span>~118% 폭등한 블로우오프 구간이고, 지금은 하락 국면(KOSPI 20일선 아래)이다 → 섹터 전체 <strong>추격 금지·관망</strong>. 대표주 안랩(053800)·지니언스(263860) 모두 눌림(MA20~MA60) 되돌림 전까지 &#x27;관망&#x27;, 섹터 손익비는 추격 시 1:0.2~0.3(현재가)로 &#x27;진입 부적합&#x27;.</p>
+<p>⚠️ 본 리포트는 비나인 블로그 글(참고용·블로거 의견)을 출발점으로 한 리서치이며 매수·매도 강요가 아니다. 증권사/블로거 추정치는 &#x27;추정&#x27;으로 표기했고 실측 못한 값은 &#x27;미확인&#x27;으로 남겼다.</p>
+<hr>
+<p>Ⓐ 섹터 사실관계 검증 (기대감 vs 실체) ━━━━━━━━━━━━━━━━ 블로그 4대 논지를 교차검증한 결과 — <strong>대부분 실체 확인</strong>:</p>
+<ul>
+<li>침해사고 폭증: [인용: 한국경제 2026-12-01 &quot;쿠팡·SKT 등 과징금 폭탄에도 매일 3곳씩 털렸다&quot;, news.google 경유] — 침해 빈도 &#x27;하루 3건&#x27;급 실제 보도 다수. ✔실체</li>
+<li>과징금 구조적 급등: [인용: 더팩트 2026-11-30 &quot;쿠팡 유출 6,247억 과징금&quot;], [인용: 뉴스스페이스 2026-12-10 &quot;개인정보위 과징금 소송 1조 육박, 쿠팡·SKT 등 23건 중 7건이 96%&quot;] — 쿠팡 6,247억·SKT 다수 과징금 실제. ✔실체. 단, 기업들이 &#x27;과도하다&#x27;며 취소소송 1조 육박 → 과징금이 확정·납부로 이어질지는 소송 결과 변수(블로거 &quot;안 쓰면 더 내는 돈&quot; 논리는 방향은 맞으나 금액 확정성은 &#x27;미확인&#x27;).</li>
+<li>2027 예산·금융권 투자: [인용: 매일경제 2026-11-25 &quot;5대銀 보안예산 55% 증액&quot;], [인용: 보안뉴스 2026-12-08 &quot;행안부 2027 전산보안 294억 증액&quot;], [인용: 마켓잉크 2026-12-09 &quot;2027년 예산부터 보안 투자 본격화&quot;] — 공공·금융 예산 증액 방향 ✔실체. 단 블로그가 든 &#x27;민간 5,265억(<span class="up">+45%</span>)·AI보안 1,750억&#x27; 세부 수치는 원 출처(과기정통부/예산안) 직접 확인 못함 → [미확인: 세부 금액].</li>
+<li>2027.1 전상장사 정보보호 의무공시·PQC 전환 조기화: 방향성 뉴스는 있으나 시행령 확정·적용 범위는 이번 리서치에서 1차 출처 미확보 → [미확인].</li>
+</ul>
+<p>판정: <strong>테마의 펀더멘털 토대(사고·과징금·예산)는 루머가 아니라 사실.</strong> 다만 ①예산이 &#x27;매출&#x27;로 잡히는 시점은 공공 4분기 편중 구조상 지연되고 ②블로거 지적대로 과거 보안주는 &#x27;주가 2배에 매출 5~8% 증가&#x27;에 그친 전례가 있어, 지금 주가 폭등은 실적 선반영이 아니라 <strong>기대 선행(멀티플 재평가)</strong>이 핵심이다. 이 괴리가 본 리포트의 핵심 리스크.</p>
+<hr>
+<p>Ⓑ 밸류체인 Tier 분류 (실적베타 × 테마수혜강도, 전종목 현물) ━━━━━━━━━━━━━━━━ ⓪ 공통 전제 — 전부 20거래일 급등·MA 대비 극단적 이격. 현재가/MA60 괴리율 순:</p>
+<ul>
+<li>지니언스 263860 : 68,100원 (시총 6,183억) · MA60 31,191 → <strong><span class="up">+118%</span></strong> · NAC/EDR 1위</li>
+<li>파이오링크 170790 : 20,200원 (1,292억) · MA60 10,056 → <strong><span class="up">+101%</span></strong> · 웹방화벽·ADC</li>
+<li>이글루 067920 : 13,100원 (1,440억) · MA60 6,737 → <strong><span class="up">+94%</span></strong> · SIEM·관제(공공예산 직결)</li>
+<li>안랩 053800 : 215,000원 (23,922억) · MA60 111,767 → <strong><span class="up">+92%</span></strong> · 순수보안 최대·통합보안</li>
+<li>파수 150900 : 9,940원 (1,163억) · MA60 5,490 → <strong><span class="up">+81%</span></strong> · DRM 문서암호화</li>
+<li>엑스게이트 356680 : 28,900원 (8,249억) · MA60 17,394 → <strong><span class="up">+66%</span></strong> · 방화벽·UTM</li>
+<li>한국정보인증 053300 : 9,460원 (3,743억) · MA60 5,763 → <strong><span class="up">+64%</span></strong> · 인증서·OTP</li>
+<li>라온시큐어 042510 : 24,500원 (2,721억) · MA60 16,414 → <strong><span class="up">+49%</span></strong> · FIDO·DID 인증</li>
+<li>윈스 136540 : 17,100원 (2,100억) · MA60 12,050 → <strong><span class="up">+42%</span></strong> · IPS·DDoS</li>
+<li>아이씨티케이 456010 : 30,300원 (4,442억) · MA60 21,544 → <strong><span class="up">+41%</span></strong> · PUF 보안칩·양자암호</li>
+<li>모니터랩 434480 : 3,425원 (422억) · MA60 2,905 → <strong><span class="up">+18%</span></strong> · 클라우드 SSE(소형)</li>
+</ul>
+<p>[실측: KIS enrich.py 2026-12-11 일봉 종가·MA, 수집 2026-12-13]</p>
+<p>Tier1 (실적 뒷받침 + 섹터 대표성) — <strong>안랩 · 지니언스</strong> · 안랩: 순수보안 최대·흑자 지속·4Q 성수기·컨센 존재. 단 PER 54배로 극단 고평가. · 지니언스: 3Q26 OP <span class="up">+253%</span>·OPM 27%·컨센 상향 중. 단 Q3가 직전카드 반증임계 하회(&#x27;실적판정 shock&#x27;)<span class="up">+2</span>대주주/임원 전량매도. Tier2 (실적 있으나 성장베타 중): 윈스(공공 4분기 편중 수혜·IPS)·파이오링크·라온시큐어(FIDO/DID·디지털ID 정책)·이글루(SIEM·공공관제 직접) Tier3 (테마 선행·실적베타 약/확인필요): 아이씨티케이(PQC 조기화 최대 테마주이나 PUF칩 실적 미미)·파수(DRM)·한국정보인증(안정적이나 성장 제한)·모니터랩(초소형)</p>
+<p>👉 아래는 Tier1 2종만 6축 풀리포트. 나머지는 Ⓔ 요약표.</p>
+<hr>
+<p>【Tier1-①】 안랩 (053800) — 순수보안 최대, 그러나 PER 54배 ━━━━━━━━━━━━━━━━ ⓪ 실전 기준 [scorecard --brief 2026-12-11]</p>
+<ul>
+<li>시장 국면: <strong>하락(20일선 아래)</strong> — KOSPI 5,064 / 20일선 5,101 / 60일선 5,759 · 20일 <span class="down">-4.3%</span></li>
+<li>종목 변동성: 일중 변동폭(14일) 14.1% → 손절 하한 = 진입 상단에서 21.1%(1.5배) 이상 아래 · 60일 베타 0.62(KOSDAQ) · 20일 평균 거래대금 1,429억 · <strong>직전 20일 <span class="up">+103.8%</span></strong> · 60일 고점 대비 <span class="down">-5.9%</span></li>
+<li>1회 손실예산: 자산의 0.5%(고변동 레짐)</li>
+<li>최근 카드 사후 실적(565건): 발행일 종가 매수 목표28%/손절65% · 구간 지정가 목표14%/손절81% · 지수대비 목표32%/손절41% · <strong>하락국면 발행분 구간지정가 목표15%/손절80%</strong></li>
+<li>직전 카드 점검: ①2026-09-22 관심(70,800, 진입60,700~63,000/손절60,700/목표78,000)→목표 09-30 도달·이후 최고 228,500 ②2026-12-10 관망(213,500, 진입150,000~160,000/손절126,000/목표228,500)→진행중 ③이번에 달라진 사실: 없음(동일 구조 재확인). 실적판정 2026Q3 <strong>inline</strong>(OP 109, 반증임계 50 상회)·발표 11-13</li>
+<li>선물매도 점검: <strong>해당 없음(선물 無)</strong></li>
+</ul>
+<p>① 포착 신호</p>
+<ul>
+<li>현재 215,000원 · 시총 23,922억 · 20일 평균 거래대금 1,429억(유동성 충분)</li>
+<li>추세: MA5 202,700&lt;현재가, MA20 158,035, MA60 111,767 — 정배열이나 <strong>MA60 대비 <span class="up">+92%</span> 극단 이격</strong>. 3Q 저점 58,500→현재 215,000 약 3.7배. 과열 꼭지권.</li>
+</ul>
+<p>② 사업·급등사유</p>
+<ul>
+<li>사업: 통합보안(V3·TrusGuard·XDR·EPS)+보안관제+컨설팅. 보안솔루션/서비스 94.9%, 상품 5.1% [실측: 분기보고서 2026.09, 접수 20261113000391]. FY25 매출 2,677억 → 9M26 매출 2,098억.</li>
+<li>급등사유: 섹터 테마(과징금·예산·침해사고) + [인용: 밸류파인더 2026-12-07 &quot;4Q26 N2SF 수혜·AI 플랫폼 모멘텀, 3Q26 영업이익 <span class="up">+38.7%</span>&quot;], [인용: 한국투자 2026-11-23 &quot;2027년 주목 보안기업&quot;]. 실적 자체는 견조하나 주가 상승폭(<span class="up">+104%</span>)이 실적 개선폭(OP <span class="up">+38.7%</span>)을 크게 초과 → 멀티플 재평가가 주도.</li>
+</ul>
+<p>③ 실적 (DART 실측) + 시점별 멀티플·RS</p>
+<ul>
+<li>FY25 매출 2,677억 / 9M26 매출 2,098억(YoY 성장은 분기보고서 세부 미분해 — 제품별만 공시) [실측: 사업보고서 2025.12 접수 20260320000868 · 분기보고서 2026.09]</li>
+<li>사업부문: 보안솔루션·서비스 94.9% 단일 구조(제품별 단가는 &#x27;산정 어려움&#x27; 공시 → 바텀업 단가모델 제약).</li>
+<li>시점별 밸류에이션·RS [실측: hist_valuation.py]:</li>
+<li>2023년 평균 66,882 · PER 16.2배 · PBR 2.04 · RS <span class="down">-14.0%</span>p</li>
+<li>2024년 62,836 · PER 16.7 · PBR 1.53 · RS <span class="up">+18.9%</span>p</li>
+<li>2025년 67,106 · PER 11.7 · PBR 1.71 · RS <span class="down">-47.3%</span>p(시장 크게 언더퍼폼)</li>
+<li>2026 3Q 평균 58,500 · PER 46.0(연율화) · PBR 1.46 · RS <span class="up">+46.7%</span>p</li>
+<li>2026 4Q 평균 120,196 · <strong>RS <span class="up">+197.5%</span>p</strong>(주가수익률 <span class="up">+176.7%</span> vs 지수 <span class="down">-20.8%</span>)</li>
+</ul>
+<p>→ 한줄 해석: <strong>디레이팅(11~17배)에 머물던 멀티플이 4Q 들어 폭발적 re-rating.</strong> 현재가 215,000 기준 FY26E 순익 442억 → PER 약 54배, PBR 약 5.4배로 과거 밴드(11~17배/1.5~2.9배) 최상단을 한참 이탈. RS가 4분기에 시장을 <span class="up">+197%</span>p 초과 — 전형적 테마 블로우오프 신호(되돌림 리스크 큼).</p>
+<p>④ 미래실적·컨센서스 [실측: consensus.py naver+fnguide 2026-12-13, stockeasy 403 차단]</p>
+<ul>
+<li>FY26E 매출 3,048억 · OP 425억 · 순익 442억</li>
+<li>FY27E 매출 3,486억 · OP 588억 · 순익 584억</li>
+<li>4Q26E 매출 950억 · OP 243억 · 순익 231억</li>
+<li>증권사 목표가: <strong>없음(최근 6개월 NR 2건, 목표가 미제시)</strong> → &#x27;컨센 목표가 미확인&#x27;. 밸류파인더·한투 모두 Not Rated.</li>
+<li>달성가능성: 中. 4Q 성수기·공공예산 집행 편중으로 4Q OP 243억은 런레이트상 가능. 단 컨센 EPS 자체가 이미 PER 54배를 정당화 못함(실적은 맞혀도 밸류가 과도).</li>
+</ul>
+<p>⑤ 밸류에이션·목표가</p>
+<ul>
+<li>현 PER 54배(FY26E)·41배(FY27E) / PBR 5.4배 — peer 대비도, 자기 과거밴드(11~17배) 대비도 극단 고평가.</li>
+<li>자체 적정가 산식: FY27E 순익 584억 ÷ 약 1,112만주 ≈ EPS 5,250원. 보안 성장 프리미엄 반영 PER 25배(과거 상단 17배 + 사이클 프리미엄) × 5,250 = <strong>적정가 약 131,000원</strong> [추정]. 낙관적으로 PER 35배 적용해도 약 184,000원 → <strong>현재가 215,000은 FY27 기준으로도 상단 초과.</strong></li>
+<li>증권사 목표가 없어 병기 불가. 전고점 228,500이 심리적 저항.</li>
+</ul>
+<p>⑥ 진입전략·손익비 (현물 스윙)</p>
+<ul>
+<li>지지/저항: 저항 전고 228,500 / 지지 MA20 158,035·MA60 111,767. 52주 위치는 KIS 미확인(enrich 52주 null) — 다만 4Q 폭등으로 신고가권 추정.</li>
+<li>손익비(가상 진입 MA20 구간 150,000~160,000 상단 기준): 목표 228,500까지 <span class="up">+42.8%</span> ÷ 손절 126,000까지 <span class="down">-21.2%</span> = <strong>1:2.0</strong> / 현재가 215,000 기준 1:0.2(추격 부적합) / 손익분기 승률 33% vs 최근 실제(하락국면 구간지정가) 15% → <strong>승률 역부족, 진입 유보 근거</strong>.</li>
+<li>손절: 126,000원 = 진입 상단 160,000 대비 <span class="down">-21.2%</span> = 일중 변동폭의 1.5배(하한 충족).</li>
+<li>진입 조건: <strong>지정가형</strong> 150,000~160,000원(MA20 되돌림) 도달 시 분할. 눌림 없이 오르면 <strong>추격 안 함</strong>(현재가 추격은 손익비 1:0.2).</li>
+<li>선물 점검: 해당 없음(선물 無).</li>
+</ul>
+<p>⑦ 촉매·반증·시나리오</p>
+<ul>
+<li>촉매 캘린더: 2027.1 전상장사 정보보호 의무공시 시행(날짜·범위 미확정) / 4Q26 실적 발표(법정기한 2027-03 전후, 잠정 미정) / 2027 예산 집행 1Q~.</li>
+<li>반증 3개(수치→행동): ①4Q26 연결 영업이익 &lt; 150억이면 성수기 효과 실종·논지 약화, 전량 관망 ②종가 158,000(MA20) 이탈 시 추세 훼손 ③FY27 순익 컨센 584억 하향 시작 시 목표가 재산정.</li>
+<li>이벤트 매트릭스: 4Q실적 [쇼크&lt;150억→급등분 반납·관망 / 인라인 243억±→눌림 대기 / 서프&gt;280억→MA20 되돌림 시만 진입].</li>
+<li>확률가중 시나리오 [기저율 Bear 44% 출발]:</li>
+<li>Bear 45% · 108,000원(테마 냉각·급등분 반납, FY27 EPS 5,250×PER 20배 ≈ 105,000 [추정])</li>
+<li>Base 35% · 200,000원(고점권 눌림 후 횡보, PER 38배)</li>
+<li>Bull 20% · 260,000원(테마 지속·신고가, PER 50배 유지)</li>
+<li>기대수익(현재가 215,000 기준): 0.45×(<span class="down">-50%</span>)<span class="up">+0.35</span>×(<span class="down">-7%</span>)<span class="up">+0.20</span>×(<span class="up">+21%</span>) = <strong>-20.9%</strong> → 현재가 추격은 음(-)의 기대값.</li>
+<li>수급·거래제약: 20일 평균 거래대금 1,429억 → 1일 체결 상한(ADV 10%) 약 143억. 외국인·기관 20일 순매수 KIS 미확인. 시장조치·관리종목 지정 &#x27;미확인&#x27;(KIS 응답 필드 확인 불가), 오버행(CB/BW) &#x27;미확인&#x27;(주요사항보고서 미확인).</li>
+<li>컨센서스 방향: OP 컨센 FY26 425억·FY27 588억 — 상향/하향 추이 데이터 consensus 출력에 미표기 → &#x27;방향 미확인&#x27;.</li>
+<li>포지션 사이징: 손실예산 0.5% ÷ 손절폭 21.2% = 자산의 2.4%, Bear 손실한도 4.6%·집중 50%·이벤트전 25% 중 <strong>최소 2.4%</strong> (관망이므로 실제 진입은 조건 충족 시).</li>
+</ul>
+<hr>
+<p>【Tier1-②】 지니언스 (263860) — 실적 질 최고, 그러나 &#x27;논지 폐기&#x27; + 내부자 매도 ━━━━━━━━━━━━━━━━ ⓪ 실전 기준 [scorecard --brief 2026-12-11]</p>
+<ul>
+<li>시장 국면: 하락(20일선 아래) — 동일(KOSPI 5,064&lt;5,101&lt;5,759)</li>
+<li>종목 변동성: 일중 변동폭 14.9% → 손절 하한 22.3% · 60일 베타 0.60(KOSPI) · 20일 평균 거래대금 2,038억 · <strong>직전 20일 <span class="up">+96.0%</span></strong> · 60일 고점 대비 <span class="down">-11.1%</span></li>
+<li>1회 손실예산: 자산의 0.5%(고변동)</li>
+<li>직전 카드 점검: ①2026-11-18 관망(40,550, 진입23,500~25,500/손절19,200/목표33,500)→목표 11-19 도달·이후 최고 76,600 ②2026-12-10 관망(72,600, 진입45,000~48,000/손절37,000/목표76,600)→진행중 ③달라진 사실: 없음(동일 추격 경계)</li>
+<li><strong>실적판정 2026Q3 shock</strong>(OP 38, 직전카드 반증임계 45 하회) → R8: 직전 논지 폐기. 단 아래 ②의 나이스: 실제 시장 평가는 &#x27;서프라이즈&#x27;(아래 설명)</li>
+<li>선물매도 점검: 해당 없음(선물 無)</li>
+</ul>
+<p>① 포착 신호</p>
+<ul>
+<li>현재 68,100원 · 시총 6,183억 · 20일 평균 거래대금 2,038억(유동성 풍부)</li>
+<li>MA5 68,760≈현재가, MA20 48,408, MA60 31,191 — <strong>MA60 대비 <span class="up">+118%</span>, 섹터 최고 이격.</strong> 3Q 저점 대비 3배 이상.</li>
+</ul>
+<p>② 사업·급등사유</p>
+<ul>
+<li>사업: NAC(네트워크접근제어)·EDR 국내 1위. [인용: 밸류파인더 2026-12-07 &quot;국내 NAC·EDR 1위, 3Q26 OPM 27%, 3개 분기 누적이익 이미 전년 연간 초과&quot;], [인용: 유진투자 2026-11-16 &quot;3Q26 매출 138억·어닝서프라이즈&quot;], [인용: 유안타 2026-11-13 &quot;3Q26 매출 137.8억·OP 37.8억, YoY <span class="up">+32.2%</span>/<span class="up">+253.0%</span>&quot;], [인용: 한국투자 2026-11-13 &quot;영업이익 컨센 약 170% 상회&quot;].</li>
+<li><strong>중요 뉴트럴라이저</strong>: 브리프의 &#x27;shock&#x27;는 실제 실적 미스가 아니라 <strong>직전 카드가 설정한 반증임계(45억)가 공격적이었던 탓</strong>. 실제 3Q26 OP 37.8억은 컨센을 170% 상회한 서프라이즈. 즉 R8의 &#x27;논지 폐기&#x27;는 &#x27;직전 카드(임계 45억 설정)를 폐기&#x27;하는 것이지 회사 펀더멘털 훼손이 아니다. → 새 논지(사이클·컨센 상향)로 신규 카드 작성 가능하나, <strong>하락 국면 + 극단 이격</strong>으로 판정은 관망.</li>
+<li>⚠️악재 신호: [인용: 독립리서치-R 2026-12-07 &quot;2대주주/임원 4인 상승 중 전량 매도, 영업현금흐름 -7.1억&quot;] — 내부자 차익실현은 단기 고점 신호로 해석 가능(오버행성).</li>
+</ul>
+<p>③ 실적·컨센 [실측: consensus.py]</p>
+<ul>
+<li>FY26E 매출 582억·OP 122억·순익 118억·EPS 1,294 (PER 52.6배)</li>
+<li>FY27E 매출 696억·OP 152억·순익 150억·EPS 1,630 (PER 41.8배)</li>
+<li>FY28E 매출 816억·OP 188억·순익 194억·EPS 2,137 (PER 31.9배)</li>
+<li><strong>OP 컨센 상향 중</strong>: 현재 122억 ← 3M전 115 ← 6M전 109(1Y전 125). 방향성 긍정(안랩과 차별점).</li>
+<li>4Q26E 매출 195억·OP 41억·순익 37억.</li>
+<li>한줄 해석: 실적 질(OPM 27%, 컨센 상향)은 섹터 최고. 다만 PER 52배로 FY28E까지 기다려도 32배 — 밸류 부담은 안랩과 동일.</li>
+</ul>
+<p>④ 미래실적 달성가능성: 中~高. 3Q 서프라이즈·컨센 상향·AI보안 수요로 FY26 OP 122억 달성 가능성 높음. 단 목표가는 증권사 전부 NR(미제시) → &#x27;컨센 목표가 미확인&#x27;.</p>
+<p>⑤ 밸류에이션·목표가</p>
+<ul>
+<li>현 PER 52.6배(FY26)·41.8배(FY27) / 자체 적정가: FY27E EPS 1,630 × PER 25배(성장 프리미엄) = <strong>약 40,800원</strong> [추정], PER 35배 낙관 시 57,000원 → <strong>현재가 68,100은 FY27 기준으로도 고평가.</strong></li>
+<li>성장성(OP CAGR ~24%)은 안랩보다 우수해 프리미엄 정당화 여지는 더 크나, 현재가는 여전히 선반영 과도.</li>
+</ul>
+<p>⑥ 진입전략·손익비 (현물 스윙)</p>
+<ul>
+<li>지지/저항: 저항 전고 76,600 / 지지 MA20 48,408·MA60 31,191.</li>
+<li>손익비(가상 진입 45,000~48,000 상단 기준): 목표 76,600까지 <span class="up">+59.6%</span> ÷ 손절 37,000까지 <span class="down">-22.9%</span> = <strong>1:2.6</strong> / 현재가 68,100 기준 1:0.3(추격 부적합) / 손익분기 승률 28% vs 최근 실제 15% → 승률 역부족, 진입 유보.</li>
+<li>손절 37,000 = 진입 상단 48,000 대비 <span class="down">-22.9%</span> = 일중 변동폭 1.5배.</li>
+<li>진입 조건: <strong>지정가형</strong> 45,000~48,000(MA20 되돌림) 도달 시 분할. 눌림 없이 오르면 <strong>추격 안 함</strong>.</li>
+<li>선물 점검: 해당 없음(선물 無).</li>
+</ul>
+<p>⑦ 촉매·반증·시나리오</p>
+<ul>
+<li>촉매: 4Q26 실적(2027-02 전후, 잠정 미정) / 2027 예산 집행.</li>
+<li>반증 3개: ①4Q26 연결 영업이익 &lt; 30억이면 성장 둔화·논지 폐기·관망 ②종가 48,000(MA20) 이탈 시 추세 훼손 ③내부자 추가 매도 공시 시 비중 축소.</li>
+<li>확률가중 [기저율 Bear 44% 출발]:</li>
+<li>Bear 45% · 30,000원(테마 냉각·내부자매도 가세, FY27 EPS 1,630×PER 18배 ≈ 29,000 [추정])</li>
+<li>Base 35% · 65,000원(고점 눌림 횡보, PER 50배)</li>
+<li>Bull 20% · 90,000원(컨센 상향 지속·신고가)</li>
+<li>기대수익(현재가 68,100 기준): 0.45×(<span class="down">-56%</span>)<span class="up">+0.35</span>×(<span class="down">-5%</span>)<span class="up">+0.20</span>×(<span class="up">+32%</span>) = <strong>-20.6%</strong> → 추격 음의 기대값.</li>
+<li>수급·제약: 20일 평균 거래대금 2,038억 → 1일 체결 상한 약 204억. 외국인·기관 순매수 KIS 미확인. <strong>내부자(2대주주·임원4인) 전량매도 = 오버행성 악재 [인용: 독립리서치 2026-12-07]</strong>. 시장조치·관리종목 &#x27;미확인&#x27;. CB/BW &#x27;미확인&#x27;.</li>
+<li>포지션 사이징: 손실예산 0.5% ÷ 손절폭 22.9% = 자산의 2.2%(최소값).</li>
+</ul>
+<hr>
+<p>Ⓔ 나머지 9종 요약 (역할·실적·밸류 — 전부 현물, 추격 경계) ━━━━━━━━━━━━━━━━</p>
+<ul>
+<li>윈스(136540) 17,100원·시총2,100억: IPS·DDoS, 공공 4분기 편중 수혜 직접. 전통적 흑자·저PER 보안주. MA60 대비 <span class="up">+42%</span>(이격 상대적 완만) → 되돌림 시 Tier2 중 관심우선 후보. 컨센 실측 미확인.</li>
+<li>파이오링크(170790) 20,200원·1,292억: 웹방화벽·ADC. MA60 <span class="up">+101%</span> 과열. 소형.</li>
+<li>라온시큐어(042510) 24,500원·2,721억: FIDO·DID 인증, 모바일신분증 정책 수혜. MA60 <span class="up">+49%</span>.</li>
+<li>이글루(067920) 13,100원·1,440억: SIEM·보안관제, 공공예산 가장 직접 수혜. MA60 <span class="up">+94%</span> 과열.</li>
+<li>한국정보인증(053300) 9,460원·3,743억: 공인인증서·OTP. 안정적 캐시카우이나 성장베타 제한. MA60 <span class="up">+64%</span>.</li>
+<li>엑스게이트(356680) 28,900원·8,249억: 방화벽·UTM. 시총 급팽창(8,249억). MA60 <span class="up">+66%</span>.</li>
+<li>파수(150900) 9,940원·1,163억: DRM 문서암호화. MA60 <span class="up">+81%</span>.</li>
+<li>아이씨티케이(456010) 30,300원·4,442억: PUF 보안칩·양자내성암호. <strong>PQC 조기화(2035→2031) 최대 테마주</strong>이나 PUF칩 실적 아직 미미 → 기대 선행 Tier3. MA60 <span class="up">+41%</span>.</li>
+<li>모니터랩(434480) 3,425원·422억: 클라우드 SSE. 초소형(거래대금 17억)·유동성 빈약 → 스윙 부적합.</li>
+</ul>
+<p>[실측: KIS enrich.py 2026-12-11 · 개별 DART/컨센 미실측은 Tier1 외라 &#x27;미확인&#x27;]</p>
+<hr>
+<p>⚠️ 섹터 총평 (실전 인사이트) ━━━━━━━━━━━━━━━━ 1) 테마는 진짜다. 과징금·예산·사고 전부 사실 → 2027년 실적 모멘텀 자체는 유효. 2) 그러나 <strong>&#x27;좋은 회사&#x27;와 &#x27;좋은 주가&#x27;는 다르다.</strong> 11종목 전부 MA60 <span class="up">+40</span>~118% 폭등, PER 40~54배로 과거밴드 2~4배 재평가. 블로거 자신이 지적한 &#x27;주가 2배에 매출 5~8%&#x27; 괴리가 지금 정확히 재현 중. 3) 지금은 하락 국면(KOSPI&lt;20일선). 하락국면 발행 카드는 구간지정가로도 목표15%/손절80%. <strong>추격은 통계적 자살.</strong> 4) 실전 대응: 신규 추격 금지. 조정(MA20~MA60 되돌림) 확인 후 <strong>실적 질 우량주(안랩·지니언스·윈스)</strong> 위주로 분할 접근. 지수(KOSPI 20일선) 회복이 선행조건. 5) 가장 현실적 트리거: ①KOSPI 20일선 회복 ②개별종목 MA20 되돌림 후 지지 확인 — 둘 다 충족 전까지 관망.</p>
+<p>[미확인 목록] 민간 보안예산 5,265억·AI보안 1,750억 세부금액 / 의무공시·PQC 시행령 1차출처 / 안랩·지니언스 52주 고저·외국인기관 순매수(KIS) / 양사 시장조치·관리종목·CB/BW 오버행 / 증권사 목표가(양사 NR) / Tier2·3 개별 DART 재무·컨센 [출처 목록] 한국경제 2026-12-01 / 더팩트 2026-11-30 / 뉴스스페이스 2026-12-10 / 매일경제 2026-11-25 / 보안뉴스 2026-12-08 / 마켓잉크 2026-12-09 / 밸류파인더·유진·유안타·한투·독립리서치(fnguide 경유 2026-11~12) / DART 안랩 사업보고서 20260320000868·분기 20261113000391 / KIS enrich·hist_valuation·consensus 2026-12-13 [검산] 안랩 FY26E 순익442억÷1,112만주≈EPS3,975 → PER 215,000/3,975=54배 ✔ / 지니언스 PER 68,100/1,294=52.6배 ✔(컨센 일치) / 손익비 안랩 42.8÷21.2=2.0 ✔·지니언스 59.6÷22.9=2.6 ✔ / 시나리오 확률합 45<span class="up">+35</span><span class="up">+20</span>=100 ✔</p>
+<p>&lt;!-- hub:enrich:begin:053800 --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-13 08:10 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 215,000원 (<span class="up">+0.7%</span>) · 시총 2.39조 · 5일 <span class="up">+29.2%</span> / 20일 <span class="up">+92.1%</span> / 60일 <span class="up">+251.9%</span></li>
+<li>MA5 202,700원 / MA20 158,035원 / MA60 111,767원 → MA20 이격 <span class="up">+36.0%</span> · MA60 이격 <span class="up">+92.4%</span></li>
+<li>52주 고 228,500원 / 저 50,800원 → 고점 대비 <span class="down">-5.9%</span> · 20일 고 215,000원 / 저 102,000원</li>
+<li>후행 PER 44.08 / PBR 5.17 (EPS 4,878원 · BPS 41,556원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 1,420.4억 (5일 1,624.5억)</li>
+<li>외국인 순매수 5일 139.1억 / 20일 250.3억 · 기관 5일 61.5억 / 20일 209.0억 · 개인 20일 -498.6억</li>
+<li>개별주식선물: ❌ 미상장 → 현물만</li>
+<li>공매도 비중: 당일 1.79% (공매도 10,002주 · 22.0억) · 5일 평균 0.88% / 20일 평균 2.43% → 감소 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 10.98% (11/20) · 판정: 특이 없음 · 잔고는 KIS 미제공(거래량 비중 기준, 43영업일)</li>
+</ul>
+<p><strong>손익비</strong></p>
+<ul>
+<li>현재가 215,000원가 손절 126,000~목표 200,000 구간 밖 → 라인 재설정 필요</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 41.4% = <strong>자산의 1.2%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 1.2%</strong></li>
+<li>유동성 참고: 20일 ADV 1,420.4억 · 1일 소화 한도는 ADV의 10%(142.04억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 41.4% · ATR14 24,957원 (손절폭/ATR 3.6배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 41.4% = ATR14 × 3.6배 → <strong>느슨(⚠️ 3×ATR 초과 또는 12%↑)</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 177,564원</li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p><em>출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</em> &lt;!-- hub:enrich:end:053800 --&gt;</p>
+<p><span id="card-053800"></span>📋 결정카드 — 안랩(053800) 판정: 관망 선물: 無 현재가: 215,000원 진입: 150,000~160,000원 (MA20 되돌림 도달 시 지정가·분할 / 눌림 없이 오르면 추격 안 함) 손절: 126,000원 목표: 1차 200,000원 (2차 228,500원 전고점) 손익비: 1:2.0 (진입 상단 160,000 기준 목표 228,500 / 현재가 기준 1:0.2) 기간: 스윙 4~8주 (조정 대기) 촉매: 4Q26 실적(2027-03 전후) · 2027.1 정보보호 의무공시 · 2027 예산 집행 1Q 반증: 4Q26 연결 영업이익 &lt; 150억이면 논지 약화·관망 / 종가 158,000(MA20) 이탈 시 추세 훼손 지수조건: KOSPI 20일선 회복 후 (하락 국면 — R5) 요구승률: 33% (=1÷(1<span class="up">+2.0</span>)) vs 최근 실제 16%(지수대비 36%) → 역부족, 그래서 &#x27;관망&#x27; 직전카드: 2026-12-10 관망 → 진행 중(손절 유지) 검증: ✅5 ⚠️2 ❌0 | 손절 1.5배 · 손익비 1:2.0(상단)/1:0.2(현재가) · 요구승률33% vs 실제16% · 비중 상한 2.4%</p>
+<p>&lt;!-- hub:enrich:begin:263860 --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-13 08:10 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 68,100원 (<span class="down">-5.5%</span>) · 시총 6,183억 · 5일 <span class="up">+25.2%</span> / 20일 <span class="up">+98.5%</span> / 60일 <span class="up">+251.0%</span></li>
+<li>MA5 68,760원 / MA20 48,408원 / MA60 31,191원 → MA20 이격 <span class="up">+40.7%</span> · MA60 이격 <span class="up">+118.3%</span></li>
+<li>52주 고 76,600원 / 저 11,000원 → 고점 대비 <span class="down">-11.1%</span> · 20일 고 72,100원 / 저 34,400원</li>
+<li>후행 PER 82.45 / PBR 9.5 (EPS 826원 · BPS 7,171원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 2,024.8억 (5일 3,096.5억)</li>
+<li>외국인 순매수 5일 -118.8억 / 20일 -391.9억 · 기관 5일 188.0억 / 20일 418.8억 · 개인 20일 236.6억</li>
+<li>개별주식선물: ❌ 미상장 → 현물만</li>
+<li>공매도 비중: 당일 0.08% (공매도 1,033주 · 0.7억) · 5일 평균 0.04% / 20일 평균 0.06% → 감소 · 20일 평균 상회 연속 1일</li>
+<li>공매도 20일 최대 0.36% (11/24) · 판정: 특이 없음 · 잔고는 KIS 미제공(거래량 비중 기준, 43영업일)</li>
+</ul>
+<p><strong>손익비</strong></p>
+<ul>
+<li>현재가 68,100원가 손절 37,000~목표 65,000 구간 밖 → 라인 재설정 필요</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 45.7% = <strong>자산의 1.1%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 1.1%</strong></li>
+<li>유동성 참고: 20일 ADV 2,024.8억 · 1일 소화 한도는 ADV의 10%(202.48억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 45.7% · ATR14 7,943원 (손절폭/ATR 3.9배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 45.7% = ATR14 × 3.9배 → <strong>느슨(⚠️ 3×ATR 초과 또는 12%↑)</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 56,185원</li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p><em>출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</em> &lt;!-- hub:enrich:end:263860 --&gt;</p>
+<p><span id="card-263860"></span>📋 결정카드 — 지니언스(263860) 판정: 관망 선물: 無 현재가: 68,100원 진입: 45,000~48,000원 (MA20 되돌림 도달 시 지정가·분할 / 눌림 없이 오르면 추격 안 함) 손절: 37,000원 목표: 1차 65,000원 (2차 76,600원 전고점) 손익비: 1:2.6 (진입 상단 48,000 기준 목표 76,600 / 현재가 기준 1:0.3) 기간: 스윙 4~8주 (조정 대기) 촉매: 4Q26 실적(2027-02 전후) · 2027 예산 집행 반증: 4Q26 연결 영업이익 &lt; 30억이면 논지 폐기·관망 / 종가 48,000(MA20) 이탈 / 내부자 추가매도 공시 지수조건: KOSPI 20일선 회복 후 (하락 국면 — R5) 요구승률: 28% (=1÷(1<span class="up">+2.6</span>)) vs 최근 실제 16%(지수대비 36%) → 역부족, 그래서 &#x27;관망&#x27; 직전카드: 2026-12-10 관망 → 진행 중(손절 유지) · 참고: 2026Q3 직전카드 반증임계(45억) 하회로 &#x27;논지 폐기&#x27;, 단 실제 실적은 컨센 상회 서프라이즈 검증: ✅5 ⚠️2 ❌0 | 손절 1.5배 · 손익비 1:2.6(상단)/1:0.3(현재가) · 요구승률28% vs 실제16% · 비중 상한 2.2%</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
