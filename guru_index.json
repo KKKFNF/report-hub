@@ -1,6 +1,6 @@
 {
  "version": "1.0.0",
- "count": 560,
+ "count": 564,
  "rows": [
   {
    "code": "032820",
@@ -16801,6 +16801,126 @@
    "snapshot": "DART 연결 FY2023·FY2024·FY2025·TTM(3Q26) · FY2023 사업보고서 20240321001496 · KIS enrich 2026-12-11 08:09 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-11 08:20",
    "report": "20261211-080942-루닛-328130",
    "date": "20261211"
+  },
+  {
+   "code": "087010",
+   "name": "펩트론",
+   "ver": "v1",
+   "fit": 0,
+   "total": 6,
+   "bucket": "lo",
+   "mean": 0.09,
+   "summary": "산출 5/6 · 가치·품질 미달 · 상황 비우호",
+   "v": {
+    "buffett": "부적합",
+    "munger": "부적합",
+    "druckenmiller": "부적합",
+    "graham": "데이터부족",
+    "piotroski": "부적합",
+    "greenblatt": "부적합"
+   },
+   "s": {
+    "buffett": 0.0,
+    "munger": 0.0,
+    "druckenmiller": 0.31,
+    "graham": null,
+    "piotroski": 0.11,
+    "greenblatt": 0.0
+   },
+   "rel": "중립: 카드 판정과 뚜렷한 상충 없음 (카드 판정: 관망)",
+   "snapshot": "DART 연결 FY2023·FY2024·FY2025·TTM(3Q26) · FY2023 사업보고서 20240320001446 · KIS enrich 2026-12-12 08:14 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-14 08:20",
+   "report": "20261212-081419-펩트론-087010",
+   "date": "20261212"
+  },
+  {
+   "code": "053800",
+   "name": "안랩",
+   "ver": "v1",
+   "fit": 1,
+   "total": 6,
+   "bucket": "lo",
+   "mean": 0.55,
+   "summary": "산출 5/6 · 가치·품질 부분 적합 · 상황 중립",
+   "v": {
+    "buffett": "부적합",
+    "munger": "적합",
+    "druckenmiller": "보류",
+    "graham": "보류",
+    "piotroski": "데이터부족",
+    "greenblatt": "부적합"
+   },
+   "s": {
+    "buffett": 0.4,
+    "munger": 0.93,
+    "druckenmiller": 0.57,
+    "graham": 0.57,
+    "piotroski": null,
+    "greenblatt": 0.29
+   },
+   "rel": "중립: 카드 판정과 뚜렷한 상충 없음 (카드 판정: 관망)",
+   "snapshot": "DART 연결 FY2023·FY2024·FY2025·TTM(3Q26) · FY2023 사업보고서 20240320000804 · KIS enrich 2026-12-13 08:10 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-14 08:21",
+   "report": "20261213-081050-한국-사이버보안-섹터",
+   "date": "20261213"
+  },
+  {
+   "code": "263860",
+   "name": "지니언스",
+   "ver": "v1",
+   "fit": 1,
+   "total": 6,
+   "bucket": "lo",
+   "mean": 0.61,
+   "summary": "산출 5/6 · 가치·품질 부분 적합 · 상황 중립",
+   "v": {
+    "buffett": "보류",
+    "munger": "적합",
+    "druckenmiller": "보류",
+    "graham": "보류",
+    "piotroski": "부적합",
+    "greenblatt": "데이터부족"
+   },
+   "s": {
+    "buffett": 0.6,
+    "munger": 0.9,
+    "druckenmiller": 0.64,
+    "graham": 0.57,
+    "piotroski": 0.33,
+    "greenblatt": null
+   },
+   "rel": "중립: 카드 판정과 뚜렷한 상충 없음 (카드 판정: 관망)",
+   "snapshot": "DART 연결 FY2023·FY2024·FY2025·TTM(3Q26) · FY2023 사업보고서 20240313000662 · KIS enrich 2026-12-13 08:10 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-14 08:21",
+   "report": "20261213-081050-한국-사이버보안-섹터",
+   "date": "20261213"
+  },
+  {
+   "code": "491000",
+   "name": "리브스메드",
+   "ver": "v1",
+   "fit": 0,
+   "total": 6,
+   "bucket": "lo",
+   "mean": 0.18,
+   "summary": "산출 5/6 · 가치·품질 미달 · 상황 비우호",
+   "v": {
+    "buffett": "부적합",
+    "munger": "보류",
+    "druckenmiller": "부적합",
+    "graham": "데이터부족",
+    "piotroski": "부적합",
+    "greenblatt": "부적합"
+   },
+   "s": {
+    "buffett": 0.0,
+    "munger": 0.52,
+    "druckenmiller": 0.38,
+    "graham": null,
+    "piotroski": 0.0,
+    "greenblatt": 0.0
+   },
+   "rel": "중립: 카드 판정과 뚜렷한 상충 없음 (카드 판정: 관망)",
+   "snapshot": "DART 연결 FY2025·TTM(3Q26) · FY2025 사업보고서 20260323001621 · KIS enrich 2026-12-13 12:10 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-14 08:22",
+   "report": "20261213-121003-리브스메드-491000",
+   "date": "20261213"
   }
  ]
 }
