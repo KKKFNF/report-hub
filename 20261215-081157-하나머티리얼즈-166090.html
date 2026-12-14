@@ -1,0 +1,215 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>하나머티리얼즈(166090) — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261215-081157-하나머티리얼즈-166090.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-watch">🟡 관심 · 눌림 대기 ⓘ</span><span class="tip"><div class="tp-h">🟡 관심 · 눌림 대기 — 판정 방식: 결정카드(에이전트 명시)</div><div class="tp-r"><b>기준</b> 결론에 &#x27;추격 금지/자제/부적합·진입 부적합&#x27;이 있지만 눌림·분할·조건부 재진입 같은 대안 구간이 제시된 경우, 또는 손익비가 1:2 미만이거나 &#x27;확인 후 대응·대기&#x27; 등 유보 문구가 있는 경우. = 지금은 아니고, 카드의 진입 구간·조건 충족 시.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 관심 · 손익비 1:2.72</div><div class="tp-c"><b>결론 발췌</b> 핵심 Si부품 영업이익은 분기마다 사상 최대(3Q 영업익 컨센 상회)인데, 하나마이크론 교환사채(EB) 평가손실 330억으로 3Q 순손실이 나면서 &quot;실적 꺾였다&quot;는 오해 + AI capex 둔화 섹터 투매로 60일 고점 대비 −53% 급락한 저평가 소부장. 다만 주가는 20·60일선 모두 아래의 하락 추세이고 직전 매수 카드가 손절 이탈한 종목이라 &#x27;지금 매수&#x27;가 아니라 되돌림·조건 확인 대기(관심). 손익비 1:2.1(진입 상단 기준)·1차 목표 49,000원(자체 Base 목표 52,000원 / 증권사 90,000~100,000원은 급락 전 추정). ⓪ 실전 기준 (scorecard.py --brief 2026-12-14 · 사후 채…</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(결정카드): 관심</span><h1>하나머티리얼즈(166090)</h1>
+<div class="meta">📊 benine · 2026-12-15 08:11 · 코드 166090</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (KIS 12-15 08:11)</div><div class="kpi-v">41,100원</div></div><div class="kpi"><div class="kpi-l">시총</div><div class="kpi-v">8,129억</div></div><div class="kpi"><div class="kpi-l">PER (후행)</div><div class="kpi-v">21.19</div></div><div class="kpi"><div class="kpi-l">PBR (후행)</div><div class="kpi-v">1.71</div></div><div class="kpi"><div class="kpi-l">손익비(진입가)</div><div class="kpi-v">1:2.72</div></div><div class="kpi"><div class="kpi-l">손익비(현재가)</div><div class="kpi-v">1:1.16</div></div><div class="kpi"><div class="kpi-l">목표가</div><div class="kpi-v">49,000원</div></div></div><div class="decision"><span class="dc fut-y">⚡ 선물 有 · 레버리지 가능</span><span class="dc">진입 37,500~39,000원 (되돌림 도달 시 지정가 분할 / 눌림 없이 49,200원 종가 회복 시 재평가·</span><span class="dc dn">손절 34,300원</span><span class="dc up">목표 49,000원</span><span class="dc">손익비 진입 1:2.72 · 현재가 1:1.16 <span class="tt" tabindex="0"><span class="flag miss">⚠️ 본문 1:2.1</span><span class="tip"><div class="tp-h">본문 손익비와 계산 불일치</div><div class="tp-r">리포트 본문은 1:2.1로 적었지만 진입·손절·목표로 계산하면 1:2.72다. 허브는 계산값을 쓴다.</div></span></span></span><span class="dc">기간 스윙 8~12주</span><span class="dc-src">결정카드</span></div><div class="dc-l">📅 촉매: 4Q26 잠정실적(2027-01말~02초)·FY26 사업보고서(~2027-03-31)·삼성 P4/하이닉스 M15X 램프업</div><div class="dc-l">🛑 반증: 4Q26 연결 영업이익 &lt; 230억이면 폐기·축소 / 종가 34,300원 이탈 시 전량 청산 / FY27 영업익 컨센 1,150억 미만 하향 시 재검토</div></div>
+
+<div class="body"><p>🚀 정밀 리서치 — 하나머티리얼즈(166090)  ※선물 有(근월물 AHV701)</p>
+<p>📌 한줄 결론: 핵심 Si부품 영업이익은 분기마다 사상 최대(3Q 영업익 컨센 상회)인데, 하나마이크론 교환사채(EB) 평가손실 330억으로 3Q 순손실이 나면서 &quot;실적 꺾였다&quot;는 오해 + AI capex 둔화 섹터 투매로 60일 고점 대비 −53% 급락한 저평가 소부장. 다만 주가는 20·60일선 모두 아래의 하락 추세이고 직전 매수 카드가 손절 이탈한 종목이라 &#x27;지금 매수&#x27;가 아니라 <strong>되돌림·조건 확인 대기(관심)</strong>. 손익비 1:2.1(진입 상단 기준)·1차 목표 49,000원(자체 Base 목표 52,000원 / 증권사 90,000~100,000원은 급락 전 추정).</p>
+<p>⓪ 실전 기준 (scorecard.py --brief 2026-12-14 · 사후 채점 570건)</p>
+<ul>
+<li>시장 국면: 반등(KOSPI 5,131 · 20일선 5,103 위 · 60일선 5,734 아래) · 일간 변동성 3.6% → &#x27;매수&#x27; 판정은 가능하나 종목 자체가 하락 추세라 &#x27;관심&#x27;</li>
+<li>종목 일중 변동폭(14일) 7.1% → 손절 하한 = 진입 상단에서 10.6%(1.5배) 이상 아래 · 60일 베타 1.48(코스닥) · 20일 평균 거래대금 54억</li>
+<li>1회 손실예산: 자산의 0.5%(고변동 레짐) → 비중 상한 4.1%</li>
+<li>최근 카드 사후 실적(20거래일): 발행일 종가매수 목표먼저 27%/손절먼저 66% · 구간지정가 목표먼저 14%/손절먼저 81% · 지수대비 31%/40% · <strong>같은 반등국면 구간지정가 목표먼저 38%/손절먼저 50%</strong></li>
+<li>시나리오 기저율: Bear가 이하 42% · Base가 이상 20% · Bull가 이상 14%</li>
+<li>직전 카드 점검: ①2026-10-14 &#x27;매수&#x27; 진입 62,000~65,000·손절 57,000·목표 76,000 → ②이후 최저 35,600·최고 58,100, 손절 이탈 2026-10-15(42거래일 전)·목표 미도달 → ③달라진 사실: 3Q26 영업이익 271억으로 컨센(258억) <span class="up">+5%</span> 상회(11/12 분기보고서 접수 20261112000566), 그러나 EB 평가손실로 순손실 전환 + AI capex 둔화 섹터 투매로 추가 급락. 추세는 여전히 하락.</li>
+<li>선물매도 점검: S0 유동성 미달(선물 20일 평균 명목 0.6억 ≪ 20억) → &#x27;선물매도&#x27; 불가 · S1 반등국면 · S2 60일선 아래(통과) · 숏 기저율 절대 62%/지수대비 34%(손익비 1.5) · 근거 F1·F3 해당 없음(3Q 영업익 컨센 상회·컨센 상향 중), A3만 해당 → 매도 근거 부족</li>
+</ul>
+<p>① 포착 신호</p>
+<ul>
+<li>비나인 블로그(ohhanjoo, 2026-12-14) 트리거: &quot;DRAM 웨이퍼 Q 증가 + TEL 식각장비 CAPA 3배 수혜, 27년보다 28년이 더 좋을 수 있다&quot;는 매수론 [인용: 블로그, 참고용·검증대상]</li>
+<li>현재가 41,100원 [실측: KIS 2026-12-15 08:02] · 회전율 측정: 20일 평균 거래대금 54억 / 시총 8,129억 = 0.66%/일(저조)</li>
+<li>추세: MA5 41,290 · MA20 42,405 · MA60 49,195 — <strong>역배열</strong>(현재가 &lt; MA20 &lt; MA60) · 20일 <span class="up">+1.1%</span> · 60일 −22.2% · 60일 고점 대비 −38.2% · 52주 고 87,900 대비 −53.2% / 저 35,600 대비 <span class="up">+15.4%</span> → 고점권 아님, 바닥권 하락 추세</li>
+</ul>
+<p>② 사업·급등(실은 급락)사유</p>
+<ul>
+<li>주력: 반도체 식각(Etching)공정용 소모성 부품 — 실리콘부품(Si-Parts) 88.3%, 기타(SiC 등) 11.3% [실측: 3Q26 분기보고서 접수 20261112000566]. 주요상표 &#x27;TEL&#x27;(도쿄일렉트론) — 식각장비 파츠 납품. 전방: DRAM·NAND 웨이퍼 식각.</li>
+<li>블로그가 말한 &#x27;수혜 논지&#x27;(TEL 식각 CAPA 3배·1C 미세화 부품 교체주기 단축·낸드 Cryo식각 부품수 증가)는 <strong>방향은 맞으나 정량 근거는 블로거 추정</strong>. TEL이 2대주주(13.78%)·매출비중 60~70%는 회사 특성상 개연성 높으나 DART가 고객명·비중을 공시하지 않아 [미확인].</li>
+<li>핵심 사실관계 — 왜 떨어졌나(검증됨): ①2026-11월 &#x27;AI 투자 둔화 우려&#x27;로 반도체 소재·부품주 전반 투매 [인용: 핀포인트뉴스 2026-11-22] ②3Q26 <strong>순손실 −66.5억 전환</strong>인데, 이는 영업이 꺾인 게 아니라 <strong>2026-08-04 발행한 1,000억원 교환사채(EB)의 평가손실(금융원가 330억)</strong> 때문 [실측: 접수 20260804000510·20261112000566]. EB 교환대상은 하나머티가 보유한 <strong>하나마이크론 주식</strong>(교환가 34,388원·교환청구 2026-09-15~2028-08-14·만기 2028-09-14·표면금리 0%). 즉 순손실은 비영업·비현금 평가손실. <strong>같은 3Q 영업이익은 271억으로 컨센(258억) <span class="up">+5%</span> 상회.</strong> → 시장이 헤드라인 순손실을 영업부진으로 오인한 측면.</li>
+</ul>
+<p>③ 실적 (DART 연결 실측)</p>
+<ul>
+<li>연간: FY23 매출 2,336·영업익 413(OPM 17.7%)·순익 342 / FY24 2,517·434(17.3%)·318(EPS 1,627) / FY25 2,735·501(18.3%)·384(EPS 1,984) [실측: 사업보고서 접수 20260313001351 등]</li>
+<li>2026 분기(3개월 실측): 1Q 매출 934·영업익 213(OPM 22.8%)·순익 176.5 / 2Q 영업익 260·순익 197.5 / 3Q 영업익 271·순익 <strong>−66.5</strong>(금융원가 330억 EB평가손실) → <strong>9개월 누적 영업익 744억(OPM ~26.7%)·순익 307.5억</strong> [실측: 접수 20261112000566]. 검산: 213<span class="up">+260</span><span class="up">+271</span>=744 ✓ / 176.5<span class="up">+197.5</span>−66.5=307.5 ✓</li>
+<li>추세 해석: 영업이익은 FY25 전체(501억)를 9개월 만에 <span class="up">+48%</span> 초과. OPM 18%→27%대로 레벨업. 순이익만 EB 평가손실로 일시 훼손 — <strong>영업 모멘텀과 순이익이 괴리</strong>.</li>
+<li>재무건전성: 부채비율 3Q26 56.9%(부채 3,385/자본 5,951, EB 1,000억 반영 상승) · FY25 47.9% — 여전히 건전. 자본은 지분상품(하나마이크론) 평가이익 OCI로 부풀려져 있어 PBR은 왜곡(아래 ⑤).</li>
+<li>시점별 멀티플·RS [실측: hist_valuation.py, 벤치마크 KOSDAQ]:</li>
+<li>2022년 평균 46,276 · PER 11.3배 · PBR 3.04배 · RS −13.1%p</li>
+<li>2023년 44,905 · 25.6배 · 6.87배 · RS <span class="up">+39.6%</span>p</li>
+<li>2024년 43,790 · 26.9배 · n/a · RS −35.7%p</li>
+<li>2025년 31,764 · 16.0배 · 4.21배 · RS <span class="up">+54.3%</span>p</li>
+<li>2026 1Q 58,742 · 16.0배 · 7.45배 · RS <span class="up">+23.0%</span>p</li>
+<li>2026 2Q 68,615 · 33.5배 · 6.88배 · RS <span class="up">+15.6%</span>p</li>
+<li>2026 3Q 54,395 · n/a(순손실) · 5.62배 · RS −2.8%p</li>
+<li>2026 4Q(진행) 48,150 · n/a · n/a · RS −17.2%p</li>
+</ul>
+<p>(※ PBR의 BPS는 지분상품 OCI로 과대. 연율화 EPS* 분기는 변동 큼) 해석: 2025년까지 시장을 크게 이기며(RS <span class="up">+54%</span>p) 재평가받던 종목이 2026년 2H 들어 RS가 −로 꺾이고 멀티플이 디레이팅. 지금은 <strong>실적 상향 vs 주가 하락이 벌어진 괴리 구간.</strong></p>
+<p>④ 미래실적·컨센서스 [인용: fnguide/naver/한경 수집 2026-12-15]</p>
+<ul>
+<li>FY26E 매출 3,805·영업익 1,032·순익 616·EPS 3,118(PER 13.2) / FY27E 4,770·1,356·1,027·EPS 5,193(PER 7.9) / FY28E 5,730·1,775·1,362·EPS 6,885(PER 6.0) — 추정기관 5곳</li>
+<li>영업익 컨센 <strong>상향 추세</strong>: 현재 1,032 ← 3M전 987 ← 6M전 912 ← 1Y전 700(FY26 기준). 하향이 아니라 상향 → 목표가에 할인 불필요(R10).</li>
+<li>분기 컨센: 4Q26 매출 1,013·영업익 293·순익 219. (9M 744 + 4Q 293 = FY26 1,037 ≈ 컨센 1,032, 정합)</li>
+<li>목표가: 유안타 100,000원(Buy, 2026-10-22 &quot;27년 사상최대·PER 9.9배&quot;) · 대신 90,000원(Buy, 2026-08-25 &quot;너무 싸다&quot;) · 외부집계(naver/fnguide) 86,600원 [인용]. <strong>단, 모두 급락 전(주가 54,000~64,000원대) 추정치라 현 주가 41,100 대비 괴리가 과대.</strong></li>
+<li>달성 가능성 판정: <strong>中~高</strong>. 근거 — ①3Q 영업익 271억으로 컨센 <span class="up">+5%</span> 선상회(런레이트 확인) ②FY25 가동률 66.56%로 증설 없이도 물량 확대 여지 ③컨센 상향 중. 리스크 — AI capex 둔화가 DRAM/NAND 식각 투자 속도를 늦추면 FY27 1,356억은 하향 가능.</li>
+</ul>
+<p>⑤ 밸류에이션·목표가</p>
+<ul>
+<li>현재: PER(trailing FY25 EPS 1,984) 20.7배 · Forward PER FY26 13.2 / FY27 7.9 / FY28 6.0 · PBR 1.4~1.7배(지분상품 OCI로 왜곡, 순수 영업자본 기준은 더 높음) [실측: enrich.py]</li>
+<li>과거 자기밴드 PER 11~27배(평균 ~18배). Forward FY27 7.9배는 <strong>밴드 하단을 크게 하회 = 깊은 디레이팅</strong>.</li>
+<li>피어(식각 소모품): 티씨케이(064760, SiC), 월덱스(101160, Si) — 통상 PER 10~20배대 [미확인: 당일 피어 멀티플 실측 생략]</li>
+<li>자체 목표가 산식 [추정]: 보수적 멀티플 10배 × FY27E EPS 5,193 = <strong>51,900원(Base)</strong> / 12배 = 62,300원(Bull). 근접 1차 저항은 MA60 ≈ 49,000원.</li>
+</ul>
+<p>→ <strong>자체 Base 목표 52,000원</strong>(증권사 86,600~100,000원은 급락 전 추정이라 병기만). 1차 목표는 기술적 저항 49,000원으로 보수 설정.</p>
+<p>⑥ 진입전략·손익비 (선물 有)</p>
+<ul>
+<li>지지/저항: 지지 38,550(20일 저가)·35,600(52주 저점) / 저항 42,405(MA20)·49,195(MA60) · 52주고 대비 −53%(고점권 아님)·바닥권</li>
+<li>손익비(진입 상단 39,000 기준): 상승여력 to 49,000 = <span class="up">+25.6%</span> ÷ 하락폭 to 34,300 = −12.1% = <strong>1:2.1</strong> / 현재가 41,100 기준 1:1.2 / 손익분기 승률 32% vs 최근 실제 목표먼저 15%(전체)·<strong>반등국면 구간지정가 38%</strong>(브리프)</li>
+<li>손절: 34,300원 = 진입 상단 대비 −12.1% = 일중 변동폭 7.1%의 1.7배(하한 1.5배 충족) · 52주 저점 35,600 아래</li>
+<li>진입 조건(지정가형): <strong>37,500~39,000원 되돌림 도달 시</strong> 분할 진입. 눌림 없이 오르면 <strong>49,200원(MA60) 종가 회복 시 재평가, 추격 안 함</strong>. (현 하락 추세에서 추격 매수 금지)</li>
+<li>선물 실측 [KIS 2026-12-15]: 사용 월물 AHV701·최종거래일 2027-01-14(D−22거래일) · 선물 40,250원·베이시스 −850원(−2.07%) · 당일 거래량 0계약·미결제 555계약(명목 2.2억) · 20일 평균 명목 거래대금 0.6억/일·1일 체결 상한 0.1억 · <strong>유동성 판정 미달</strong>(≪20억) · 증거금률 [미확인]</li>
+<li>선물매도 점검: <strong>해당 없음</strong> — S0 선물 유동성 미달(명목 0.6억) + S3 매도 근거 부족(3Q 영업익 컨센 상회·컨센 상향 중이라 F1/F2 없음, A3 추세만 해당). 하락 추세여도 식각 소모품 선물은 유동성이 낮아 레버리지 숏 부적합.</li>
+</ul>
+<p>⑧ 산업·제품 바텀업 실적 모델</p>
+<ul>
+<li>9-1 제품분해 [실측 접수 20261112000566]: Si부품 2,457억(88.3%, 9M)·기타 314억(11.3%)·신기술금융 0.5%. 용도=식각장비 소모성 파츠.</li>
+<li>9-2 고객: 주요상표 &#x27;TEL&#x27;(도쿄일렉트론). 블로거는 TEL 매출비중 60~70%·TEL 2대주주 13.78% 주장 [추정/미확인 — DART 고객별 비중 미공시]. 고객 집중 리스크(단일 대형고객 의존) 존재.</li>
+<li>9-3 시장·경쟁: 글로벌 식각장비 TEL 커패시터 유전체식각 MS 50%+ 주장은 [블로거 추정]. Si/SiC 소모품 TAM·점유율 [미확인: 단일/교차출처 확보 실패].</li>
+<li>9-4 단가: 회사가 &quot;고객 주문·모델별 상이로 단가추이 작성 생략&quot; [실측 공시 원문]. 원재료 Ingot 단가 kg당 139,420원(3Q26) ← 183,836(FY25) ← 199,686(FY24) = <strong>원재료 하락 → 마진 우호</strong>. Poly Silicon은 환율·장기계약으로 미공시.</li>
+<li>9-5 CAPA·가동률: 생산능력(제조비용 기준) FY25 2,283억·생산실적 1,905억·<strong>가동률 66.56%</strong> [실측 사업보고서] → 증설 없이도 물량 <span class="up">+50%</span> 여지. 수주잔고 [미확인].</li>
+<li>9-6 전방: 삼성 P4/하이닉스 M15X·Y1/삼성 P5 램프업 2H27~28 + TEL Miyagi 신동(1,040억엔) CAPA 3배 [블로거 인용/추정]. 소요량 증가분 정량산식 [미확인].</li>
+<li>9-7 바텀업 모델(연결 영업이익) [추정]:</li>
+<li>Bear: 매출 4,100억 × OPM 24% = <strong>영업익 ~984억</strong>(AI capex 둔화로 가동률 정체)</li>
+<li>Base: 매출 4,770억(컨센) × OPM 28.4% = <strong>1,356억</strong>(컨센 정합)</li>
+<li>Bull: 매출 5,100억 × OPM 30% = <strong>1,530억</strong>(가동률 70%+·Miyagi 램프)</li>
+<li>민감도: 매출단가 ±10% → 영업익 약 ±430억 / 전방 CAPEX 1분기 지연 → 분기매출 −8~10%</li>
+<li><strong>결론 문장: 4Q26 연결 영업이익 ≥ 290억(컨센)이면 논지 유지·추가매수 검토, &lt; 230억이면 수요 피크아웃 신호로 논지 폐기·비중 축소.</strong></li>
+</ul>
+<p>⑦ 촉매·반증·이벤트 대응</p>
+<ul>
+<li>촉매 캘린더: 4Q26 잠정실적(통상 2027-01말~02초)·FY26 사업보고서 법정기한 2027-03-31 / 삼성 P4·하이닉스 M15X 램프업 뉴스플로우(2H27~28) / EB 교환청구 진행(2026-09-15 개시~2028-08-14)</li>
+<li>반증 3개(수치→행동): ①4Q26 연결 영업이익 &lt; 230억 → 피크아웃, 비중 축소 ②종가 34,300원 이탈 → 전량 청산 ③FY27 영업익 컨센 1,356억 → 1,150억 미만으로 하향 → 논지 재검토</li>
+<li>이벤트 매트릭스(4Q 실적): [영업익 ≥290억·갭상승]→추세 전환 확인, 분할 추가 / [인라인·보합]→진입구간 대기 유지 / [230억 미만·갭하락]→논지 폐기, 관망</li>
+<li>확률가중 시나리오(스윙 8~12주·R3 기저율 Bear 42% 출발):</li>
+<li><strong>Bear 38%</strong>(31,000원): AI capex 둔화 지속 + FY27 추정 하향 + 52주 저점 이탈. 기저율 42%→38% 하향 근거: 3Q 영업익 컨센 <span class="up">+5%</span> 상회·컨센 상향 중이라 실적 쇼크 부재, 밸류 바닥권(FY27 PER 7.9배).</li>
+<li><strong>Base 42%</strong>(49,000원): 섹터 투매 진정 + 순손실 일회성(EB) 인식 확산 → MA60 회복.</li>
+<li><strong>Bull 20%</strong>(55,000~62,000원): AI capex 재가속 + 디레이팅 복원.</li>
+<li>기대수익률 (i)시나리오 가격 기준(진입 상단 39,000): 0.38×(−20.5%)<span class="up">+0.42</span>×(<span class="up">+25.6%</span>)<span class="up">+0.20</span>×(<span class="up">+41%</span>) = <strong><span class="up">+11.1%</span></strong> (ii)손절 적용 기준(반등국면 기저율 목표 38%·손절 50%): 0.38×25.6% − 0.50×12.1% = <strong><span class="up">+3.7%</span></strong></li>
+<li>수급·유동성 [실측 KIS]: 외국인 20일 −79억·5일 −85억(순매도) / 기관 20일 <span class="up">+49</span>억(순매수) / 개인 20일 <span class="up">+32</span>억 → 외국인 이탈·기관 방어. 20일 평균 거래대금 54억 → 1일 체결 상한(10%) 약 5.4억.</li>
+<li>거래 제약·오버행(R9): 시장경고·거래정지·관리종목 지정 <strong>없음</strong> [실측 KIS 현재가]. 공매도 비중 20일 평균 8.69%(최대 17.89% 11/25, 현재 감소) — 압력 보통~높음. <strong>오버행: ①EB 1,000억(교환대상=하나마이크론 주식, 하나머티 자체 주식희석 아님·접수 20260804000510) ②최대주주(하나마이크론 등 44.30%)의 주식담보제공계약 반복 갱신(최대주주 변경 수반, 최근 2026-11-16 접수 20261116901886) → 하나마이크론 그룹 재무 스트레스 시 담보권 실행·지배구조 리스크.</strong> 하나머티 자체 영업과는 무관하나 투자심리·수급 리스크.</li>
+<li>컨센서스 방향(R10): 상향 중(영업익 700→912→987→1,032) → 할인 EPS 불필요.</li>
+<li>포지션 사이징: 자산의 <strong>4.1%</strong> = 손실예산 0.5% ÷ 손절폭 12.1%(집중 50%·이벤트 전 25%·Bear 손실한도 7.3% 중 최소값). 레버리지·50% 집중 금지 종목(하락 추세·오버행).</li>
+</ul>
+<p>⚠️ 리서치 참고용, 매수/매도 강요 아님. 블로거·증권사 목표가는 &#x27;추정/급락 전&#x27;. 실측 못한 값은 &#x27;미확인&#x27;. [미확인 목록] TEL 매출비중 정확치·고객별 비중 / 식각 소모품 TAM·점유율 / 수주잔고 / 피어 멀티플 당일 실측 / 선물 증거금률 [출처 목록] KIS OpenAPI(2026-12-15) · DART 접수 20261112000566·20260313001351·20260804000510·20261116901886 · fnguide/naver/한경 컨센(2026-12-15) · 핀포인트뉴스 2026-11-22 · 비나인 블로그(참고용) [검산] 분기합 영업익 213<span class="up">+260</span><span class="up">+271</span>=744=9M누적 ✓ / 순익 176.5<span class="up">+197.5</span>−66.5=307.5 ✓ / 손익비 헤더=본문 1:2.1 ✓</p>
+<p>&lt;!-- hub:enrich:begin --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-15 08:11 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 41,100원 (<span class="up">+0.0%</span>) · 시총 8,129억 · 5일 <span class="down">-4.1%</span> / 20일 <span class="up">+1.1%</span> / 60일 <span class="down">-22.2%</span></li>
+<li>MA5 41,290원 / MA20 42,405원 / MA60 49,195원 → MA20 이격 <span class="down">-3.1%</span> · MA60 이격 <span class="down">-16.5%</span></li>
+<li>52주 고 87,900원 / 저 35,600원 → 고점 대비 <span class="down">-53.2%</span> · 20일 고 47,750원 / 저 38,550원</li>
+<li>후행 PER 21.19 / PBR 1.71 (EPS 1,940원 · BPS 24,038원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 50.8억 (5일 47.7억)</li>
+<li>외국인 순매수 5일 -84.8억 / 20일 -79.4억 · 기관 5일 82.5억 / 20일 48.7억 · 개인 20일 31.5억</li>
+<li>개별주식선물: ⚡ 상장 (AHV701) → 레버리지 가능</li>
+<li>공매도 비중: 당일 0.00% (공매도 0주 · 0.0억) · 5일 평균 6.07% / 20일 평균 8.69% → 감소 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 17.89% (11/25) · 판정: 공매도 압력 높음(20일 평균 5%↑) · 잔고는 KIS 미제공(거래량 비중 기준, 43영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 49,000원 (<span class="up">+19.2%</span>) ÷ 하방 34,300원 (−16.5%) = <strong>1:1.16</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 7%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 16.5% = <strong>자산의 3.0%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 3.0%</strong></li>
+<li>유동성 참고: 20일 ADV 50.8억 · 1일 소화 한도는 ADV의 10%(5.08억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 16.5% · ATR14 2,746원 (손절폭/ATR 2.5배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 16.5% = ATR14 × 2.5배 → <strong>느슨(⚠️ 3×ATR 초과 또는 12%↑)</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 36,980원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:1.92</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p class="note">출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</p>
+<p>&lt;!-- hub:enrich:end --&gt;</p>
+<p><span id="card-166090"></span>📋 결정카드 — 하나머티리얼즈(166090) 판정: 관심 선물: 有 현재가: 41,100원 진입: 37,500~39,000원 (되돌림 도달 시 지정가 분할 / 눌림 없이 49,200원 종가 회복 시 재평가·추격 안 함) 손절: 34,300원 목표: 1차 49,000원 (2차 55,000원) 손익비: 1:2.1 기간: 스윙 8~12주 촉매: 4Q26 잠정실적(2027-01말~02초)·FY26 사업보고서(~2027-03-31)·삼성 P4/하이닉스 M15X 램프업 반증: 4Q26 연결 영업이익 &lt; 230억이면 폐기·축소 / 종가 34,300원 이탈 시 전량 청산 / FY27 영업익 컨센 1,150억 미만 하향 시 재검토 지수조건: 없음(KOSPI 20일선 위·반등 국면, 베타 1.48) 요구승률: 32% (=1÷(1<span class="up">+2.1</span>)) vs 최근 실제 15%(전체)·반등국면 구간지정가 38% 직전카드: 2026-10-14 매수 → 손절 이탈(2026-10-15) 검증: ✅6 ⚠️1 ❌0 | 손절 거리 1.7배 · 손익비 1:2.1(구간 상단)/1:1.2(현재가) · 요구 승률 32% vs 최근 15% · 비중 상한 4.1%</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
