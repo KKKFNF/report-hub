@@ -1,0 +1,115 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>에스투더블유 — 종목</title><style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--up:#ff6b6b;--dn:#6aa8ff;--s1:#c98500;--s2:#9085e9;--s3:#b4bac4}
+*{box-sizing:border-box}
+body{font:15px/1.6 -apple-system,'Apple SD Gothic Neo',system-ui,'Segoe UI',sans-serif;max-width:1400px;margin:0 auto;padding:20px 14px 60px;color:var(--tx);background:var(--bg)}
+a{color:inherit;text-decoration:underline;text-decoration-color:#4a5262;text-underline-offset:3px}
+a:hover{text-decoration-color:var(--tx)}
+.head{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 20px;margin-bottom:12px}
+h1{font-size:22px;margin:0 0 2px;letter-spacing:-.3px}
+h2{font-size:16px;margin:24px 0 8px}
+.sub{color:var(--mut);font-size:13px}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.nav a{background:var(--card2);padding:6px 12px;border-radius:9px;text-decoration:none;font-size:13.5px;border:1px solid var(--bd)}
+.nav a.on{border-color:var(--tx)}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.stat{background:var(--card2);border:1px solid var(--bd);border-radius:9px;padding:5px 11px;font-size:12.5px;color:var(--mut)}
+.stat b{color:var(--tx);font-size:14px;font-weight:600}
+.box{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 16px;margin-bottom:12px}
+.box ul{margin:4px 0;padding-left:18px}
+.box li{margin:3px 0;font-size:14px}
+.tw{overflow:auto;border:1px solid var(--bd);border-radius:12px;background:var(--card);max-height:80vh}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:12.5px;white-space:nowrap}
+th,td{padding:6px 8px;border-bottom:1px solid var(--bd);text-align:right}
+th{position:sticky;top:0;background:var(--card2);color:var(--mut);font-weight:600;font-size:11.5px;line-height:1.35;cursor:pointer;z-index:2;user-select:none}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--card);z-index:1}
+th:first-child{z-index:3;background:var(--card2)}
+td.l,th.l{text-align:left}
+td.w{white-space:normal;min-width:260px;max-width:460px;text-align:left;color:var(--mut);font-size:12.5px}
+tr.hid{display:none}
+.up{color:var(--up)}.dn{color:var(--dn)}.mut{color:var(--mut)}
+.bdg{display:inline-block;font-size:11px;line-height:1.5;padding:0 6px;border-radius:6px;border:1px solid var(--bd);color:var(--mut);margin-left:5px}
+.bdg.c{color:var(--tx);border-color:#5a6373}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{background:var(--card);border:1px solid var(--bd);color:var(--mut);padding:4px 11px;border-radius:18px;font-size:12.5px;cursor:pointer;user-select:none}
+.chip.on{border-color:var(--tx);color:var(--tx)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:820px){.grid2{grid-template-columns:1fr}body{padding:12px 8px 50px}td:first-child .bdg{display:none}}
+.chart{position:relative;min-height:200px}
+.chart svg{display:block}
+.chart .grid{stroke:var(--bd);stroke-width:1}
+.chart .ax{fill:var(--mut);font-size:11px}
+.chart .cross{stroke:var(--mut);stroke-width:1;stroke-dasharray:3 3}
+.tip{position:absolute;top:6px;left:50px;background:var(--card2);border:1px solid var(--bd);border-radius:8px;padding:6px 9px;font-size:12px;pointer-events:none;white-space:nowrap}
+.lg{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--mut);margin:2px 0 6px}
+.sw{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:5px}
+.foot{color:var(--mut);font-size:12.5px;margin-top:18px;line-height:1.7}
+.foot b{color:var(--tx);font-weight:600}
+h3{font-size:13.5px;margin:14px 0 6px;color:var(--mut);font-weight:600}
+.base{color:var(--mut);font-size:12.5px;margin:1px 0 7px}
+.box li.ev{font-size:14.5px}
+.tw.fit{max-height:none}
+code{font-size:12px;background:var(--card2);padding:1px 4px;border-radius:4px}
+.agent h3{margin:10px 0 4px;color:var(--tx)}
+.agent ul{margin:2px 0 6px}
+.agent h4{font-size:13px;margin:10px 0 2px;color:var(--mut);font-weight:600}
+.agent p{margin:4px 0}
+td.w2{white-space:normal;min-width:170px;max-width:330px;text-align:left;font-size:12.5px}
+.warn{border-color:#8a6a2a}
+tr.grp td{background:var(--card2);color:var(--mut);font-size:12px;padding:4px 8px}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px;margin:8px 0}
+.kv>div{background:var(--card2);border:1px solid var(--bd);border-radius:9px;padding:8px 11px;font-size:12.5px;color:var(--mut)}
+.kv b{color:var(--tx);font-size:14px;font-weight:600}
+.doc{max-width:900px}
+.doc h2{font-size:17px;margin:28px 0 8px;padding-top:6px;border-top:1px solid var(--bd)}
+.doc h3{font-size:14.5px;color:var(--tx);margin:16px 0 6px}
+.doc p,.doc li{font-size:14.5px;line-height:1.75}
+.doc ul,.doc ol{padding-left:20px;margin:4px 0 10px}
+.doc blockquote{margin:8px 0;padding:6px 12px;border-left:3px solid var(--bd);color:var(--mut);font-size:13.5px}
+.doc table{white-space:normal;font-size:13px}
+.doc td,.doc th{text-align:left}
+details{margin:6px 0}
+details>summary{cursor:pointer;color:var(--mut);font-size:13.5px;padding:4px 0}
+details[open]>summary{color:var(--tx)}
+.tag{display:inline-block;font-size:10.5px;line-height:1.5;padding:0 5px;border-radius:5px;border:1px solid var(--bd);color:var(--mut);margin-left:4px;vertical-align:1px;white-space:nowrap}
+.ins .call{font-size:16.5px;font-weight:600;line-height:1.55;margin:2px 0 6px}
+.ins h4{font-size:13px;margin:12px 0 2px;color:var(--mut);font-weight:600}
+.ins p{margin:4px 0;font-size:14px}
+.ins details{border-top:1px solid var(--bd);margin:0;padding:7px 0}
+.ins>details:first-child{border-top:0;padding-top:0}
+.ins details>summary{color:var(--tx);font-size:14px;padding:1px 0;line-height:1.6}
+.ins details details{border-top:0;padding:2px 0}
+.ins details details>summary{color:var(--mut);font-size:12.5px}
+.st{display:inline-block;font-size:12px;line-height:1.6;padding:0 8px;border-radius:7px;border:1px solid #5a6373;margin:0 6px 0 6px;white-space:nowrap}
+li>.st:first-child{margin-left:0}
+.st.up{color:var(--up);border-color:var(--up)}.st.dn{color:var(--dn);border-color:var(--dn)}.st.mut{color:var(--mut);border-color:var(--bd)}
+</style></head><body><div class="nav"><a href="sectors.html">섹터 지도</a><a href="sectors-registry.html">분류 검토</a><a href="index.html">허브 전체 목록</a></div><div class="head"><h1>에스투더블유 <span class="mut" style="font-size:15px">488280</span></h1><div class="sub"><a href="sectors-general.html">일반(미분류)</a> · 미분류 · 종가 18,780 (2026-12-14) · 시총 2,035억</div><div class="stats"><div class="stat">1일 <b class="up">+8.6%</b></div><div class="stat">5일 <b class="up">+40.0%</b></div><div class="stat">20일 <b class="up">+115.6%</b></div><div class="stat">60일 <b class="up">+22.4%</b></div><div class="stat">250일 <b class="dn">-38.8%</b></div><div class="stat">섹터 대비(20일) <b class="up">+104.3%p</b></div><div class="stat">52주 고점 대비 <b>-50%</b></div></div></div><div class="grid2"><div class="box"><h2 style="margin-top:0">주가 · 섹터 · 코스피 (시작 = 100)</h2><div class="lg"><span><span class="sw" style="background:var(--s1)"></span>에스투더블유</span><span><span class="sw" style="background:var(--s2)"></span>일반(미분류)(동일가중)</span><span><span class="sw" style="background:var(--s3)"></span>코스피</span></div><div class="chart" id="c1"></div></div><div class="box"><h2 style="margin-top:0">상대강도 — 종목 ÷ 섹터 (시작 = 100)</h2><div class="base">올라가면 섹터보다 강하고 내려가면 약하다.</div><div class="chart" id="c2"></div></div></div><h2>기대와 밸류에이션</h2><div class="tw fit"><table><thead><tr><th class="l">연간 추정</th><th>2026</th><th>2027</th></tr></thead><tbody><tr><td class="l">매출(억)</td><td data-v="123.5">124</td><td data-v="195.0">195</td></tr><tr><td class="l">영업이익(억)</td><td data-v="-54.0">-54</td><td data-v="7.0">7</td></tr><tr><td class="l">PER(배)</td><td class="" data-v="-45.51">-45.5</td><td class="" data-v="312.29">312.3</td></tr><tr><td class="l">추정 기관</td><td class="mut" data-v="">-</td><td class="mut" data-v="">-</td></tr></tbody></table></div><div class="tw fit" style="margin-top:8px"><table><thead><tr><th class="l">컨센서스 추이(2026년 실적 기준)</th><th>지금</th><th>1개월 전</th><th>3개월 전</th><th>6개월 전</th><th>1년 전</th></tr></thead><tbody><tr><td class="l">영업이익(억)</td><td data-v="-54.0">-54</td><td data-v="-54.0">-54</td><td class="mut" data-v="">-</td><td data-v="12.5">12</td><td data-v="26.0">26</td></tr><tr><td class="l">EPS(원)</td><td data-v="-379.95">-380</td><td data-v="-379.95">-380</td><td class="mut" data-v="">-</td><td data-v="143.64">144</td><td data-v="185.34">185</td></tr></tbody></table></div><div class="base">괄호는 그때 값에서 지금까지의 변화다. 출처 FnGuide 컨센서스 추이.</div><div class="base">시총 ÷ 2027년 영업이익 추정 290.8배. 컨센서스 기준 2026-12-14 17:17.</div><div class="base">최근 4분기 영업이익이 적자라 배수를 내지 않는다. 과거 시총은 기준일 시총 × 수정주가 비율로 어림했다.</div><div class="base">과거 근거: 해당 없음 — 과거에 이후 수익률을 갈랐던 조건(보고서 제출 직후의 시총 1조 미만 실적 방향, 흑자·적자 전환, 120거래일 +20% 이상 오른 종목의 실적 방향)에 들지 않는다.</div><div class="foot"><b>읽는 법.</b> 수익률은 주가 기준일까지다. 허브 현재가는 허브가 장중에 갱신한 값이라 기준일 종가와 다를 수 있다. 이 화면은 허브 종목과 A등급 섹터 종목은 매일, 그 밖의 종목은 판정·분류가 바뀐 날과 매주 금요일에 다시 올린다 — 위의 종가 날짜가 이 화면의 기준일이다. 에이전트 분류·순차 점검·주장은 섹터 에이전트가 만든 것이고 허브 결정카드의 판정을 바꾸지 않는다.</div><script>var D={"days":[20251205,20251208,20251209,20251210,20251211,20251212,20251215,20251216,20251217,20251218,20251219,20251222,20251223,20251224,20251226,20251229,20251230,20260102,20260105,20260106,20260107,20260108,20260109,20260112,20260113,20260114,20260115,20260116,20260119,20260120,20260121,20260122,20260123,20260126,20260127,20260128,20260129,20260130,20260202,20260203,20260204,20260205,20260206,20260209,20260210,20260211,20260212,20260213,20260219,20260220,20260223,20260224,20260225,20260226,20260227,20260303,20260304,20260305,20260306,20260309,20260310,20260311,20260312,20260313,20260316,20260317,20260318,20260319,20260320,20260323,20260324,20260325,20260326,20260327,20260330,20260331,20260401,20260402,20260403,20260406,20260407,20260408,20260409,20260410,20260413,20260414,20260415,20260416,20260417,20260420,20260421,20260422,20260423,20260424,20260427,20260428,20260429,20260430,20260504,20260506,20260507,20260508,20260511,20260512,20260513,20260514,20260515,20260518,20260519,20260520,20260521,20260522,20260526,20260527,20260528,20260529,20260601,20260602,20260604,20260605,20260608,20260609,20260610,20260611,20260612,20260615,20260616,20260617,20260618,20260619,20260622,20260623,20260624,20260625,20260626,20260629,20260630,20260701,20260702,20260703,20260706,20260707,20260708,20260709,20260710,20260713,20260714,20260715,20260716,20260720,20260721,20260722,20260723,20260724,20260727,20260728,20260729,20260730,20260731,20260803,20260804,20260805,20260806,20260807,20260810,20260811,20260812,20260813,20260814,20260818,20260819,20260820,20260821,20260824,20260825,20260826,20260827,20260828,20260831,20260901,20260902,20260903,20260904,20260907,20260908,20260909,20260910,20260911,20260914,20260915,20260916,20260917,20260918,20260921,20260922,20260923,20260928,20260929,20260930,20261001,20261002,20261006,20261007,20261008,20261012,20261013,20261014,20261015,20261016,20261019,20261020,20261021,20261022,20261023,20261026,20261027,20261028,20261029,20261030,20261102,20261103,20261104,20261105,20261106,20261109,20261110,20261111,20261112,20261113,20261116,20261117,20261118,20261119,20261120,20261123,20261124,20261125,20261126,20261127,20261130,20261201,20261202,20261203,20261204,20261207,20261208,20261209,20261210,20261211,20261214],"px":[100.0,104.07,109.66,106.95,104.92,103.39,97.97,99.15,94.41,102.88,115.59,127.46,116.44,108.31,109.66,107.97,100.68,101.53,100.68,93.22,91.53,94.92,90.34,95.25,96.27,96.1,93.05,83.73,80.85,83.05,72.03,73.05,77.63,79.32,81.53,79.15,76.1,77.46,74.58,79.66,75.76,72.03,67.05,70.68,73.22,72.88,72.2,69.15,70.68,67.25,67.66,65.29,64.78,62.2,62.31,58.81,50.85,57.86,58.1,53.97,55.66,58.68,59.8,57.49,54.54,56.85,55.49,53.22,53.02,49.22,51.76,50.75,51.05,50.0,48.98,49.9,52.81,48.24,47.08,47.53,46.44,48.47,52.68,54.54,54.37,61.56,67.46,80.51,70.51,73.22,64.81,63.63,63.39,64.41,64.37,70.34,88.47,86.27,88.98,93.05,98.31,94.07,88.31,83.39,100.85,98.81,87.12,86.27,84.24,71.53,79.66,85.76,93.9,85.08,77.97,69.66,64.51,60.2,58.41,64.81,52.07,54.24,50.0,51.05,53.69,55.08,52.54,53.19,55.15,50.1,46.64,47.49,46.44,43.05,37.05,40.64,39.19,40.17,37.22,36.95,36.0,34.85,32.2,32.37,34.71,32.44,31.69,33.49,32.37,30.44,31.36,31.56,33.76,31.08,33.02,34.61,28.71,27.15,31.02,32.14,37.59,38.1,36.85,37.53,39.66,38.88,38.64,38.75,39.12,36.17,34.2,35.32,33.56,32.85,33.49,33.05,36.64,35.39,35.32,34.61,33.08,31.39,32.95,32.54,32.98,35.59,39.83,50.34,52.1,52.0,48.68,48.85,48.98,46.98,49.22,53.8,51.22,52.54,50.2,50.61,52.07,60.51,56.03,55.08,50.1,47.86,44.68,41.29,42.2,42.44,38.98,37.97,35.97,35.42,34.31,36.92,39.02,34.54,34.03,32.92,37.76,32.88,29.42,28.24,29.02,30.14,32.88,32.1,30.98,29.53,27.29,27.32,30.68,27.97,26.78,27.83,29.42,29.73,31.86,36.54,37.46,38.41,44.81,41.8,45.46,43.39,54.58,58.68,58.61,63.66],"sec":[100.0,100.79,100.29,100.96,102.23,102.63,102.47,100.15,99.35,98.41,100.11,101.66,100.12,99.84,100.59,101.07,100.03,101.05,102.26,101.66,100.71,100.09,100.93,100.73,100.5,99.75,100.89,100.29,101.79,103.01,101.74,103.34,104.84,106.96,107.98,108.33,109.98,109.71,106.29,109.24,110.36,107.96,105.16,108.62,109.64,110.69,112.03,111.78,113.25,113.0,113.39,113.61,114.32,113.76,112.89,108.46,94.84,103.85,105.38,100.39,103.97,106.15,106.87,108.02,107.33,109.11,110.19,108.91,110.45,105.33,106.84,108.84,108.06,107.97,104.97,102.15,106.91,102.22,103.12,102.0,100.59,104.2,103.36,105.24,104.96,107.78,110.03,112.42,113.29,115.38,115.03,115.78,115.59,116.99,118.17,117.66,118.03,116.36,116.74,114.18,114.69,115.3,112.69,110.04,109.29,110.02,105.92,103.94,101.87,98.04,101.99,106.57,106.08,102.78,100.66,98.17,94.83,93.27,93.04,91.09,84.52,88.31,87.32,89.26,91.34,92.71,92.57,93.7,90.54,87.23,84.86,80.35,82.0,80.51,77.3,82.65,81.36,82.67,79.62,80.57,80.14,80.02,76.98,76.13,79.55,76.24,74.81,77.91,76.16,73.43,74.51,74.99,78.61,76.13,77.96,74.41,70.75,71.56,75.76,77.86,82.24,84.53,84.49,84.61,87.6,88.23,87.8,87.44,89.49,86.84,85.23,86.69,83.96,84.97,85.43,85.75,86.07,86.37,86.28,86.08,83.89,82.57,84.31,84.62,84.45,85.23,85.75,85.62,84.62,84.66,84.4,85.9,86.6,85.88,86.79,88.01,89.36,89.04,90.04,91.63,91.56,92.71,91.17,89.85,85.9,84.42,84.19,79.52,82.55,84.31,83.31,84.2,82.91,82.59,81.08,82.1,83.36,80.54,78.39,79.37,78.27,78.47,76.21,73.1,73.84,76.4,78.41,78.47,78.77,76.05,75.14,76.22,77.88,74.29,72.93,75.25,73.81,74.72,80.53,83.34,84.58,85.27,88.78,85.0,85.78,90.25,91.49,92.99,91.39,96.45],"kospi":[100.0,101.34,101.06,100.85,100.26,101.64,99.77,97.54,98.94,97.43,98.06,100.14,100.42,100.21,100.72,102.94,102.78,105.11,108.72,110.38,111.0,111.03,111.86,112.8,114.45,115.2,117.01,118.07,119.62,119.16,119.75,120.79,121.71,120.72,124.02,126.12,127.35,127.42,120.72,128.98,131.0,125.94,124.12,129.22,129.31,130.6,134.69,134.32,138.47,141.67,142.59,145.6,148.39,153.83,152.29,141.26,124.23,136.19,136.21,128.09,134.94,136.83,136.18,133.83,135.36,137.57,144.51,140.56,141.0,131.85,135.46,137.61,133.18,132.65,128.71,123.23,133.63,127.66,131.15,132.93,134.02,143.23,140.93,142.9,141.67,145.55,148.57,151.85,151.02,151.68,155.81,156.53,157.94,157.94,161.34,161.97,163.19,160.95,169.19,180.11,182.68,182.88,190.78,186.42,191.31,194.67,182.76,183.32,177.36,175.83,190.62,191.41,196.28,200.7,199.64,206.73,214.35,214.67,210.71,199.04,182.54,197.48,188.55,189.36,198.13,208.44,212.84,216.2,221.07,220.79,222.3,200.09,206.61,217.81,205.15,204.75,206.74,202.52,186.54,197.27,196.37,186.74,176.75,177.85,182.34,166.02,167.24,177.67,166.35,158.93,164.58,165.8,173.09,163.18,164.77,146.92,138.13,136.43,160.86,152.62,155.09,160.93,153.57,152.65,153.65,154.77,160.46,166.18,170.19,167.55,157.83,167.13,168.61,163.34,164.46,166.05,168.59,165.58,166.34,166.72,160.06,160.47,163.1,170.62,169.62,171.99,171.56,168.53,163.03,161.64,163.85,163.79,168.15,170.92,171.17,172.7,168.04,167.58,166.78,170.03,170.82,169.3,165.95,161.61,155.71,147.2,146.55,135.47,138.24,140.68,135.43,139.89,134.97,135.37,133.4,137.52,146.64,144.82,139.77,142.9,137.77,138.63,131.31,123.41,122.41,127.78,131.1,130.31,129.04,124.4,121.18,123.59,125.31,118.78,114.84,122.1,114.57,114.91,119.89,127.34,128.89,130.46,134.59,127.84,127.41,129.96,128.31,130.51,123.52,125.15],"rs":[100.0,103.25,109.34,105.93,102.63,100.74,95.61,99.0,95.03,104.54,115.46,125.38,116.3,108.48,109.02,106.83,100.65,100.48,98.45,91.7,90.88,94.83,89.51,94.56,95.79,96.34,92.23,83.49,79.43,80.62,70.8,70.69,74.05,74.16,75.5,73.06,69.19,70.6,70.17,72.92,68.65,66.72,63.76,65.07,66.78,65.84,64.45,61.86,62.41,59.51,59.67,57.47,56.67,54.68,55.2,54.22,53.62,55.71,55.13,53.76,53.53,55.28,55.96,53.22,50.82,52.1,50.36,48.87,48.0,46.73,48.45,46.63,47.24,46.31,46.66,48.85,49.4,47.19,45.66,46.6,46.17,46.52,50.97,51.82,51.8,57.12,61.31,71.62,62.24,63.46,56.34,54.96,54.84,55.06,54.47,59.78,74.96,74.14,76.22,81.49,85.72,81.59,78.37,75.78,92.28,89.81,82.25,83.0,82.69,72.96,78.11,80.47,88.52,82.78,77.46,70.96,68.03,64.54,62.78,71.15,61.61,61.42,57.26,57.19,58.78,59.41,56.76,56.77,60.91,57.43,54.96,59.1,56.63,53.47,47.93,49.17,48.17,48.59,46.75,45.86,44.92,43.55,41.83,42.52,43.63,42.55,42.36,42.99,42.5,41.45,42.09,42.09,42.95,40.82,42.36,46.51,40.58,37.94,40.95,41.28,45.71,45.07,43.61,44.36,45.27,44.07,44.01,44.32,43.71,41.65,40.13,40.74,39.97,38.66,39.2,38.54,42.57,40.97,40.94,40.21,39.43,38.02,39.08,38.45,39.05,41.76,46.45,58.79,61.57,61.42,57.68,56.87,56.56,54.7,56.71,61.13,57.32,59.01,55.75,55.23,56.87,65.27,61.46,61.3,58.32,56.69,53.07,51.92,51.12,50.34,46.79,45.1,43.38,42.89,42.32,44.97,46.81,42.89,43.41,41.48,48.24,41.9,38.6,38.63,39.3,39.45,41.93,40.91,39.33,38.83,36.32,35.84,39.39,37.65,36.72,36.98,39.86,39.79,39.56,43.84,44.29,45.05,50.47,49.18,53.0,48.08,59.66,63.1,64.13,66.0]};window.addEventListener("load",function(){lineChart("c1",D.days,[{n:"에스투더블유",c:"#c98500",v:D.px},{n:"섹터",c:"#9085e9",v:D.sec},{n:"코스피",c:"#b4bac4",v:D.kospi,dash:1,w:1.5}],{label:"주가와 섹터, 코스피"});lineChart("c2",D.days,[{n:"종목 ÷ 섹터",c:"#c98500",v:D.rs}],{label:"상대강도"});});</script><div class="foot">'오늘의 판단'과 주간 리뷰의 해석은 LLM 이 번호 붙은 사실만 보고 쓴 의견이고, 그 밖의 계산은 전부 룰이다. 의견 전용 — 허브 결정카드의 판정은 바꾸지 않는다. 빌드 2026-12-14 17:27 · atlas v0.3.0</div><script>
+function sortTable(th){var t=th.closest('table'),tb=t.tBodies[0],i=Array.prototype.indexOf.call(th.parentNode.children,th);
+ var cur=th.getAttribute('data-asc'),txt=(i===0||th.classList.contains('l')),asc=(cur===null)?txt:(cur!=='1');Array.prototype.forEach.call(th.parentNode.children,function(x){x.removeAttribute('data-asc')});th.setAttribute('data-asc',asc?'1':'0');
+ var rows=Array.prototype.slice.call(tb.rows);rows.sort(function(a,b){var x=a.cells[i].getAttribute('data-v'),y=b.cells[i].getAttribute('data-v');
+  if(x===null)x=a.cells[i].textContent;if(y===null)y=b.cells[i].textContent;var nx=parseFloat(x),ny=parseFloat(y);
+  var ex=(x===''||isNaN(nx)),ey=(y===''||isNaN(ny));if(ex&&ey)return String(x).localeCompare(String(y),'ko')*(asc?1:-1);if(ex)return 1;if(ey)return -1;return (nx-ny)*(asc?1:-1)});
+ rows.forEach(function(r){tb.appendChild(r)})}
+document.addEventListener('click',function(e){var th=e.target.closest('th');if(th&&th.closest('table.sortable'))sortTable(th);
+ var c=e.target.closest('.chip');if(c){var g=c.parentNode;Array.prototype.forEach.call(g.children,function(x){x.classList.remove('on')});c.classList.add('on');
+  var k=c.getAttribute('data-k'),v=c.getAttribute('data-v'),t=document.getElementById(g.getAttribute('data-t'));
+  Array.prototype.forEach.call(t.tBodies[0].rows,function(r){r.classList.toggle('hid',!(v==='*'||r.getAttribute('data-'+k)===v))})}});
+function fd(d){d=String(d);return d.slice(2,4)+'-'+d.slice(4,6)+'-'+d.slice(6,8)}
+function lineChart(id,days,series,opt){var el=document.getElementById(id);if(!el||!days||days.length<2)return;opt=opt||{};
+ function draw(){var W=el.clientWidth||680,H=opt.h||230,L=46,R=14,T=10,B=22,all=[];
+  series.forEach(function(s){s.v.forEach(function(x){if(x!=null)all.push(x)})});if(!all.length)return;
+  var mn=Math.min.apply(null,all),mx=Math.max.apply(null,all),pad=(mx-mn)*0.06||1;mn-=pad;mx+=pad;
+  function X(i){return L+(W-L-R)*i/(days.length-1)}function Y(v){return T+(H-T-B)*(1-(v-mn)/(mx-mn))}
+  var f=opt.fmt||function(v){return v.toFixed(0)},s='<svg width="'+W+'" height="'+H+'" role="img" aria-label="'+(opt.label||'')+'">';
+  for(var g=0;g<=3;g++){var v=mn+(mx-mn)*g/3,y=Y(v);s+='<line class="grid" x1="'+L+'" x2="'+(W-R)+'" y1="'+y+'" y2="'+y+'"/><text class="ax" x="'+(L-6)+'" y="'+(y+4)+'" text-anchor="end">'+f(v)+'</text>'}
+  [0,Math.floor((days.length-1)/2),days.length-1].forEach(function(i,k){s+='<text class="ax" x="'+X(i)+'" y="'+(H-6)+'" text-anchor="'+(k==0?'start':k==1?'middle':'end')+'">'+fd(days[i])+'</text>'});
+  series.forEach(function(se){var d='';se.v.forEach(function(v,i){if(v==null)return;d+=(d?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1)});
+   s+='<path d="'+d+'" fill="none" stroke="'+se.c+'" stroke-width="'+(se.w||2)+'"'+(se.dash?' stroke-dasharray="5 4"':'')+' stroke-linejoin="round"/>'});
+  s+='<line class="cross" id="'+id+'-x" y1="'+T+'" y2="'+(H-B)+'" x1="0" x2="0" style="display:none"/></svg><div class="tip" id="'+id+'-tip" style="display:none"></div>';
+  el.innerHTML=s;var cx=document.getElementById(id+'-x'),tip=document.getElementById(id+'-tip');
+  el.onmousemove=function(e){var r=el.getBoundingClientRect(),x=e.clientX-r.left,i=Math.round((x-L)/(W-L-R)*(days.length-1));if(i<0)i=0;if(i>days.length-1)i=days.length-1;
+   cx.setAttribute('x1',X(i));cx.setAttribute('x2',X(i));cx.style.display='';var h='<b>'+fd(days[i])+'</b>';
+   series.forEach(function(se){if(se.v[i]!=null)h+='<br><span class="sw" style="background:'+se.c+'"></span>'+se.n+' '+f(se.v[i])});tip.innerHTML=h;tip.style.display='';
+   tip.style.left=(X(i)>W/2?X(i)-tip.offsetWidth-10:X(i)+10)+'px'};
+  el.onmouseleave=function(){cx.style.display='none';tip.style.display='none'}}
+ draw();var tm;window.addEventListener('resize',function(){clearTimeout(tm);tm=setTimeout(draw,150)})}
+</script></body></html>
