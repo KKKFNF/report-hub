@@ -1,0 +1,254 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>한솔아이원스(114810) — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261217-121157-한솔아이원스-114810.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-watch">🟡 관심 · 눌림 대기 ⓘ</span><span class="tip"><div class="tp-h">🟡 관심 · 눌림 대기 — 판정 방식: 결정카드(에이전트 명시)</div><div class="tp-r"><b>기준</b> 결론에 &#x27;추격 금지/자제/부적합·진입 부적합&#x27;이 있지만 눌림·분할·조건부 재진입 같은 대안 구간이 제시된 경우, 또는 손익비가 1:2 미만이거나 &#x27;확인 후 대응·대기&#x27; 등 유보 문구가 있는 경우. = 지금은 아니고, 카드의 진입 구간·조건 충족 시.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 관심 · 손익비 1:3.36</div><div class="tp-c"><b>결론 발췌</b> 구조적 식각부품 성장 스토리는 실체 있으나 ①3Q26 영업익 컨센 -11.6% 쇼크 ②FY26 영업익 컨센 1년새 -32% 하향 ③유상증자 신주 23% 희석 진행 ④하락국면(KOSPI 20일선 아래)이 겹쳐 지금 추격은 부적합 → &#x27;관심&#x27;. 눌림 7,400~7,700원 지정가 분할 + KOSPI 20일선 회복 확인 시에만. 자체 Base 목표가 9,900원(1차)·IBK 12,500원(2차), 진입 상단 기준 손익비 1:2.6. ⚠️ 본 리포트는 리서치 참고용이며 매수·매도 강요가 아니다. 비나인 블로거 의견·AMAT 수주잔고 수치는 &#x27;블로거 인용(미검증)&#x27;이고, 증권사 추정치는 &#x27;추정&#x27;이다.</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(결정카드): 관심</span><h1>한솔아이원스(114810)</h1>
+<div class="meta">📊 benine · 2026-12-17 12:11 · 코드 114810</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (KIS 12-17 12:11)</div><div class="kpi-v">8,560원</div></div><div class="kpi"><div class="kpi-l">시총</div><div class="kpi-v">2,409억</div></div><div class="kpi"><div class="kpi-l">PER (후행)</div><div class="kpi-v">8.66</div></div><div class="kpi"><div class="kpi-l">PBR (후행)</div><div class="kpi-v">1.13</div></div><div class="kpi"><div class="kpi-l">손익비(진입가)</div><div class="kpi-v">1:3.36</div></div><div class="kpi"><div class="kpi-l">손익비(현재가)</div><div class="kpi-v">1:0.78</div></div><div class="kpi"><div class="kpi-l">목표가</div><div class="kpi-v">9,900원</div></div></div><div class="decision"><span class="dc fut-n">현물만 · 선물 無</span><span class="dc">진입 7,400~7,700원 (도달 시 3회 분할 지정가 / 눌림 없이 오르면 추격 안 함)</span><span class="dc dn">손절 6,850원</span><span class="dc up">목표 9,900원</span><span class="dc">손익비 진입 1:3.36 · 현재가 1:0.78 <span class="tt" tabindex="0"><span class="flag miss">⚠️ 본문 1:2.6</span><span class="tip"><div class="tp-h">본문 손익비와 계산 불일치</div><div class="tp-r">리포트 본문은 1:2.6로 적었지만 진입·손절·목표로 계산하면 1:3.36다. 허브는 계산값을 쓴다.</div></span></span></span><span class="dc">기간 스윙 6~12주</span><span class="dc-src">결정카드</span></div><div class="dc-l">📅 촉매: 2027-02월 중순 4Q26 실적발표 / 2027-05월 식각부품 증설 가동 / 유상증자 신주 상장(일자 미확인)</div><div class="dc-l">🛑 반증: 4Q26 연결 영업이익 &lt; 60억이면 논지 폐기 / 종가 6,720원 이탈 시 전량 회피</div></div>
+
+<div class="body"><p>🚀 정밀 리서치 — 한솔아이원스(114810)  ※선물 無(개별주식선물 미상장, 현물만)</p>
+<p>※[코드 정정] 의뢰 원문은 &quot;073570&quot;으로 표기됐으나 073570은 <strong>리튬포어스</strong>이고, 비나인 원글의 분석 대상인 한솔아이원스의 실제 종목코드는 <strong>114810</strong>이다. 본 리포트는 114810 기준 실측이다.</p>
+<p>📌 한줄 결론: 구조적 식각부품 성장 스토리는 실체 있으나 ①3Q26 영업익 컨센 <span class="down">-11.6%</span> 쇼크 ②FY26 영업익 컨센 1년새 <span class="down">-32%</span> 하향 ③유상증자 신주 23% 희석 진행 ④하락국면(KOSPI 20일선 아래)이 겹쳐 <strong>지금 추격은 부적합 → &#x27;관심&#x27;</strong>. 눌림 7,400~7,700원 지정가 분할 + KOSPI 20일선 회복 확인 시에만. 자체 Base 목표가 9,900원(1차)·IBK 12,500원(2차), 진입 상단 기준 손익비 1:2.6.</p>
+<p>⚠️ 본 리포트는 리서치 참고용이며 매수·매도 강요가 아니다. 비나인 블로거 의견·AMAT 수주잔고 수치는 &#x27;블로거 인용(미검증)&#x27;이고, 증권사 추정치는 &#x27;추정&#x27;이다.</p>
+<hr>
+<p>⓪ 실전 기준 (scorecard --brief 2026-12-16 · 표본 575건)</p>
+<ul>
+<li>시장 국면: <strong>하락(KOSPI 20일선 아래)</strong> — KOSPI 5,040 / 20일선 5,104 / 60일선 5,677 · VKOSPI 49.35(초고변동) [실측: 브리프]</li>
+<li>종목 일중변동폭(14일) 7.0% → <strong>손절 하한 = 진입 상단에서 10.4%(1.5배) 이상 아래</strong> · 60일 베타 1.28 · 20일 평균거래대금 21억 · 60일 고점 대비 <span class="down">-44.8%</span> [실측: 브리프]</li>
+<li>1회 손실예산: 자산의 0.5%(고변동 레짐)</li>
+<li>최근 카드 사후실적(하락국면 구간지정가, n=177): 목표 먼저 15% / 손절 먼저 79% — <strong>하락국면 매수는 구조적으로 불리</strong>. 20일선 회복 뒤 매수 시 목표 49%/손절 51%</li>
+<li>직전 카드 점검(이 종목):</li>
+<li>2026-09-20 &#x27;관심&#x27; 진입 12,000~12,300 · 손절 11,400 · 목표 15,000</li>
+<li>이후 실제: 목표 15,000 도달 2026-10-01 → 이후 급락, <strong>손절 11,400 이탈 2026-10-15</strong>, 최저 6,994까지</li>
+<li>이번에 달라진 사실: 3Q26 실적 발표(2026-11-13, 영업익 컨센 <span class="down">-11.6%</span> 쇼크) + 유상증자결정(2026-10-23)·권리락(2026-12-10) + IBK 신규 매수리포트(2026-12-14) [실측: DART·KIS]</li>
+<li>선물매도 점검: <strong>해당 없음(선물 無)</strong></li>
+</ul>
+<hr>
+<p>① 포착 신호 (자금유입·추세)</p>
+<ul>
+<li>당일 <span class="up">+4.37%</span>(8,590원) 반등, 그러나 20일 <span class="up">+0.3%</span>·5일 <span class="up">+2.4%</span>에 그쳐 추세 전환 아님 [실측: KIS 2026-12-17]</li>
+<li>MA: 현재가 &gt; MA5(8,134)·MA20(8,189)이나 <strong>&lt; MA60(10,323)</strong> → 단기 반등·중기 하락. 정배열 ✗ [실측: enrich]</li>
+<li>60일 <span class="down">-28.7%</span>, 60일 고점 대비 <span class="down">-44.8%</span> → 고점권 아님, 바닥 다지기 구간 [실측]</li>
+<li>수급: 외국인 20일 순매수 <span class="up">+38</span>억(우호)·기관 <span class="up">+4.6</span>억 vs 개인 -31.5억. 단 5일은 외국인 -0.5억·기관 -8.2억으로 최근 식음 [실측: enrich]</li>
+<li>공매도 20일 평균 1.94%(낮음), 당일 0% → 숏 압력 미미 [실측]</li>
+</ul>
+<p>② 사업·급등사유</p>
+<ul>
+<li>사업: 반도체 전공정·디스플레이 <strong>장비부품 정밀가공 + 초정밀 세정·코팅</strong> [실측: 사업보고서 20260313000415]</li>
+<li>부문별 매출(2025): 정밀가공반도체 78.5%(1,560억, SHOWER HEAD 등 식각·증착 부품) / 정밀세정코팅 19.0%(377억) / 정밀가공디스플레이 2.5%(51억). <strong>수출 58.6%(1,166억)</strong> — AMAT 등 글로벌 식각·증착 장비사가 전방 [실측]</li>
+<li>급등사유(검증): IBK투자증권 신규 매수리포트(2026-12-14, 목표 12,500원)가 직접 트리거. &quot;가공+코팅 내재화 경쟁력 + 대규모 증설 효과 내년부터&quot; [인용: IBK 2026-12-14, newspim]. 비나인 원글(2026-12-16)은 AMAT FY26 반도체 수주잔고 167억달러(YoY<span class="up">+137%</span>·80% 12개월내 이행) 수혜 논리 → <strong>단, AMAT 수치는 블로거 인용(미검증), AMAT 추가발주(1,018만달러) 관련 단일판매공급계약 공시는 DART에 없음(2026-04~12 공시 51건 전수확인, 미확인)</strong> [실측: DART list]</li>
+<li>대표이사 변경: 2026-12-16 박인래→이상호(일신상 사유) [실측: DART 대표이사변경]</li>
+<li>판정: 전방(식각부품) 수요·증설은 실체(공시·IBK 확인), 그러나 <strong>AMAT 직접 추가발주는 공시 미확인 = 기대감 구간</strong></li>
+</ul>
+<hr>
+<p>③ 실적 (DART 연결 실측)</p>
+<ul>
+<li>연간 매출: 2023 1,239억 → 2024 1,571억 → 2025 1,988억(<span class="up">+26.5%</span>) [실측: 11011]</li>
+<li>연간 영업이익: 2023 82억(OPM 6.6%) → 2024 231억(14.7%) → 2025 333억(16.8%) → 꾸준한 외형·마진 개선 [실측]</li>
+<li>분기(연결·3개월) 매출/영업익/OPM [실측: 분기보고서]:</li>
+<li>2025 1Q 489억/119억/24.4% · 2Q 470/91/19.3% · 3Q 512/94/18.3% · 4Q 517/29/5.7%</li>
+<li>2026 1Q 492억/71억/14.5% · 2Q 537/66/12.2% · <strong>3Q 650억/124억/19.1%(매출 역대최대, QoQ<span class="up">+21%</span>·YoY<span class="up">+27%</span>)</strong></li>
+<li>3Q26 누적(연결): 매출 1,678억(YoY<span class="up">+14.1%</span>) · 영업익 260.6억 · <strong>순이익 97억(지배)</strong> · 영업현금흐름 <span class="up">+75.8</span>억 [실측: 20261116000581]</li>
+<li>★주의: 3Q 단일 영업익 124억은 역대최대 매출에도 <strong>컨센 140억 대비 <span class="down">-11.6%</span> 쇼크</strong>(2026-11-13 발표). 상반기 OPM(12~14%)이 전년(19~24%)대비 뚜렷이 하락 — 증설 선행비용·단가 인하 압력 추정</li>
+<li>★순이익(97억) &lt;&lt; 영업익(260.6억): 금융비용·외환·법인세 부담으로 추정(정밀 분해 미확인). 수출 58% 환노출 큼</li>
+<li>재무건전성: 부채비율 2023 45.4% → 2024 27.3% → <strong>2025 21.0%</strong>(440.9억/2102.7억) 매우 건전 [실측]. 이자보상배율 미확인(이자비용 별도 미집계)</li>
+<li>가동률: 정밀가공 54.5%(2025)→55.9%(3Q26) · 정밀세정 45.7%→59.7% → 아직 여유, 증설분 흡수는 전방수요 선행 필요 [실측]</li>
+</ul>
+<p>◆ 시점별 밸류에이션·RS (hist_valuation 실측, 벤치마크 KOSDAQ)</p>
+<ul>
+<li>2022 PER 7.3·PBR 1.38·RS <span class="down">-7.3%</span>p</li>
+<li>2023 PER 104.8(저이익)·PBR 1.64·RS <span class="up">+25.7%</span>p</li>
+<li>2024 PER 8.5·PBR 1.38·RS <span class="down">-14.7%</span>p</li>
+<li>2025 PER 9.0·PBR 1.19·<strong>RS <span class="up">+53.7%</span>p(시장 대폭 초과)</strong></li>
+<li>2026 1Q PBR 1.68 / 2Q 1.86 / 3Q 1.39 / <strong>4Q(현재) PBR 1.13·RS <span class="down">-25.1%</span>p</strong></li>
+</ul>
+<p>→ 해석: 2025년 시장을 크게 이긴 뒤 <strong>2026년 들어 급격한 디레이팅</strong>(PBR 1.86→1.13, RS <span class="up">+53</span>→<span class="down">-25%</span>p). 현재 PBR 1.13은 과거 5년 밴드 <strong>하단</strong>. 밸류 리셋은 상당 부분 진행됐으나, 실적 하향이 멈춰야 재평가 시작.</p>
+<hr>
+<p>④ 미래실적·컨센서스 (fnguide 자동수집 · 추정기관 1곳=IBK)</p>
+<ul>
+<li>목표가: <strong>12,500원</strong>(IBK투자증권 2026-12-14 신규 &#x27;매수&#x27;, 1건) → 현재가 대비 <span class="up">+45.5%</span> [인용: IBK, newspim 20261214]</li>
+<li>FY26E: 매출 2,382억·영업익 339억·순익 300억·EPS 1,056·PER 7.8·ROE 13.4% [추정: fnguide]</li>
+<li>FY27E: 매출 3,328억·영업익 621억·순익 480억·EPS 1,400·PER 5.9·ROE 17.1% [추정: fnguide/IBK]</li>
+<li>FY28E: 매출 4,910억·영업익 1,060억·EPS 2,448 [추정]</li>
+<li>2026Q4E: 매출 703억·영업익 79억 [추정: naver]</li>
+<li>★컨센 방향(R10): FY26 영업익 컨센 <strong>1년전 502 → 6M전 483 → 3M전 427 → 현재 339억(1년 <span class="down">-32%</span>·3개월 <span class="down">-21%</span>)</strong> = 강한 하향추세</li>
+<li>달성가능성 판정:</li>
+<li>FY26 OP 339억: 3Q누적 260.6 + 4Q컨센 79 = 340 → <strong>가능성 高</strong>(이미 런레이트 도달)</li>
+<li>FY27 OP 621억(YoY<span class="up">+83%</span>): 식각부품 증설 CAPA가 2027년 5월부터 &#x27;일부&#x27; 가동(IBK)이라 <strong>온기 반영은 2027 하반기~2028</strong> → <strong>달성 가능성 中(하단)</strong>. 컨센 하향추세·3Q 쇼크 감안 시 보수적</li>
+<li>FY28 OP 1,060억: 증설 풀가동·점유율 확대 전제 → <strong>가능성 中·低</strong>(가시성 낮음)</li>
+</ul>
+<hr>
+<p>⑤ 밸류에이션·목표가 (★유상증자 희석 반영)</p>
+<ul>
+<li>현재: PER 8.69(TTM EPS 988)·PBR 1.13(BPS 7,607)·시총 2,417억(증자 전 28.1M주) [실측: KIS]</li>
+<li>★유상증자 희석: 신주 6,579,000주 → 희석 <span class="up">+23.4%</span>(28.1M→34.7M주), 조달 442.1억(시설자금, 1차 발행가 ~6,720원) [실측: DART 20261210000176]</li>
+<li>희석후 자본 ≈ 2,103억(2025) + 97억(3Q순익) + 442억(증자) ≈ 2,642억 → <strong>희석후 BPS ≈ 7,610원</strong>(증자가 BV 근처라 BPS 희석 미미)</li>
+<li>희석후 FY27 EPS ≈ 480억 ÷ 34.7M ≈ <strong>1,383원</strong>(컨센 1,400과 유사)</li>
+<li>peer(식각 소모성부품: 하나머티리얼즈·월덱스·티씨케이·비씨엔씨 등) PER 밴드는 통상 10~15배 성장구간이나 <strong>개별 peer 실측치는 본 런 미확인</strong>(정성 참고)</li>
+<li>자체 목표가 산식:</li>
+<li>Base(PBR): 적정 PBR 1.3배(2024 수준) × 희석후 BPS 7,610 = <strong>9,893원 ≈ 9,900원</strong> [추정]</li>
+<li>Base(PER): 적정 PER 9배(현 수준 유지) × 할인 FY27 EPS 1,100(컨센 1,383의 <span class="down">-20%</span>, 하향추세·3Q쇼크 반영 R10) = <strong>9,900원</strong> [추정] → 두 방식 수렴</li>
+<li>Bull: PER 9배 × 컨센 EPS 1,383 = <strong>12,450원 ≈ IBK 12,500원</strong>(컨센 full 달성 전제)</li>
+<li>결론: 1차 목표 <strong>9,900원</strong>(Base), 2차 <strong>12,500원</strong>(IBK=Bull). 증권사 목표가 12,500은 FY27 OP 621 full 달성·증설 조기 가동 전제 → 자체는 할인 적용해 9,900을 중심값으로.</li>
+</ul>
+<hr>
+<p>⑥ 진입전략·손익비 (현물 스윙 · 선물 無)</p>
+<ul>
+<li>위치: 52주 7,050~19,900 중 현재 8,590 = 고점 대비 <span class="down">-56.8%</span>, 저점 대비 <span class="up">+21.8%</span>. MA60(10,323) 아래 중기 하락추세</li>
+<li>지지: 20일저 7,357 · 52주저 7,050 · <strong>유상증자 1차 발행가 6,720원(심리적 바닥)</strong> / 저항: MA60 10,323 · 20일고 9,230</li>
+<li>손익비(진입 구간 상단 7,700 기준): 상승여력 <strong>28.6%</strong>(→9,900) ÷ 하락폭 <strong>11.0%</strong>(→6,850) = <strong>1:2.6</strong> / 현재가 8,590 기준 1:0.8(=추격 부적합) / 손익분기 승률 28% vs 최근 실제(하락국면 구간지정가) 15% [실측: 브리프·scorecard]</li>
+<li>★요구승률(28%)이 최근 실적(15%)보다 높음 → 우위 근거: 외국인 20일 순매수 <span class="up">+38</span>억·PBR 1.13 밴드하단·구조적 식각부품 증설. <strong>단 근거 약하면 &#x27;관망&#x27;이 안전</strong> — 그래서 지수조건·바닥확인을 필수 조건으로 건다</li>
+<li>손절: <strong>6,850원</strong> = 진입 상단 7,700 대비 <span class="down">-11.0%</span> = 일중변동폭 7.0%의 1.6배(하한 1.5배 충족). 52주저·발행가 하단 아래 레벨</li>
+<li>진입 조건(지정가형): <strong>7,400~7,700원 도달 시 3회 분할(각 1/3) 지정가</strong>. 눌림 없이 오르면: <strong>추격 안 함</strong>(MA60 10,323 종가 회복 전까지 재평가)</li>
+<li>지수조건: <strong>KOSPI 20일선(5,104) 회복 후</strong> 진입(하락국면 매수 불가 규칙 R5)</li>
+<li>선물: 개별주식선물 <strong>미상장 → 레버리지·선물매도 불가, 현물만</strong> [실측: kis_futures_check 2026-12-17]</li>
+<li>선물매도 점검: <strong>해당 없음(선물 無)</strong></li>
+</ul>
+<hr>
+<p>⑧ 산업·제품 바텀업 모델 (§9) 9-1 제품분해(2025, 억원) [실측 20260313000415]: 정밀가공반도체 1,560(78.5%) / 정밀세정코팅 377(19.0%) / 정밀가공디스플레이 51(2.5%). 정밀가공 수출 2023 535→2024 814→2025 1,166억(CAGR <span class="up">+48%</span>) 9-2 고객·납품: 전방=글로벌 식각·증착 장비사(AMAT·LAM 등 추정), 수출 비중 58.6%. <strong>구체 고객명·비중 비공개(미공시)</strong>. AMAT 직접 공급계약 공시 없음(미확인) 9-3 시장·경쟁: 식각 소모성부품 글로벌 TAM·점유율 <strong>미확인(스탁이지 산업리포트 403, 2출처 교차 불가)</strong>. &quot;가공+코팅 내재화 일괄수행&quot;은 IBK가 든 차별점(정성) 9-4 단가: 다품종 소량 주문생산이라 단가추이 비공시. 단가구조=연 1회 CR 인하 + 사양변경 단가 인상 [실측: 사업보고서] 9-5 CAPA·증설: 정밀가공 가동률 55.9%(3Q26). <strong>신규시설투자 공시 2건(2026-08-10, 2026-10-23)</strong> — 식각부품 증설(블로거 &#x27;총 2100억·기존 CAPA 200%&#x27; 주장, 공시 금액 본문 미확인). IBK: 2027년 5월부터 식각부품 CAPA 일부 가동, <strong>2028 하반기 정밀가공 CAPA 약 3배</strong> [인용: IBK 20261214] 9-6 전방수요: AMAT 반도체 수주잔고 FY26 167억달러·YoY<span class="up">+137%</span>(블로거 인용, AMAT 10-K, 본 런 미검증). 전방 CAPEX 증가 → 소모성 식각부품 수요 레버리지, 단 점유율·인식시점 미확정 9-7 바텀업(연결 영업이익, 억원):</p>
+<ul>
+<li>Bear: 매출 3,000·OPM 12% → OP <strong>360억</strong>(증설 선행비용 지속·단가압력, 전방 지연)</li>
+<li>Base: 매출 3,328·OPM 15% → OP <strong>500억</strong>(컨센 621의 <span class="down">-20%</span> 할인, R10 하향 반영)</li>
+<li>Bull: 매출 3,500·OPM 17.7% → OP <strong>621억</strong>(컨센=IBK, 증설 조기 가동)</li>
+<li>분기배분: 증설 가동이 2027 하반기라 3Q·4Q27에 실적 집중(상저하고)</li>
+<li>민감도: OPM ±3%p → OP ±100억</li>
+<li>★결론 문장: <strong>3Q26 연결 영업이익(이미 발표 124억)이 아닌, 다음 분기 기준 — 4Q26 연결 영업이익 ≥ 100억이면 논지 유지·추가매수 검토, &lt; 60억이면 논지 폐기</strong>(컨센 4Q 79억)</li>
+</ul>
+<hr>
+<p>⑦ 촉매·반증·이벤트 대응</p>
+<ul>
+<li>촉매 캘린더(날짜확정):</li>
+<li>2026-12-10 권리락(완료), 유상증자 <strong>신주 상장일 미확인</strong>(청약·2차발행가 확정 후) → 상장 시 오버행 [실측: DART]</li>
+<li>4Q26 실적발표: 2027년 2월 중순 추정(법정기한 사업보고서 2027-03-31) [추정]</li>
+<li>2027년 5월 식각부품 증설 CAPA 일부 가동(IBK)</li>
+<li>반증 조건 3개(수치→행동):</li>
+</ul>
+<p>1) <strong>4Q26 연결 영업이익 &lt; 60억이면 논지 폐기·관심 철회</strong>(컨센 79) 2) FY27 영업익 컨센 500억 하회로 추가 하향 시 목표 9,900 → 하향 3) <strong>종가 6,720원(유상증자 발행가) 이탈 시 전량 회피</strong></p>
+<ul>
+<li>이벤트 매트릭스:</li>
+<li>4Q 쇼크(&lt;60억) × 갭하락 → 진입 보류·반증1 발동</li>
+<li>4Q 인라인(60~100) × 보합 → 7,400~7,700 분할 유지</li>
+<li>4Q 서프(&gt;100억) × 갭상승 → MA60(10,323) 종가 회복 시 추격 소량, 아니면 관심 유지</li>
+<li>확률가중 시나리오(브리프 기저율 Bear 42%·Base 19% 출발):</li>
+<li><strong>Bear 40%</strong>: 신주 오버행+컨센 추가하향+전방지연 → 6,300원(PBR ~0.83). 기저율 42%→40%(외국인 순매수·밸류하단으로 소폭 하향)</li>
+<li><strong>Base 42%</strong>: FY27 OP 500억·PBR 1.3 → 9,900원. 기저율 19%→42%(밸류 리셋 완료·구조적 성장 근거)</li>
+<li><strong>Bull 18%</strong>: 컨센 621 달성·AMAT 발주 가시화 → 12,500원</li>
+<li>기대수익률(시나리오 가격, 진입 7,700 기준): 0.40×(<span class="down">-18.2%</span>)<span class="up">+0.42</span>×(<span class="up">+28.6%</span>)<span class="up">+0.18</span>×(<span class="up">+62.3%</span>) = <strong><span class="up">+15.9%</span></strong></li>
+<li>기대수익률(손절 적용, 브리프 하락국면 선도달률 목표15%/손절79%): 0.15×28.6% − 0.79×11.0% = <strong>-4.4%</strong> → ★손절 기저율 적용 시 음수 = 지수조건(20일선 회복) 충족 전엔 진입 금물</li>
+<li>수급·유동성: 외국인 20일 <span class="up">+38</span>억·기관 <span class="up">+4.6</span>억. 20일 평균거래대금 21억 → <strong>1일 체결 상한(ADV 10%) ≈ 2.1억</strong> [실측: KIS]</li>
+<li>거래 제약·오버행(R9): 시장경고·거래정지·관리종목 <strong>해당 없음(확인: KIS·DART list)</strong>. <strong>오버행 有 — 유상증자 신주 6,579,000주(상장주식의 23.4%) 상장 예정</strong>(발행가 6,720원, 미상장 접수 20261210000176). CB/BW/EB: 공시 51건 중 전환사채·신주인수권 공시 없음(해당 없음)</li>
+<li>컨센 방향(R10): FY26 OP 1년 <span class="down">-32%</span> 하향 → Base EPS 20% 할인 적용(위 ⑤)</li>
+<li>포지션 사이징(자산 대비 %): 손실예산 0.5% ÷ 손절폭 11.0% = 4.5% / Bear 손실한도(0.5%×3 ÷ 18.2%) 8.3% / 집중 50% / 이벤트 전 25% 중 <strong>최소값 = 자산의 4.5%</strong>(3회 분할, 각 1/3). 유상증자 신주상장·4Q실적 이벤트 전이므로 상한 유지</li>
+</ul>
+<hr>
+<p>[미확인 목록] AMAT 추가발주 공급계약 공시·금액 / 신규시설투자 공시 금액(2100억) / 식각부품 TAM·글로벌 점유율 / peer PER 실측 / 순이익&lt;영업익 정밀 분해(금융·외환·법인세) / 이자보상배율 / 유상증자 신주 상장일·2차발행가 [출처] KIS(2026-12-17 시세·수급) / DART 사업보고서 20260313000415·분기보고서 20261116000581·유상증자결정 20261210000176·공시목록 51건 / fnguide·naver 컨센 / IBK투자증권 20261214(newspim) / 비나인 블로그 hellowheesun 20261216(인용·미검증) [검산] 분기합 2026 1~3Q 492<span class="up">+537</span><span class="up">+650</span>=1,679≈누적 1,678 ✓ / 2025 1~4Q 489<span class="up">+470</span><span class="up">+512</span><span class="up">+517</span>=1,988=연간 ✓ / 손익비 28.6÷11.0=2.6 헤더·본문 일치 ✓ / 시나리오 확률 40<span class="up">+42</span><span class="up">+18</span>=100 ✓</p>
+<p>&lt;!-- hub:enrich:begin --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-17 12:11 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 8,560원 (<span class="up">+4.0%</span>) · 시총 2,409억 · 5일 <span class="up">+2.0%</span> / 20일 <span class="down">-0.0%</span> / 60일 <span class="down">-29.0%</span></li>
+<li>MA5 8,128원 / MA20 8,188원 / MA60 10,322원 → MA20 이격 <span class="up">+4.5%</span> · MA60 이격 <span class="down">-17.1%</span></li>
+<li>52주 고 19,900원 / 저 7,050원 → 고점 대비 <span class="down">-57.0%</span> · 20일 고 9,230원 / 저 7,357원</li>
+<li>후행 PER 8.66 / PBR 1.13 (EPS 988원 · BPS 7,607원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 21.0억 (5일 17.2억)</li>
+<li>외국인 순매수 5일 -0.5억 / 20일 38.2억 · 기관 5일 -8.2억 / 20일 4.6억 · 개인 20일 -31.5억</li>
+<li>개별주식선물: ❌ 미상장 → 현물만</li>
+<li>공매도 비중: 당일 0.00% (공매도 0주 · 0.0억) · 5일 평균 2.40% / 20일 평균 1.94% → 증가 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 7.00% (12/11) · 판정: 특이 없음 · 잔고는 KIS 미제공(거래량 비중 기준, 44영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 9,900원 (<span class="up">+15.7%</span>) ÷ 하방 6,850원 (−20.0%) = <strong>1:0.78</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 20.0% = <strong>자산의 2.5%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 2.5%</strong></li>
+<li>유동성 참고: 20일 ADV 21.0억 · 1일 소화 한도는 ADV의 10%(2.10억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 20.0% · ATR14 556원 (손절폭/ATR 3.1배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 20.0% = ATR14 × 3.1배 → <strong>느슨(⚠️ 3×ATR 초과 또는 12%↑)</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 7,704원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:1.57</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p class="note">출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</p>
+<p>&lt;!-- hub:enrich:end --&gt;</p>
+<p><span id="card-114810"></span>📋 결정카드 — 한솔아이원스(114810) 판정: 관심 선물: 無 현재가: 8,590원 진입: 7,400~7,700원 (도달 시 3회 분할 지정가 / 눌림 없이 오르면 추격 안 함) 손절: 6,850원 목표: 1차 9,900원 (2차 12,500원) 손익비: 1:2.6 기간: 스윙 6~12주 촉매: 2027-02월 중순 4Q26 실적발표 / 2027-05월 식각부품 증설 가동 / 유상증자 신주 상장(일자 미확인) 반증: 4Q26 연결 영업이익 &lt; 60억이면 논지 폐기 / 종가 6,720원 이탈 시 전량 회피 지수조건: KOSPI 20일선(5,104) 회복 후 요구승률: 28% (=1÷(1<span class="up">+2.6</span>)) vs 최근 실제 15%(하락국면 구간지정가) 직전카드: 2026-09-20 관심 → 손절 11,400 이탈(2026-10-15) 검증: ✅5 ⚠️2 ❌0 | 손절 거리 1.6배 · 손익비 1:2.6(구간 상단)/1:0.8(현재가) · 요구 승률 28% vs 최근 16% · 비중 상한 4.5%</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
