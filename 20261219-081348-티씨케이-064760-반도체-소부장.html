@@ -1,0 +1,273 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>티씨케이(064760) · 티씨케이(064760) 반도체 소부장 — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261219-081348-티씨케이-064760-반도체-소부장.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-watch">🟡 관심 · 눌림 대기 ⓘ</span><span class="tip"><div class="tp-h">🟡 관심 · 눌림 대기 — 판정 방식: 결정카드(에이전트 명시)</div><div class="tp-r"><b>기준</b> 결론에 &#x27;추격 금지/자제/부적합·진입 부적합&#x27;이 있지만 눌림·분할·조건부 재진입 같은 대안 구간이 제시된 경우, 또는 손익비가 1:2 미만이거나 &#x27;확인 후 대응·대기&#x27; 등 유보 문구가 있는 경우. = 지금은 아니고, 카드의 진입 구간·조건 충족 시.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 관심 · 손익비 1:2.62</div><div class="tp-c"><b>결론 발췌</b> 관심 — SiC 포커스링 수주잔고 +189% 급증으로 논지는 실체 있으나, 60일선 아래·반등 초기·공매도 20일평균 19%로 추격 부적합. 눌림(170,000~176,000원 MA20) 대기, 1차 목표 207,000원(gap fill)·손익비 1:1.9. 증권사 목표 평균 300,000원(삼성 290·유안타 310·메리츠 250). ※블로거 &#x27;중국 나우라 비포마켓&#x27; 주장은 공시·증권사로 직접 확인 안 됨(미확인). ━━━━━━━━━━━━━━━━ ⓪ 실전 기준 (scorecard --brief 2026-12-18, 표본 583건) • 시장 국면: 반등 (KOSPI 5,150 · 20일선 5,118 위 · 60일선 5,617 아래) · …</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(결정카드): 관심</span><h1>티씨케이(064760) · 티씨케이(064760) 반도체 소부장</h1>
+<div class="meta">📊 benine · 2026-12-19 08:13 · 코드 064760</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (KIS 12-19 08:13)</div><div class="kpi-v">179,300원</div></div><div class="kpi"><div class="kpi-l">시총</div><div class="kpi-v">2.0조</div></div><div class="kpi"><div class="kpi-l">PER (후행)</div><div class="kpi-v">29.07</div></div><div class="kpi"><div class="kpi-l">PBR (후행)</div><div class="kpi-v">4.05</div></div><div class="kpi"><div class="kpi-l">손익비(진입가)</div><div class="kpi-v">1:2.62</div></div><div class="kpi"><div class="kpi-l">손익비(현재가)</div><div class="kpi-v">1:1.44</div></div><div class="kpi"><div class="kpi-l">목표가</div><div class="kpi-v">207,000원</div></div></div><div class="decision"><span class="dc fut-y">⚡ 선물 有 · 레버리지 가능</span><span class="dc">진입 170,000~176,000원 (MA20 눌림 도달 시 지정가형, 눌림 없이 오르면 추격 안 함)</span><span class="dc dn">손절 160,000원</span><span class="dc up">목표 207,000원</span><span class="dc">손익비 진입 1:2.62 · 현재가 1:1.44 <span class="tt" tabindex="0"><span class="flag miss">⚠️ 본문 1:1.9</span><span class="tip"><div class="tp-h">본문 손익비와 계산 불일치</div><div class="tp-r">리포트 본문은 1:1.9로 적었지만 진입·손절·목표로 계산하면 1:2.62다. 허브는 계산값을 쓴다.</div></span></span></span><span class="dc">기간 스윙 4~8주</span><span class="dc-src">결정카드</span></div><div class="dc-l">📅 촉매: 2027.02초 4Q26·FY26 실적 발표 / 2027-01-14 선물 최종거래일</div><div class="dc-l">🛑 반증: 4Q26 영업이익 &lt; 260억이면 논지 폐기 / 종가 160,000원 이탈 시 청산</div></div>
+
+<div class="body"><p>🚀 정밀 리서치 — 티씨케이(064760)  ※선물 有 (근월물 AGE701)</p>
+<p>📌 한줄 결론: 관심 — SiC 포커스링 수주잔고 <span class="up">+189%</span> 급증으로 논지는 실체 있으나, 60일선 아래·반등 초기·공매도 20일평균 19%로 추격 부적합. 눌림(170,000~176,000원 MA20) 대기, 1차 목표 207,000원(gap fill)·손익비 1:1.9. 증권사 목표 평균 300,000원(삼성 290·유안타 310·메리츠 250). ※블로거 &#x27;중국 나우라 비포마켓&#x27; 주장은 공시·증권사로 직접 확인 안 됨(미확인).</p>
+<hr>
+<p>⓪ 실전 기준 (scorecard --brief 2026-12-18, 표본 583건)</p>
+<ul>
+<li>시장 국면: 반등 (KOSPI 5,150 · 20일선 5,118 위 · 60일선 5,617 아래) · 20일 <span class="up">+5.8%</span></li>
+<li>종목 일중 변동폭(14일) 5.8% → 손절 하한 = 진입 상단에서 8.7%(1.5배) 이상 · 60일 베타 1.48(KOSDAQ, 高) · 20일 거래대금 95억 · 60일 고점 대비 <span class="down">-43.3%</span></li>
+<li>1회 손실예산: 자산의 0.5% (고변동 레짐)</li>
+<li>최근 카드 사후(발행 후 20거래일): 발행일 종가매수 목표 27%/손절 66% · 구간 지정가 목표 14%/손절 80% · 지수 대비 목표 30%/손절 41% · 같은 국면(반등) 구간 지정가 목표 38%/손절 50%(n=8)</li>
+<li>직전 카드 점검(3줄):</li>
+<li>2026-10-14 &#x27;관심&#x27; 진입 258,000~268,000 · 손절 248,000 · 목표 320,000</li>
+<li>이후 실제: 손절 이탈 2026-10-15 → 최저 134,500(52주저) · 현재 179,300 (목표 미도달)</li>
+<li>이번 달라진 사실: 3Q26 수주잔고 2,450억(<span class="up">+189%</span> vs 2025말 905억, DART 접수 20261112000558) · 외국인 5일 연속 순매수 · 11/11 메리츠 신규 BUY 250,000 (이전 고점권 카드와 달리 저점 반등·멀티플 디레이팅 후 구간)</li>
+<li>선물매도 점검: S0 선물 有이나 유동성 &#x27;미달&#x27;(호가 스프레드 4.18%) · S1 반등 국면 → &#x27;선물매도&#x27; 불가 · 숏 기저율 손익비1.5 절대 62%/지수대비 35% · 근거 F1 해당(3Q26 쇼크)·A3 미해당 → 카드 미작성(아래 ⑥)</li>
+</ul>
+<hr>
+<p>① 포착 신호</p>
+<ul>
+<li>현재가 179,300원 (12/18 <span class="down">-3.08%</span>) · 시총 20,045억 · 거래대금(20일 평균) 95억</li>
+<li>추세: 12/11 166,600 → 12/17 185,000 (<span class="up">+11.0%</span>, 4거래일 연속↑) 후 12/18 <span class="down">-3.08%</span> 눌림 · MA5·MA20(174,600·174,100) 위 / MA60(206,637) 아래 · ret20 <span class="up">+7.4%</span> / ret60 <span class="down">-33.0%</span> → 큰 하락 뒤 반등 초입, 60일선이 1차 저항</li>
+<li>수급: 외국인 5일 <span class="up">+53</span>억·20일 <span class="up">+176</span>억(순매수 지속) / 기관 5일 -41·20일 -135(순매도) / 개인 20일 -34 [실측: KIS 투자자별]</li>
+</ul>
+<p>② 사업·급등사유</p>
+<ul>
+<li>주력: Solid SiC(반도체 공정용 SiC Focus Ring/부품) — 9M26 매출 2,692억·비중 89.6% [실측: 분기보고서 20261112000558]. 그 외 Graphite(고순도 흑연) 7.1%, Susceptor(LED/반도체부품) 2.9%. 원재료는 Graphite 97.7% 수입. 수출 비중 9M26 61.3%(SiC 수출 1,771억).</li>
+<li>급등 사유(검증):</li>
+<li>[사실] NAND 고단화·DRAM 증설 → SiC 포커스링 수요 확대: 삼성증권(12/09) &quot;낸드 웨이퍼 증가량보다 가파른 SiC포커스링 수요&quot;, 유안타(11/27) &quot;쌓이는 수주, 비어가는 재고&quot;, 메리츠(11/11) &quot;NAND 고단화 수혜주&quot; [인용: 각 리포트]</li>
+<li>[사실] 수주잔고 급증: Solid SiC 764.6억(2025말) → 2,210.5억(3Q26말), 전체 905억→2,450억 [실측: DART 20261112000558]</li>
+<li>[사실] 외국인 5일 연속 순매수·밸류업지수 재평가 [인용: 뉴스핌 12/17, 핀포인트 12/17]</li>
+<li>[미확인/블로거 주장] &quot;중국 장비 1위 나우라(NAURA) 비포마켓 진입&quot; — 증권사 리포트·DART 공시에서 직접 확인 안 됨. 다만 SiC 수출 급증(9M26 1,771억, <span class="up">+18%</span> YoY)은 해외·중국 IDM 수요와 정합적. 특정 고객명은 미공개.</li>
+<li>[기대/추정] &quot;SiC Ring HBM TSV 적용 확장&quot;: 블로거·일부 기대. 증권사 리포트는 NAND etch용 포커스링 수요 중심이며 HBM TSV 신규 적용은 명시 확인 제한적 → &#x27;기대&#x27;로 구분.</li>
+</ul>
+<hr>
+<p>③ 실적 (DART 실측, 별도)</p>
+<p><img src="https://kkkfnf.github.io/report-hub/assets/benine-064760-price-trend.png" alt="주가·지수 추이" loading="lazy" style="max-width:100%;height:auto;display:block;margin:12px auto;border:1px solid #223;border-radius:8px"></p>
+<ul>
+<li>연간: 2022 매출3,196·영익1,270(OPM39.8%) → 2023 2,267·667(29.4%) → 2024 2,757·807(29.3%) → 2025 3,013·839(27.8%)</li>
+<li>분기(3개월): 3Q25 792·224(28.3%) / 4Q25 710·186(26.1%) / 1Q26 954·286(29.9%) / 2Q26 949·268(28.3%) / 3Q26 1,101·302(27.4%, YoY 매출<span class="up">+39%</span>·영익<span class="up">+35%</span>)</li>
+<li>9M26 매출 3,004억(<span class="up">+30.5%</span> YoY) — 매출·이익 모두 YoY 강한 성장 중. &#x27;3Q26 쇼크&#x27;는 절대 감익이 아니라 컨센 327억 대비 영익 302억(<span class="down">-7.6%</span>) 소폭 미달 → 고멀티플에서 디레이팅 유발</li>
+<li>재무건전성: 부채비율 9.3%(2025) · 자본 5,193억·부채 483억 → 사실상 순현금·무차입(이자보상배율 사실상 무한대) · 영업현금흐름 2025 <span class="up">+541</span>억(2024 <span class="up">+744</span>억) [실측: 20260310002891]</li>
+<li>시점별 밸류에이션·RS:</li>
+<li>2022 PER14.6·PBR3.3·RS-3.5%p / 2023 PER19.0·PBR2.54·RS-6.5 / 2024 PER16.9·PBR2.35·RS-16.7</li>
+<li>2025 PER18.2·PBR2.45·RS<span class="up">+68.6</span>(주가<span class="up">+103%</span>) / 26Q1 PBR4.48·RS<span class="up">+45.1</span> / 26Q2 PBR5.7·RS<span class="up">+35.1</span> / 26Q3 PBR4.58·RS<span class="up">+13.3</span> / 26Q4 주가-42.3%·RS-25.8</li>
+<li>해석: 2025~26상반기 PBR 2.45→5.7로 급격히 re-rating(RS 시장 대폭 초과) → 2H26 PBR 4.05로 de-rating·RS 시장 열위 전환. 현 PBR 4.05는 과거밴드(2.35~3.3) 위이나 2026 고점(5.7) 대비는 내려온 구간. EPS 분기 변동이 커 PER(연율화)보다 PBR 추세를 주 지표로 해석.</li>
+</ul>
+<p>④ 미래실적·컨센서스</p>
+<ul>
+<li>증권사 컨센(fnguide, 추정기관 6): FY26E 매출4,184·영익1,184·EPS9,039(PER19.9) / FY27E 5,370·1,671·EPS12,510(PER14.3) / FY28E 6,583·2,160·EPS15,940 [인용: fnguide 2026-12-19]</li>
+<li>목표가: 평균 300,000원(삼성 290,000 하향 12/09 · 유안타 310,000 상향 11/27 · 메리츠 250,000 신규 11/11) · 외부집계(naver/fnguide) 324,167 · 투자의견 Buy2/NR2 [인용: 각사 리포트]</li>
+<li>컨센 방향(R10): FY26 영익 컨센 현재 1,184 ← 3M전 1,242(<span class="down">-4.7%</span>) ← 6M전 1,258. 소폭 하향 중이나 10% 미만 → 목표가 산식에 FY27E EPS 그대로 사용하되 하향 리스크 1줄 반영</li>
+<li>분기 컨센: 4Q26 매출1,181·영익326·순익292 / 1Q27 매출1,208 / 2Q27 매출1,274</li>
+<li>달성가능성 中~高: 수주잔고 2,450억(연매출 0.6배)·가동률 96%·CAPA 증설(유안타 &quot;2027년은 CAPA가 곧 실적&quot;)이 FY27 성장을 뒷받침 / 리스크 = 환율(수출 61%)·NAND 현물가 하락 시 IDM 증설 지연</li>
+</ul>
+<p>⑤ 밸류에이션·목표가</p>
+<ul>
+<li>현재: PER 29.1(trailing EPS6,167)·PBR 4.05(BPS44,219, 3Q26 BPS 50,430) · Forward PER FY26E 19.9 / FY27E 14.3</li>
+<li>peer·자기밴드: 과거 PER밴드 14~19배, PBR 2.35~3.3배(2022~25). 현 PBR 4.05는 밴드 상단 위 → 성장 프리미엄 반영 상태</li>
+<li>자체 목표가 [추정: 산식] = FY27E EPS 12,510 × 적정 PER 18~20배 = 225,000~250,000원 (성장률·ROE 21% 반영, 과거 상단 PER 19 + α)</li>
+<li>PBR 기준 [추정]: FY27 BPS 약 57,000 × 적정 PBR 4.0 = 228,000원</li>
+<li>증권사 목표 평균 300,000원과 비교 시 자체값(225,000~250,000)이 보수적 — 증권사는 FY28 2,160억 영익까지 선반영. 1차 스윙 목표는 gap fill 수준 207,000원으로 설정</li>
+</ul>
+<hr>
+<p>⑥ 진입전략·손익비 (선물 有)</p>
+<ul>
+<li>지지/저항: 지지 MA20 174,100 · 20일 저가 157,900 · 반등 base(12/11) 166,600 / 저항 20일 고가 188,200 · MA60 206,637 · 52주 고 348,500(현재 <span class="down">-48.5%</span>, 고점권 아님)</li>
+<li>진입(관심): 170,000~176,000원 (지정가형 — MA20 눌림 도달 시) · 눌림 없이 오르면: 추격 안 함(60일선 아래라 추격 불리)</li>
+<li>손절: 160,000원 = 진입 상단(176,000) 대비 <span class="down">-9.1%</span> = 일중 변동폭의 1.6배(하한 1.5배 충족) · 20일 저가(157,900) 바로 위 레벨</li>
+<li>목표: 1차 207,000원(MA60 gap fill) · 2차 250,000원(메리츠 목표)</li>
+<li>손익비(진입 상단 176,000 기준): 상승여력 <span class="up">+17.6%</span> ÷ 하락폭 9.1% = 1:1.9 / 현재가 기준 1:1.4 / 손익분기 승률 34% vs 최근 실제 15%(절대)·43%(지수 대비)·38%(같은 반등 국면 구간지정가) → 반등 국면·지수 대비 기저율이 요구승률 상회 + 수주잔고 <span class="up">+189%</span>·외국인 순매수로 평균보다 우위 근거 확보</li>
+<li>선물 실측: 사용 월물 AGE701 · 최종거래일 2027-01-14(D-19거래일) · 선물가 177,000원(베이시스 <span class="down">-1.28%</span>)·이론가 괴리 <span class="down">-0.86%</span> · 호가 스프레드 4.18% · 20일 평균 명목 20.1억/일·1일 체결 상한 2.0억 · 미결제 173.3억 · 유동성 판정 미달(스프레드&gt;0.5%) · 증거금률 미확인 [실측: KIS 2026-12-19]</li>
+<li>선물매도 점검: 해당 없음 — S0 유동성 미달(호가 스프레드 4.18%)·S1 반등 국면·S3 근거 F1(3Q 쇼크)만 해당, 보조(A) 미충족 → 선물매도 카드 미작성. (선물 매수 스윙 시에도 유동성 미달로 레버리지 체결 부담 큼 → 현물 또는 소량만)</li>
+</ul>
+<hr>
+<p>⑧ 산업·제품 바텀업 실적 모델 (§9)</p>
+<ul>
+<li>9-1 제품: Solid SiC Ring 89.6%(9M26 2,692억) / Graphite 7.1% / Susceptor 2.9% [실측: 20261112000558]</li>
+<li>9-2 고객·납품: 반도체 IDM(삼성·SK하이닉스·마이크론·중국 IDM 추정) — 고객명·집중도 미공개. 수출 61.3%(SiC 수출 1,771억 9M26)로 해외 IDM 비중 높음 [실측]. 1사 ≥30% 여부 미확인</li>
+<li>9-3 시장·경쟁: Solid SiC Focus Ring 국내 상장사 중 TCK가 Solid SiC 방식 선두(블로거·증권사 주장). 글로벌 경쟁 SGL Carbon·Tokai Carbon 등. 정확한 글로벌 TAM·점유율 수치 미확인(단일 출처·회사 비공개) → &#x27;국내 유일/독점&#x27;은 숫자로 미입증, 보수 적용</li>
+<li>9-4 단가: 미공시(주문생산, 고객 주문별 상이로 기재 생략) [실측: 사업보고서 본문]. 원재료 Graphite 수입 97.7%, 환율·흑연가 연동</li>
+<li>9-5 CAPA·수주: 안성 Ceramic Ring CAPA 2025 1,916억→3Q26 1,930억·가동률 96%(사실상 풀가동) · 수주잔고 2,450억(<span class="up">+189%</span> QoQ) → 증설이 2027 실적 레버</li>
+<li>9-7 바텀업 모델(억원):</li>
+<li>FY26E: Bear 매출3,950·영익1,050 / Base 4,184·1,184(컨센, 9M실측 3,004<span class="up">+4</span>Q컨센1,181 정합) / Bull 4,300·1,250</li>
+<li>FY27E: Bear 매출4,800·영익1,350(OPM28%) / Base 5,370·1,671(컨센, 수주·증설 근거) / Bull 5,900·1,900</li>
+<li>분기배분 4Q26E: Base 영익 326(컨센) / 3Q26 실측 302</li>
+<li>민감도: 가동률 96% 풀가동이라 FY27 증설분이 물량 변수 · 전방 CAPEX 1분기 지연 시 분기매출 -8~10% · 환율 -10원(원강세)당 영익 수억 감익(수출 61%)</li>
+<li>결론 문장: 4Q26(연간 발표 ~2027.02) 영업이익 ≥ 320억(Base)이면 논지 유지·추가매수 검토, &lt; 260억(Bear)이면 논지 폐기</li>
+</ul>
+<p>⑦ 촉매·반증·이벤트 대응</p>
+<ul>
+<li>촉매 캘린더: 2027.02초 4Q26·FY26 실적 발표(법정기한 2027-03-31 이전) · 2027-01-14 선물 최종거래일(롤오버) · SiC 포커스링 신규 적용처(HBM TSV) 공시 여부(날짜 미정)</li>
+<li>반증 조건 3개(수치→행동):</li>
+<li>4Q26 영업이익 &lt; 260억이면 논지 폐기·전량 청산</li>
+<li>종가 160,000원 이탈 시 전량 청산(손절선)</li>
+<li>수주잔고 다음 분기(1Q27보고서) 2,000억 하회(현 2,450억)이면 비중 축소</li>
+<li>이벤트 매트릭스: 실적[쇼크(&lt;260억)/인라인(260~340억)/서프(&gt;340억)] × 당일[갭하락/보합/갭상승] → 쇼크·갭하락=청산 / 인라인·보합=보유 / 서프·갭상승=2차 250,000 추적</li>
+<li>확률가중 시나리오(합 100%):</li>
+<li>Bear 150,000원 35% [산식: PBR 3.0×3Q26 BPS50,430≈151,290, 급등분 반납·수주 모멘텀 둔화] (기저율 42% → 35%, 근거: 수주 <span class="up">+189%</span>·외국인 5일 연속 순매수로 하방 완충)</li>
+<li>Base 207,000원 45% [MA60 gap fill·Forward PBR 4.0]</li>
+<li>Bull 250,000원 20% [메리츠 목표·수주 모멘텀 지속]</li>
+<li>기대수익률(진입 176,000 기준): (i) 시나리오 <span class="up">+11.2%</span> (ii) 손절 적용 = 0.38×17.6% − 0.50×9.1% = <span class="up">+2.1%</span>(반등 국면 구간지정가 기저율)</li>
+<li>수급·유동성: 외국인 20일 <span class="up">+176</span>억·기관 -135억(합 <span class="up">+41</span>억) / 20일 거래대금 95억 → 1일 체결 상한(ADV 10%) 9.5억 [실측: KIS]</li>
+<li>거래 제약·오버행(R9): 시장조치(투자주의·경고·거래정지·관리종목) 해당 없음(확인: KIS 현재가·일반종목) · 미상환 CB/BW/EB 없음(사실상 무차입·순현금, 확인: 20260310002891 자본변동·사채 항목) · 진행 중 유상증자 없음 · 배당기준일 이사회 결정일로 변경 공시(12/16, 중립). 공매도 비중 20일 평균 19.33%(높음)·당일 10.23%·20일 최대 42.48%(11/27) → 반등 시 숏커버 가능성 있으나 되돌림 시 하방 압력 양방향 [실측: KIS]</li>
+<li>컨센 방향(R10): FY26 영익 컨센 3개월 <span class="down">-4.7%</span> 소폭 하향 → 목표가는 FY27E EPS 사용, 하향 지속 시 할인 EPS 11,900(12,510×0.95) 적용 여지</li>
+<li>포지션 사이징: 자산의 5.5% = 손실예산 0.5% ÷ 손절폭 9.1%(집중 50%·이벤트 전 25%·Bear 손실 한도 10.2% 중 최소값). 3회 분할, 각 1/3. 선물은 유동성 미달로 레버리지 지양</li>
+</ul>
+<p>⚠️ 리서치 참고용, 매수/매도 강요 아님. 원문 블로그는 개인 의견·참고용. 증권사/블로거 추정치는 &#x27;추정/인용&#x27; 명시, 실측 못한 값은 &#x27;미확인&#x27;. [미확인 목록] 중국 나우라 비포마켓 진입 사실 · SiC Ring HBM TSV 적용 · 글로벌 TAM·점유율 정확 수치 · 고객 집중도 · 선물 위탁증거금률 [출처 목록] DART 20260310002891(2025 사업보고서)·20261112000558(3Q26 분기보고서) · KIS OpenAPI 2026-12-19 · fnguide/naver 컨센 2026-12-19 · 삼성·유안타·메리츠·한국IR협의회 리포트 · 뉴스핌·핀포인트 12/17 [검산] 9M26 분기합 954<span class="up">+949</span><span class="up">+1,101</span>=3,004 = 분기보고서 300,366백만원 ✓ / 9M26 영익 286<span class="up">+268</span><span class="up">+302</span>=856 / 손익비 헤더·본문 1:1.9 일치 ✓ / 시나리오 확률 35<span class="up">+45</span><span class="up">+20</span>=100 ✓</p>
+<p>&lt;!-- hub:enrich:begin:064760 --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-19 08:13 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 179,300원 (<span class="down">-3.1%</span>) · 시총 2.00조 · 5일 <span class="up">+7.6%</span> / 20일 <span class="up">+7.4%</span> / 60일 <span class="down">-33.0%</span></li>
+<li>MA5 174,620원 / MA20 174,390원 / MA60 207,167원 → MA20 이격 <span class="up">+2.8%</span> · MA60 이격 <span class="down">-13.5%</span></li>
+<li>52주 고 348,500원 / 저 134,500원 → 고점 대비 <span class="down">-48.6%</span> · 20일 고 188,200원 / 저 157,900원</li>
+<li>후행 PER 29.07 / PBR 4.05 (EPS 6,167원 · BPS 44,219원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 95.5억 (5일 86.6억)</li>
+<li>외국인 순매수 5일 53.4억 / 20일 176.1억 · 기관 5일 -41.0억 / 20일 -135.4억 · 개인 20일 -34.0억</li>
+<li>개별주식선물: ⚡ 상장 (AGE701) → 레버리지 가능</li>
+<li>공매도 비중: 당일 10.23% (공매도 6,068주 · 11.0억) · 5일 평균 19.19% / 20일 평균 19.33% → 보합 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 42.48% (11/27) · 판정: 공매도 압력 높음(20일 평균 5%↑) · 잔고는 KIS 미제공(거래량 비중 기준, 44영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 207,000원 (<span class="up">+15.4%</span>) ÷ 하방 160,000원 (−10.8%) = <strong>1:1.44</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 10.8% = <strong>자산의 4.6%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 4.6%</strong></li>
+<li>유동성 참고: 20일 ADV 95.5억 · 1일 소화 한도는 ADV의 10%(9.55억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 10.8% · ATR14 10,071원 (손절폭/ATR 1.9배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 10.8% = ATR14 × 1.9배 → <strong>적정</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 161,370원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:1.54</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p><em>출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</em> &lt;!-- hub:enrich:end:064760 --&gt;</p>
+<p><span id="card-064760"></span>📋 결정카드 — 티씨케이(064760) 판정: 관심 선물: 有 현재가: 179,300원 진입: 170,000~176,000원 (MA20 눌림 도달 시 지정가형, 눌림 없이 오르면 추격 안 함) 손절: 160,000원 목표: 1차 207,000원 (2차 250,000원) 손익비: 1:1.9 기간: 스윙 4~8주 촉매: 2027.02초 4Q26·FY26 실적 발표 / 2027-01-14 선물 최종거래일 반증: 4Q26 영업이익 &lt; 260억이면 논지 폐기 / 종가 160,000원 이탈 시 청산 지수조건: 없음 (베타 1.48, 지수 조정 시 변동성 확대 유의) 요구승률: 34% (=1÷(1<span class="up">+1.9</span>)) vs 최근 실제 15%(절대)·43%(지수 대비)·38%(반등 국면) 직전카드: 2026-10-14 관심 → 손절 이탈(2026-10-15) 검증: ✅6 ⚠️1 ❌0 · 손절 1.6배 · 손익비 1:1.9(상단)/1:1.4(현재가) · 요구승률 34% vs 최근 15% · 비중 상한 5.5%</p>
+<hr>
+<p>🔹 보조 분석 — 에스앤에스텍(101490) ※선물 無(현물만, 레버리지 불가)</p>
+<ul>
+<li>현재가 34,350원(12/18 <span class="up">+0.15%</span>)·시총 7,324억 · PER 12.6(EPS2,718)·PBR 2.36(BPS14,549) · 52주 108,400/28,150(현재 고점 <span class="down">-68%</span>·저점 <span class="up">+22%</span>) · MA20 34,285 위·MA60 38,782 아래·ret60 <span class="down">-21%</span></li>
+<li>사업: 블랭크마스크(반도체 포토마스크 원판)·펠리클. 중국 블랭크마스크 점유율 상위(블로거 주장). 1H26 블랭크마스크 수출 710억(<span class="up">+10.9%</span>)·수출 비중 56.8% [인용: 한국IR협의회 2026-09-28]</li>
+<li>실적(연결): 2023 매출1,503·영익250(OPM16.7%)·순익259 / 2024 1,760·295(16.7%)·303 / 2025 2,437·504(20.7%)·581 / 26Q1 617·114·138 / 26Q2 664·136·127 / 26Q3 620·114·79 [실측: DART] — 매출·영익은 견조하나 3Q26 순익 79억으로 급감(환율·금융손익 등 일회성 추정, 원인 미확인). 부채비율 29%</li>
+<li>컨센: 한국IR협의회 2026 매출2,574억·영익510억. 증권사 목표가 최근 6개월 미확인(NR) → &#x27;컨센 목표가 미확인&#x27;</li>
+<li>모멘텀(블로거): 중국 로컬공장 진출·국내향 EUV 블랭크마스크 퀄 승인 임박. EUV 블랭크마스크 퀄은 &#x27;기대·미확인&#x27;(승인 공시 없음), DUV→EUV 확장은 한국IR 리포트로 방향 확인. 중국 소부장 수익모델 다변화 흐름 [인용: 뉴스핌 12/09]</li>
+<li>진입전략: 지지 20일 저가 31,350·52주 저 28,150 / 저항 MA60 38,782·20일 고 38,000. 진입 31,500~33,500(MA20 아래 눌림 지정가형)·손절 30,300(진입 상단 <span class="down">-9.6%</span>, 변동폭 1.5배)·1차 목표 38,800(MA60)·2차 44,000. 손익비 1:1.7(상단)/1:1.1(현재가). 선물 無 → 현물만, 레버리지 불가. 비중 상한 5.2%</li>
+<li>반증: 4Q26 영업이익 &lt; 110억이면 논지 재점검 / 종가 30,300원 이탈 시 청산 / EUV 퀄 승인 무산·지연 공시 시 기대 프리미엄 소멸</li>
+</ul>
+<p>&lt;!-- hub:enrich:begin:101490 --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-19 08:13 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 34,350원 (<span class="up">+0.1%</span>) · 시총 7,324억 · 5일 <span class="up">+7.7%</span> / 20일 <span class="up">+5.5%</span> / 60일 <span class="down">-21.3%</span></li>
+<li>MA5 33,820원 / MA20 34,285원 / MA60 38,782원 → MA20 이격 <span class="up">+0.2%</span> · MA60 이격 <span class="down">-11.4%</span></li>
+<li>52주 고 108,400원 / 저 28,150원 → 고점 대비 <span class="down">-68.3%</span> · 20일 고 38,000원 / 저 31,350원</li>
+<li>후행 PER 12.64 / PBR 2.36 (EPS 2,718원 · BPS 14,549원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 43.4억 (5일 29.5억)</li>
+<li>외국인 순매수 5일 3.5억 / 20일 44.9억 · 기관 5일 1.4억 / 20일 -51.9억 · 개인 20일 7.2억</li>
+<li>개별주식선물: ❌ 미상장 → 현물만</li>
+<li>공매도 비중: 당일 3.22% (공매도 2,501주 · 0.9억) · 5일 평균 5.28% / 20일 평균 9.93% → 감소 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 24.87% (12/09) · 판정: 공매도 압력 높음(20일 평균 5%↑) · 잔고는 KIS 미제공(거래량 비중 기준, 44영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 38,800원 (<span class="up">+13.0%</span>) ÷ 하방 30,300원 (−11.8%) = <strong>1:1.10</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 11.8% = <strong>자산의 4.2%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 4.2%</strong></li>
+<li>유동성 참고: 20일 ADV 43.4억 · 1일 소화 한도는 ADV의 10%(4.34억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 11.8% · ATR14 2,121원 (손절폭/ATR 1.9배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 11.8% = ATR14 × 1.9배 → <strong>적정</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 31,167원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:1.40</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p><em>출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</em> &lt;!-- hub:enrich:end:101490 --&gt;</p>
+<p><span id="card-101490"></span>📋 결정카드 — 에스앤에스텍(101490) 판정: 관심 선물: 無 현재가: 34,350원 진입: 31,500~33,500원 (MA20 아래 눌림 도달 시 지정가형, 눌림 없이 오르면 추격 안 함) 손절: 30,300원 목표: 1차 38,800원 (2차 44,000원) 손익비: 1:1.7 기간: 스윙 4~8주 촉매: 2027.02초 4Q26·FY26 실적 발표 / EUV 블랭크마스크 퀄 승인 공시(시점 미정) 반증: 4Q26 영업이익 &lt; 110억이면 논지 재점검 / 종가 30,300원 이탈 시 청산 지수조건: 없음 (베타 1.64, 현물만 — 지수 조정 시 전액 노출) 요구승률: 37% (=1÷(1<span class="up">+1.7</span>)) vs 최근 실제 15%(절대)·43%(지수 대비) 직전카드: 없음 검증: ✅5 ⚠️1 ❌0 · 손절 1.5배 · 손익비 1:1.7(상단)/1:1.1(현재가) · 요구승률 37% vs 최근 15% · 비중 상한 5.2%</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
