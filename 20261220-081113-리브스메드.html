@@ -1,0 +1,227 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>리브스메드 — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261220-081113-리브스메드.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-avoid">⚪ 관망 · 회피 ⓘ</span><span class="tip"><div class="tp-h">⚪ 관망 · 회피 — 판정 방식: 결정카드(에이전트 명시)</div><div class="tp-r"><b>기준</b> 결론에 &#x27;매력 낮음/없음·회피&#x27;가 있거나, &#x27;진입 부적합·관망&#x27;이면서 대안 진입 구간이 전혀 없는 경우. = 진입 부적합.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 관망 · 손익비 1:2.2</div><div class="tp-c"><b>결론 발췌</b> 관망. IR통화發 기대(스타크 승인·아티씰 양산·유저 회복)는 선명하나 실체는 2026년 첫 매출 역성장(컨센 438억, 2025년 512억 대비 −14%)+적자 재확대(9M 영업손실 −310억, 2025년 전체 −226억 초과)로 역행 중. 현재가 41,600원 기준 손익비 1:0.3(상방 빈약), 조정 시 진입 구간(33,000~35,000)에서도 1:1.7에 그쳐 집중 베팅 부적합. 자체 Base 목표가 45,000원(PSR 16.5x·FY27 696억), 증권사 목표 80,000원(fnguide, 적자기업 PSR 29x로 공격적). ※블로거 IR 복기는 주주편향 명시된 참고자료 — &#x27;사실&#x27;이 아닌 &#x27;추정&#x27;으로 취급. ⓪ 실전 기준…</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(결정카드): 관망</span><h1>리브스메드</h1>
+<div class="meta">📊 benine · 2026-12-20 08:11 · 코드 491000</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (KIS 12-20 08:11)</div><div class="kpi-v">41,600원</div></div><div class="kpi"><div class="kpi-l">시총</div><div class="kpi-v">1.1조</div></div><div class="kpi"><div class="kpi-l">PBR (후행)</div><div class="kpi-v">5.68</div></div><div class="kpi"><div class="kpi-l">손익비(진입가)</div><div class="kpi-v">1:2.2</div></div><div class="kpi"><div class="kpi-l">손익비(현재가)</div><div class="kpi-v">1:0.27</div></div><div class="kpi"><div class="kpi-l">목표가</div><div class="kpi-v">45,000원</div></div></div><div class="decision"><span class="dc fut-n">현물만 · 선물 無</span><span class="dc">진입 33,000~35,000원 (도달 시 지정가·3회 분할)</span><span class="dc dn">손절 29,000원</span><span class="dc up">목표 45,000원</span><span class="dc">손익비 진입 1:2.2 · 현재가 1:0.27 <span class="tt" tabindex="0"><span class="flag miss">⚠️ 본문 1:1.67</span><span class="tip"><div class="tp-h">본문 손익비와 계산 불일치</div><div class="tp-r">리포트 본문은 1:1.67로 적었지만 진입·손절·목표로 계산하면 1:2.2다. 허브는 계산값을 쓴다.</div></span></span></span><span class="dc">기간 스윙 4~8주</span><span class="dc-src">결정카드</span></div><div class="dc-l">📅 촉매: 스타크 식약처 승인(날짜 미확정)·2026 사업보고서 2027-03-31</div><div class="dc-l">🛑 반증: 4Q26 영업손실 &lt; −120억 또는 매출 &lt; 100억 → 폐기 / 종가 35,000원 이탈 → 진입 보류</div></div>
+
+<div class="body"><p>🚀 정밀 리서치 — 리브스메드(491000)  ※선물 無 (코스닥)</p>
+<p>📌 한줄 결론: 관망. IR통화發 기대(스타크 승인·아티씰 양산·유저 회복)는 선명하나 실체는 2026년 첫 매출 역성장(컨센 438억, 2025년 512억 대비 −14%)+적자 재확대(9M 영업손실 −310억, 2025년 전체 −226억 초과)로 역행 중. 현재가 41,600원 기준 손익비 1:0.3(상방 빈약), 조정 시 진입 구간(33,000~35,000)에서도 1:1.7에 그쳐 집중 베팅 부적합. 자체 Base 목표가 45,000원(PSR 16.5x·FY27 696억), 증권사 목표 80,000원(fnguide, 적자기업 PSR 29x로 공격적). ※블로거 IR 복기는 주주편향 명시된 참고자료 — &#x27;사실&#x27;이 아닌 &#x27;추정&#x27;으로 취급.</p>
+<p>⓪ 실전 기준 [실측: scorecard.py --brief 2026-12-18]</p>
+<ul>
+<li>시장 국면: 반등(KOSPI 5,150 · 20일선 5,118 위 · 60일선 5,617 아래) · 20일 <span class="up">+5.8%</span> → &#x27;매수&#x27; 가능 국면이나 지수 60일선 아래라 추세 미완</li>
+<li>종목 변동성: 일중 변동폭(14일) 9.8% → 손절 하한 = 진입 상단에서 14.6%(1.5배) 이상 아래 · 60일 베타 1.59(KOSDAQ, 고베타) · 20일 평균 거래대금 219억 · 60일 고점比 −24.8%</li>
+<li>1회 손실예산: 자산의 0.5%(변동성 레짐 &#x27;고변동&#x27;, RV20 59% 상위 92%ile)</li>
+<li>최근 카드 사후 실적(2026-09-09~12-18, 20거래일): 발행일 종가 매수 목표먼저 27%/손절먼저 66% · 구간 지정가 목표먼저 14%/손절먼저 80% · 지수 대비 목표 30%/손절 41% → 손절 선도달이 압도적</li>
+<li>직전 카드 점검(3줄):</li>
+<li>2026-10-01 관망(진입 35,400돌파 or 32,000대눌림·손절 31,000·목표 45,000) → 이후 최저 30,350·최고 55,300 · 손절 이탈 2026-11-17(23거래일 전)·목표 도달 2026-10-28</li>
+<li>2026-12-13 관망(진입 38,500~39,000 MA60대기·손절 31,000·목표 52,200) → 이후 최저 40,950·최고 47,450 · 손절 유지·목표 미도달</li>
+<li>이번에 달라진 사실: 스타크 식약처 허가 임박 뉴스 교차확인(12/8·12/10)·아티씰 양산 돌입(블로거 IR 추정) — 단 2026Q3 실적 shock(영업손실 컨센 −90억 대비 −15.8% 하회, 11/13 발표) 반증 임계 깨짐</li>
+<li>선물매도 점검: 해당 없음(선물 無)</li>
+</ul>
+<p>① 포착 신호 [실측: KIS·enrich 2026-12-18]</p>
+<ul>
+<li>회전율 2.1%(20일 평균 거래대금 219억 / 시총 10,506억) · 5일 152억 → 자금유입 여전히 활발</li>
+<li>추세: 역배열(현재가 41,600 &lt; MA5 43,690 &lt; MA20 46,200, &gt; MA60 40,028) · ret5 −0.6% / ret20 <span class="up">+7.8%</span> / ret60 <span class="up">+40.1%</span> · 52주 27,100~95,900의 21%p 지점(고점比 −57%) → 전저점(30,350)발 반등 후 40,000 박스 소화. 12/18 장중 45,950(<span class="up">+7.6%</span>)까지 급등했다 41,600(−2.6%)로 되밀린 긴 윗꼬리 = 매물 저항</li>
+</ul>
+<p>② 사업·급등사유 [실측: 사업보고서 20260323001621 · 분기보고서 20261113000262]</p>
+<ul>
+<li>주력: 최소침습(복강경) 수술기구 제조. 대표품 다관절 수술기구 ArtiSential(상·하·좌·우 90° 가동)이 2026 3Q 누적 매출의 94.3%(298.9억)로 사실상 단일품목 의존. ArtiSeal(에너지기반 지혈기) 5.7%(18.0억), 신규 양산. 전방=국내외 병원(수가·보험 통제), 미·독·일 판매법인 보유</li>
+<li>급등사유(검증): ①수급 — 외국인/기관 동시 순매수(12/18 외국인 <span class="up">+1.72</span>만주·기관 <span class="up">+0.20</span>만주) [인용: 뉴스핌 2026-12-18] ②테마 — &#x27;90도 다관절 원천기술&#x27; 재평가 방송 언급 [인용: 머니투데이 2026-12-17] ③수술로봇 &#x27;스타크&#x27; 국내 허가 임박·美日 동시 추진 [인용: 파이낸스스코프 2026-12-10, 블로터 2026-12-08] → 수급+기대감 주도. 실적 기반 아님(아래 ③ 참조)</li>
+<li>IR통화 복기(블로거 주주편향 명시·&#x27;추정&#x27;): 아티씰 11/16주 양산 돌입(양산초기 수율집중·출하 제한·4Q 원가부담 가능)/아티스테이플러 국내 인허가 완료·보험수가 대기·내년 하반기 출하 타깃/아티센셜 프로(크기·무게↓) 9월 승인·4Q 출하·유저수 600명대 flat 회복 기대/스타크 식약처 승인 임박(승인 시 대규모 설명회) → 전부 미래 기대, 당장 실적 반영 전</li>
+</ul>
+<p>③ 실적 (DART 연결 실측) [실측: 20260323001621 · 20261113000262]</p>
+<ul>
+<li>매출: 2023 172.7억 → 2024 271.2억(<span class="up">+57%</span>) → 2025 511.9억(<span class="up">+89%</span>) → 2026 9M 316.9억 → FY26E 438억(컨센, YoY −14% 첫 역성장)</li>
+<li>영업손실: 2023 −239.1억 → 2024 −265.0억 → 2025 −226.4억(개선) → 2026 9M −310.0억(이미 2025 전체 초과)</li>
+<li>순손실: 2023 −570.2억 → 2024 −255.8억 → 2025 −228.7억 → 2026 9M −324.3억</li>
+<li>OPM: 2024 −97.7% → 2025 −44.2%(흑자 근접) → 2026 9M −97.8%(재악화). Q3 단독 매출 89.2억(H1 평균 113.8억比 급감)·영업손실 −104.2억 → 적자 다시 벌어지고 매출 감속</li>
+<li>제품비중: ArtiSential 94.3% / ArtiSeal 5.7%(2026 3Q 누적) — 단일품목 리스크</li>
+<li>재무건전성: 부채비율 2025 11.6% → 2026 3Q 32.5%(차입 <span class="up">+290</span>억) · 현금성자산 205억(기초 114억) · 영업활동현금흐름 9M −357.5억(분기 약 −119억 소진) → 현금 대비 소진율 높음. 적자·차입으로 버티는 구조. 이자보상배율 N/A(영업적자). CB/BW·유상증자 발행결정 없음(확인: 주요사항보고서 2025-06~2026-12, 유형자산양수 1건뿐)</li>
+<li>검산: 분기합 316.9=9M누적(사업보고서 제품표 일치) · Q3 89.2 = 9M 316.9 − H1 227.7 ✓ · 영업손실 9M −310 = Q3 −104.2 + H1 −205.8 ✓</li>
+</ul>
+<ul>
+<li>시점별 밸류에이션·RS [실측: hist_valuation.py, 벤치마크 KOSDAQ]</li>
+<li>2025년: 평균 49,312원 · BPS 8,269 · PBR 5.96 · 주가 <span class="up">+4.2%</span></li>
+<li>2026 1Q: 평균 74,388 · BPS 7,991 · PBR 9.31 · RS <span class="up">+13.9%</span>p</li>
+<li>2026 2Q: 평균 56,075 · BPS 7,495 · PBR 7.48 · RS −31.3%p</li>
+<li>2026 3Q: 평균 36,186 · BPS 7,043 · PBR 5.14 · RS −9.6%p</li>
+<li>2026 4Q: 평균 40,956 · PBR n/a · RS <span class="up">+29.5%</span>p</li>
+<li>해석: PBR 9.3x(1Q 광풍)→5.1x(3Q)로 디레이팅, 적자로 PER 전구간 n/a → PBR이 주 밸류지표. RS는 2Q −31%p로 시장 크게 열위(실적 쇼크 반영) 후 4Q <span class="up">+29.5%</span>p 반등 = 스타크 기대 선반영. 적자·자본 잠식성 BPS 하락(8,269→7,043) 추세라 PBR 상승은 주가 기대만의 산물</li>
+</ul>
+<p>④ 미래실적·컨센서스 [인용: fnguide/naver/wisereport 집계 2026-12-20]</p>
+<ul>
+<li>FY26E 매출 438억·영업이익 −399억·EPS −1,589 / FY27E 매출 696억·영업이익 −287억 / FY28E 매출 1,407억·영업이익 <span class="up">+14</span>억(흑전) · 추정기관 1곳(커버리지 희박)</li>
+<li>분기 컨센: 2026Q4 매출 121억·영업이익 −90억 → 9M 실적 −310억 + Q4 −90억 = FY26 −399억 정합</li>
+<li>목표가 80,000원(fnguide 1건, 현재比 <span class="up">+92.3%</span>) · 투자의견 NR 2(Not Rated) — 사실상 목표가 신뢰도 낮음</li>
+<li>최근 리포트(전부 Not Rated): 신한 11/30 &#x27;변화하는 시장, 준비된 후발주자&#x27; / 삼성 11/30 &#x27;2027년 전 핵심제품 상업화 목표, 단기 실적 아쉬움&#x27; / 미래에셋 11/17 &#x27;차세대 제품 앞두고 숨 돌리기&#x27; / iM 2/9 &#x27;매출 점프업&#x27;</li>
+<li>컨센 방향(R10): FY26 영업이익 컨센 −399억 ← 3M전 −331 ← 6M전 −205억 → 지속 하향(6개월새 적자 2배). 하향 추세 중이므로 목표가에 FY27/28 숫자를 그대로 쓰면 과대</li>
+<li>달성가능성 판정: FY27 696억 매출 = 中. 유저수 600명 flat·Q3 매출 감속·아티씰 양산초기를 감안하면 <span class="up">+59%</span> 성장은 스타크 승인·아티센셜 프로 램프업·유저 회복이 &#x27;동시에&#x27; 맞아야 가능. 흑전(FY28)은 低 — 적자 확대 중이라 2년 내 <span class="up">+300</span>억 이상 손익 개선 필요</li>
+</ul>
+<p>⑤ 밸류에이션·목표가</p>
+<ul>
+<li>현 멀티플: PER n/a(적자) · PBR 5.68x · PSR = 시총 10,506억 ÷ 매출 → FY25 20.5x / FY26E 24.0x / FY27E 15.1x / FY28E 7.5x</li>
+<li>peer(국내 흑자 의료기기 PSR 통상 2~5x) 대비 극단적 프리미엄. 흑자 수술로봇 글로벌 피어(인튜이티브 ~20x, 단 흑자)와 비교해도 적자기업엔 과도. 과거 자기밴드 PBR 5~9x의 하단 근처</li>
+<li>자체 목표가 산식(PSR·FY27 696억 기준):</li>
+<li>Base: 16.5x × 696억 = 11,484억 → 약 45,000원(현재比 <span class="up">+8%</span>)</li>
+<li>Bull: 22x × 696억 = 15,312억 → 약 60,000원(<span class="up">+44%</span>)</li>
+<li>Bear: PBR 3.6x × BPS 7,324 = 약 26,500원(−36%, 52주 저점권)</li>
+<li>증권사 80,000원 = PSR FY27 29x / FY28 14.4x → FY28 흑전·글로벌 확장을 선반영한 공격적 가정. 현 적자확대 추세와 괴리 큼</li>
+</ul>
+<p>⑥ 진입전략·손익비</p>
+<ul>
+<li>지지/저항: 지지 MA60 40,028 · lo20 40,300 · 전저점 30,350 / 저항 MA20 46,200 · hi20 52,200 · 12/18 윗꼬리 고점 45,950</li>
+<li>52주 위치: 고점比 −57%, 저점比 <span class="up">+53%</span> → 중단, 추격 부담 낮으나 추세 미완</li>
+<li>손익비(진입 구간 상단 35,000 기준): 상방 목표 45,000 <span class="up">+28.6%</span> ÷ 하방 손절 29,000 −17.1% = 1:1.67 / 현재가 41,600 기준 1:0.3(상방 <span class="up">+8.2%</span> ÷ 하방 −30.3%) / 손익분기 승률 37% vs 최근 실제 15%(구간지정가, 지수대비 42%) → 현재가 매수는 상방 빈약, 집중 금지</li>
+<li>손절: 29,000원 = 진입 상단 35,000 대비 −17.1% = 일중 변동폭의 1.8배(하한 1.5배 충족) · 전저점 30,350 아래로 설정</li>
+<li>진입 조건(지정가형): 33,000~35,000원 도달 시 분할(3회·각 1/3) — MA60·전저점 사이 되돌림 매수. 눌림 없이 46,200(MA20) 종가 돌파 시: 돌파 추종 가능하나 손익비 열위라 추격 안 함</li>
+<li>(선물) 해당 없음 — 개별주식선물 미상장 [실측: KIS 마스터 2026-12-20]. 현물만 가능, 레버리지 불가</li>
+<li>선물매도 점검: 해당 없음(선물 無)</li>
+</ul>
+<p>⑧ 산업·제품 바텀업 실적 모델</p>
+<ul>
+<li>제품구조(DART 실측 20261113000262): 2026 3Q 누적 ArtiSential 298.9억(94.3%)·ArtiSeal 18.0억(5.7%). 단가는 국내 보험수가 통제로 변동성 낮음(본문 인용). 원재료 FRP샤프트·금속와이어로프 등 소폭 상승(와이어로프 국내 1,933→2,672원)</li>
+<li>9-2 고객·납품(미확인): 병원별 비중·주요 매출처 표 DART 미공시(수술기구 특성상 유통) → 미확인</li>
+<li>9-3 시장·경쟁(부분): 다관절 복강경기구 글로벌 경쟁(인튜이티브 등 로봇수술 대체재). 블로거 IR &#x27;경쟁사 45도 관절제품 출시로 MS 50:50→75:25 변화&#x27; 일화는 블로거 추정·출처 無 → 미확인. 점유율 수치 교차검증 불가</li>
+<li>9-7 바텀업(컨센 기반 추정, 분기 배분):</li>
+<li>매출 드라이버: 아티센셜 유저수 600명 flat → 회복 여부가 핵심. 아티씰 양산초기 기여 소. 아티스테이플러 내년 하반기, 스타크 승인 후 별도</li>
+<li>Base(FY27 696억): 유저 회복 완만+아티씰 기여 → 영업손실 −287억 지속</li>
+<li>Bear(역성장 지속·유저 flat, FY27 매출 ~500억): 적자 −350억 이상</li>
+<li>Bull(스타크 승인+유저 급반등, FY27 800억+): 손실 축소 −200억 내외</li>
+<li>결론 문장: 4Q26 연결 영업손실 &lt; −120억(컨센 −90억 대비 33% 악화)이면 논지 폐기·회피 / ≥ −70억 또는 매출 ≥ 130억이면 개선신호로 추가검토. 이 임계를 반증에 사용</li>
+</ul>
+<p>⑦ 촉매·반증·이벤트 대응</p>
+<ul>
+<li>촉매 캘린더: 스타크 식약처 허가(블로거 IR &#x27;이번주~차주&#x27; 추정 → 12/8·12/10 &#x27;허가 임박&#x27; 뉴스 교차확인, 날짜 미확정) / 아티센셜 프로 4Q 출하(추정) / 2026 사업보고서 법정기한 2027-03-31(4Q 실적 확정) / 아티스테이플러 보험수가·내년 하반기 출하</li>
+<li>반증 조건 3개(수치→행동):</li>
+</ul>
+<ol>
+<li>4Q26 연결 영업손실 &lt; −120억(컨센 −90억 대비 33%↑) 또는 매출 &lt; 100억(컨센 121억 하회) → 논지 폐기·회피</li>
+<li>종가 35,000원(박스 하단) 이탈 → 진입 보류·관망 지속</li>
+<li>스타크 식약처 승인 2027Q1까지 미발표 → 핵심 촉매 소멸로 간주, 기대 프리미엄 축소 반영</li>
+</ol>
+<ul>
+<li>이벤트 매트릭스: [스타크 승인 발표] × 당일 갭상승 → 추격 금지·되돌림 대기 / 승인 지연·무소식 × 갭하락 → 관망 유지 / 4Q 실적 shock × 갭하락 → 반증1 적용 회피</li>
+<li>확률가중 시나리오(현재가 41,600 기준, 브리프 기저율 Bear 42%에서 출발):</li>
+<li>Bear 26,500원 42%(기저율 42% 유지, 근거: 2026 적자확대·매출역성장 실체가 Bear 빈도 정당화) → −36.3%</li>
+<li>Base 45,000원 40%(유저 완만 회복·PSR 16.5x) → <span class="up">+8.2%</span></li>
+<li>Bull 60,000원 18%(스타크 승인+램프업·PSR 22x) → <span class="up">+44.2%</span></li>
+<li>기대수익률(i 시나리오 가격): 0.42×−36.3 + 0.40×<span class="up">+8.2</span> + 0.18×<span class="up">+44.2</span> = −3.9%(현재가 매수 음수) / 진입 35,000 기준 <span class="up">+14.1%</span></li>
+<li>기대수익률(ii 손절 적용, 구간지정가 기저율): 목표 선도달 ~30% × 상방 28.6% − 손절 선도달 ~65% × 손절폭 17.1% ≈ −2.5% → 진입에서도 기저율상 중립~음수. 집중 부적합</li>
+<li>수급·유동성: 외국인 20일 −71.6%(순매도 추세)·5일 −55.2% / 기관 20일 <span class="up">+265%</span>·5일 −10.7% / 공매도 비중 20일 평균 4.78%(당일 5.69%·특이없음) · 20일 평균 거래대금 219억 → 1일 체결 상한(ADV 10%) 약 22억</li>
+<li>거래 제약·오버행(R9): 투자주의/경고/거래정지/관리종목 지정 없음(확인: KIS·뉴스 미검출) · CB/BW/EB·유상증자 없음(확인: 주요사항보고서 2025-06~2026-12) · 신용·증거금률 미확인 · 최대주주 담보 미확인</li>
+<li>컨센서스 방향(R10): FY26 영업이익 컨센 6개월새 −205억→−399억 급하향 → FY27/28 숫자도 추가 하향 여지, 목표가 할인 필요</li>
+<li>포지션 사이징: 자산의 2.9%(손실예산 0.5% ÷ 손절폭 17.1%) — 집중 50%·이벤트 전 25%·Bear 손실 한도 6.2% 중 최소값. 고변동·적자·이벤트(승인) 임박으로 소액 한정</li>
+</ul>
+<p>⚠️ 리서치 참고용, 매수/매도 강요 아님. 블로거 IR통화 복기는 주주편향 명시된 개인의견·&#x27;추정&#x27;이며 종목추천 아님. 증권사 추정치는 &#x27;추정&#x27;, 실측 못한 값은 &#x27;미확인&#x27;. [미확인 목록] 병원별 납품비중·주요 매출처 / 다관절기구 글로벌 점유율·경쟁사 CAPA / &#x27;45도 관절 MS 50:50→75:25&#x27; 일화(블로거 출처無) / 신용·증거금률·최대주주 담보 / 스타크 승인 확정일 [출처 목록] 사업보고서 20260323001621 · 분기보고서 20261113000262 · 주요사항보고서(2025-06~2026-12) · fnguide/naver/wisereport 컨센(2026-12-20) · 뉴스핌 2026-12-18 · 머니투데이 2026-12-17 · 파이낸스스코프 2026-12-10 · 블로터 2026-12-08 · KIS 시세/선물마스터 2026-12-18~20 [검산] 분기합=연간(9M 316.9 제품표 일치) · Q1+Q2=H1 227.7 ✓ · 영업손실 9M −310=Q3 −104.2+H1 −205.8 ✓ · 손익비 산식 헤더·본문 1:1.67 일치</p>
+<p>&lt;!-- hub:enrich:begin --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-20 08:11 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 41,600원 (<span class="down">-2.6%</span>) · 시총 1.05조 · 5일 <span class="down">-0.6%</span> / 20일 <span class="up">+7.8%</span> / 60일 <span class="up">+40.1%</span></li>
+<li>MA5 43,690원 / MA20 46,200원 / MA60 40,028원 → MA20 이격 <span class="down">-10.0%</span> · MA60 이격 <span class="up">+3.9%</span></li>
+<li>52주 고 95,900원 / 저 27,100원 → 고점 대비 <span class="down">-56.6%</span> · 20일 고 52,200원 / 저 40,300원</li>
+<li>후행 PER -40.59 / PBR 5.68 (EPS -1,025원 · BPS 7,328원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 221.5억 (5일 151.6억)</li>
+<li>외국인 순매수 5일 -55.2억 / 20일 -71.6억 · 기관 5일 -10.7억 / 20일 265.1억 · 개인 20일 -138.8억</li>
+<li>개별주식선물: ❌ 미상장 → 현물만</li>
+<li>공매도 비중: 당일 5.69% (공매도 32,989주 · 14.5억) · 5일 평균 9.76% / 20일 평균 4.78% → 증가 · 20일 평균 상회 연속 3일</li>
+<li>공매도 20일 최대 23.16% (12/16) · 판정: 특이 없음 · 잔고는 KIS 미제공(거래량 비중 기준, 43영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 45,000원 (<span class="up">+8.2%</span>) ÷ 하방 29,000원 (−30.3%) = <strong>1:0.27</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 8%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 30.3% = <strong>자산의 1.7%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 1.7%</strong></li>
+<li>유동성 참고: 20일 ADV 221.5억 · 1일 소화 한도는 ADV의 10%(22.15억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 30.3% · ATR14 4,498원 (손절폭/ATR 2.8배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 30.3% = ATR14 × 2.8배 → <strong>느슨(⚠️ 3×ATR 초과 또는 12%↑)</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 34,852원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:0.50</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p class="note">출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</p>
+<p>&lt;!-- hub:enrich:end --&gt;</p>
+<p>📋 결정카드 판정: 관망 선물: 無 현재가: 41,600원 진입: 33,000~35,000원 (도달 시 지정가·3회 분할) 손절: 29,000원 목표: 1차 45,000원 (2차 52,200원) 손익비: 1:1.67 기간: 스윙 4~8주 촉매: 스타크 식약처 승인(날짜 미확정)·2026 사업보고서 2027-03-31 반증: 4Q26 영업손실 &lt; −120억 또는 매출 &lt; 100억 → 폐기 / 종가 35,000원 이탈 → 진입 보류 지수조건: 없음 (반등 국면·베타 1.59 유의) 요구승률: 37% (=1÷(1<span class="up">+1.67</span>)) vs 최근 실제 15%(지수대비 42%) 직전카드: 2026-12-13 관망 → 손절 유지·목표 미도달 검증: ✅6 ⚠️1 ❌0 | 손절 거리 1.8배 · 손익비 1:1.7(구간)/1:0.3(현재가) · 요구승률 37% vs 최근 15% · 비중 상한 2.9%</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
