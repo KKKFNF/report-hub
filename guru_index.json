@@ -1,6 +1,6 @@
 {
  "version": "1.0.0",
- "count": 584,
+ "count": 586,
  "rows": [
   {
    "code": "032820",
@@ -17521,6 +17521,66 @@
    "snapshot": "DART 연결 FY2025·TTM(3Q26) · FY2025 사업보고서 20260323001621 · KIS enrich 2026-12-20 08:11 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-21 08:22",
    "report": "20261220-081113-리브스메드",
    "date": "20261220"
+  },
+  {
+   "code": "281820",
+   "name": "케이씨텍",
+   "ver": "v1",
+   "fit": 0,
+   "total": 6,
+   "bucket": "lo",
+   "mean": 0.52,
+   "summary": "산출 5/6 · 가치·품질 미달 · 상황 중립",
+   "v": {
+    "buffett": "부적합",
+    "munger": "보류",
+    "druckenmiller": "보류",
+    "graham": "보류",
+    "piotroski": "부적합",
+    "greenblatt": "데이터부족"
+   },
+   "s": {
+    "buffett": 0.39,
+    "munger": 0.59,
+    "druckenmiller": 0.69,
+    "graham": 0.57,
+    "piotroski": 0.33,
+    "greenblatt": null
+   },
+   "rel": "결정카드 없음 — 비교 불가",
+   "snapshot": "DART 연결 FY2023·FY2024·FY2025·TTM(3Q26) · FY2023 사업보고서 20240320001528 · KIS enrich 2026-12-22 08:11 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-22 08:20",
+   "report": "20261222-081106-케이씨텍",
+   "date": "20261222"
+  },
+  {
+   "code": "098120",
+   "name": "마이크로컨텍솔",
+   "ver": "v1",
+   "fit": 2,
+   "total": 6,
+   "bucket": "mid",
+   "mean": 0.61,
+   "summary": "산출 5/6 · 가치·품질 부분 적합 · 상황 중립",
+   "v": {
+    "buffett": "적합",
+    "munger": "적합",
+    "druckenmiller": "보류",
+    "graham": "보류",
+    "piotroski": "보류",
+    "greenblatt": "데이터부족"
+   },
+   "s": {
+    "buffett": 0.74,
+    "munger": 0.68,
+    "druckenmiller": 0.53,
+    "graham": 0.64,
+    "piotroski": 0.44,
+    "greenblatt": null
+   },
+   "rel": "중립: 카드 판정과 뚜렷한 상충 없음 (카드 판정: 관심)",
+   "snapshot": "DART 연결 FY2023·FY2024·FY2025·TTM(3Q26) · FY2023 사업보고서 20240319000865 · KIS enrich 2026-12-22 08:11 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-22 08:21",
+   "report": "20261222-081137-마이크로컨텍솔",
+   "date": "20261222"
   }
  ]
 }
