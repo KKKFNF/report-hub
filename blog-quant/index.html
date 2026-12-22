@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog Quant Desk — 독립 검증 & 매매 전략 대시보드</title>
+  <style>
+    :root { --bg:#0d1117; --card:#161b22; --card2:#1c222b; --border:#30363d; --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --green:#3fb950; --yellow:#d29922; --red:#f85149; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Segoe UI",sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+    .wrap { max-width:1260px; margin:0 auto; padding:24px 18px 60px; }
+    header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:12px; border-bottom:1px solid var(--border); padding-bottom:16px; margin-bottom:20px; }
+    h1 { margin:0; font-size:1.5rem; } .sub { color:var(--muted); font-size:.88rem; margin-top:4px; }
+    .back-link { color:var(--accent); text-decoration:none; font-size:.88rem; border:1px solid var(--border); padding:6px 12px; border-radius:6px; }
+    .kpi-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(175px,1fr)); gap:12px; margin-bottom:20px; }
+    .kpi { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:14px 16px; }
+    .kpi .label { color:var(--muted); font-size:.8rem; } .kpi .val { font-size:1.45rem; font-weight:700; margin-top:4px; }
+    .tabs { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:18px; }
+    .tab-btn { background:var(--card); color:var(--muted); border:1px solid var(--border); padding:9px 15px; border-radius:8px; cursor:pointer; font-weight:600; font-size:.9rem; }
+    .tab-btn.active { background:var(--accent); color:#0d1117; border-color:var(--accent); }
+    .tab-panel { display:none; } .tab-panel.active { display:block; }
+    .filters,.form-row { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:14px; align-items:center; }
+    select,input[type="text"],input[type="password"] { background:var(--card2); color:var(--text); border:1px solid var(--border); padding:9px 12px; border-radius:8px; font-size:.9rem; }
+    .btn { background:var(--accent); color:#0d1117; border:none; padding:9px 16px; border-radius:8px; font-weight:700; font-size:.88rem; cursor:pointer; }
+    .btn:disabled { opacity:.5; cursor:not-allowed; }
+    .btn-ghost { background:var(--card2); color:var(--text); border:1px solid var(--border); padding:7px 12px; border-radius:7px; font-size:.82rem; cursor:pointer; }
+    .btn-danger { background:rgba(248,81,73,.15); color:var(--red); border:1px solid rgba(248,81,73,.4); padding:4px 10px; border-radius:6px; font-size:.78rem; cursor:pointer; }
+    .status-msg { font-size:.86rem; padding:9px 12px; border-radius:8px; margin-top:8px; display:none; }
+    .status-ok { display:block; background:rgba(63,185,80,.14); border:1px solid rgba(63,185,80,.4); color:var(--green); }
+    .status-err { display:block; background:rgba(248,81,73,.14); border:1px solid rgba(248,81,73,.4); color:#ffa198; }
+    .status-info { display:block; background:rgba(88,166,255,.12); border:1px solid rgba(88,166,255,.35); color:var(--accent); }
+    .signal-card,.logic-card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:18px; margin-bottom:14px; }
+    .logic-card h3 { margin:0 0 12px; font-size:1.05rem; color:var(--accent); }
+    .sig-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px; }
+    .sig-title { display:flex; flex-wrap:wrap; align-items:center; gap:8px; font-size:1.1rem; font-weight:700; }
+    .badge { padding:3px 9px; border-radius:999px; font-size:.76rem; font-weight:700; }
+    .b-BUY_CANDIDATE { background:rgba(63,185,80,.18); color:var(--green); border:1px solid rgba(63,185,80,.45); }
+    .b-WATCH { background:rgba(210,153,34,.18); color:var(--yellow); border:1px solid rgba(210,153,34,.45); }
+    .b-PASS { background:rgba(248,81,73,.16); color:var(--red); border:1px solid rgba(248,81,73,.4); }
+    .b-tag { background:var(--card2); color:var(--muted); border:1px solid var(--border); }
+    .verdict { font-size:.96rem; margin:8px 0 12px; padding:10px 12px; background:var(--card2); border-left:3px solid var(--accent); border-radius:6px; }
+    .warn-box { background:rgba(248,81,73,.1); border:1px solid rgba(248,81,73,.35); color:#ffa198; padding:8px 12px; border-radius:8px; font-size:.84rem; margin-bottom:12px; }
+    .grid-3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:12px; }
+    .box { background:var(--card2); border:1px solid var(--border); border-radius:8px; padding:12px 14px; font-size:.86rem; }
+    .box h4 { margin:0 0 8px; font-size:.86rem; color:var(--accent); }
+    .kv { display:flex; justify-content:space-between; gap:8px; padding:3px 0; border-bottom:1px dashed rgba(255,255,255,.06); }
+    .kv:last-child { border-bottom:none; } .kv span:first-child { color:var(--muted); }
+    table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--border); border-radius:10px; overflow:hidden; font-size:.87rem; }
+    th,td { padding:10px 12px; text-align:left; border-bottom:1px solid var(--border); }
+    th { background:var(--card2); color:var(--muted); font-weight:600; }
+    .pos { color:var(--green); font-weight:600; } .neg { color:var(--red); font-weight:600; }
+    .stage-item { padding:10px 12px; background:var(--card2); border-radius:8px; margin-bottom:8px; border-left:3px solid var(--accent); }
+    .stage-item b { display:block; margin-bottom:4px; }
+    a { color:var(--accent); } .empty { text-align:center; color:var(--muted); padding:40px 16px; background:var(--card); border:1px solid var(--border); border-radius:10px; }
+    details summary { cursor:pointer; color:var(--muted); font-size:.86rem; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><h1>Blog Quant Desk</h1><div class="sub" id="metaLine">데이터 로딩 중...</div></div>
+    <a class="back-link" href="../">← 메인 대시보드</a>
+  </header>
+  <div class="kpi-grid" id="kpiGrid"></div>
+  <div class="tabs">
+    <button class="tab-btn active" data-tab="signals">1. 시그널 & 검증 리포트</button>
+    <button class="tab-btn" data-tab="scorecard">2. 블로거 알파 스코어카드</button>
+    <button class="tab-btn" data-tab="blogs">3. 블로그 추가·관리</button>
+    <button class="tab-btn" data-tab="logic">4. 시스템 로직 & 설정/개선 가이드</button>
+  </div>
+  <section id="tab-signals" class="tab-panel active">
+    <div class="filters">
+      <select id="fAction"><option value="ALL">전체 등급</option><option value="BUY_CANDIDATE">🟢 BUY_CANDIDATE</option><option value="WATCH">🟡 WATCH</option><option value="PASS">🔴 PASS</option></select>
+      <select id="fBlog"><option value="ALL">전체 블로거</option></select>
+      <select id="fMarket"><option value="ALL">전체 시장</option><option value="KR">국내 (KR)</option><option value="US">미국 (US)</option></select>
+      <input id="fSearch" type="text" placeholder="종목명·티커·키워드 검색..." />
+    </div>
+    <div id="signalList"></div>
+  </section>
+  <section id="tab-scorecard" class="tab-panel"><div id="scorecardArea"></div></section>
+  <section id="tab-blogs" class="tab-panel">
+    <div class="logic-card">
+      <h3>+ 새 네이버 블로그 추가 (URL 또는 ID 입력)</h3>
+      <div class="form-row">
+        <input id="newBlogInput" type="text" style="flex:2;min-width:260px" placeholder="예: https://blog.naver.com/rnjs1016k 또는 rnjs1016k" />
+        <input id="newBlogAlias" type="text" style="flex:1;min-width:150px" placeholder="별칭 (선택, 비우면 자동)" />
+        <button id="addBlogBtn" class="btn">블로그 추가</button>
+      </div>
+      <div id="blogStatusMsg" class="status-msg"></div>
+      <details id="tokenDetails" style="margin-top:12px">
+        <summary>🔑 GitHub 관리자 토큰 설정 (이 브라우저에 1회만 저장)</summary>
+        <div class="form-row" style="margin-top:10px;margin-bottom:4px">
+          <input id="ghTokenInput" type="password" style="flex:1;min-width:260px" placeholder="github_pat_... (저장소 Contents Read/Write 권한)" />
+          <button id="saveTokenBtn" class="btn-ghost">토큰 저장</button>
+          <button id="clearTokenBtn" class="btn-ghost">토큰 삭제</button>
+        </div>
+        <div class="sub">토큰은 현재 브라우저 localStorage에만 저장됩니다.</div>
+      </details>
+    </div>
+    <div id="blogsArea"></div>
+  </section>
+  <section id="tab-logic" class="tab-panel"><div id="logicArea"></div></section>
+</div>
+<script>
+const TOKEN_KEY = "blog_quant_gh_pat";
+const esc = s => String(s ?? "").replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const fmtPrice = (v, mkt) => (v == null || v === 0) ? "-" : (mkt === "KR" ? Number(v).toLocaleString() + "원" : "$" + Number(v).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2}));
+const fmtPct = v => v == null ? "-" : `<span class="${v >= 0 ? 'pos' : 'neg'}">${v >= 0 ? '+' : ''}${Number(v).toFixed(1)}%</span>`;
+const utf8ToB64 = s => { let b=""; new TextEncoder().encode(s).forEach(x => b += String.fromCharCode(x)); return btoa(b); };
+const b64ToUtf8 = b => new TextDecoder().decode(Uint8Array.from(atob(b.replace(/\n/g,"")), c => c.charCodeAt(0)));
+function parseNaverBlogId(raw) {
+  const s = (raw || "").trim(); if (!s) return "";
+  const q = s.match(/[?&]blogId=([a-zA-Z0-9_-]+)/i); if (q) return q[1];
+  const r = s.match(/rss\.blog\.naver\.com\/([a-zA-Z0-9_-]+)\.xml/i); if (r) return r[1];
+  const u = s.match(/blog\.naver\.com\/([a-zA-Z0-9_-]+)/i);
+  if (u && !["PostView.naver","PostList.naver","MyBlog.naver"].includes(u[1])) return u[1];
+  return /^[a-zA-Z0-9_-]+$/.test(s) ? s : "";
+}
+let DATA = null, LIVE_BLOGS = null;
+const setStatus = (m, t) => { const el = document.getElementById("blogStatusMsg"); el.textContent = m; el.className = "status-msg status-" + t; };
+const repoCfg = () => ({ repo: DATA?.github_repo || "KKKFNF/report-hub", path: `${DATA?.dashboard_subdir || "blog-quant"}/blogs.json` });
+async function fetchRemoteBlogs() {
+  const { repo, path } = repoCfg(); const tok = localStorage.getItem(TOKEN_KEY) || "";
+  const h = { "Accept": "application/vnd.github+json" }; if (tok) h["Authorization"] = `Bearer ${tok}`;
+  const res = await fetch(`https://api.github.com/repos/${repo}/contents/${path}?t=${Date.now()}`, { headers: h, cache: "no-store" });
+  if (res.status === 404) return { list: [], sha: null };
+  if (!res.ok) throw new Error(`GitHub 조회 실패 (${res.status})`);
+  const j = await res.json(); return { list: JSON.parse(b64ToUtf8(j.content)), sha: j.sha };
+}
+async function saveRemoteBlogs(list, sha, msg) {
+  const tok = localStorage.getItem(TOKEN_KEY) || "";
+  if (!tok) { document.getElementById("tokenDetails").open = true; throw new Error("먼저 '🔑 GitHub 관리자 토큰 설정'에 토큰을 1회 저장해 주세요."); }
+  const { repo, path } = repoCfg();
+  const body = { message: msg, content: utf8ToB64(JSON.stringify(list, null, 2) + "\n") }; if (sha) body.sha = sha;
+  const res = await fetch(`https://api.github.com/repos/${repo}/contents/${path}`, {
+    method: "PUT", headers: { "Accept":"application/vnd.github+json","Authorization":`Bearer ${tok}`,"Content-Type":"application/json" }, body: JSON.stringify(body)
+  });
+  if (!res.ok) throw new Error(`GitHub 저장 실패 (${res.status}): ${(await res.text()).slice(0,120)}`);
+}
+async function handleAddBlog() {
+  let raw = document.getElementById("newBlogInput").value.trim(), alias = document.getElementById("newBlogAlias").value.trim();
+  if (!raw) return setStatus("블로그 주소 또는 ID를 입력해 주세요.", "err");
+  if (!alias && raw.includes(",")) { const p = raw.split(","); raw = p[0].trim(); alias = p.slice(1).join(",").trim(); }
+  const id = parseNaverBlogId(raw); if (!id) return setStatus("유효한 네이버 블로그 ID를 찾을 수 없습니다.", "err");
+  const btn = document.getElementById("addBlogBtn"); btn.disabled = true; setStatus(`⏳ '${id}' 추가 중...`, "info");
+  try {
+    const { list, sha } = await fetchRemoteBlogs();
+    if (list.some(b => b.blog_id.toLowerCase() === id.toLowerCase())) return setStatus(`이미 등록된 ID입니다: ${id}`, "err");
+    const upd = [...list, { blog_id: id, alias: alias || "" }];
+    await saveRemoteBlogs(upd, sha, `feat(blog-quant): add blog ${id}`);
+    LIVE_BLOGS = upd; document.getElementById("newBlogInput").value = ""; document.getElementById("newBlogAlias").value = "";
+    renderBlogs(); setStatus(`✅ '${alias || id}' 등록 완료! 다음 맥미니 실행 시 자동 수집됩니다.`, "ok");
+  } catch (e) { setStatus(e.message, "err"); } finally { btn.disabled = false; }
+}
+async function handleDeleteBlog(id) {
+  if (!confirm(`'${id}' 블로그를 목록에서 제거할까요?`)) return;
+  setStatus(`⏳ '${id}' 제거 중...`, "info");
+  try {
+    const { list, sha } = await fetchRemoteBlogs();
+    const upd = list.filter(b => b.blog_id !== id);
+    await saveRemoteBlogs(upd, sha, `chore(blog-quant): remove blog ${id}`);
+    LIVE_BLOGS = upd; renderBlogs(); setStatus(`✅ '${id}' 제거 완료`, "ok");
+  } catch (e) { setStatus(e.message, "err"); }
+}
+document.querySelectorAll(".tab-btn").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".tab-btn").forEach(x => x.classList.remove("active"));
+  document.querySelectorAll(".tab-panel").forEach(x => x.classList.remove("active"));
+  b.classList.add("active"); document.getElementById("tab-" + b.dataset.tab).classList.add("active");
+}));
+function renderKPIs() {
+  const s = DATA.signals || [];
+  document.getElementById("metaLine").textContent = `최종 업데이트: ${DATA.generated_at} | 오늘 CLI: ${DATA.stats?.today_cli_usage ?? 0}/${DATA.stats?.daily_cli_cap ?? 35}회`;
+  document.getElementById("kpiGrid").innerHTML = `
+    <div class="kpi"><div class="label">모니터링 블로그</div><div class="val">${(DATA.blogs||[]).filter(b=>b.rss_status==="OK").length}/${(DATA.blogs||[]).length}개</div></div>
+    <div class="kpi"><div class="label">누적 수집(종목글)</div><div class="val">${DATA.stats?.total_posts??0} (${DATA.stats?.stock_posts??0})</div></div>
+    <div class="kpi"><div class="label">🟢 매수 후보</div><div class="val pos">${s.filter(x=>x.action==="BUY_CANDIDATE").length}건</div></div>
+    <div class="kpi"><div class="label">🟡 관망/눌림</div><div class="val" style="color:var(--yellow)">${s.filter(x=>x.action==="WATCH").length}건</div></div>
+    <div class="kpi"><div class="label">검증 대기열</div><div class="val">${DATA.stats?.pending_analysis??0}건</div></div>`;
+}
+function renderSignals() {
+  const act = document.getElementById("fAction").value, blog = document.getElementById("fBlog").value, mkt = document.getElementById("fMarket").value, q = document.getElementById("fSearch").value.trim().toLowerCase();
+  const list = (DATA.signals||[]).filter(s => (act==="ALL"||s.action===act)&&(blog==="ALL"||s.blog_name===blog)&&(mkt==="ALL"||s.market===mkt)&&(!q||(s.stock_name+" "+s.ticker+" "+s.title+" "+(s.strategy?.one_line_verdict||"")).toLowerCase().includes(q)));
+  if (!list.length) { document.getElementById("signalList").innerHTML = `<div class="empty">조건에 맞는 검증 시그널이 없습니다.</div>`; return; }
+  document.getElementById("signalList").innerHTML = list.map(s => {
+    const st = s.strategy||{}, m = s.metrics||{}, pa = m.price_anchors||{}, vv = m.volatility_volume||{}, plan = st.trade_plan||{}, qc = st.python_quant_check||{}, aud = st.fact_and_risk_audit||{}, vs = st.volume_supply_verdict||{}, warns = qc.hard_warnings||[];
+    let sdHtml = s.market === "KR"
+      ? `<div class="kv"><span>5일 외인/기관</span><span>${m.supply_demand?.["5d"]?.foreign_eok??0}억 / ${m.supply_demand?.["5d"]?.institution_eok??0}억 (${m.supply_demand?.["5d"]?.smart_money_vs_20d_adv_days??0}일치)</span></div>
+         <div class="kv"><span>20일 외인/기관</span><span>${m.supply_demand?.["20d"]?.foreign_eok??0}억 / ${m.supply_demand?.["20d"]?.institution_eok??0}억</span></div>
+         <div class="kv"><span>DART TTM 밸류</span><span>PER ${m.fundamentals_and_filings?.valuation?.ttm_per??"-"} / PBR ${m.fundamentals_and_filings?.valuation?.pbr??"-"}</span></div>`
+      : `<div class="kv"><span>기관/공매도</span><span>${m.supply_demand?.held_pct_institutions??"-"}% / ${m.supply_demand?.short_pct_of_float??"-"}%</span></div>
+         <div class="kv"><span>Fwd PER/PBR</span><span>${m.fundamentals_and_filings?.forward_pe?Number(m.fundamentals_and_filings.forward_pe).toFixed(1):"-"} / ${m.fundamentals_and_filings?.pbr?Number(m.fundamentals_and_filings.pbr).toFixed(2):"-"}</span></div>`;
+    return `<div class="signal-card">
+      <div class="sig-head"><div class="sig-title"><span class="badge b-${esc(s.action)}">${esc(s.action)}</span><span>${esc(s.stock_name)} (${esc(s.ticker)})</span><span class="badge b-tag">${esc(s.market)}</span><span class="badge b-tag">확신도 ${st.conviction_score??"-"}/10</span><span class="badge b-tag">R:R ${qc.rr_1??0}:1</span></div>
+      <div class="sub"><b>${esc(s.blog_name)}</b> · 작성 ${esc(s.published_date)} · <a href="${esc(s.url)}" target="_blank">원문 ↗</a></div></div>
+      <div class="sub" style="margin-bottom:6px">${esc(s.title)} (스탠스: ${esc(s.blogger_stance)})</div>
+      <div class="verdict"><b>결론:</b> ${esc(st.one_line_verdict)}</div>
+      ${warns.length ? `<div class="warn-box">${warns.map(w=>"⚠ "+esc(w)).join("<br>")}</div>` : ""}
+      <div class="grid-3">
+        <div class="box"><h4>1. 정량·수급 (${esc(m.as_of_date)})</h4>
+          <div class="kv"><span>기준가/시총</span><span>${fmtPrice(m.close,s.market)} / ${esc(m.market_cap_display)}</span></div>
+          <div class="kv"><span>5일/20일</span><span>${fmtPct(m.returns_pct?.["5d"])} / ${fmtPct(m.returns_pct?.["20d"])}</span></div>
+          <div class="kv"><span>20일 VWAP</span><span>${fmtPrice(pa.vwap_20d,s.market)} (${fmtPct(pa.vwap_20d_gap_pct)})</span></div>
+          <div class="kv"><span>52주위치/ATR14</span><span>${pa.pos_52w_pct??"-"}% / ${vv.atr14_pct??"-"}%</span></div>
+          <div class="kv"><span>RVOL/OBV</span><span>${vv.rvol_20d??"-"}x / ${esc(vv.obv_20d_trend)}</span></div>${sdHtml}</div>
+        <div class="box"><h4>2. Red-Team 검증</h4>
+          <p style="margin:0 0 6px"><b>논리:</b> ${esc(aud.thesis_validity)}</p>
+          <p style="margin:0 0 6px"><b>재무·공시:</b> ${esc(aud.fundamental_and_filing_check)}</p>
+          <p style="margin:0"><b>수급(${esc(vs.edge)}):</b> ${esc(vs.analysis)}</p></div>
+        <div class="box"><h4>3. 매매 전략 & 트래킹</h4>
+          <div class="kv"><span>타이밍</span><span style="text-align:right">${esc(plan.timing_strategy)}</span></div>
+          <div class="kv"><span>진입구간</span><span>${fmtPrice(plan.entry_zone_low,s.market)} ~ ${fmtPrice(plan.entry_zone_high,s.market)}</span></div>
+          <div class="kv"><span>손절가</span><span class="neg">${fmtPrice(plan.stop_loss,s.market)} (-${qc.risk_pct??0}%)</span></div>
+          <div class="kv"><span>목표1/2</span><span class="pos">${fmtPrice(plan.target_1,s.market)} (+${qc.reward_1_pct??0}%) / ${fmtPrice(plan.target_2,s.market)}</span></div>
+          <div class="kv"><span>손익비</span><span><b>${qc.rr_1??0}:1</b> / ${qc.rr_2??0}:1</span></div>
+          <div class="kv"><span>사후(5d/20d)</span><span>${fmtPct(s.tracking?.ret_5d)} / ${fmtPct(s.tracking?.ret_20d)} (${esc(s.tracking?.outcome_20d||"진행중")})</span></div></div>
+      </div></div>`;
+  }).join("");
+}
+function renderScorecard() {
+  const sc = DATA.scorecard || [];
+  if (!sc.length) { document.getElementById("scorecardArea").innerHTML = `<div class="empty">아직 5거래일 이상 경과한 사후 수익률 데이터가 없습니다.</div>`; return; }
+  document.getElementById("scorecardArea").innerHTML = `<table><thead><tr><th>블로거</th><th>건수</th><th>5일</th><th>20일</th><th>승률</th><th>MFE</th><th>MAE</th><th>목표/손절</th></tr></thead><tbody>${sc.map(r=>`<tr><td><b>${esc(r.blog_name)}</b></td><td>${r.count}</td><td>${fmtPct(r.avg_5d)}</td><td>${fmtPct(r.avg_20d)}</td><td>${r.win_20d!=null?r.win_20d.toFixed(1)+"%":"-"}</td><td>${fmtPct(r.avg_mfe)}</td><td>${fmtPct(r.avg_mae)}</td><td><span class="pos">${r.target_hits}</span>/<span class="neg">${r.stop_hits}</span></td></tr>`).join("")}</tbody></table>`;
+}
+function renderBlogs() {
+  const map = {}; (DATA.blogs||[]).forEach(b => map[b.blog_id] = b);
+  const rows = (LIVE_BLOGS && LIVE_BLOGS.length) ? LIVE_BLOGS.map(b => { const st = map[b.blog_id]; return { blog_id:b.blog_id, blog_name:st?.blog_name||b.alias||b.blog_id, rss_status:st?.rss_status||"PENDING", total_posts:st?.total_posts??0, stock_posts:st?.stock_posts??0, latest_published:st?.latest_published||"다음 실행 시 수집" }; }) : (DATA.blogs||[]);
+  document.getElementById("blogsArea").innerHTML = `<table><thead><tr><th>블로그명</th><th>ID</th><th>RSS</th><th>수집글</th><th>종목글</th><th>최신작성일</th><th>관리</th></tr></thead><tbody>${rows.map(b=>`<tr><td><b>${esc(b.blog_name)}</b></td><td><a href="https://blog.naver.com/${esc(b.blog_id)}" target="_blank">${esc(b.blog_id)} ↗</a></td><td><span class="badge ${b.rss_status==='OK'?'b-BUY_CANDIDATE':(b.rss_status==='PENDING'?'b-WATCH':'b-PASS')}">${esc(b.rss_status)}</span></td><td>${b.total_posts}</td><td>${b.stock_posts}</td><td>${esc(b.latest_published)}</td><td><button class="btn-danger" onclick="handleDeleteBlog('${esc(b.blog_id)}')">삭제</button></td></tr>`).join("")}</tbody></table>`;
+}
+function renderLogic() {
+  const lg = DATA.system_logic||{}, c = lg.active_settings||{}, hr = c.hard_rules||{};
+  document.getElementById("logicArea").innerHTML = `
+    <div class="logic-card"><h3>현재 활성 설정 현황</h3><table><tbody>
+      <tr><th style="width:210px">수집/백필</th><td>${esc(c.lookback_days)}</td></tr>
+      <tr><th>2단계 LLM</th><td>${esc(c.step2_llm)}</td></tr>
+      <tr><th>4단계 LLM</th><td>${esc(c.step4_llm)}</td></tr>
+      <tr><th>구독 한도 보호</th><td>${esc(c.daily_cli_cap)}</td></tr>
+      <tr><th>OpenDART</th><td>${esc(c.dart_integration)}</td></tr>
+      <tr><th>텔레그램</th><td>${esc(c.telegram_alert)}</td></tr>
+      <tr><th>손익비/ATR/과열/유동성</th><td>${esc(hr.min_rr_ratio)} · ${esc(hr.atr_whipsaw_guard)} · ${esc(hr.overheat_guard)} · ${esc(hr.liquidity_guard)}</td></tr>
+      <tr><th>스케줄</th><td>${esc(c.schedule)}</td></tr>
+    </tbody></table></div>
+    <div class="logic-card"><h3>5단계 검증 파이프라인</h3>${(lg.pipeline_stages||[]).map(x=>`<div class="stage-item"><b>${esc(x.stage)}</b><div class="sub">${esc(x.detail)}</div></div>`).join("")}</div>
+    <div class="logic-card"><h3>향후 고도화 체크리스트</h3><ul>${(lg.improvement_backlog||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`;
+}
+async function init() {
+  const t = localStorage.getItem(TOKEN_KEY) || ""; if (t) document.getElementById("ghTokenInput").value = t;
+  document.getElementById("saveTokenBtn").onclick = () => { const v = document.getElementById("ghTokenInput").value.trim(); if (!v) return setStatus("토큰 입력 필요","err"); localStorage.setItem(TOKEN_KEY, v); document.getElementById("tokenDetails").open=false; setStatus("✅ 토큰 저장 완료","ok"); };
+  document.getElementById("clearTokenBtn").onclick = () => { localStorage.removeItem(TOKEN_KEY); document.getElementById("ghTokenInput").value=""; setStatus("토큰 삭제됨","info"); };
+  document.getElementById("addBlogBtn").onclick = handleAddBlog;
+  document.getElementById("newBlogInput").onkeydown = e => { if (e.key==="Enter") handleAddBlog(); };
+  try {
+    DATA = await (await fetch("./data.json?t=" + Date.now())).json();
+    try { const r = await fetchRemoteBlogs(); if (r.list.length) LIVE_BLOGS = r.list; } catch(_){}
+    const sel = document.getElementById("fBlog");
+    [...new Set((DATA.signals||[]).map(s=>s.blog_name))].sort().forEach(n => { const o=document.createElement("option"); o.value=n; o.textContent=n; sel.appendChild(o); });
+    renderKPIs(); renderSignals(); renderScorecard(); renderBlogs(); renderLogic();
+    ["fAction","fBlog","fMarket","fSearch"].forEach(id => { const el=document.getElementById(id); el.oninput=renderSignals; el.onchange=renderSignals; });
+  } catch(e) { document.getElementById("metaLine").textContent = "data.json 로드 실패: " + e.message; }
+}
+init();
+</script>
+</body>
+</html>
