@@ -53,7 +53,52 @@
     .stage-item b { display:block; margin-bottom:4px; }
     a { color:var(--accent); } .empty { text-align:center; color:var(--muted); padding:40px 16px; background:var(--card); border:1px solid var(--border); border-radius:10px; }
     details summary { cursor:pointer; color:var(--muted); font-size:.86rem; }
-  </style>
+  
+/* BQ_POST_SUMMARY_STYLES */
+.bq-post-summary {
+  margin: 10px 0 12px;
+  padding: 11px 14px;
+  background: rgba(88, 166, 255, 0.08);
+  border: 1px solid rgba(88, 166, 255, 0.28);
+  border-left: 3px solid #58a6ff;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: #e6edf3;
+}
+.bq-post-summary-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 5px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #79c0ff;
+}
+.bq-post-summary-main {
+  font-weight: 600;
+  color: #f0f6fc;
+  margin-bottom: 4px;
+}
+.bq-post-summary-pts {
+  margin: 5px 0 0 16px;
+  padding: 0;
+  color: #c9d1d9;
+  font-size: 0.84rem;
+}
+.bq-post-summary-pts li {
+  margin: 2px 0;
+}
+.bq-post-summary-thesis {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed rgba(139, 148, 158, 0.3);
+  font-size: 0.83rem;
+  color: #adbac7;
+}
+
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -316,5 +361,129 @@ async function loadAnalytics1Y() {
 init();
 loadAnalytics1Y();
 </script>
+
+<!-- BQ_POST_SUMMARY_INJECTOR -->
+<script>
+(function() {
+  const byUrlTicker = new Map();
+  const byUrl = new Map();
+
+  function _escHtml(s) {
+    return String(s || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function _indexData(obj) {
+    if (!obj || typeof obj !== "object") return;
+    if (Array.isArray(obj)) {
+      obj.forEach(_indexData);
+      return;
+    }
+    if (typeof obj.url === "string" && (obj.post_summary || obj.stock_thesis || (obj.post_key_points && obj.post_key_points.length))) {
+      const rec = {
+        summary: obj.post_summary || "",
+        points: Array.isArray(obj.post_key_points) ? obj.post_key_points : [],
+        thesis: obj.stock_thesis || ""
+      };
+      if (!byUrl.has(obj.url) || (rec.summary && !byUrl.get(obj.url).summary)) {
+        byUrl.set(obj.url, rec);
+      }
+      if (obj.ticker) {
+        byUrlTicker.set(obj.url + "|" + String(obj.ticker).toUpperCase(), rec);
+      }
+    }
+    Object.values(obj).forEach(v => {
+      if (v && typeof v === "object") _indexData(v);
+    });
+  }
+
+  function _findCard(link) {
+    if (link.closest("#tab-analytics1y, #tab-logic, table, tr")) return null;
+    const direct = link.closest(".card, .signal-card, .sig-card, .post-card, .report-card, article");
+    if (direct) return direct;
+    let el = link.parentElement;
+    while (el && el.parentElement && el.parentElement !== document.body) {
+      const pid = (el.parentElement.id || "").toLowerCase();
+      const pcls = String(el.parentElement.className || "").toLowerCase();
+      if (pid.includes("signal") || pid.includes("list") || pid.includes("card") || pcls.includes("grid") || pcls.includes("list")) {
+        return el;
+      }
+      el = el.parentElement;
+    }
+    return null;
+  }
+
+  function _injectSummaries() {
+    if (!byUrl.size) return;
+    const links = document.querySelectorAll('a[href*="blog.naver.com"]');
+    links.forEach(link => {
+      const card = _findCard(link);
+      if (!card || card.dataset.bqSummaryDone === "1" || card.querySelector(".bq-post-summary")) return;
+
+      const url = link.getAttribute("href");
+      if (!url) return;
+
+      let rec = null;
+      const cardText = (card.textContent || "").toUpperCase();
+      for (const [k, v] of byUrlTicker.entries()) {
+        if (k.startsWith(url + "|")) {
+          const tk = k.split("|")[1];
+          if (tk && cardText.includes(tk)) {
+            rec = v;
+            break;
+          }
+        }
+      }
+      if (!rec) rec = byUrl.get(url);
+      if (!rec || (!rec.summary && !rec.thesis && !rec.points.length)) return;
+
+      const box = document.createElement("div");
+      box.className = "bq-post-summary";
+      let inner = '<div class="bq-post-summary-head"><span>📝 원문 핵심 요약</span></div>';
+      if (rec.summary) {
+        inner += '<div class="bq-post-summary-main">' + _escHtml(rec.summary) + '</div>';
+      }
+      if (rec.points && rec.points.length) {
+        inner += '<ul class="bq-post-summary-pts">' + rec.points.map(p => '<li>' + _escHtml(p) + '</li>').join("") + '</ul>';
+      }
+      if (rec.thesis && (!rec.summary || !rec.summary.includes(rec.thesis.slice(0, 18)))) {
+        inner += '<div class="bq-post-summary-thesis"><b>해당 종목 논지:</b> ' + _escHtml(rec.thesis) + '</div>';
+      }
+      box.innerHTML = inner;
+
+      const header = card.querySelector(".card-head, .card-header, .card-top, .sig-head, header");
+      if (header && header.parentElement === card) {
+        header.insertAdjacentElement("afterend", box);
+      } else if (card.firstElementChild) {
+        card.firstElementChild.insertAdjacentElement("afterend", box);
+      } else {
+        card.prepend(box);
+      }
+      card.dataset.bqSummaryDone = "1";
+    });
+  }
+
+  async function _boot() {
+    try {
+      const res = await fetch("./data.json?t=" + Date.now());
+      if (res.ok) {
+        const d = await res.json();
+        _indexData(d);
+        _injectSummaries();
+        setTimeout(_injectSummaries, 300);
+        setTimeout(_injectSummaries, 1000);
+      }
+    } catch (_) {}
+  }
+
+  const obs = new MutationObserver(() => _injectSummaries());
+  obs.observe(document.body, { childList: true, subtree: true });
+  _boot();
+})();
+</script>
+
 </body>
 </html>
