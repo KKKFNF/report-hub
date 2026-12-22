@@ -66,6 +66,7 @@
     <button class="tab-btn active" data-tab="signals">1. 시그널 & 검증 리포트</button>
     <button class="tab-btn" data-tab="scorecard">2. 블로거 알파 스코어카드</button>
     <button class="tab-btn" data-tab="blogs">3. 블로그 추가·관리</button>
+    <button class="tab-btn" data-tab="analytics1y">5. 1년 시계열·일관성 분석</button>
     <button class="tab-btn" data-tab="logic">4. 시스템 로직 & 설정/개선 가이드</button>
   </div>
   <section id="tab-signals" class="tab-panel active">
@@ -99,6 +100,7 @@
     </div>
     <div id="blogsArea"></div>
   </section>
+  <section id="tab-analytics1y" class="tab-panel"><div id="analytics1yArea"><div class="empty">1년 시계열 분석 데이터(analytics_1y.json)를 불러오는 중...</div></div></section>
   <section id="tab-logic" class="tab-panel"><div id="logicArea"></div></section>
 </div>
 <script>
@@ -257,7 +259,62 @@ async function init() {
     ["fAction","fBlog","fMarket","fSearch"].forEach(id => { const el=document.getElementById(id); el.oninput=renderSignals; el.onchange=renderSignals; });
   } catch(e) { document.getElementById("metaLine").textContent = "data.json 로드 실패: " + e.message; }
 }
+
+async function loadAnalytics1Y() {
+  const area = document.getElementById("analytics1yArea");
+  try {
+    const res = await fetch("./analytics_1y.json?t=" + Date.now());
+    if (!res.ok) throw new Error("아직 1년 백필(backfill_1y.py / analyze_1y.py)이 실행되지 않았습니다.");
+    const a = await res.json();
+    const bs = a.blogger_summary || [];
+    const cr = a.crowding_30d || [];
+    const sm = a.sector_matrix || [];
+    const cs = a.consistency || [];
+
+    area.innerHTML = `
+      <div class="logic-card">
+        <h3>1. 블로거별 1년 초과수익(Alpha) · 침묵 손절 · 독자 과열 스코어카드 (총 ${a.total_mentions_1y || 0}건)</h3>
+        ${bs.length ? `<table><thead><tr><th>블로거</th><th>언급수</th><th>5일 Alpha</th><th>20일 Alpha</th><th>60일 Alpha</th><th>20일 승률</th><th>침묵손절률</th><th>과열글 20일수익</th></tr></thead><tbody>
+          ${bs.map(r => `<tr><td><b>${esc(r.blog_name)}</b></td><td>${r.mentions}</td><td>${fmtPct(r.alpha_5d)}</td><td>${fmtPct(r.alpha_20d)}</td><td>${fmtPct(r.alpha_60d)}</td><td>${r.win_20d!=null?r.win_20d+'%':'-'}</td><td>${r.silent_abandon_pct!=null?r.silent_abandon_pct+'%':'-'}</td><td>${fmtPct(r.hot_post_ret20)}</td></tr>`).join("")}
+        </tbody></table>` : '<div class="sub">집계 데이터 없음</div>'}
+      </div>
+
+      <div class="logic-card">
+        <h3>2. 다중 블로거 수렴·과밀 레이더 (최근 30일 2명 이상 동시 언급)</h3>
+        ${cr.length ? `<table><thead><tr><th>종목</th><th>시장</th><th>단계</th><th>언급 블로거 수</th><th>참여 블로거</th><th>최신 언급일</th></tr></thead><tbody>
+          ${cr.map(r => `<tr><td><b>${esc(r.stock_name)} (${esc(r.ticker)})</b></td><td>${esc(r.market)}</td><td><span class="badge ${r.blogger_count>=5?'b-PASS':(r.blogger_count>=3?'b-WATCH':'b-BUY_CANDIDATE')}">${esc(r.level)}</span></td><td>${r.blogger_count}명</td><td>${esc(r.bloggers.join(", "))}</td><td>${esc(r.latest_date)}</td></tr>`).join("")}
+        </tbody></table>` : '<div class="sub">최근 30일 내 2명 이상 중복 언급된 종목 없음</div>'}
+      </div>
+
+      <div class="logic-card">
+        <h3>3. 반복 언급 종목 논지 일관성(Thesis Drift) 감사 타임라인</h3>
+        ${cs.length ? cs.map(c => `
+          <div class="stage-item">
+            <b>${esc(c.blog_name)} — ${esc(c.stock_name)} (${esc(c.ticker)}) · ${c.mention_count}회 (${esc(c.first_date)} ~ ${esc(c.last_date)})
+              <span class="badge ${c.grade==='CONSISTENT'?'b-BUY_CANDIDATE':(c.grade==='DRIFTING'?'b-PASS':'b-WATCH')}">${esc(c.grade)}</span>
+              <span class="badge b-tag">${esc(c.timing)}</span>
+              ${c.goalpost_shifting ? '<span class="badge b-PASS">⚠ 합리화 의심</span>' : ''}
+            </b>
+            <div style="margin:6px 0;font-size:.88rem">${esc(c.summary)}</div>
+            <div class="sub">${(c.timeline||[]).map(t => `• [${esc(t.date)}] ${t.price||'-'} (${esc(t.stance)}): ${esc(t.note)}`).join("<br>")}</div>
+          </div>
+        `).join("") : '<div class="sub">아직 감사 완료된 반복 언급 종목이 없습니다.</div>'}
+      </div>
+
+      <div class="logic-card">
+        <h3>4. 블로거 × 섹터별 전문성 매트릭스 (2건 이상 언급)</h3>
+        ${sm.length ? `<table><thead><tr><th>블로거</th><th>섹터</th><th>건수</th><th>평균 20일 Alpha</th><th>20일 승률</th></tr></thead><tbody>
+          ${sm.map(r => `<tr><td><b>${esc(r.blog_name)}</b></td><td>${esc(r.sector)}</td><td>${r.count}</td><td>${fmtPct(r.avg_alpha_20d)}</td><td>${r.win_20d!=null?r.win_20d+'%':'-'}</td></tr>`).join("")}
+        </tbody></table>` : '<div class="sub">섹터 표본 부족</div>'}
+      </div>
+    `;
+  } catch (e) {
+    area.innerHTML = `<div class="empty">${esc(e.message)}</div>`;
+  }
+}
+
 init();
+loadAnalytics1Y();
 </script>
 </body>
 </html>
