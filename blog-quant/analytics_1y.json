@@ -804,5 +804,216 @@
         }
       ]
     }
-  ]
+  ],
+  "scorecard_v6": {
+    "generated_at": "2026-12-23 14:50:45 KST",
+    "methodology": {
+      "episode_cooldown_days": 20,
+      "benchmark": "KR: KOSPI(^KS11) / US: SPY",
+      "silent_stop_removed": true,
+      "note": "침묵손절률을 폐기하고, 독립 아이디어(20일 쿨다운) 기준 벤치마크 대비 Alpha 중앙값·승률·손익비·급락발생률(-20%)로만 신뢰도를 산출합니다. 후속언급 비대칭성은 참고용 성향 태그로만 표시됩니다."
+    },
+    "bloggers": [
+      {
+        "blog_name": "모소밤부",
+        "total_mentions": 17,
+        "independent_episodes": 11,
+        "reliability_score": 61.1,
+        "median_alpha_20d": 1.07,
+        "median_alpha_60d": null,
+        "median_alpha_120d": null,
+        "mean_alpha_60d": null,
+        "median_ret_20d": -0.67,
+        "median_ret_60d": null,
+        "win_rate_20d": 77.8,
+        "win_rate_60d": 77.8,
+        "payoff_ratio": 3.04,
+        "blowup_rate_20pct": 40.0,
+        "avg_mdd": -15.95,
+        "followup_asymmetry": {
+          "up_followup_pct": 100.0,
+          "down_followup_pct": 100.0,
+          "asymmetry_pp": 0.0,
+          "up_sample": 1,
+          "down_sample": 1,
+          "style_tag": "표본 축적 중"
+        }
+      },
+      {
+        "blog_name": "메르",
+        "total_mentions": 27,
+        "independent_episodes": 16,
+        "reliability_score": 57.4,
+        "median_alpha_20d": 5.85,
+        "median_alpha_60d": null,
+        "median_alpha_120d": null,
+        "mean_alpha_60d": null,
+        "median_ret_20d": 3.18,
+        "median_ret_60d": null,
+        "win_rate_20d": 62.5,
+        "win_rate_60d": 62.5,
+        "payoff_ratio": 0.95,
+        "blowup_rate_20pct": 23.1,
+        "avg_mdd": -16.21,
+        "followup_asymmetry": {
+          "up_followup_pct": 100.0,
+          "down_followup_pct": 100.0,
+          "asymmetry_pp": 0.0,
+          "up_sample": 1,
+          "down_sample": 2,
+          "style_tag": "표본 축적 중"
+        }
+      },
+      {
+        "blog_name": "공대인",
+        "total_mentions": 6,
+        "independent_episodes": 6,
+        "reliability_score": 51.8,
+        "median_alpha_20d": 0.85,
+        "median_alpha_60d": null,
+        "median_alpha_120d": null,
+        "mean_alpha_60d": null,
+        "median_ret_20d": -0.88,
+        "median_ret_60d": null,
+        "win_rate_20d": 50.0,
+        "win_rate_60d": 50.0,
+        "payoff_ratio": 2.36,
+        "blowup_rate_20pct": 50.0,
+        "avg_mdd": -22.44,
+        "followup_asymmetry": {
+          "up_followup_pct": 0.0,
+          "down_followup_pct": null,
+          "asymmetry_pp": null,
+          "up_sample": 1,
+          "down_sample": 0,
+          "style_tag": "단발성 리서치형"
+        }
+      },
+      {
+        "blog_name": "작은 투자자",
+        "total_mentions": 2,
+        "independent_episodes": 2,
+        "reliability_score": 47.6,
+        "median_alpha_20d": null,
+        "median_alpha_60d": null,
+        "median_alpha_120d": null,
+        "mean_alpha_60d": null,
+        "median_ret_20d": null,
+        "median_ret_60d": null,
+        "win_rate_20d": null,
+        "win_rate_60d": null,
+        "payoff_ratio": null,
+        "blowup_rate_20pct": 50.0,
+        "avg_mdd": -15.33,
+        "followup_asymmetry": {
+          "up_followup_pct": null,
+          "down_followup_pct": null,
+          "asymmetry_pp": null,
+          "up_sample": 0,
+          "down_sample": 0,
+          "style_tag": "표본 축적 중"
+        }
+      },
+      {
+        "blog_name": "스마트롱",
+        "total_mentions": 12,
+        "independent_episodes": 10,
+        "reliability_score": 41.3,
+        "median_alpha_20d": -1.59,
+        "median_alpha_60d": null,
+        "median_alpha_120d": null,
+        "mean_alpha_60d": null,
+        "median_ret_20d": -11.37,
+        "median_ret_60d": null,
+        "win_rate_20d": 50.0,
+        "win_rate_60d": 50.0,
+        "payoff_ratio": 0.63,
+        "blowup_rate_20pct": 50.0,
+        "avg_mdd": -20.66,
+        "followup_asymmetry": {
+          "up_followup_pct": null,
+          "down_followup_pct": 0.0,
+          "asymmetry_pp": null,
+          "up_sample": 0,
+          "down_sample": 3,
+          "style_tag": "표본 축적 중"
+        }
+      },
+      {
+        "blog_name": "bluewater",
+        "total_mentions": 2,
+        "independent_episodes": 2,
+        "reliability_score": 40.4,
+        "median_alpha_20d": -12.19,
+        "median_alpha_60d": null,
+        "median_alpha_120d": null,
+        "mean_alpha_60d": null,
+        "median_ret_20d": -19.13,
+        "median_ret_60d": null,
+        "win_rate_20d": 0.0,
+        "win_rate_60d": 0.0,
+        "payoff_ratio": null,
+        "blowup_rate_20pct": 50.0,
+        "avg_mdd": -19.46,
+        "followup_asymmetry": {
+          "up_followup_pct": null,
+          "down_followup_pct": 0.0,
+          "asymmetry_pp": null,
+          "up_sample": 0,
+          "down_sample": 1,
+          "style_tag": "표본 축적 중"
+        }
+      },
+      {
+        "blog_name": "농구천재",
+        "total_mentions": 5,
+        "independent_episodes": 5,
+        "reliability_score": 37.0,
+        "median_alpha_20d": -12.09,
+        "median_alpha_60d": null,
+        "median_alpha_120d": null,
+        "mean_alpha_60d": null,
+        "median_ret_20d": -19.64,
+        "median_ret_60d": null,
+        "win_rate_20d": 0.0,
+        "win_rate_60d": 0.0,
+        "payoff_ratio": null,
+        "blowup_rate_20pct": 20.0,
+        "avg_mdd": -6.57,
+        "followup_asymmetry": {
+          "up_followup_pct": null,
+          "down_followup_pct": 0.0,
+          "asymmetry_pp": null,
+          "up_sample": 0,
+          "down_sample": 1,
+          "style_tag": "표본 축적 중"
+        }
+      },
+      {
+        "blog_name": "좋은친구",
+        "total_mentions": 44,
+        "independent_episodes": 37,
+        "reliability_score": 33.4,
+        "median_alpha_20d": -4.32,
+        "median_alpha_60d": null,
+        "median_alpha_120d": null,
+        "mean_alpha_60d": null,
+        "median_ret_20d": -6.06,
+        "median_ret_60d": null,
+        "win_rate_20d": 47.4,
+        "win_rate_60d": 47.4,
+        "payoff_ratio": 0.41,
+        "blowup_rate_20pct": 39.4,
+        "avg_mdd": -16.32,
+        "followup_asymmetry": {
+          "up_followup_pct": 50.0,
+          "down_followup_pct": 0.0,
+          "asymmetry_pp": 50.0,
+          "up_sample": 2,
+          "down_sample": 7,
+          "style_tag": "상승 편향(체리피킹 참고)"
+        }
+      }
+    ]
+  }
 }

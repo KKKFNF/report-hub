@@ -619,6 +619,122 @@
   font-size: 0.82rem;
 }
 
+
+/* BQ_V6_UPGRADE_STYLES */
+.bq-pill-live-IN_ENTRY_ZONE { background: rgba(63, 185, 80, 0.2); color: #56d364; border-color: rgba(63, 185, 80, 0.5); }
+.bq-pill-live-BELOW_ENTRY { background: rgba(210, 153, 34, 0.18); color: #e3b341; border-color: rgba(210, 153, 34, 0.45); }
+.bq-pill-live-TRACKING { background: rgba(88, 166, 255, 0.15); color: #79c0ff; border-color: rgba(88, 166, 255, 0.38); }
+.bq-pill-live-CHASE_WARNING { background: rgba(240, 136, 62, 0.2); color: #ffa657; border-color: rgba(240, 136, 62, 0.5); }
+.bq-pill-live-TARGET_1_HIT, .bq-pill-live-TARGET_2_HIT { background: rgba(163, 113, 247, 0.2); color: #d2a8ff; border-color: rgba(163, 113, 247, 0.5); }
+.bq-pill-live-STOP_BREACHED { background: rgba(248, 81, 73, 0.24); color: #ff7b72; border-color: rgba(248, 81, 73, 0.65); }
+.bq-pill-live-NO_PLAN, .bq-pill-live-NO_PRICE { background: rgba(110, 118, 129, 0.14); color: #8b949e; border-color: #30363d; }
+
+.bq-action-muted { text-decoration: line-through; opacity: 0.55; }
+.bq-live-note {
+  margin: 0 0 10px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 0.81rem;
+  background: rgba(240, 136, 62, 0.1);
+  border: 1px solid rgba(240, 136, 62, 0.35);
+  color: #ffa657;
+}
+.bq-live-note.is-breach {
+  background: rgba(248, 81, 73, 0.13);
+  border-color: rgba(248, 81, 73, 0.5);
+  color: #ff7b72;
+}
+.bq-blogger-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 4px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  background: rgba(163, 113, 247, 0.14);
+  color: #d2a8ff;
+  border: 1px solid rgba(163, 113, 247, 0.32);
+}
+.bq-mention-perf {
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: rgba(13, 17, 23, 0.7);
+  border: 1px solid #30363d;
+  color: #c9d1d9;
+}
+.bq-rep-tag {
+  font-size: 0.75rem;
+  color: #8b949e;
+  margin-bottom: 6px;
+}
+.bq-v6-sc-card {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 18px;
+}
+.bq-v6-sc-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.bq-v6-sc-head h3 { margin: 0; font-size: 1.02rem; color: #f0f6fc; }
+.bq-v6-sc-note {
+  font-size: 0.78rem;
+  color: #8b949e;
+  margin-bottom: 10px;
+  line-height: 1.45;
+}
+.bq-v6-tbl-wrap { overflow-x: auto; }
+.bq-v6-tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+.bq-v6-tbl th, .bq-v6-tbl td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #21262d;
+  text-align: right;
+  white-space: nowrap;
+}
+.bq-v6-tbl th {
+  color: #8b949e;
+  font-weight: 700;
+  background: #0d1117;
+}
+.bq-v6-tbl th:first-child, .bq-v6-tbl td:first-child,
+.bq-v6-tbl th:last-child, .bq-v6-tbl td:last-child {
+  text-align: left;
+}
+.bq-style-pill {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  background: rgba(110, 118, 129, 0.18);
+  color: #c9d1d9;
+  border: 1px solid #30363d;
+}
+.bq-style-pill.is-cherry {
+  background: rgba(240, 136, 62, 0.16);
+  color: #ffa657;
+  border-color: rgba(240, 136, 62, 0.45);
+}
+.bq-style-pill.is-oneshot {
+  background: rgba(88, 166, 255, 0.14);
+  color: #79c0ff;
+  border-color: rgba(88, 166, 255, 0.35);
+}
+
 </style>
 </head>
 <body>
@@ -887,392 +1003,19 @@ init();
 loadAnalytics1Y();
 </script>
 
-<!-- BQ_POST_SUMMARY_INJECTOR -->
-<script>
-(function() {
-  const byUrlTicker = new Map();
-  const byUrl = new Map();
-
-  function _escHtml(s) {
-    return String(s || "")
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
-  }
-
-  function _indexData(obj) {
-    if (!obj || typeof obj !== "object") return;
-    if (Array.isArray(obj)) {
-      obj.forEach(_indexData);
-      return;
-    }
-    if (typeof obj.url === "string" && (obj.post_summary || obj.stock_thesis || (obj.post_key_points && obj.post_key_points.length))) {
-      const rec = {
-        summary: obj.post_summary || "",
-        points: Array.isArray(obj.post_key_points) ? obj.post_key_points : [],
-        thesis: obj.stock_thesis || ""
-      };
-      if (!byUrl.has(obj.url) || (rec.summary && !byUrl.get(obj.url).summary)) {
-        byUrl.set(obj.url, rec);
-      }
-      if (obj.ticker) {
-        byUrlTicker.set(obj.url + "|" + String(obj.ticker).toUpperCase(), rec);
-      }
-    }
-    Object.values(obj).forEach(v => {
-      if (v && typeof v === "object") _indexData(v);
-    });
-  }
-
-  function _findCard(link) {
-    if (link.closest("#tab-analytics1y, #tab-logic, table, tr")) return null;
-    const direct = link.closest(".card, .signal-card, .sig-card, .post-card, .report-card, article");
-    if (direct) return direct;
-    let el = link.parentElement;
-    while (el && el.parentElement && el.parentElement !== document.body) {
-      const pid = (el.parentElement.id || "").toLowerCase();
-      const pcls = String(el.parentElement.className || "").toLowerCase();
-      if (pid.includes("signal") || pid.includes("list") || pid.includes("card") || pcls.includes("grid") || pcls.includes("list")) {
-        return el;
-      }
-      el = el.parentElement;
-    }
-    return null;
-  }
-
-  function _injectSummaries() {
-    if (!byUrl.size) return;
-    const links = document.querySelectorAll('a[href*="blog.naver.com"]');
-    links.forEach(link => {
-      const card = _findCard(link);
-      if (!card || card.dataset.bqSummaryDone === "1" || card.querySelector(".bq-post-summary")) return;
-
-      const url = link.getAttribute("href");
-      if (!url) return;
-
-      let rec = null;
-      const cardText = (card.textContent || "").toUpperCase();
-      for (const [k, v] of byUrlTicker.entries()) {
-        if (k.startsWith(url + "|")) {
-          const tk = k.split("|")[1];
-          if (tk && cardText.includes(tk)) {
-            rec = v;
-            break;
-          }
-        }
-      }
-      if (!rec) rec = byUrl.get(url);
-      if (!rec || (!rec.summary && !rec.thesis && !rec.points.length)) return;
-
-      const box = document.createElement("div");
-      box.className = "bq-post-summary";
-      let inner = '<div class="bq-post-summary-head"><span>📝 원문 핵심 요약</span></div>';
-      if (rec.summary) {
-        inner += '<div class="bq-post-summary-main">' + _escHtml(rec.summary) + '</div>';
-      }
-      if (rec.points && rec.points.length) {
-        inner += '<ul class="bq-post-summary-pts">' + rec.points.map(p => '<li>' + _escHtml(p) + '</li>').join("") + '</ul>';
-      }
-      if (rec.thesis && (!rec.summary || !rec.summary.includes(rec.thesis.slice(0, 18)))) {
-        inner += '<div class="bq-post-summary-thesis"><b>해당 종목 논지:</b> ' + _escHtml(rec.thesis) + '</div>';
-      }
-      box.innerHTML = inner;
-
-      const header = card.querySelector(".card-head, .card-header, .card-top, .sig-head, header");
-      if (header && header.parentElement === card) {
-        header.insertAdjacentElement("afterend", box);
-      } else if (card.firstElementChild) {
-        card.firstElementChild.insertAdjacentElement("afterend", box);
-      } else {
-        card.prepend(box);
-      }
-      card.dataset.bqSummaryDone = "1";
-    });
-  }
-
-  async function _boot() {
-    try {
-      const res = await fetch("./data.json?t=" + Date.now());
-      if (res.ok) {
-        const d = await res.json();
-        _indexData(d);
-        _injectSummaries();
-        setTimeout(_injectSummaries, 300);
-        setTimeout(_injectSummaries, 1000);
-      }
-    } catch (_) {}
-  }
-
-  const obs = new MutationObserver(() => _injectSummaries());
-  obs.observe(document.body, { childList: true, subtree: true });
-  _boot();
-})();
-</script>
 
 
-<!-- BQ_PRICE_CHART_INJECTOR -->
-<script>
-(function() {
-  let chartSeries = {};
-  let signalMeta = [];
-  const RANGE_DAYS = { "1M": 22, "3M": 63, "6M": 126, "1Y": 252 };
-
-  function fmtPx(v, cur) {
-    if (v == null || isNaN(v)) return "-";
-    if (cur === "KRW") return Number(v).toLocaleString("ko-KR") + "원";
-    return "$" + Number(v).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-  }
-
-  function fmtDelta(pct) {
-    if (pct == null || isNaN(pct)) return "-";
-    const cls = pct >= 0 ? "bq-pos" : "bq-neg";
-    return `<span class="${cls}">${pct >= 0 ? "+" : ""}${pct.toFixed(1)}%</span>`;
-  }
-
-  function indexSignals(obj) {
-    if (!obj || typeof obj !== "object") return;
-    if (Array.isArray(obj)) { obj.forEach(indexSignals); return; }
-    if (obj.ticker && (obj.market === "KR" || obj.market === "US")) {
-      signalMeta.push({
-        url: obj.url || "",
-        market: obj.market,
-        ticker: String(obj.ticker).toUpperCase(),
-        pubDate: obj.published_date || ""
-      });
-    }
-    Object.values(obj).forEach(v => { if (v && typeof v === "object") indexSignals(v); });
-  }
-
-  function findQuantBox(card) {
-    const nodes = card.querySelectorAll("div, section");
-    for (const el of nodes) {
-      const first = el.firstElementChild;
-      if (first && /1\.\s*정량/.test((first.textContent || "").trim())) {
-        return el;
-      }
-    }
-    return null;
-  }
-
-  function extractCardInfo(card) {
-    const link = card.querySelector('a[href*="blog.naver.com"]');
-    const url = link ? link.getAttribute("href") : "";
-    const txt = card.textContent || "";
-
-    // 1) data.json 메타 매칭 우선
-    for (const m of signalMeta) {
-      if (url && m.url === url && txt.toUpperCase().includes("(" + m.ticker + ")")) {
-        return m;
-      }
-    }
-    // 2) DOM 텍스트 폴백: "종목명 (002900)" 또는 "종목명 (MU)" + "작성 YYYY-MM-DD"
-    const mTk = txt.match(/\(([0-9]{6}|[A-Z]{1,5}(?:[.-][A-Z])?)\)/);
-    const mDate = txt.match(/작성\s*(\d{4}-\d{2}-\d{2})/);
-    if (mTk) {
-      const tk = mTk[1].toUpperCase();
-      const mkt = /^\d{6}$/.test(tk) ? "KR" : "US";
-      return { url, market: mkt, ticker: tk, pubDate: mDate ? mDate[1] : "" };
-    }
-    return null;
-  }
-
-  function renderChart(wrap, series, pubDate, rangeKey) {
-    const n = RANGE_DAYS[rangeKey] || 63;
-    const total = series.d.length;
-    const start = Math.max(0, total - n);
-    const dates = series.d.slice(start);
-    const closes = series.c.slice(start);
-    const ma20 = (series.m20 || []).slice(start);
-    if (closes.length < 2) return;
-
-    const W = 340, H = 126, padL = 6, padR = 50, padT = 10, padB = 18;
-    const plotW = W - padL - padR;
-    const plotH = H - padT - padB;
-
-    const allVals = closes.concat(ma20.filter(v => v != null));
-    let minV = Math.min(...allVals);
-    let maxV = Math.max(...allVals);
-    if (maxV <= minV) { maxV = minV * 1.05 || 1; minV = minV * 0.95; }
-    const padV = (maxV - minV) * 0.08;
-    minV -= padV; maxV += padV;
-
-    const xAt = i => padL + (i / (closes.length - 1)) * plotW;
-    const yAt = v => padT + (1 - (v - minV) / (maxV - minV)) * plotH;
-
-    const pts = closes.map((v, i) => `${xAt(i).toFixed(1)},${yAt(v).toFixed(1)}`).join(" ");
-    const areaPts = `${xAt(0).toFixed(1)},${(padT + plotH).toFixed(1)} ${pts} ${xAt(closes.length - 1).toFixed(1)},${(padT + plotH).toFixed(1)}`;
-
-    let maPts = "";
-    ma20.forEach((v, i) => {
-      if (v != null) maPts += `${maPts ? " L" : "M"}${xAt(i).toFixed(1)},${yAt(v).toFixed(1)}`;
-    });
-
-    // 작성일 마커 위치 계산 (해당 날짜 이후 첫 거래일)
-    let pubIdx = -1;
-    let pubClose = null;
-    if (pubDate) {
-      const fullIdx = series.d.findIndex(d => d >= pubDate);
-      if (fullIdx >= 0) {
-        pubClose = series.c[fullIdx];
-        if (fullIdx >= start) pubIdx = fullIdx - start;
-      }
-    }
-
-    const firstClose = closes[0];
-    const lastClose = closes[closes.length - 1];
-    const periodPct = firstClose > 0 ? ((lastClose / firstClose - 1) * 100) : null;
-    const sincePubPct = (pubClose && pubClose > 0) ? ((lastClose / pubClose - 1) * 100) : null;
-
-    const lineCol = (periodPct != null && periodPct >= 0) ? "#58a6ff" : "#f85149";
-    const gradId = "bqg_" + Math.random().toString(36).slice(2, 9);
-
-    const midV = (maxV + minV) / 2;
-    const yTicks = [maxV - padV, midV, minV + padV].map(v => {
-      const y = yAt(v).toFixed(1);
-      const lbl = series.currency === "KRW" ? Math.round(v).toLocaleString("ko-KR") : v.toFixed(1);
-      return `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="rgba(139,148,158,0.16)" stroke-dasharray="2,2"/>
-              <text x="${W - padR + 4}" y="${(+y + 3).toFixed(1)}" fill="#8b949e" font-size="9">${lbl}</text>`;
-    }).join("");
-
-    let pubSvg = "";
-    if (pubIdx >= 0) {
-      const px = xAt(pubIdx).toFixed(1);
-      const py = yAt(closes[pubIdx]).toFixed(1);
-      pubSvg = `<line x1="${px}" y1="${padT}" x2="${px}" y2="${padT + plotH}" stroke="#f0883e" stroke-width="1" stroke-dasharray="3,2"/>
-                <circle cx="${px}" cy="${py}" r="3.2" fill="#f0883e" stroke="#0d1117" stroke-width="1"/>
-                <text x="${Math.min(+px + 3, W - padR - 26)}" y="${padT + 9}" fill="#f0883e" font-size="8.5">작성일</text>`;
-    }
-
-    const svg = wrap.querySelector(".bq-chart-svg");
-    const readout = wrap.querySelector(".bq-chart-readout");
-    const foot = wrap.querySelector(".bq-chart-foot");
-
-    const defaultReadout = `<span><b>${dates[dates.length - 1]}</b> · ${fmtPx(lastClose, series.currency)}</span>` +
-      `<span>${rangeKey} ${fmtDelta(periodPct)}${sincePubPct != null ? " · 작성후 " + fmtDelta(sincePubPct) : ""}</span>`;
-    readout.innerHTML = defaultReadout;
-
-    svg.innerHTML = `
-      <defs>
-        <linearGradient id="${gradId}" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stop-color="${lineCol}" stop-opacity="0.28"/>
-          <stop offset="100%" stop-color="${lineCol}" stop-opacity="0.0"/>
-        </linearGradient>
-      </defs>
-      ${yTicks}
-      <polygon points="${areaPts}" fill="url(#${gradId})"/>
-      ${maPts ? `<path d="${maPts}" fill="none" stroke="rgba(240,180,41,0.65)" stroke-width="1.1" stroke-dasharray="3,2"/>` : ""}
-      <polyline points="${pts}" fill="none" stroke="${lineCol}" stroke-width="1.7"/>
-      ${pubSvg}
-      <text x="${padL}" y="${H - 4}" fill="#8b949e" font-size="8.5">${dates[0].slice(2)}</text>
-      <text x="${W - padR - 42}" y="${H - 4}" fill="#8b949e" font-size="8.5">${dates[dates.length - 1].slice(2)}</text>
-      <line class="bq-hover-line" x1="0" y1="${padT}" x2="0" y2="${padT + plotH}" stroke="#c9d1d9" stroke-width="0.9" stroke-dasharray="2,2" visibility="hidden"/>
-      <circle class="bq-hover-dot" cx="0" cy="0" r="3.2" fill="${lineCol}" stroke="#ffffff" stroke-width="1.2" visibility="hidden"/>
-    `;
-
-    foot.innerHTML = `<span><span style="color:${lineCol}">━</span> 종가 · <span style="color:#f0b429">┅</span> MA20 · <span style="color:#f0883e">●</span> 작성일</span><span>업데이트 ${series.as_of}</span>`;
-
-    const hLine = svg.querySelector(".bq-hover-line");
-    const hDot = svg.querySelector(".bq-hover-dot");
-
-    function onMove(clientX) {
-      const rect = svg.getBoundingClientRect();
-      const relX = ((clientX - rect.left) / rect.width) * W;
-      const ratio = Math.max(0, Math.min(1, (relX - padL) / plotW));
-      const idx = Math.round(ratio * (closes.length - 1));
-      const cx = xAt(idx).toFixed(1);
-      const cy = yAt(closes[idx]).toFixed(1);
-      hLine.setAttribute("x1", cx); hLine.setAttribute("x2", cx); hLine.setAttribute("visibility", "visible");
-      hDot.setAttribute("cx", cx); hDot.setAttribute("cy", cy); hDot.setAttribute("visibility", "visible");
-      const dPct = (pubClose && pubClose > 0) ? ((closes[idx] / pubClose - 1) * 100) : ((closes[idx] / firstClose - 1) * 100);
-      const dLbl = (pubClose && pubClose > 0) ? "작성대비" : rangeKey;
-      readout.innerHTML = `<span><b>${dates[idx]}</b> · ${fmtPx(closes[idx], series.currency)}</span><span>${dLbl} ${fmtDelta(dPct)}</span>`;
-    }
-    svg.onmousemove = e => onMove(e.clientX);
-    svg.ontouchmove = e => { if (e.touches && e.touches[0]) onMove(e.touches[0].clientX); };
-    svg.onmouseleave = () => {
-      hLine.setAttribute("visibility", "hidden");
-      hDot.setAttribute("visibility", "hidden");
-      readout.innerHTML = defaultReadout;
-    };
-  }
-
-  function injectCharts() {
-    if (!Object.keys(chartSeries).length) return;
-    const cards = document.querySelectorAll(".card, .signal-card, .sig-card, .post-card, article");
-    cards.forEach(card => {
-      if (card.dataset.bqChartDone === "1" || card.querySelector(".bq-chart-wrap")) return;
-      const qbox = findQuantBox(card);
-      if (!qbox) return;
-      const info = extractCardInfo(card);
-      if (!info) return;
-      const key = info.market + ":" + info.ticker;
-      const s = chartSeries[key];
-      if (!s || !s.d || s.d.length < 2) return;
-
-      const wrap = document.createElement("div");
-      wrap.className = "bq-chart-wrap";
-      wrap.innerHTML = `
-        <div class="bq-chart-top">
-          <span class="bq-chart-title">📈 주가 시계열 (${info.ticker})</span>
-          <div class="bq-chart-ranges">
-            <button type="button" class="bq-range-btn" data-r="1M">1M</button>
-            <button type="button" class="bq-range-btn active" data-r="3M">3M</button>
-            <button type="button" class="bq-range-btn" data-r="6M">6M</button>
-            <button type="button" class="bq-range-btn" data-r="1Y">1Y</button>
-          </div>
-        </div>
-        <div class="bq-chart-readout"></div>
-        <svg class="bq-chart-svg" viewBox="0 0 340 126" preserveAspectRatio="none"></svg>
-        <div class="bq-chart-foot"></div>
-      `;
-      qbox.appendChild(wrap);
-
-      wrap.querySelectorAll(".bq-range-btn").forEach(btn => {
-        btn.addEventListener("click", () => {
-          wrap.querySelectorAll(".bq-range-btn").forEach(b => b.classList.remove("active"));
-          btn.classList.add("active");
-          renderChart(wrap, s, info.pubDate, btn.dataset.r);
-        });
-      });
-
-      renderChart(wrap, s, info.pubDate, "3M");
-      card.dataset.bqChartDone = "1";
-    });
-  }
-
-  async function bootCharts() {
-    try {
-      const [cRes, dRes] = await Promise.all([
-        fetch("./charts.json?t=" + Date.now()),
-        fetch("./data.json?t=" + Date.now())
-      ]);
-      if (dRes.ok) {
-        const d = await dRes.json();
-        indexSignals(d);
-      }
-      if (cRes.ok) {
-        const c = await cRes.json();
-        chartSeries = c.series || {};
-        injectCharts();
-        setTimeout(injectCharts, 300);
-        setTimeout(injectCharts, 1000);
-      }
-    } catch (_) {}
-  }
-
-  const obs = new MutationObserver(() => injectCharts());
-  obs.observe(document.body, { childList: true, subtree: true });
-  bootCharts();
-})();
-</script>
 
 
-<!-- BQ_V5_GROUPED_MARKET_UI -->
+
+
+<!-- BQ_V6_GROUPED_MARKET_UI -->
 <script>
 (function() {
   let groupedData = null;
   let chartSeries = {};
+  let bloggerScoreMap = {};
+  let analytics1yData = null;
   const RANGE_DAYS = { "1M": 22, "3M": 63, "6M": 126, "1Y": 252 };
 
   function escH(s) {
@@ -1323,6 +1066,36 @@ loadAnalytics1Y();
     return String(v);
   }
 
+  function calcDaysSince(dateStr) {
+    if (!dateStr) return null;
+    const dt = new Date(dateStr.slice(0, 10) + "T00:00:00");
+    if (isNaN(dt.getTime())) return null;
+    const diff = Math.floor((Date.now() - dt.getTime()) / 86400000);
+    return diff >= 0 ? diff : 0;
+  }
+
+  function calcSincePubPct(series, pubDate) {
+    if (!series || !series.d || !series.c || !pubDate) return null;
+    const idx = series.d.findIndex(d => d >= pubDate);
+    if (idx < 0 || !series.c[idx] || series.c[idx] <= 0) return null;
+    const last = series.c[series.c.length - 1];
+    return (last / series.c[idx] - 1) * 100;
+  }
+
+  function renderBloggerBadge(bname) {
+    const sc = bloggerScoreMap[bname];
+    if (!sc) return "";
+    const aRef = sc.median_alpha_60d != null ? sc.median_alpha_60d : sc.median_alpha_20d;
+    const aLbl = sc.median_alpha_60d != null ? "60일α" : "20일α";
+    const parts = [];
+    if (aRef != null) parts.push(`${aLbl} ${aRef >= 0 ? "+" : ""}${aRef.toFixed(1)}%`);
+    if (sc.win_rate_60d != null) parts.push(`승률 ${sc.win_rate_60d.toFixed(0)}%`);
+    if (sc.blowup_rate_20pct != null) parts.push(`급락 ${sc.blowup_rate_20pct.toFixed(0)}%`);
+    if (!parts.length) return "";
+    const style = (sc.followup_asymmetry && sc.followup_asymmetry.style_tag) ? ` · ${sc.followup_asymmetry.style_tag}` : "";
+    return `<span class="bq-blogger-badge" title="1년 독립 에피소드 ${sc.independent_episodes}건 기준 (신뢰도 ${sc.reliability_score}점${style})">${escH(parts.join(" · "))}</span>`;
+  }
+
   function renderMultiMarkerChart(wrap, series, mentions, rangeKey) {
     const n = RANGE_DAYS[rangeKey] || 63;
     const total = series.d.length;
@@ -1332,7 +1105,17 @@ loadAnalytics1Y();
     const ma20 = (series.m20 || []).slice(start);
     if (closes.length < 2) return;
 
-    const W = 340, H = 128, padL = 6, padR = 52, padT = 12, padB = 18;
+    const svg = wrap.querySelector(".bq-gchart-svg");
+    const readout = wrap.querySelector(".bq-gchart-readout");
+    const foot = wrap.querySelector(".bq-gchart-foot");
+
+    // 실제 렌더링 폭 기반 viewBox 동적 산출 (텍스트·원형 마커 가로 찌그러짐 완전 제거)
+    const W = Math.max(300, Math.round(wrap.clientWidth || 360));
+    const H = 136;
+    svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+    svg.setAttribute("preserveAspectRatio", "xMidYMid meet");
+
+    const padL = 8, padR = 58, padT = 14, padB = 20;
     const plotW = W - padL - padR;
     const plotH = H - padT - padB;
 
@@ -1353,7 +1136,6 @@ loadAnalytics1Y();
       if (v != null) maPts += `${maPts ? " L" : "M"}${xAt(i).toFixed(1)},${yAt(v).toFixed(1)}`;
     });
 
-    // 모든 언급 블로그의 작성일 마커 계산 (날짜별 블로거 묶기)
     const markerByIdx = new Map();
     let latestPubClose = null;
     const sortedMentions = [...(mentions || [])].sort((a, b) => (a.published_date || "").localeCompare(b.published_date || ""));
@@ -1375,14 +1157,14 @@ loadAnalytics1Y();
     const sinceLatestPct = (latestPubClose && latestPubClose > 0) ? ((lastClose / latestPubClose - 1) * 100) : null;
 
     const lineCol = (periodPct != null && periodPct >= 0) ? "#58a6ff" : "#f85149";
-    const gradId = "bqvg_" + Math.random().toString(36).slice(2, 9);
+    const gradId = "bqvg6_" + Math.random().toString(36).slice(2, 9);
 
     const midV = (maxV + minV) / 2;
     const yTicks = [maxV - padV, midV, minV + padV].map(v => {
       const y = yAt(v).toFixed(1);
       const lbl = series.currency === "KRW" ? Math.round(v).toLocaleString("ko-KR") : v.toFixed(1);
       return `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="rgba(139,148,158,0.16)" stroke-dasharray="2,2"/>
-              <text x="${W - padR + 4}" y="${(+y + 3).toFixed(1)}" fill="#8b949e" font-size="9">${lbl}</text>`;
+              <text x="${W - padR + 5}" y="${(+y + 3).toFixed(1)}" fill="#8b949e" font-size="10">${lbl}</text>`;
     }).join("");
 
     const markerColors = ["#f0883e", "#a371f7", "#3fb950", "#f778ba", "#79c0ff"];
@@ -1393,18 +1175,14 @@ loadAnalytics1Y();
       const px = xAt(localIdx).toFixed(1);
       const py = yAt(closes[localIdx]).toFixed(1);
       const tag = bnames.length > 1 ? `${bnames[0].slice(0, 3)}+${bnames.length - 1}` : bnames[0].slice(0, 4);
-      const ty = padT + 8 + (mRank % 2) * 10;
+      const ty = padT + 9 + (mRank % 2) * 11;
       markersSvg += `
         <line x1="${px}" y1="${padT}" x2="${px}" y2="${padT + plotH}" stroke="${col}" stroke-width="1" stroke-dasharray="3,2"/>
-        <circle cx="${px}" cy="${py}" r="3.3" fill="${col}" stroke="#0d1117" stroke-width="1"/>
-        <text x="${Math.min(+px + 3, W - padR - 28)}" y="${ty}" fill="${col}" font-size="8">${escH(tag)}</text>
+        <circle cx="${px}" cy="${py}" r="3.5" fill="${col}" stroke="#0d1117" stroke-width="1.2"/>
+        <text x="${Math.min(+px + 4, W - padR - 36)}" y="${ty}" fill="${col}" font-size="9">${escH(tag)}</text>
       `;
       mRank++;
     });
-
-    const svg = wrap.querySelector(".bq-gchart-svg");
-    const readout = wrap.querySelector(".bq-gchart-readout");
-    const foot = wrap.querySelector(".bq-gchart-foot");
 
     const defaultReadout = `<span><b>${dates[dates.length - 1]}</b> · ${fmtNum(lastClose, series.currency)}</span>` +
       `<span>${rangeKey} ${fmtPctHtml(periodPct)}${sinceLatestPct != null ? " · 최근작성후 " + fmtPctHtml(sinceLatestPct) : ""}</span>`;
@@ -1419,16 +1197,16 @@ loadAnalytics1Y();
       </defs>
       ${yTicks}
       <polygon points="${areaPts}" fill="url(#${gradId})"/>
-      ${maPts ? `<path d="${maPts}" fill="none" stroke="rgba(240,180,41,0.65)" stroke-width="1.1" stroke-dasharray="3,2"/>` : ""}
-      <polyline points="${pts}" fill="none" stroke="${lineCol}" stroke-width="1.7"/>
+      ${maPts ? `<path d="${maPts}" fill="none" stroke="rgba(240,180,41,0.68)" stroke-width="1.2" stroke-dasharray="3,2"/>` : ""}
+      <polyline points="${pts}" fill="none" stroke="${lineCol}" stroke-width="1.8"/>
       ${markersSvg}
-      <text x="${padL}" y="${H - 4}" fill="#8b949e" font-size="8.5">${dates[0].slice(2)}</text>
-      <text x="${W - padR - 42}" y="${H - 4}" fill="#8b949e" font-size="8.5">${dates[dates.length - 1].slice(2)}</text>
+      <text x="${padL}" y="${H - 5}" fill="#8b949e" font-size="9.5">${dates[0].slice(2)}</text>
+      <text x="${W - padR - 46}" y="${H - 5}" fill="#8b949e" font-size="9.5">${dates[dates.length - 1].slice(2)}</text>
       <line class="bq-hover-line" x1="0" y1="${padT}" x2="0" y2="${padT + plotH}" stroke="#c9d1d9" stroke-width="0.9" stroke-dasharray="2,2" visibility="hidden"/>
-      <circle class="bq-hover-dot" cx="0" cy="0" r="3.2" fill="${lineCol}" stroke="#fff" stroke-width="1.2" visibility="hidden"/>
+      <circle class="bq-hover-dot" cx="0" cy="0" r="3.6" fill="${lineCol}" stroke="#fff" stroke-width="1.3" visibility="hidden"/>
     `;
 
-    foot.innerHTML = `<span><span style="color:${lineCol}">━</span> 종가 · <span style="color:#f0b429">┅</span> MA20 · <span style="color:#f0883e">●</span> 블로그 작성일(${markerByIdx.size}건)</span><span>${series.as_of}</span>`;
+    foot.innerHTML = `<span><span style="color:${lineCol}">━</span> 종가 · <span style="color:#f0b429">┅</span> MA20 · <span style="color:#f0883e">●</span> 작성일(${markerByIdx.size}건)</span><span>${series.as_of}</span>`;
 
     const hLine = svg.querySelector(".bq-hover-line");
     const hDot = svg.querySelector(".bq-hover-dot");
@@ -1465,6 +1243,12 @@ loadAnalytics1Y();
     const tp = item.trade_plan || {};
     const syn = item.synthesis;
     const mentions = item.mentions || [];
+    const lt = item.live_trade || {};
+    const liveCode = lt.code || "NO_PLAN";
+    const liveAction = lt.live_action || item.action;
+    const actionDemoted = liveAction !== item.action;
+    const chartKey = `${item.market}:${item.ticker}`;
+    const series = chartSeries[chartKey];
 
     const angleMap = new Map();
     if (syn && Array.isArray(syn.blogger_angles)) {
@@ -1485,6 +1269,18 @@ loadAnalytics1Y();
 
     const alignBadge = syn
       ? `<span class="bq-pill bq-pill-${escH(syn.alignment_grade)}">${gradeLabel(syn.alignment_grade)}</span>`
+      : "";
+
+    const liveBadge = lt.label
+      ? `<span class="bq-pill bq-pill-live-${escH(liveCode)}" title="${escH(lt.note || "")}">${escH(lt.label)}</span>`
+      : "";
+
+    const rrDisplay = (lt.live_rr != null && lt.live_rr !== item.rr_ratio)
+      ? `실시간 R:R ${lt.live_rr}:1 (당시 ${item.rr_ratio != null ? item.rr_ratio + ":1" : "-"})`
+      : (item.rr_ratio != null ? `R:R ${item.rr_ratio}:1` : "");
+
+    const liveAlertHtml = (["STOP_BREACHED", "CHASE_WARNING", "TARGET_1_HIT", "TARGET_2_HIT"].includes(liveCode) && lt.note)
+      ? `<div class="bq-live-note ${liveCode === "STOP_BREACHED" ? "is-breach" : ""}"><b>${escH(lt.label)}:</b> ${escH(lt.note)}</div>`
       : "";
 
     const synHtml = syn ? `
@@ -1515,13 +1311,22 @@ loadAnalytics1Y();
         ? `<ul class="bq-mention-pts">${mt.post_key_points.map(p => `<li>${escH(p)}</li>`).join("")}</ul>`
         : "";
       const showThesis = mt.stock_thesis && (!mt.post_summary || !mt.post_summary.includes(mt.stock_thesis.slice(0, 18)));
+      const dSince = mt.days_since != null ? mt.days_since : calcDaysSince(mt.published_date);
+      const sincePct = calcSincePubPct(series, mt.published_date);
+      const perfBadge = (dSince != null || sincePct != null)
+        ? `<span class="bq-mention-perf">${dSince != null ? `D+${dSince}일` : ""}${sincePct != null ? ` · 작성후 ${fmtPctHtml(sincePct)}` : ""}</span>`
+        : "";
+
       return `
         <div class="bq-mention-item"${hiddenStyle}>
           <div class="bq-mention-top">
-            <div>
+            <div style="display:flex;align-items:center;gap:5px;flex-wrap:wrap">
               <span class="bq-mention-blog">${escH(mt.blog_name)}</span>
-              <span class="bq-pill bq-pill-neutral" style="margin:0 4px">${escH(mt.stance)}</span>
+              ${renderBloggerBadge(mt.blog_name)}
+              <span class="bq-pill bq-pill-${escH(mt.action || "WATCH")}">${escH(mt.action || "-")}</span>
+              <span class="bq-pill bq-pill-neutral">${escH(mt.stance)}</span>
               <span style="color:#8b949e;font-size:0.78rem">${escH(mt.published_date)}</span>
+              ${perfBadge}
               <span class="bq-mention-title"> · ${escH(mt.title)}</span>
             </div>
             <a class="bq-mention-link" href="${escH(mt.url)}" target="_blank" rel="noopener">원문 ↗</a>
@@ -1538,14 +1343,12 @@ loadAnalytics1Y();
       ? `<button type="button" class="bq-more-btn" data-toggle-mentions="${idxId}">+ 이전 언급 ${mentions.length - visibleLimit}건 더보기</button>`
       : "";
 
-    // 정량·수급 항목 구성
     const mcapStr = item.market === "KR" ? fmtMcapKr(m.market_cap_display) : (m.market_cap_display || "-");
     const advStr = m.avg_trading_val_20d != null ? `${m.avg_trading_val_20d}${m.avg_trading_val_unit || ""}` : "-";
 
-    let sdRow = "-";
-    let valRow = "-";
+    let sdRow = "-", valRow = "-";
     if (item.market === "KR") {
-      const s5 = sd["5d"], s20 = sd["20d"];
+      const s5 = sd["5d"];
       if (s5) {
         sdRow = `외 ${s5.foreign_eok >= 0 ? "+" : ""}${s5.foreign_eok}억 / 기 ${s5.institution_eok >= 0 ? "+" : ""}${s5.institution_eok}억 (5일)`;
       }
@@ -1582,9 +1385,7 @@ loadAnalytics1Y();
       ? `<div class="bq-warn-bar">${item.hard_warnings.map(w => `<div>⚠ ${escH(w)}</div>`).join("")}</div>`
       : "";
 
-    const chartKey = `${item.market}:${item.ticker}`;
-    const hasChart = !!chartSeries[chartKey];
-    const chartBoxHtml = hasChart ? `
+    const chartBoxHtml = series ? `
       <div class="bq-gchart-wrap" data-chart-key="${escH(chartKey)}" data-card-idx="${idxId}">
         <div class="bq-gchart-top">
           <span class="bq-gchart-title">📈 주가 시계열 (${escH(item.ticker)})</span>
@@ -1596,27 +1397,35 @@ loadAnalytics1Y();
           </div>
         </div>
         <div class="bq-gchart-readout"></div>
-        <svg class="bq-gchart-svg" viewBox="0 0 340 128" preserveAspectRatio="none"></svg>
+        <svg class="bq-gchart-svg"></svg>
         <div class="bq-gchart-foot"></div>
       </div>
     ` : "";
+
+    const repLabel = item.rep_blog_name
+      ? `대표 전략 결론 (${escH(item.rep_blog_name)} · ${escH(item.rep_date || item.latest_date)} 기준)`
+      : "대표 전략 결론";
 
     return `
       <article class="bq-stock-card ${item.is_multi_mention ? "is-multi" : ""}" id="${idxId}">
         <div class="bq-sc-head">
           <div class="bq-sc-title-row">
-            <span class="bq-pill bq-pill-${escH(item.action)}">${escH(item.action)}</span>
+            ${actionDemoted
+              ? `<span class="bq-pill bq-pill-${escH(item.action)} bq-action-muted" title="최초 분석 등급">${escH(item.action)}</span><span class="bq-pill bq-pill-${escH(liveAction)}" title="현재가 기준 실시간 유효 등급">→ ${escH(liveAction)}</span>`
+              : `<span class="bq-pill bq-pill-${escH(item.action)}">${escH(item.action)}</span>`}
             <span class="bq-sc-name">${escH(item.stock_name)} (${escH(item.ticker)})</span>
+            ${liveBadge}
             ${multiBadge}
             ${alignBadge}
             ${item.confidence != null ? `<span class="bq-pill bq-pill-neutral">확신도 ${item.confidence}/10</span>` : ""}
-            ${item.rr_ratio != null ? `<span class="bq-pill bq-pill-neutral">R:R ${item.rr_ratio}:1</span>` : ""}
+            ${rrDisplay ? `<span class="bq-pill bq-pill-neutral">${escH(rrDisplay)}</span>` : ""}
           </div>
           <div class="bq-sc-meta">
             <span>최근 언급 ${escH(item.latest_date)}</span>
           </div>
         </div>
 
+        ${liveAlertHtml}
         ${synHtml}
 
         <div class="bq-mentions-wrap">
@@ -1624,7 +1433,7 @@ loadAnalytics1Y();
           ${moreBtnHtml}
         </div>
 
-        ${item.one_line_verdict ? `<div class="bq-verdict-bar"><b>통합 결론:</b> ${escH(item.one_line_verdict)}</div>` : ""}
+        ${item.one_line_verdict ? `<div class="bq-verdict-bar"><b>${repLabel}:</b> ${escH(item.one_line_verdict)}</div>` : ""}
         ${warnHtml}
 
         <div class="bq-3col">
@@ -1641,12 +1450,14 @@ loadAnalytics1Y();
 
           <div class="bq-col-box">
             <h4>2. Red-Team 검증</h4>
+            ${item.rep_blog_name ? `<div class="bq-rep-tag">기준 글: ${escH(item.rep_blog_name)} (${escH(item.rep_date || "")})</div>` : ""}
             ${critHtml}
           </div>
 
           <div class="bq-col-box">
             <h4>3. 매매 전략 & 트래킹</h4>
-            ${tp.timing ? `<div class="bq-crit-item"><b>타이밍:</b> ${escH(tp.timing)}</div>` : ""}
+            ${lt.label ? `<div class="bq-kv-row"><span class="bq-kv-k">현재가 기준 상태</span><span class="bq-kv-v">${escH(lt.label)}</span></div>` : ""}
+            ${tp.timing ? `<div class="bq-crit-item" style="margin-top:5px"><b>타이밍:</b> ${escH(tp.timing)}</div>` : ""}
             <div class="bq-kv-row"><span class="bq-kv-k">진입 구간</span><span class="bq-kv-v">${escH(formatTradeVal(tp.entry, cur))}</span></div>
             <div class="bq-kv-row"><span class="bq-kv-k">손절가</span><span class="bq-kv-v">${escH(formatTradeVal(tp.stop_loss, cur))}</span></div>
             <div class="bq-kv-row"><span class="bq-kv-k">1차 / 2차 목표</span><span class="bq-kv-v">${escH(formatTradeVal(tp.target_1, cur))} / ${escH(formatTradeVal(tp.target_2, cur))}</span></div>
@@ -1668,7 +1479,8 @@ loadAnalytics1Y();
 
     const multiCnt = list.filter(x => x.is_multi_mention).length;
     const multiBloggerCnt = list.filter(x => x.is_multi_blogger).length;
-    const buyCnt = list.filter(x => x.action === "BUY_CANDIDATE").length;
+    const liveBuyCnt = list.filter(x => ((x.live_trade && x.live_trade.live_action) || x.action) === "BUY_CANDIDATE").length;
+    const entryZoneCnt = list.filter(x => x.live_trade && (x.live_trade.code === "IN_ENTRY_ZONE" || x.live_trade.code === "BELOW_ENTRY")).length;
     const divCnt = list.filter(x => x.synthesis && (x.synthesis.alignment_grade === "CONFLICTING" || x.synthesis.alignment_grade === "COMPLEMENTARY")).length;
 
     panel.innerHTML = `
@@ -1682,8 +1494,8 @@ loadAnalytics1Y();
           <div class="k-val">${multiCnt}종목</div>
         </div>
         <div class="bq-kpi-pill k-buy">
-          <div class="k-lbl">✅ BUY_CANDIDATE</div>
-          <div class="k-val">${buyCnt}종목</div>
+          <div class="k-lbl">✅ 실시간 유효 BUY (진입권 ${entryZoneCnt})</div>
+          <div class="k-val">${liveBuyCnt}종목</div>
         </div>
         <div class="bq-kpi-pill k-div">
           <div class="k-lbl">⚡ 관점 차이·대립 분석</div>
@@ -1693,17 +1505,30 @@ loadAnalytics1Y();
 
       <div class="bq-filter-bar">
         <select data-f="grade">
-          <option value="ALL">전체 등급</option>
-          <option value="BUY_CANDIDATE">BUY_CANDIDATE</option>
+          <option value="ALL">전체 등급 (실시간)</option>
+          <option value="BUY_CANDIDATE">BUY_CANDIDATE (유효)</option>
           <option value="WATCH">WATCH</option>
-          <option value="PASS">PASS</option>
+          <option value="PASS">PASS / 이탈</option>
+        </select>
+        <select data-f="live">
+          <option value="ALL">전체 실시간 상태</option>
+          <option value="ACTIONABLE">✅ 진입구간 · 하회지지</option>
+          <option value="CHASE_WARNING">⚠️ 추격 경고</option>
+          <option value="TARGET_HIT">🎯 목표가 도달</option>
+          <option value="STOP_BREACHED">🚨 손절가 이탈</option>
+        </select>
+        <select data-f="days">
+          <option value="ALL">전체 기간</option>
+          <option value="7">최근 7일 이내</option>
+          <option value="14">최근 14일 이내</option>
+          <option value="30">최근 30일 이내</option>
         </select>
         <select data-f="group">
-          <option value="ALL">전체 종목</option>
-          <option value="MULTI_BLOGGER">🔥 다중 블로그 언급 (2+곳)</option>
-          <option value="MULTI_ANY">🔁 복수 글 언급 (2+건)</option>
-          <option value="DIVERGENT">⚡ 관점 차이·대립 종목</option>
-          <option value="ALIGNED">✅ 논지 일치 종목</option>
+          <option value="ALL">전체 언급 유형</option>
+          <option value="MULTI_BLOGGER">🔥 다중 블로그 (2+곳)</option>
+          <option value="MULTI_ANY">🔁 복수 글 (2+건)</option>
+          <option value="DIVERGENT">⚡ 관점 차이·대립</option>
+          <option value="ALIGNED">✅ 논지 일치</option>
         </select>
         <select data-f="blogger">
           <option value="ALL">전체 블로거</option>
@@ -1713,9 +1538,9 @@ loadAnalytics1Y();
           <option value="MULTI">정렬: 복수언급·등급 우선</option>
           <option value="DATE">정렬: 최신 언급일순</option>
           <option value="CONF">정렬: 확신도 높은순</option>
-          <option value="RR">정렬: 손익비(R:R) 높은순</option>
+          <option value="RR">정렬: 실시간 R:R 높은순</option>
         </select>
-        <input type="text" data-f="q" placeholder="${mkt === "KR" ? "국내 종목명·코드·블로거·키워드 검색..." : "미국 종목명·티커·블로거·키워드 검색..."}" />
+        <input type="text" data-f="q" placeholder="${mkt === "KR" ? "국내 종목명·코드·블로거·키워드..." : "미국 종목명·티커·블로거·키워드..."}" />
       </div>
 
       <div class="bq-cards-host"></div>
@@ -1723,6 +1548,8 @@ loadAnalytics1Y();
 
     const host = panel.querySelector(".bq-cards-host");
     const fGrade = panel.querySelector('[data-f="grade"]');
+    const fLive = panel.querySelector('[data-f="live"]');
+    const fDays = panel.querySelector('[data-f="days"]');
     const fGroup = panel.querySelector('[data-f="group"]');
     const fBlogger = panel.querySelector('[data-f="blogger"]');
     const fSort = panel.querySelector('[data-f="sort"]');
@@ -1730,13 +1557,25 @@ loadAnalytics1Y();
 
     function paint() {
       const g = fGrade.value;
+      const lv = fLive.value;
+      const dy = fDays.value;
       const gp = fGroup.value;
       const bl = fBlogger.value;
       const srt = fSort.value;
       const q = (fQ.value || "").trim().toLowerCase();
 
       let filtered = list.filter(x => {
-        if (g !== "ALL" && x.action !== g) return false;
+        const effAct = (x.live_trade && x.live_trade.live_action) || x.action;
+        const lcode = (x.live_trade && x.live_trade.code) || "NO_PLAN";
+        if (g !== "ALL" && effAct !== g) return false;
+        if (lv === "ACTIONABLE" && !(lcode === "IN_ENTRY_ZONE" || lcode === "BELOW_ENTRY")) return false;
+        if (lv === "CHASE_WARNING" && lcode !== "CHASE_WARNING") return false;
+        if (lv === "TARGET_HIT" && !(lcode === "TARGET_1_HIT" || lcode === "TARGET_2_HIT")) return false;
+        if (lv === "STOP_BREACHED" && lcode !== "STOP_BREACHED") return false;
+        if (dy !== "ALL") {
+          const ds = calcDaysSince(x.latest_date);
+          if (ds == null || ds > Number(dy)) return false;
+        }
         if (gp === "MULTI_BLOGGER" && !x.is_multi_blogger) return false;
         if (gp === "MULTI_ANY" && !x.is_multi_mention) return false;
         if (gp === "DIVERGENT" && !(x.synthesis && (x.synthesis.alignment_grade === "CONFLICTING" || x.synthesis.alignment_grade === "COMPLEMENTARY"))) return false;
@@ -1758,11 +1597,17 @@ loadAnalytics1Y();
       filtered.sort((a, b) => {
         if (srt === "DATE") return (b.latest_date || "").localeCompare(a.latest_date || "");
         if (srt === "CONF") return (b.confidence || -1) - (a.confidence || -1);
-        if (srt === "RR") return (Number(b.rr_ratio) || -1) - (Number(a.rr_ratio) || -1);
+        if (srt === "RR") {
+          const ra = (a.live_trade && a.live_trade.live_rr != null) ? Number(a.live_trade.live_rr) : (Number(a.rr_ratio) || -1);
+          const rb = (b.live_trade && b.live_trade.live_rr != null) ? Number(b.live_trade.live_rr) : (Number(b.rr_ratio) || -1);
+          return rb - ra;
+        }
+        const ea = (a.live_trade && a.live_trade.live_action) || a.action;
+        const eb = (b.live_trade && b.live_trade.live_action) || b.action;
         return (
           (b.blogger_count - a.blogger_count) ||
           (b.post_count - a.post_count) ||
-          ((prio[b.action] || 0) - (prio[a.action] || 0)) ||
+          ((prio[eb] || 0) - (prio[ea] || 0)) ||
           (b.latest_date || "").localeCompare(a.latest_date || "")
         );
       });
@@ -1779,7 +1624,6 @@ loadAnalytics1Y();
         return buildStockCardHtml(it, id);
       }).join("");
 
-      // 더보기 버튼 바인딩
       host.querySelectorAll("[data-toggle-mentions]").forEach(btn => {
         btn.addEventListener("click", () => {
           const card = document.getElementById(btn.dataset.toggleMentions);
@@ -1789,7 +1633,6 @@ loadAnalytics1Y();
         });
       });
 
-      // 차트 바인딩
       host.querySelectorAll(".bq-gchart-wrap").forEach(wrap => {
         const key = wrap.dataset.chartKey;
         const item = itemById.get(wrap.dataset.cardIdx);
@@ -1806,9 +1649,85 @@ loadAnalytics1Y();
       });
     }
 
-    [fGrade, fGroup, fBlogger, fSort].forEach(el => el.addEventListener("change", paint));
+    [fGrade, fLive, fDays, fGroup, fBlogger, fSort].forEach(el => el.addEventListener("change", paint));
     fQ.addEventListener("input", paint);
     paint();
+  }
+
+  function render1yScorecardV6() {
+    const panel = document.getElementById("tab-analytics1y");
+    if (!panel || !analytics1yData || !analytics1yData.scorecard_v6) return;
+    const sc = analytics1yData.scorecard_v6;
+    const rows = sc.bloggers || [];
+    if (!rows.length) return;
+
+    panel.querySelectorAll("th, td, div, span").forEach(el => {
+      if (el.children.length === 0 && (el.textContent || "").includes("침묵손절")) {
+        el.textContent = el.textContent.replace(/침묵손절률?/g, "구지표(v6에서 폐기)");
+      }
+    });
+
+    let host = document.getElementById("bqV6ScorecardHost");
+    if (!host) {
+      host = document.createElement("div");
+      host.id = "bqV6ScorecardHost";
+      panel.prepend(host);
+    }
+
+    const bodyHtml = rows.map(b => {
+      const fu = b.followup_asymmetry || {};
+      const st = fu.style_tag || "표본 축적 중";
+      const stCls = st.includes("상승 편향") ? "is-cherry" : (st.includes("단발성") ? "is-oneshot" : "");
+      const asymTxt = (fu.up_followup_pct != null && fu.down_followup_pct != null)
+        ? `상승후속 ${fu.up_followup_pct.toFixed(0)}% vs 하락후속 ${fu.down_followup_pct.toFixed(0)}%`
+        : "표본 축적 중";
+      return `
+        <tr>
+          <td><b>${escH(b.blog_name)}</b></td>
+          <td><b>${b.reliability_score != null ? b.reliability_score.toFixed(1) : "-"}</b></td>
+          <td>${b.independent_episodes}건 <span style="color:#8b949e;font-size:0.74rem">(총 ${b.total_mentions})</span></td>
+          <td>${fmtPctHtml(b.median_alpha_20d)}</td>
+          <td>${fmtPctHtml(b.median_alpha_60d)}</td>
+          <td>${b.win_rate_60d != null ? b.win_rate_60d.toFixed(1) + "%" : "-"}</td>
+          <td>${b.payoff_ratio != null ? b.payoff_ratio.toFixed(2) + "x" : "-"}</td>
+          <td>${b.blowup_rate_20pct != null ? `<span class="${b.blowup_rate_20pct >= 25 ? "bq-dn" : ""}">${b.blowup_rate_20pct.toFixed(1)}%</span>` : "-"}</td>
+          <td>${b.avg_mdd != null ? `<span class="bq-dn">${b.avg_mdd.toFixed(1)}%</span>` : "-"}</td>
+          <td><span class="bq-style-pill ${stCls}" title="${escH(asymTxt)}">${escH(st)}</span> <span style="color:#8b949e;font-size:0.72rem">${escH(asymTxt)}</span></td>
+        </tr>
+      `;
+    }).join("");
+
+    host.innerHTML = `
+      <div class="bq-v6-sc-card">
+        <div class="bq-v6-sc-head">
+          <h3>📊 1년 블로거 신뢰도 스코어카드 v6 (정량 중심 · 침묵손절률 폐기)</h3>
+          <span style="font-size:0.76rem;color:#8b949e">20일 쿨다운 독립 아이디어 · 벤치마크(KOSPI/SPY) 초과수익 중앙값 기준</span>
+        </div>
+        <div class="bq-v6-sc-note">
+          신뢰도 점수(0~100)는 <b>60일/20일 Alpha 중앙값 · 승률 · 손익비 · 급락발생률(-20% 이하)</b>로만 산출하며(표본 수축 적용),
+          글을 계속 올리지 않는 단발성 리서치 블로거에게 불이익을 주지 않습니다. <b>후속언급 성향</b>은 점수에 미반영되는 순수 참고 태그입니다.
+        </div>
+        <div class="bq-v6-tbl-wrap">
+          <table class="bq-v6-tbl">
+            <thead>
+              <tr>
+                <th>블로거</th>
+                <th>신뢰도</th>
+                <th>독립 아이디어</th>
+                <th>20일 Alpha(중앙)</th>
+                <th>60일 Alpha(중앙)</th>
+                <th>승률(60일)</th>
+                <th>손익비</th>
+                <th>급락발생(-20%)</th>
+                <th>평균 MDD</th>
+                <th>후속언급 성향 (참고·점수미반영)</th>
+              </tr>
+            </thead>
+            <tbody>${bodyHtml}</tbody>
+          </table>
+        </div>
+      </div>
+    `;
   }
 
   function wireTabs() {
@@ -1821,11 +1740,13 @@ loadAnalytics1Y();
         if (!target) return;
         btns.forEach(b => b.classList.toggle("active", b === btn));
         panels.forEach(p => p.classList.toggle("active", p.id === "tab-" + target));
+        if (target === "analytics1y") {
+          setTimeout(render1yScorecardV6, 150);
+        }
       });
       btn.dataset.bqTabWired = "1";
     });
 
-    // 기본 활성 탭을 🇰🇷 국내증시로 보장
     const krBtn = document.querySelector('.tab-btn[data-tab="market-kr"]');
     const krPanel = document.getElementById("tab-market-kr");
     if (krBtn && krPanel) {
@@ -1834,16 +1755,22 @@ loadAnalytics1Y();
     }
   }
 
-  async function bootV5() {
+  async function bootV6() {
     wireTabs();
     try {
-      const [gRes, cRes] = await Promise.all([
+      const [gRes, cRes, aRes] = await Promise.all([
         fetch("./stocks_grouped.json?t=" + Date.now()),
-        fetch("./charts.json?t=" + Date.now()).catch(() => ({ ok: false }))
+        fetch("./charts.json?t=" + Date.now()).catch(() => ({ ok: false })),
+        fetch("./analytics_1y.json?t=" + Date.now()).catch(() => ({ ok: false }))
       ]);
       if (cRes && cRes.ok) {
         const cJson = await cRes.json();
         chartSeries = cJson.series || {};
+      }
+      if (aRes && aRes.ok) {
+        analytics1yData = await aRes.json();
+        const bList = (analytics1yData.scorecard_v6 && analytics1yData.scorecard_v6.bloggers) || [];
+        bList.forEach(b => { bloggerScoreMap[b.blog_name] = b; });
       }
       if (!gRes.ok) {
         throw new Error("stocks_grouped.json이 아직 생성되지 않았습니다. 터미널에서 python3 ~/blog_quant/cross_blogger_analyzer.py를 실행해 주세요.");
@@ -1856,6 +1783,8 @@ loadAnalytics1Y();
 
       renderMarketPanel("KR");
       renderMarketPanel("US");
+      render1yScorecardV6();
+      setTimeout(render1yScorecardV6, 800);
     } catch (e) {
       ["tab-market-kr", "tab-market-us"].forEach(id => {
         const el = document.getElementById(id);
@@ -1865,9 +1794,9 @@ loadAnalytics1Y();
   }
 
   if (document.readyState === "loading") {
-    window.addEventListener("DOMContentLoaded", bootV5);
+    window.addEventListener("DOMContentLoaded", bootV6);
   } else {
-    bootV5();
+    bootV6();
   }
 })();
 </script>

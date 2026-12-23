@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 14:28:47 KST",
+  "generated_at": "2026-12-23 14:50:51 KST",
   "counts": {
     "kr_stocks": 11,
     "us_stocks": 26,
@@ -10,6 +10,16 @@
   },
   "kr_stocks": [
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 1.49,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "메르",
+      "rep_date": "2026-12-23",
       "market": "KR",
       "ticker": "005930",
       "stock_name": "삼성전자",
@@ -96,7 +106,8 @@
             "미국 의회에서 통과된 수출통제현대화법은 기존 공장 유지에 필요한 장비의 '서비싱'까지 규제 대상으로 삼아 향후 운영에 불확실성을 높이고 있습니다."
           ],
           "stock_thesis": "시안 공장을 포함한 중국 내 생산 시설은 여전히 중요한 비중을 차지하고 있으며, 향후 미국 정부의 장비 반입 허가 및 수출 통제 정책 변화에 따라 운영 전략을 재검토해야 할 시점입니다.",
-          "claimed_metrics": []
+          "claimed_metrics": [],
+          "days_since": 0
         },
         {
           "blog_name": "스마트롱",
@@ -179,7 +190,8 @@
               "metric": "증설 후 이익률 하방(필자 가정)",
               "value": "20~30%"
             }
-          ]
+          ],
+          "days_since": 2
         },
         {
           "blog_name": "스마트롱",
@@ -214,7 +226,8 @@
               "metric": "반도체 섹터 고점 대비 하락폭",
               "value": "5~60%"
             }
-          ]
+          ],
+          "days_since": 13
         },
         {
           "blog_name": "좋은친구",
@@ -231,7 +244,8 @@
             "관련 정보에 따르면, FAB1과 FAB2 공장이 속도를 내고 있으며, 4분기 테일러 FAB2 착공을 통해 2027년에 역대 최대 수준의 수주 및 매출이 예상된다."
           ],
           "stock_thesis": "삼성전자가 평택캠퍼스 5공장(P5) 건설에 속도를 내면서, 협력사 수주 품목이 클린룸·배관·전기공사에서 반도체 제조장비 가동에 필요한 부대장비로 넓어지고 있다. 칩플레이션의 원흉이 메모리가 되면 메모리 3사에도 부담이 되므로, 결국 증설 속도전이 필요하다는 관점이다.",
-          "claimed_metrics": []
+          "claimed_metrics": [],
+          "days_since": 14
         },
         {
           "blog_name": "좋은친구",
@@ -261,7 +275,8 @@
               "metric": "취득 방식",
               "value": "현금 취득(미국법인 SEA 통해)"
             }
-          ]
+          ],
+          "days_since": 14
         },
         {
           "blog_name": "스마트롱",
@@ -288,7 +303,8 @@
               "metric": "고객사 구매대금 선지급 비율",
               "value": "25~30%"
             }
-          ]
+          ],
+          "days_since": 26
         }
       ],
       "market_data": {
@@ -460,6 +476,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.66,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "메르",
+      "rep_date": "2026-12-23",
       "market": "KR",
       "ticker": "000660",
       "stock_name": "SK하이닉스",
@@ -533,7 +559,8 @@
             "미국 의회에서 통과된 수출통제현대화법은 기존 공장 유지에 필요한 장비의 '서비싱'까지 규제 대상으로 삼아 향후 운영에 불확실성을 높이고 있습니다."
           ],
           "stock_thesis": "뉴욕 공장 철회는 시장 침체 시점의 투자 부담을 줄인 측면이 있으나, 중국 다롄 공장의 생산 유지 및 기술 업그레이드(192단 -> 240단 이상)를 위한 장비 확보가 관건입니다.",
-          "claimed_metrics": []
+          "claimed_metrics": [],
+          "days_since": 0
         },
         {
           "blog_name": "스마트롱",
@@ -568,7 +595,8 @@
               "metric": "증설 후 이익률 하방(필자 가정)",
               "value": "20~30%"
             }
-          ]
+          ],
+          "days_since": 2
         },
         {
           "blog_name": "스마트롱",
@@ -603,7 +631,8 @@
               "metric": "반도체 섹터 고점 대비 하락폭",
               "value": "5~60%"
             }
-          ]
+          ],
+          "days_since": 13
         },
         {
           "blog_name": "스마트롱",
@@ -634,7 +663,8 @@
               "metric": "용인 첫 생산공장 클린룸 오픈 목표",
               "value": "2027년 5월 → 2027년 2월(3개월 단축)"
             }
-          ]
+          ],
+          "days_since": 26
         }
       ],
       "market_data": {
@@ -806,6 +836,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 1.12,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "좋은친구",
+      "rep_date": "2026-12-09",
       "market": "KR",
       "ticker": "030210",
       "stock_name": "다올투자증권",
@@ -873,7 +913,8 @@
               "metric": "국회 상정 의무공개매수안",
               "value": "50%+1주"
             }
-          ]
+          ],
+          "days_since": 14
         },
         {
           "blog_name": "좋은친구",
@@ -900,7 +941,8 @@
               "metric": "대주주 매각가의 시가 대비 배수",
               "value": "3.3배"
             }
-          ]
+          ],
+          "days_since": 16
         }
       ],
       "market_data": {
@@ -1028,6 +1070,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.65,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "좋은친구",
+      "rep_date": "2026-12-09",
       "market": "KR",
       "ticker": "001200",
       "stock_name": "유진투자증권",
@@ -1091,7 +1143,8 @@
               "metric": "대전환위 요구 인수 범위",
               "value": "지분 100%"
             }
-          ]
+          ],
+          "days_since": 14
         },
         {
           "blog_name": "좋은친구",
@@ -1114,7 +1167,8 @@
               "metric": "다올투자증권 대주주 지분 인수 웃돈",
               "value": "309%"
             }
-          ]
+          ],
+          "days_since": 16
         }
       ],
       "market_data": {
@@ -1234,6 +1288,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.3,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "모소밤부",
+      "rep_date": "2026-12-22",
       "market": "KR",
       "ticker": "002900",
       "stock_name": "TYM",
@@ -1272,7 +1336,8 @@
             "경쟁사인 TYM은 재고 및 생산량을 조절하며 불황에 대응한 반면, 대동은 이를 시도하지 못했다."
           ],
           "stock_thesis": "TYM은 대동과 같은 시장 환경에 놓였으나, 금융 자회사를 통한 재고 금융 및 소비자 할부 판매를 성공적으로 수행하며 불황 속에서도 안정적인 실적을 유지했다. 이는 현금 흐름과 재무 구조의 건전성을 갖춘 것이 핵심 성공 요인이다.",
-          "claimed_metrics": []
+          "claimed_metrics": [],
+          "days_since": 1
         }
       ],
       "market_data": {
@@ -1400,6 +1465,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.7,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "작은 투자자",
+      "rep_date": "2026-12-16",
       "market": "KR",
       "ticker": "271560",
       "stock_name": "오리온",
@@ -1447,7 +1522,8 @@
               "metric": "오리온 FCF",
               "value": "6000억"
             }
-          ]
+          ],
+          "days_since": 7
         }
       ],
       "market_data": {
@@ -1587,6 +1663,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.34,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "좋은친구",
+      "rep_date": "2026-12-09",
       "market": "KR",
       "ticker": "028260",
       "stock_name": "삼성물산",
@@ -1633,7 +1719,8 @@
               "metric": "테일러 FAB2 착공 시점",
               "value": "4분기"
             }
-          ]
+          ],
+          "days_since": 14
         }
       ],
       "market_data": {
@@ -1805,6 +1892,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 1.16,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "좋은친구",
+      "rep_date": "2026-12-09",
       "market": "KR",
       "ticker": "098460",
       "stock_name": "고영",
@@ -1842,7 +1939,8 @@
             "이러한 공격은 고영테크놀로지에 사업적으로 심각한 영향을 미칠 수 있습니다."
           ],
           "stock_thesis": "랜섬웨어 그룹이 고영테크놀로지의 내부 데이터를 탈취했고 협상이 이뤄지지 않자 데이터를 공개했다는 보안뉴스 보도를 인용한 글이다. 작성자는 사실이라면 사업에 심각한 영향을 미칠 수준일 수 있다고 우려하지만, 사실 여부는 확인되지 않았고 구체적 매매 의견은 제시하지 않았다.",
-          "claimed_metrics": []
+          "claimed_metrics": [],
+          "days_since": 14
         }
       ],
       "market_data": {
@@ -1970,6 +2068,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.26,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "스마트롱",
+      "rep_date": "2026-12-02",
       "market": "KR",
       "ticker": "010140",
       "stock_name": "삼성중공업",
@@ -2021,7 +2129,8 @@
               "metric": "무스테리안과 협력 공식화 후 첫 성과까지 기간",
               "value": "8개월 (4월 협력 공식화, 연내 수주 계약 완료 시)"
             }
-          ]
+          ],
+          "days_since": 21
         }
       ],
       "market_data": {
@@ -2193,6 +2302,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.89,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "스마트롱",
+      "rep_date": "2026-12-02",
       "market": "KR",
       "ticker": "009540",
       "stock_name": "HD한국조선해양",
@@ -2231,7 +2350,8 @@
             "HD한국조선해양과 한화오션 등 국내 조선사들도 각자의 파트너와 부유식 데이터센터 개발에 참여하고 있다."
           ],
           "stock_thesis": "HD현대의 조선 부문 중간지주사로, 지난 7월 슈나이더일렉트릭과 부유식 데이터센터용 전력·냉각 시스템 공동 개발에 들어갔다. HD한국조선해양이 부유식 구조물과 발전선의 설계·건조를 맡고, 슈나이더가 전력 관리와 고밀도 AI 서버 냉각·통합 제어 기술을 제공한다. 본문에서는 FDC 경쟁 구도의 한 축으로만 언급됐다.",
-          "claimed_metrics": []
+          "claimed_metrics": [],
+          "days_since": 21
         }
       ],
       "market_data": {
@@ -2403,6 +2523,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.53,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "스마트롱",
+      "rep_date": "2026-12-02",
       "market": "KR",
       "ticker": "042660",
       "stock_name": "한화오션",
@@ -2446,7 +2576,8 @@
               "metric": "독자 개발 FDC 규모",
               "value": "60㎿급"
             }
-          ]
+          ],
+          "days_since": 21
         }
       ],
       "market_data": {
@@ -2620,6 +2751,16 @@
   ],
   "us_stocks": [
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 1.51,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "메르",
+      "rep_date": "2026-12-19",
       "market": "US",
       "ticker": "NVDA",
       "stock_name": "엔비디아",
@@ -2731,7 +2872,8 @@
               "metric": "거래 규모",
               "value": "170억 달러"
             }
-          ]
+          ],
+          "days_since": 4
         },
         {
           "blog_name": "모소밤부",
@@ -2758,7 +2900,8 @@
               "metric": "9개월 이익당 영업 현금",
               "value": "67달러"
             }
-          ]
+          ],
+          "days_since": 10
         },
         {
           "blog_name": "모소밤부",
@@ -2785,7 +2928,8 @@
               "metric": "3분기 순이익",
               "value": "650억 달러 이상"
             }
-          ]
+          ],
+          "days_since": 11
         },
         {
           "blog_name": "메르",
@@ -2803,7 +2947,8 @@
             "엔비디아는 엔스케일에 투자하고 AI 반도체를 공급하는 위치이나, 엔스케일의 자금 사정 악화에 대한 보증 협상이 길어지면서 전반적인 리스크가 부각되고 있다."
           ],
           "stock_thesis": "엔비디아는 AI 산업 성장의 핵심 플레이어로서 투자하고 있으나, 고객사인 엔스케일의 자금 조달 및 데이터센터 건설 지연 문제가 발생하며 리스크에 동시에 노출되고 있습니다. 엔비디아의 투자 및 보증 건이 전체 사업의 성공 여부에 중요한 변수로 작용하고 있습니다.",
-          "claimed_metrics": []
+          "claimed_metrics": [],
+          "days_since": 12
         },
         {
           "blog_name": "메르",
@@ -2838,7 +2983,8 @@
               "metric": "매출채권 회수일수 (3분기)",
               "value": "64일"
             }
-          ]
+          ],
+          "days_since": 12
         },
         {
           "blog_name": "happy",
@@ -2861,7 +3007,8 @@
               "metric": "CDS 프리미엄",
               "value": "130%"
             }
-          ]
+          ],
+          "days_since": 25
         },
         {
           "blog_name": "모소밤부",
@@ -2879,7 +3026,8 @@
             "양자컴퓨터가 상용화되기까지의 시점은 불확실하지만, 엔비디아는 이미 GPU를 통해 양자 시대의 '연습장' 역할을 수행하며 시장을 구축하고 있다."
           ],
           "stock_thesis": "엔비디아는 양자컴퓨터 자체를 만드는 것이 아니라, GPU와 양자컴퓨터를 연결하는 소프트웨어 및 하드웨어 인프라(CUDA-Q, NVQLink)를 제공하며 시장의 핵심적인 역할을 하고 있다. 과거 GPU가 AI 시대의 주력 연산 칩이 되었듯, 현재 양자 시대에도 엔비디아는 그 연결 고리에서 중요한 위치를 선점하고 있다.",
-          "claimed_metrics": []
+          "claimed_metrics": [],
+          "days_since": 28
         },
         {
           "blog_name": "스마트롱",
@@ -2910,7 +3058,8 @@
               "metric": "등락률",
               "value": "+31.06%"
             }
-          ]
+          ],
+          "days_since": 30
         },
         {
           "blog_name": "작은 투자자",
@@ -2928,7 +3077,8 @@
             "현재 시장의 우려는 자금 병목에 대한 과도한 표현으로 보이며, 추론 가격을 낮추는 전략이 나타날 것이다."
           ],
           "stock_thesis": "AI 시장의 컴퓨팅 파워에 대한 합리적인 가격 측정 시점이 필요하며, 현재 시장의 과도한 공포는 근거가 부족하다고 판단한다. AI의 수혜는 하드웨어, 클라우드 업체, 실제 사용자층 세 단계에 걸쳐 나타날 것이다.",
-          "claimed_metrics": []
+          "claimed_metrics": [],
+          "days_since": 30
         }
       ],
       "market_data": {
@@ -3015,6 +3165,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.53,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "좋은친구",
+      "rep_date": "2026-12-18",
       "market": "US",
       "ticker": "MU",
       "stock_name": "Micron Technology",
@@ -3140,7 +3300,8 @@
               "metric": "DRAM 최소 탑재량",
               "value": "PC 16GB, 스마트폰 12GB"
             }
-          ]
+          ],
+          "days_since": 5
         },
         {
           "blog_name": "메르",
@@ -3171,7 +3332,8 @@
               "metric": "장기공급계약 잔고",
               "value": "1,720억 달러"
             }
-          ]
+          ],
+          "days_since": 5
         },
         {
           "blog_name": "스마트롱",
@@ -3189,7 +3351,8 @@
             "과거 공급사들은 높은 가격이 시장 파괴를 일으킬 수 있음을 인지하고 있었으며, 이는 공급 확대(증설)를 통해 시장을 보호하려는 전략적 판단이었다."
           ],
           "stock_thesis": "삼성전자·SK하이닉스와 함께 AI 사이클 2단계에서 빅테크·엔비디아의 돈이 흘러들어간 메모리 IDM 3사로 언급됨. 메모리 자체는 피크아웃일 수 있으며, 이들이 벌어들인 돈이 다음 단계로 흘러나갈 차례라는 시각.",
-          "claimed_metrics": []
+          "claimed_metrics": [],
+          "days_since": 13
         },
         {
           "blog_name": "좋은친구",
@@ -3252,7 +3415,8 @@
               "metric": "자사주 매입 Authorization",
               "value": "$35B"
             }
-          ]
+          ],
+          "days_since": 21
         },
         {
           "blog_name": "농구천재",
@@ -3270,7 +3434,8 @@
             "실질적인 매출 및 GPM 감소가 나타난 2018년 말에는 고객사의 재고 조정이 주요 원인이었으나, 이는 장기적인 수요 약화라기보다는 일부 고객의 재고 관리 전략에 가까웠다."
           ],
           "stock_thesis": "본문은 마이크론의 과거 컨퍼런스 콜 내용을 분석하며, B2B 기업이 하락 사이클에서 고객 수요 변화를 시점에 따라 어떻게 언급하는지에 대한 통찰을 제공합니다. 이는 현재 시장 상황을 진단하는 데 참고 자료로 활용될 수 있습니다.",
-          "claimed_metrics": []
+          "claimed_metrics": [],
+          "days_since": 27
         }
       ],
       "market_data": {
@@ -3359,6 +3524,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.16,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "메르",
+      "rep_date": "2026-12-18",
       "market": "US",
       "ticker": "ANT",
       "stock_name": "앤트로픽",
@@ -3433,7 +3608,8 @@
               "metric": "JP모건 추정 매수 수요",
               "value": "120억 달러 이상"
             }
-          ]
+          ],
+          "days_since": 5
         },
         {
           "blog_name": "메르",
@@ -3468,7 +3644,8 @@
               "metric": "JP모건 추산 나스닥100 편입 매수 수요",
               "value": "127억 달러"
             }
-          ]
+          ],
+          "days_since": 21
         },
         {
           "blog_name": "모소밤부",
@@ -3495,7 +3672,8 @@
               "metric": "향후 발행 주식 포함 시가총액",
               "value": "2조 달러"
             }
-          ]
+          ],
+          "days_since": 29
         }
       ],
       "market_data": {
@@ -3584,6 +3762,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 1.23,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "모소밤부",
+      "rep_date": "2026-12-20",
       "market": "US",
       "ticker": "TSLA",
       "stock_name": "테슬라",
@@ -3645,7 +3833,8 @@
             "텍사스에서 숙련된 인력을 확보하는 것은 신규 공정의 낮은 수율을 극복하고 양산 단계로 진입하는 데 결정적인 요소로 작용하고 있다."
           ],
           "stock_thesis": "자체적인 테라팹 구축을 통해 AI 칩 등 첨단 제품의 생산을 시도하고 있으며, 이를 위해 숙련된 엔지니어 확보 및 첨단 공정 기술 확보에 집중하고 있다.",
-          "claimed_metrics": []
+          "claimed_metrics": [],
+          "days_since": 3
         },
         {
           "blog_name": "메르",
@@ -3663,7 +3852,8 @@
             "테슬라의 중국 사업(상하이 기가팩토리)이 스페이스X의 군사/정보 사업과 결합하면서 미국 및 중국의 국가 안보 문제가 주요 걸림돌로 작용하고 있습니다."
           ],
           "stock_thesis": "테슬라와 스페이스X의 합병 협상이 종료되었으며, 이는 양사 주주들의 이해관계뿐 아니라 중국 사업의 처리 등 국가 안보 문제까지 얽혀 있어 단순한 가격 협상 이상의 복잡성을 가짐.",
-          "claimed_metrics": []
+          "claimed_metrics": [],
+          "days_since": 15
         }
       ],
       "market_data": {
@@ -3750,6 +3940,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.24,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "메르",
+      "rep_date": "2026-12-18",
       "market": "US",
       "ticker": "CRWV",
       "stock_name": "코어위브",
@@ -3812,7 +4012,8 @@
             "앤트로픽의 경우, 나스닥 100 편입 시 약 120억 달러 이상의 매수 수요가 예상되며, 12월 15일부터 2.2%에 해당하는 주식 매도가 가능해집니다."
           ],
           "stock_thesis": "코어위브는 나스닥 100에서 퇴출되는 기업 중 하나이며, 이는 시장의 흐름을 관찰해야 할 중요한 지점입니다. 과거 나스닥 100 편입 경험과 이번 퇴출 시점이 맞물려 있습니다.",
-          "claimed_metrics": []
+          "claimed_metrics": [],
+          "days_since": 5
         },
         {
           "blog_name": "happy",
@@ -3839,7 +4040,8 @@
               "metric": "부도 확률",
               "value": "약 70.2%"
             }
-          ]
+          ],
+          "days_since": 25
         }
       ],
       "market_data": {
@@ -3928,6 +4130,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.8,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "농구천재",
+      "rep_date": "2026-12-10",
       "market": "US",
       "ticker": "SPOT",
       "stock_name": "Spotify",
@@ -3988,7 +4200,8 @@
             "Shopify는 AI 트래픽 대비 주문이 3.3배 증가하며 AI 채널이 비즈니스에 순방향임을 보여주고 있으며, Airbnb와 Spotify 역시 사용자 경험의 본질적 가치에 집중하며 AI 시대에 적응하고 있다."
           ],
           "stock_thesis": "엔터테인먼트는 에이전트에게 대신 시키는 영역이 아니어서 AI 에이전트 확산과 큰 상관이 없음. AI 음악이 늘어도 플랫폼에 상대적으로 불리할 것이 없어 AI에 순방향인 서비스라는 시각.",
-          "claimed_metrics": []
+          "claimed_metrics": [],
+          "days_since": 13
         },
         {
           "blog_name": "농구천재",
@@ -4015,7 +4228,8 @@
               "metric": "전체 사용자 수",
               "value": "8억 명"
             }
-          ]
+          ],
+          "days_since": 19
         }
       ],
       "market_data": {
@@ -4102,6 +4316,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.83,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "모소밤부",
+      "rep_date": "2026-12-18",
       "market": "US",
       "ticker": "AAPL",
       "stock_name": "Apple",
@@ -4140,7 +4364,8 @@
             "아이칸의 성공과 실패 사례는 '승리에 도취되어 멈추지 못하거나, 타이밍을 앞당기려 했던 것'이 몰락의 원인이었음을 시사한다."
           ],
           "stock_thesis": "워런 버핏과 칼 아이칸이 애플 주식을 두고 상반된 시각을 가졌던 사례를 통해, 시장 타이밍과 투자 접근 방식의 차이를 보여줍니다. 아이칸은 공격적으로 접근했고, 버핏은 장기적 관점에서 접근했습니다.",
-          "claimed_metrics": []
+          "claimed_metrics": [],
+          "days_since": 5
         }
       ],
       "market_data": {
@@ -4227,6 +4452,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.28,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "좋은친구",
+      "rep_date": "2026-12-17",
       "market": "US",
       "ticker": "AMZN",
       "stock_name": "아마존",
@@ -4322,7 +4557,8 @@
               "metric": "Bedrock 핵심 엔진 재구축 생산성",
               "value": "기존 예상 40명·1년 → 5~6명·65일"
             }
-          ]
+          ],
+          "days_since": 6
         }
       ],
       "market_data": {
@@ -4409,6 +4645,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.02,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "좋은친구",
+      "rep_date": "2026-12-11",
       "market": "US",
       "ticker": "CSCO",
       "stock_name": "시스코(Cisco)",
@@ -4466,7 +4712,8 @@
               "metric": "모든 국가안보 시스템 CNSA 2.0 알고리즘 적용 시한",
               "value": "2031년 12월 31일"
             }
-          ]
+          ],
+          "days_since": 12
         }
       ],
       "market_data": {
@@ -4555,6 +4802,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.25,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "좋은친구",
+      "rep_date": "2026-12-11",
       "market": "US",
       "ticker": "NOK",
       "stock_name": "노키아(Nokia)",
@@ -4606,7 +4863,8 @@
               "metric": "CNSA 2.0 미지원 장비 퇴출 시한",
               "value": "2030년 12월 31일(승인된 예외 제외)"
             }
-          ]
+          ],
+          "days_since": 12
         }
       ],
       "market_data": {
@@ -4693,6 +4951,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.66,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "좋은친구",
+      "rep_date": "2026-12-11",
       "market": "US",
       "ticker": "HPE",
       "stock_name": "HPE",
@@ -4744,7 +5012,8 @@
               "metric": "CNSA 2.0 미지원 장비 퇴출 시한",
               "value": "2030년 12월 31일(승인된 예외 제외)"
             }
-          ]
+          ],
+          "days_since": 12
         }
       ],
       "market_data": {
@@ -4831,6 +5100,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.24,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "농구천재",
+      "rep_date": "2026-12-10",
       "market": "US",
       "ticker": "SHOP",
       "stock_name": "Shopify",
@@ -4888,7 +5167,8 @@
               "metric": "AI 채널 전환율(일반 검색 대비)",
               "value": "64% 높음"
             }
-          ]
+          ],
+          "days_since": 13
         }
       ],
       "market_data": {
@@ -4977,6 +5257,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.41,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "농구천재",
+      "rep_date": "2026-12-10",
       "market": "US",
       "ticker": "ABNB",
       "stock_name": "Airbnb",
@@ -5024,7 +5314,8 @@
               "metric": "매출 성장률",
               "value": "Booking·Expedia 대비 양호(수치 미제시)"
             }
-          ]
+          ],
+          "days_since": 13
         }
       ],
       "market_data": {
@@ -5111,6 +5402,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 1.18,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "농구천재",
+      "rep_date": "2026-12-10",
       "market": "US",
       "ticker": "CRM",
       "stock_name": "Salesforce",
@@ -5149,7 +5450,8 @@
             "Shopify는 AI 트래픽 대비 주문이 3.3배 증가하며 AI 채널이 비즈니스에 순방향임을 보여주고 있으며, Airbnb와 Spotify 역시 사용자 경험의 본질적 가치에 집중하며 AI 시대에 적응하고 있다."
           ],
           "stock_thesis": "기업용 SaaS는 2026년 상반기 급락 후 잠시 반등했으나, 미래 숫자에서 AI로 인한 부정적 영향이 계속 확인되며 주가가 추가 하락 중. AI로 더 빨리 대체되는 서비스일수록 실적 영향이 빠르게 나타난다는 진단.",
-          "claimed_metrics": []
+          "claimed_metrics": [],
+          "days_since": 13
         }
       ],
       "market_data": {
@@ -5236,6 +5538,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.77,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "농구천재",
+      "rep_date": "2026-12-10",
       "market": "US",
       "ticker": "NOW",
       "stock_name": "ServiceNow",
@@ -5274,7 +5586,8 @@
             "Shopify는 AI 트래픽 대비 주문이 3.3배 증가하며 AI 채널이 비즈니스에 순방향임을 보여주고 있으며, Airbnb와 Spotify 역시 사용자 경험의 본질적 가치에 집중하며 AI 시대에 적응하고 있다."
           ],
           "stock_thesis": "기업용 SaaS는 2026년 상반기 급락 후 잠시 반등했으나, 미래 숫자에서 AI로 인한 부정적 영향이 계속 확인되며 주가가 추가 하락 중. AI로 더 빨리 대체되는 서비스일수록 실적 영향이 빠르게 나타난다는 진단.",
-          "claimed_metrics": []
+          "claimed_metrics": [],
+          "days_since": 13
         }
       ],
       "market_data": {
@@ -5361,6 +5674,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TARGET_1_HIT",
+        "label": "🎯 1차 목표 도달",
+        "live_action": "WATCH",
+        "live_rr": 0.0,
+        "gap_from_entry_pct": null,
+        "note": "1차 목표가에 도달해 신규 진입보다 익절·관망 구간입니다."
+      },
+      "rep_blog_name": "농구천재",
+      "rep_date": "2026-12-10",
       "market": "US",
       "ticker": "NET",
       "stock_name": "Cloudflare",
@@ -5401,7 +5724,8 @@
             "Shopify는 AI 트래픽 대비 주문이 3.3배 증가하며 AI 채널이 비즈니스에 순방향임을 보여주고 있으며, Airbnb와 Spotify 역시 사용자 경험의 본질적 가치에 집중하며 AI 시대에 적응하고 있다."
           ],
           "stock_thesis": "2026년 상반기 SW 동반 하락 이후 주가 차별화 국면에서 보안 기업으로서 주가가 크게 상승했다고 언급됨.",
-          "claimed_metrics": []
+          "claimed_metrics": [],
+          "days_since": 13
         }
       ],
       "market_data": {
@@ -5490,6 +5814,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.73,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "농구천재",
+      "rep_date": "2026-12-10",
       "market": "US",
       "ticker": "CRWD",
       "stock_name": "CrowdStrike",
@@ -5528,7 +5862,8 @@
             "Shopify는 AI 트래픽 대비 주문이 3.3배 증가하며 AI 채널이 비즈니스에 순방향임을 보여주고 있으며, Airbnb와 Spotify 역시 사용자 경험의 본질적 가치에 집중하며 AI 시대에 적응하고 있다."
           ],
           "stock_thesis": "2026년 상반기 SW 동반 하락 이후 주가 차별화 국면에서 보안 기업으로서 주가가 크게 상승했다고 언급됨.",
-          "claimed_metrics": []
+          "claimed_metrics": [],
+          "days_since": 13
         }
       ],
       "market_data": {
@@ -5615,6 +5950,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.11,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "농구천재",
+      "rep_date": "2026-12-10",
       "market": "US",
       "ticker": "PANW",
       "stock_name": "Palo Alto Networks",
@@ -5655,7 +6000,8 @@
             "Shopify는 AI 트래픽 대비 주문이 3.3배 증가하며 AI 채널이 비즈니스에 순방향임을 보여주고 있으며, Airbnb와 Spotify 역시 사용자 경험의 본질적 가치에 집중하며 AI 시대에 적응하고 있다."
           ],
           "stock_thesis": "2026년 상반기 SW 동반 하락 이후 주가 차별화 국면에서 보안 기업으로서 주가가 크게 상승했다고 언급됨.",
-          "claimed_metrics": []
+          "claimed_metrics": [],
+          "days_since": 13
         }
       ],
       "market_data": {
@@ -5744,6 +6090,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.46,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "좋은친구",
+      "rep_date": "2026-12-08",
       "market": "US",
       "ticker": "VZ",
       "stock_name": "버라이즌",
@@ -5794,7 +6150,8 @@
               "metric": "버라이즌 양자컴퓨팅 대비 완료 목표 시점",
               "value": "2028년 말"
             }
-          ]
+          ],
+          "days_since": 15
         }
       ],
       "market_data": {
@@ -5881,6 +6238,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.55,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "스마트롱",
+      "rep_date": "2026-12-02",
       "market": "US",
       "ticker": "RIG",
       "stock_name": "트랜스오션 (Transocean)",
@@ -5948,7 +6315,8 @@
               "metric": "수주잔고 추가 (참고 링크 글)",
               "value": "11억 달러 (전액이 이번 신규 수주는 아니라고 언급)"
             }
-          ]
+          ],
+          "days_since": 21
         }
       ],
       "market_data": {
@@ -6035,6 +6403,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.44,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "happy",
+      "rep_date": "2026-11-28",
       "market": "US",
       "ticker": "ORCL",
       "stock_name": "오라클",
@@ -6082,7 +6460,8 @@
               "metric": "부도 확률",
               "value": "약 26.6%"
             }
-          ]
+          ],
+          "days_since": 25
         }
       ],
       "market_data": {
@@ -6169,6 +6548,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.7,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "happy",
+      "rep_date": "2026-11-28",
       "market": "US",
       "ticker": "GOOGL",
       "stock_name": "구글",
@@ -6207,7 +6596,8 @@
             "현재 거래되는 CDS 프리미엄을 역산했을 때, 일부 기업들의 실제 신용 등급은 공식 평가보다 4~7단계 이상 낮은 수준으로 거래되고 있습니다."
           ],
           "stock_thesis": "구글은 AI 생태계에서 중요한 역할을 하고 있으나, CDS 시장의 움직임을 통해 전반적인 신용 위험에 대한 시장의 시각을 읽어낼 필요가 있습니다.",
-          "claimed_metrics": []
+          "claimed_metrics": [],
+          "days_since": 25
         }
       ],
       "market_data": {
@@ -6294,6 +6684,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.57,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "happy",
+      "rep_date": "2026-11-28",
       "market": "US",
       "ticker": "META",
       "stock_name": "메타",
@@ -6339,7 +6739,8 @@
               "metric": "CDS 프리미엄",
               "value": "60% 상승"
             }
-          ]
+          ],
+          "days_since": 25
         }
       ],
       "market_data": {
@@ -6428,6 +6829,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.57,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "스마트롱",
+      "rep_date": "2026-11-25",
       "market": "US",
       "ticker": "PBR",
       "stock_name": "페트로브라스",
@@ -6495,7 +6906,8 @@
               "metric": "탐사 투자(브라질 국내외)",
               "value": "100억 달러"
             }
-          ]
+          ],
+          "days_since": 28
         }
       ],
       "market_data": {
@@ -6582,6 +6994,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 1.07,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "좋은친구",
+      "rep_date": "2026-11-25",
       "market": "US",
       "ticker": "IEP",
       "stock_name": "아이칸엔터프라이즈",
@@ -6649,7 +7071,8 @@
               "metric": "담보로 제공된 IEP 지분 가치",
               "value": "약 20억달러"
             }
-          ]
+          ],
+          "days_since": 28
         }
       ],
       "market_data": {
@@ -6736,6 +7159,16 @@
       "tracking": {}
     },
     {
+      "live_trade": {
+        "code": "TRACKING",
+        "label": "🔵 유효 추적 중",
+        "live_action": "WATCH",
+        "live_rr": 0.74,
+        "gap_from_entry_pct": null,
+        "note": "손절선과 목표가 사이에서 유효하게 추적 중입니다."
+      },
+      "rep_blog_name": "모소밤부",
+      "rep_date": "2026-11-22",
       "market": "US",
       "ticker": "PDD",
       "stock_name": "PDD홀딩스",
@@ -6787,7 +7220,8 @@
               "metric": "판매·마케팅비 감소율",
               "value": "17%"
             }
-          ]
+          ],
+          "days_since": 31
         }
       ],
       "market_data": {
