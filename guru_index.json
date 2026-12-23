@@ -1,6 +1,6 @@
 {
  "version": "1.0.0",
- "count": 588,
+ "count": 591,
  "rows": [
   {
    "code": "032820",
@@ -17641,6 +17641,96 @@
    "snapshot": "DART 연결 FY2023·FY2024·FY2025·TTM(3Q26) · FY2023 사업보고서 20240321000928 · KIS enrich 2026-12-23 12:11 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-23 12:20",
    "report": "20261223-121145-반도체-소부장-심텍-인텍플러스-기가비스",
    "date": "20261223"
+  },
+  {
+   "code": "200470",
+   "name": "에이팩트",
+   "ver": "v1",
+   "fit": 0,
+   "total": 6,
+   "bucket": "lo",
+   "mean": 0.16,
+   "summary": "산출 6/6 · 가치·품질 미달 · 상황 비우호",
+   "v": {
+    "buffett": "부적합",
+    "munger": "부적합",
+    "druckenmiller": "부적합",
+    "graham": "부적합",
+    "piotroski": "보류",
+    "greenblatt": "부적합"
+   },
+   "s": {
+    "buffett": 0.0,
+    "munger": 0.0,
+    "druckenmiller": 0.34,
+    "graham": 0.0,
+    "piotroski": 0.44,
+    "greenblatt": 0.18
+   },
+   "rel": "중립: 카드 판정과 뚜렷한 상충 없음 (카드 판정: 관심)",
+   "snapshot": "DART 연결 FY2023·FY2024·FY2025·TTM(3Q26) · FY2023 사업보고서 20240320001169 · KIS enrich 2026-12-24 08:15 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-24 08:20",
+   "report": "20261224-081551-SOCAMM-국내-후공정-수혜주-에이팩트-SFA반도체",
+   "date": "20261224"
+  },
+  {
+   "code": "036540",
+   "name": "SFA반도체",
+   "ver": "v1",
+   "fit": 0,
+   "total": 6,
+   "bucket": "lo",
+   "mean": 0.19,
+   "summary": "산출 6/6 · 가치·품질 미달 · 상황 중립",
+   "v": {
+    "buffett": "부적합",
+    "munger": "부적합",
+    "druckenmiller": "보류",
+    "graham": "부적합",
+    "piotroski": "부적합",
+    "greenblatt": "부적합"
+   },
+   "s": {
+    "buffett": 0.0,
+    "munger": 0.0,
+    "druckenmiller": 0.53,
+    "graham": 0.29,
+    "piotroski": 0.33,
+    "greenblatt": 0.0
+   },
+   "rel": "중립: 카드 판정과 뚜렷한 상충 없음 (카드 판정: 관심)",
+   "snapshot": "DART 연결 FY2023·FY2024·FY2025·TTM(3Q26) · FY2023 사업보고서 20240320000826 · KIS enrich 2026-12-24 08:15 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-24 08:21",
+   "report": "20261224-081551-SOCAMM-국내-후공정-수혜주-에이팩트-SFA반도체",
+   "date": "20261224"
+  },
+  {
+   "code": "078350",
+   "name": "한양디지텍",
+   "ver": "v1",
+   "fit": 1,
+   "total": 6,
+   "bucket": "lo",
+   "mean": 0.43,
+   "summary": "산출 6/6 · 가치·품질 부분 적합 · 상황 비우호",
+   "v": {
+    "buffett": "부적합",
+    "munger": "적합",
+    "druckenmiller": "부적합",
+    "graham": "보류",
+    "piotroski": "부적합",
+    "greenblatt": "보류"
+   },
+   "s": {
+    "buffett": 0.38,
+    "munger": 0.67,
+    "druckenmiller": 0.25,
+    "graham": 0.57,
+    "piotroski": 0.11,
+    "greenblatt": 0.58
+   },
+   "rel": "중립: 카드 판정과 뚜렷한 상충 없음 (카드 판정: 관망)",
+   "snapshot": "DART 연결 FY2023·FY2024·FY2025·TTM(3Q26) · FY2023 사업보고서 20240318000550 · KIS enrich 2026-12-24 08:15 · 레짐 2026-11-13 · 유니버스 통계 없음(절대 스케일) · 룰 v1.0.0 · 프롬프트 v1.0.0 · command/claude-sonnet-5-5 · 생성 2026-12-24 08:21",
+   "report": "20261224-081551-SOCAMM-국내-후공정-수혜주-에이팩트-SFA반도체",
+   "date": "20261224"
   }
  ]
 }
