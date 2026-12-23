@@ -522,6 +522,103 @@
 .bq-up { color: #3fb950; font-weight: 700; }
 .bq-dn { color: #f85149; font-weight: 700; }
 
+
+/* BQ_REMOTE_TRIGGER_STYLES */
+.bq-remote-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 12px 0 14px;
+  padding: 10px 14px;
+  background: linear-gradient(90deg, rgba(31, 111, 235, 0.12), rgba(163, 113, 247, 0.08));
+  border: 1px solid rgba(88, 166, 255, 0.35);
+  border-radius: 10px;
+}
+.bq-remote-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.bq-remote-select {
+  background: #0d1117;
+  color: #f0f6fc;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 7px 10px;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+.bq-remote-btn {
+  background: #238636;
+  color: #ffffff;
+  border: 1px solid rgba(240, 246, 252, 0.15);
+  border-radius: 8px;
+  padding: 7px 14px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.bq-remote-btn:hover { background: #2ea043; }
+.bq-remote-btn:disabled { opacity: 0.55; cursor: not-allowed; }
+.bq-remote-reload {
+  background: #1f6feb;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  padding: 5px 10px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.bq-remote-status {
+  font-size: 0.82rem;
+  color: #c9d1d9;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.bq-st-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #8b949e;
+}
+.bq-st-queued .bq-st-dot { background: #e3b341; box-shadow: 0 0 6px #e3b341; }
+.bq-st-running .bq-st-dot { background: #58a6ff; box-shadow: 0 0 8px #58a6ff; animation: bqPulse 1.2s infinite; }
+.bq-st-done .bq-st-dot { background: #3fb950; }
+.bq-st-error .bq-st-dot { background: #f85149; }
+@keyframes bqPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+.bq-token-inline {
+  display: none;
+  width: 100%;
+  margin-top: 6px;
+  padding-top: 8px;
+  border-top: 1px dashed rgba(139, 148, 158, 0.3);
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 0.8rem;
+  color: #adbac7;
+}
+.bq-token-inline.show { display: flex; }
+.bq-token-inline input {
+  flex: 1 1 240px;
+  background: #0d1117;
+  color: #f0f6fc;
+  border: 1px solid #30363d;
+  border-radius: 7px;
+  padding: 6px 10px;
+  font-size: 0.82rem;
+}
+
 </style>
 </head>
 <body>
@@ -1771,6 +1868,240 @@ loadAnalytics1Y();
     window.addEventListener("DOMContentLoaded", bootV5);
   } else {
     bootV5();
+  }
+})();
+</script>
+
+
+<!-- BQ_REMOTE_TRIGGER_UI -->
+<script>
+(function() {
+  const CFG = {"owner": "KKKFNF", "repo": "report-hub", "branch": "main", "subdir": "blog-quant", "tokenKey": "blog_quant_gh_pat"};
+  let pollTimer = null;
+  let activeReqId = null;
+
+  function findSavedToken() {
+    if (CFG.tokenKey) {
+      const v = localStorage.getItem(CFG.tokenKey);
+      if (v && v.trim()) return v.trim();
+    }
+    const fallbackKeys = ["bq_gh_token", "gh_token", "github_token", "blog_quant_gh_token"];
+    for (const k of fallbackKeys) {
+      const v = localStorage.getItem(k);
+      if (v && v.trim()) return v.trim();
+    }
+    // 기존 '블로그 관리' 탭에 저장된 github_pat_ / ghp_ 토큰 자동 감지
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      const v = (localStorage.getItem(k) || "").trim();
+      if (v.startsWith("github_pat_") || v.startsWith("ghp_")) {
+        return v;
+      }
+    }
+    return "";
+  }
+
+  function saveToken(tok) {
+    const key = CFG.tokenKey || "bq_gh_token";
+    localStorage.setItem(key, tok.trim());
+  }
+
+  function b64EncodeUnicode(str) {
+    return btoa(unescape(encodeURIComponent(str)));
+  }
+
+  function b64DecodeUnicode(b64) {
+    return decodeURIComponent(escape(atob(b64.replace(/\n/g, ""))));
+  }
+
+  async function ghGetFile(path, token) {
+    const url = `https://api.github.com/repos/${CFG.owner}/${CFG.repo}/contents/${path}?ref=${encodeURIComponent(CFG.branch)}&t=${Date.now()}`;
+    const headers = { "Accept": "application/vnd.github+json" };
+    if (token) headers["Authorization"] = `Bearer ${token}`;
+    const r = await fetch(url, { headers });
+    if (r.status === 404) return null;
+    if (!r.ok) throw new Error(`GitHub 조회 실패 (${r.status})`);
+    return await r.json();
+  }
+
+  async function ghPutFile(path, contentObj, commitMsg, token) {
+    let sha = undefined;
+    try {
+      const existing = await ghGetFile(path, token);
+      if (existing && existing.sha) sha = existing.sha;
+    } catch (_) {}
+
+    const body = {
+      message: commitMsg,
+      content: b64EncodeUnicode(JSON.stringify(contentObj, null, 2)),
+      branch: CFG.branch,
+    };
+    if (sha) body.sha = sha;
+
+    const r = await fetch(`https://api.github.com/repos/${CFG.owner}/${CFG.repo}/contents/${path}`, {
+      method: "PUT",
+      headers: {
+        "Accept": "application/vnd.github+json",
+        "Authorization": `Bearer ${token}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(body),
+    });
+    if (!r.ok) {
+      const txt = await r.text();
+      throw new Error(`GitHub 전송 실패 (${r.status}): ${txt.slice(0, 120)}`);
+    }
+    return await r.json();
+  }
+
+  function setStatus(stateClass, text, showReload) {
+    const el = document.getElementById("bqRemoteStatus");
+    if (!el) return;
+    el.className = "bq-remote-status bq-st-" + stateClass;
+    el.innerHTML = `<span class="bq-st-dot"></span><span>${text}</span>` +
+      (showReload ? `<button type="button" class="bq-remote-reload" onclick="location.reload()">🔄 결과 새로고침</button>` : "");
+  }
+
+  async function pollStatus() {
+    const token = findSavedToken();
+    let st = null;
+    try {
+      if (token) {
+        const f = await ghGetFile(`${CFG.subdir}/trigger_status.json`, token);
+        if (f && f.content) st = JSON.parse(b64DecodeUnicode(f.content));
+      } else {
+        const r = await fetch(`./trigger_status.json?t=${Date.now()}`);
+        if (r.ok) st = await r.json();
+      }
+    } catch (_) {
+      return;
+    }
+    if (!st) return;
+
+    const btn = document.getElementById("bqRemoteRunBtn");
+    if (activeReqId && st.request_id !== activeReqId) {
+      // 아직 맥미니가 새 요청을 픽업하기 전 (최대 60초)
+      setStatus("queued", "요청 전송됨 · 맥미니 자동 감지 대기 중 (최대 1분)...", false);
+      return;
+    }
+
+    if (st.status === "running") {
+      if (btn) btn.disabled = true;
+      setStatus("running", `맥미니 실행 중 · ${st.mode_label || st.mode} (시작 ${st.started_at || ""})`, false);
+      startPolling();
+    } else if (st.status === "done") {
+      if (btn) btn.disabled = false;
+      const isMine = activeReqId && st.request_id === activeReqId;
+      setStatus("done", `최근 실행 완료 (${st.finished_at || ""} · ${st.mode_label || st.mode})`, isMine);
+      if (isMine) {
+        activeReqId = null;
+        stopPolling();
+      }
+    } else if (st.status === "error") {
+      if (btn) btn.disabled = false;
+      setStatus("error", `실행 오류: ${st.message || "로그 확인 필요"}`, false);
+      activeReqId = null;
+      stopPolling();
+    }
+  }
+
+  function startPolling() {
+    if (pollTimer) return;
+    pollTimer = setInterval(pollStatus, 15000);
+  }
+
+  function stopPolling() {
+    if (pollTimer) { clearInterval(pollTimer); pollTimer = null; }
+  }
+
+  function mountBar() {
+    if (document.getElementById("bqRemoteBar")) return;
+    const bar = document.createElement("div");
+    bar.id = "bqRemoteBar";
+    bar.className = "bq-remote-bar";
+    bar.innerHTML = `
+      <div class="bq-remote-left">
+        <select id="bqRemoteMode" class="bq-remote-select">
+          <option value="onboard">🚀 전체 즉시 반영 (신규블로그 30일 + 종목합병 + 1년치 + 시세)</option>
+          <option value="pipeline">⚡ 30일 신규 분석 · 종목합병만 (빠름)</option>
+          <option value="refresh">📈 시세 · 수급 · 차트만 즉시 갱신 (LLM 0)</option>
+        </select>
+        <button type="button" id="bqRemoteRunBtn" class="bq-remote-btn">▶ 지금 바로 실행</button>
+      </div>
+      <div id="bqRemoteStatus" class="bq-remote-status">
+        <span class="bq-st-dot"></span><span>맥미니 원격 실행 대기 중</span>
+      </div>
+      <div id="bqTokenInline" class="bq-token-inline">
+        <span>🔑 실행 권한 확인을 위해 GitHub 토큰(Contents Read/Write)을 1회 입력해 주세요:</span>
+        <input type="password" id="bqTokenInput" placeholder="github_pat_..." />
+        <button type="button" id="bqTokenSaveBtn" class="bq-remote-reload">저장 후 실행</button>
+      </div>
+    `;
+
+    const tabs = document.querySelector(".tabs");
+    if (tabs && tabs.parentElement) {
+      tabs.parentElement.insertBefore(bar, tabs);
+    } else {
+      document.body.prepend(bar);
+    }
+
+    const runBtn = document.getElementById("bqRemoteRunBtn");
+    const modeSel = document.getElementById("bqRemoteMode");
+    const tokBox = document.getElementById("bqTokenInline");
+    const tokIn = document.getElementById("bqTokenInput");
+    const tokSave = document.getElementById("bqTokenSaveBtn");
+
+    async function triggerNow() {
+      const token = findSavedToken();
+      if (!token) {
+        tokBox.classList.add("show");
+        tokIn.focus();
+        setStatus("error", "GitHub 관리자 토큰을 먼저 1회 저장해 주세요.", false);
+        return;
+      }
+      tokBox.classList.remove("show");
+      const mode = modeSel.value;
+      const reqId = "req_" + Date.now() + "_" + Math.random().toString(36).slice(2, 6);
+      runBtn.disabled = true;
+      setStatus("queued", "맥미니로 실행 신호 전송 중...", false);
+      try {
+        await ghPutFile(
+          `${CFG.subdir}/trigger.json`,
+          {
+            request_id: reqId,
+            mode: mode,
+            status: "queued",
+            requested_at: new Date().toISOString(),
+          },
+          `chore(blog-quant): remote trigger ${mode}`,
+          token
+        );
+        activeReqId = reqId;
+        setStatus("queued", "요청 전송 완료! 맥미니가 1분 이내 감지하여 자동 실행합니다...", false);
+        startPolling();
+        setTimeout(pollStatus, 8000);
+      } catch (e) {
+        runBtn.disabled = false;
+        setStatus("error", e.message, false);
+      }
+    }
+
+    runBtn.addEventListener("click", triggerNow);
+    tokSave.addEventListener("click", () => {
+      const v = (tokIn.value || "").trim();
+      if (!v) return;
+      saveToken(v);
+      tokIn.value = "";
+      triggerNow();
+    });
+
+    pollStatus();
+  }
+
+  if (document.readyState === "loading") {
+    window.addEventListener("DOMContentLoaded", mountBar);
+  } else {
+    mountBar();
   }
 })();
 </script>
