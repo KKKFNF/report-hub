@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23 14:18:59 KST",
+  "generated_at": "2026-12-23 14:27:47 KST",
   "github_repo": "KKKFNF/report-hub",
   "dashboard_subdir": "blog-quant",
   "stats": {
-    "total_posts": 195,
-    "stock_posts": 70,
+    "total_posts": 210,
+    "stock_posts": 77,
     "pending_analysis": 0,
-    "today_cli_usage": 17,
+    "today_cli_usage": 24,
     "daily_cli_cap": 150
   },
   "blogs": [
@@ -17,6 +17,14 @@
       "total_posts": 9,
       "stock_posts": 3,
       "latest_published": "2026-12-19"
+    },
+    {
+      "blog_id": "dhgusdnd44",
+      "blog_name": "happy",
+      "rss_status": "OK",
+      "total_posts": 12,
+      "stock_posts": 6,
+      "latest_published": "2026-12-22"
     },
     {
       "blog_id": "engineerinvestor",
@@ -38,9 +46,9 @@
       "blog_id": "ranto28",
       "blog_name": "메르",
       "rss_status": "OK",
-      "total_posts": 50,
-      "stock_posts": 15,
-      "latest_published": "2026-12-22"
+      "total_posts": 52,
+      "stock_posts": 16,
+      "latest_published": "2026-12-23"
     },
     {
       "blog_id": "bambooinvesting",
@@ -49,6 +57,14 @@
       "total_posts": 28,
       "stock_posts": 16,
       "latest_published": "2026-12-22"
+    },
+    {
+      "blog_id": "centum_tiger",
+      "blog_name": "센텀호랑이님의 블로그",
+      "rss_status": "OK",
+      "total_posts": 0,
+      "stock_posts": 0,
+      "latest_published": "-"
     },
     {
       "blog_id": "rnjs1016k",
@@ -78,9 +94,9 @@
       "blog_id": "cybermw",
       "blog_name": "좋은친구",
       "rss_status": "OK",
-      "total_posts": 51,
+      "total_posts": 52,
       "stock_posts": 12,
-      "latest_published": "2026-12-22"
+      "latest_published": "2026-12-23"
     },
     {
       "blog_id": "show0159",
@@ -92,6 +108,406 @@
     }
   ],
   "signals": [
+    {
+      "url": "https://blog.naver.com/ranto28/224527449434",
+      "blog_id": "ranto28",
+      "blog_name": "메르",
+      "stock_name": "SK하이닉스",
+      "market": "KR",
+      "ticker": "000660",
+      "action": "WATCH",
+      "blogger_stance": "관망",
+      "published_date": "2026-12-23",
+      "analyzed_date": "2026-12-23",
+      "is_backfill": false,
+      "title": "삼성전자와 SK하이닉스가 12월 31일을 신경 쓰는 이유",
+      "metrics": {
+        "market": "KR",
+        "official_name": "SK하이닉스",
+        "currency": "KRW",
+        "as_of_date": "2026-12-23",
+        "close": 1181000,
+        "market_cap_display": "834조 7,297억원",
+        "avg_trading_val_20d": 41684.05,
+        "avg_trading_val_unit": "억원",
+        "returns_pct": {
+          "5d": 0.17,
+          "20d": 16.47
+        },
+        "price_anchors": {
+          "ma5": 1213400,
+          "ma20": 1215800,
+          "ma60": 1313683,
+          "ma120": 1544383,
+          "vwap_20d": 1223643,
+          "vwap_60d": 1303142,
+          "vwap_20d_gap_pct": -3.48,
+          "low_20d": 1022000,
+          "high_20d": 1431000,
+          "low_60d": 1003000,
+          "high_60d": 1855000,
+          "high_52w": 2987000,
+          "low_52w": 537000,
+          "pos_52w_pct": 26.3
+        },
+        "volatility_volume": {
+          "atr14": 77500,
+          "atr14_pct": 6.56,
+          "rvol_20d": 0.35,
+          "obv_20d_trend": "상승(매집)"
+        },
+        "supply_demand": {
+          "5d": {
+            "foreign_eok": -6525.27,
+            "institution_eok": 5126.88,
+            "retail_eok": -7069.48,
+            "smart_money_vs_mcap_pct": -0.017,
+            "smart_money_vs_20d_adv_days": -0.03,
+            "source": "naver_est"
+          },
+          "20d": {
+            "foreign_eok": -30377.2,
+            "institution_eok": -35601.95,
+            "retail_eok": -56141.32,
+            "smart_money_vs_mcap_pct": -0.79,
+            "smart_money_vs_20d_adv_days": -1.58,
+            "source": "naver_est"
+          }
+        },
+        "fundamentals_and_filings": {
+          "status": "OK",
+          "fs_basis": "CFS / 2025연간 + 2026 3Q누적",
+          "recent_6m_filings": [
+            {
+              "date": "20261221",
+              "report_nm": "자기주식취득결과보고서"
+            },
+            {
+              "date": "20261217",
+              "report_nm": "조회공시요구(풍문또는보도)에대한답변(미확정)              "
+            },
+            {
+              "date": "20261210",
+              "report_nm": "주요사항보고서(자기주식처분결정)"
+            },
+            {
+              "date": "20261208",
+              "report_nm": "조회공시요구(풍문또는보도)에대한답변(부인)              "
+            },
+            {
+              "date": "20261201",
+              "report_nm": "조회공시요구(풍문또는보도)에대한답변(부인)              "
+            },
+            {
+              "date": "20261201",
+              "report_nm": "조회공시요구(풍문또는보도)              "
+            },
+            {
+              "date": "20261120",
+              "report_nm": "[기재정정]타법인주식및출자증권취득결정              "
+            },
+            {
+              "date": "20261028",
+              "report_nm": "주요사항보고서(자기주식취득결정)"
+            },
+            {
+              "date": "20261028",
+              "report_nm": "연결재무제표기준영업(잠정)실적(공정공시)              "
+            },
+            {
+              "date": "20261026",
+              "report_nm": "자기주식취득결과보고서"
+            },
+            {
+              "date": "20260918",
+              "report_nm": "조회공시요구(풍문또는보도)에대한답변(미확정)              "
+            },
+            {
+              "date": "20260909",
+              "report_nm": "조회공시요구(풍문또는보도)에대한답변(미확정)              "
+            },
+            {
+              "date": "20260821",
+              "report_nm": "최대주주등소유주식변동신고서              "
+            },
+            {
+              "date": "20260821",
+              "report_nm": "자기주식처분결과보고서"
+            },
+            {
+              "date": "20260821",
+              "report_nm": "조회공시요구(풍문또는보도)에대한답변(미확정)              "
+            }
+          ],
+          "ttm_financials_eok": {
+            "revenue": 2693371.7,
+            "operating_profit": 2006562.8,
+            "net_income": 429479.0,
+            "operating_cash_flow": null,
+            "total_equity": 3090875.8,
+            "op_margin_pct": 74.5,
+            "latest_interim_rev_yoy_pct": 267.7,
+            "latest_interim_op_yoy_pct": 547.3
+          },
+          "valuation": {
+            "ttm_per": 19.44,
+            "pbr": 2.7
+          }
+        }
+      },
+      "strategy": {
+        "action": "WATCH",
+        "conviction_score": 4,
+        "one_line_verdict": "다롄 장비 이슈만 보고 살 자리는 아니다. 1,181,000원 추격은 손익비가 안 나오니 1,065,000~1,094,000원 눌림이 올 때까지 대기한다.",
+        "fact_and_risk_audit": {
+          "thesis_validity": "2027년 장비 반입 허가는 확인할 리스크지만, 블로거는 수치 근거 없이 D램·HBM 업황과 이익 사이클이라는 핵심 주가 변수를 빠뜨렸다. 192단에서 240단 이상으로의 전환은 장비만의 문제가 아닐 수 있다(사전 지식 기준, 다롄은 플로팅게이트 계열이고 미국은 중국 팹의 증설·기술 업그레이드 허가에 부정적이었으므로 최신 정책 확인 필요). '뉴욕 공장 철회'는 제공된 공시 목록에서 확인되지 않아 타사 사안과의 혼동 가능성까지 원문 대조가 필요하며, YMTC 추격의 손익 영향도 정량화돼 있지 않다.",
+          "fundamental_and_filing_check": "TTM 매출 269.3조, 영업이익 200.7조(OPM 74.5%), 최근 누적 매출 YoY +267.7%, 영업이익 YoY +547.3%, PBR 2.7배. 단, TTM 순이익 42.9조는 영업이익과 크게 어긋나 2025년 연간치가 섞였을 가능성이 있으므로 PER 19.44배는 신뢰하지 말고 재산출해야 한다. 실제 PER이 더 낮더라도 OPM 74.5%는 사이클 고점 이익일 위험이 있어 저PER만으로 저평가라 볼 수 없다. 영업현금흐름은 null이라 이익의 질과 CAPEX 부담은 검증 불가다. 제공된 공시 목록(8/21~12/21)에는 CB·BW·유상증자가 보이지 않으나 6개월 전체는 아닐 수 있다. 12/10 자기주식 처분결정은 물량·목적 확인이 필요하고, 12/21 취득결과보고서는 자사주 매수 수급이 끝났을 가능성을 시사한다. 타법인 주식 취득 정정과 반복된 조회공시(미확정·부인)는 내용 확인 전까지 변동성 요인이다.",
+          "front_running_risk": "MEDIUM. 52주 고점 2,987,000원 대비 약 60% 낮아 과열 구간은 아니지만(고점 데이터는 검증 권장), 20일 수익률이 +16.47%로 저점 1,022,000원에서 이미 반등했다. 12/31 허가 이슈는 알려진 일정이라 '허가 확인' 뉴스에는 재료 소멸 매물이 나올 수 있고, 불허·조건 강화는 연휴 뒤 갭 하락 위험이다."
+        },
+        "volume_supply_verdict": {
+          "edge": "UNFAVORABLE",
+          "analysis": "종가는 20일 VWAP 1,223,643원 대비 -3.48%이고 MA5·20·60·120을 모두 밑돈다. RVOL 0.35는 반등을 확인해 줄 거래가 없다는 뜻이다. OBV 상승(매집)은 우호적이나 20일 외국인 -30,377억, 기관 -35,602억 순매도(시총 대비 -0.79%, 20일 평균 거래대금의 1.58일치)와 충돌한다. 5일 기준으로는 기관 +5,127억, 외국인 -6,525억이다. 개인까지 동반 순매도로 잡힌 수급은 추정치(naver_est)라 기타법인(자사주 등) 반영 여부와 정확성을 확인해야 한다. 국내 공매도 데이터는 제공되지 않았다."
+        },
+        "trade_plan": {
+          "timing_strategy": "현재가 진입 금지. 1,181,000원에서는 손절을 1ATR 남짓(1,100,000원)으로 좁혀도 1차 손익비가 약 1.6에 그친다. 1,065,000~1,094,000원 눌림에서 하락 거래량 둔화와 종가 지지를 확인한 뒤 분할 진입한다. 12/31 허가 결과 확인 전에는 비중을 평소의 절반 이하로 제한한다. 눌림 없이 1,224,000원(20일 VWAP)을 RVOL 1.0 이상으로 회복하면 추격하지 말고 손익비를 다시 계산한다.",
+          "entry_zone_low": 1065000,
+          "entry_zone_high": 1094000,
+          "reference_entry": 1094000,
+          "stop_loss": 985000,
+          "stop_loss_basis": "60일 저점 1,003,000원과 20일 저점 1,022,000원 아래. 기준 진입가에서 109,000원(약 1.41 ATR), 진입 구간 하단에서도 80,000원(약 1.03 ATR)의 여유가 있다. 갭 하락 시에는 손절가보다 불리하게 체결될 수 있다.",
+          "target_1": 1313000,
+          "target_2": 1431000,
+          "target_basis": "1차는 MA60(1,313,683원) 부근으로 기준 진입가 대비 손익비 약 2.0, 2차는 20일 고점 1,431,000원으로 손익비 약 3.1이다.",
+          "invalidation_conditions": [
+            "일봉 종가가 60일 저점 1,003,000원을 이탈하면 진입 계획 폐기",
+            "2027년 중국 팹 장비 반입이 불허되거나 유지보수까지 제한하는 조건이 확인되면 폐기 후 재평가"
+          ]
+        },
+        "python_quant_check": {
+          "risk_pct": 9.96,
+          "reward_1_pct": 20.02,
+          "rr_1": 2.01,
+          "rr_2": 3.09,
+          "hard_warnings": []
+        }
+      },
+      "tracking": {
+        "ret_5d": null,
+        "ret_10d": null,
+        "ret_20d": null,
+        "ret_60d": null,
+        "mfe_20d": null,
+        "mae_20d": null,
+        "outcome_20d": null
+      },
+      "post_summary": "글은 낸드 플래시 시장의 침체 국면과 중국 내 생산 시설 운영에 대한 미국의 수출 통제 강화 움직임을 다루고 있습니다. 특히 2027년 장비 반입 허가 및 미국 의회에서 통과된 수출통제현대화법이 향후 양사(삼성전자, SK하이닉스)의 중국 공장 운영에 중요한 변수로 작용할 것으로 보입니다.",
+      "post_key_points": [
+        "낸드 현물 가격은 10월 이후 6주간 31.9% 누적 하락세를 보였으며, 2027년 1분기부터 하락 사이클 진입이 예상됩니다.",
+        "SK하이닉스는 미국 공장 철회 결정을 통해 낸드 가격 하락 시점의 거액 투자 부담을 덜었으나, 중국 다롄 공장은 여전히 생산의 중요한 축을 담당하고 있습니다.",
+        "미국 의회에서 통과된 수출통제현대화법은 기존 공장 유지에 필요한 장비의 '서비싱'까지 규제 대상으로 삼아 향후 운영에 불확실성을 높이고 있습니다."
+      ],
+      "stock_thesis": "뉴욕 공장 철회는 시장 침체 시점의 투자 부담을 줄인 측면이 있으나, 중국 다롄 공장의 생산 유지 및 기술 업그레이드(192단 -> 240단 이상)를 위한 장비 확보가 관건입니다."
+    },
+    {
+      "url": "https://blog.naver.com/ranto28/224527449434",
+      "blog_id": "ranto28",
+      "blog_name": "메르",
+      "stock_name": "삼성전자",
+      "market": "KR",
+      "ticker": "005930",
+      "action": "WATCH",
+      "blogger_stance": "관망",
+      "published_date": "2026-12-23",
+      "analyzed_date": "2026-12-23",
+      "is_backfill": false,
+      "title": "삼성전자와 SK하이닉스가 12월 31일을 신경 쓰는 이유",
+      "metrics": {
+        "market": "KR",
+        "official_name": "삼성전자",
+        "currency": "KRW",
+        "as_of_date": "2026-12-23",
+        "close": 180700,
+        "market_cap_display": "1,057조 5,918억원",
+        "avg_trading_val_20d": 31648.55,
+        "avg_trading_val_unit": "억원",
+        "returns_pct": {
+          "5d": 3.38,
+          "20d": 8.27
+        },
+        "price_anchors": {
+          "ma5": 180620,
+          "ma20": 183290,
+          "ma60": 208242,
+          "ma120": 234662,
+          "vwap_20d": 183914,
+          "vwap_60d": 207838,
+          "vwap_20d_gap_pct": -1.75,
+          "low_20d": 166700,
+          "high_20d": 210500,
+          "low_60d": 166000,
+          "high_60d": 279500,
+          "high_52w": 374500,
+          "low_52w": 105700,
+          "pos_52w_pct": 27.9
+        },
+        "volatility_volume": {
+          "atr14": 8850,
+          "atr14_pct": 4.9,
+          "rvol_20d": 0.68,
+          "obv_20d_trend": "상승(매집)"
+        },
+        "supply_demand": {
+          "5d": {
+            "foreign_eok": -14504.89,
+            "institution_eok": 10293.64,
+            "retail_eok": 3836.03,
+            "smart_money_vs_mcap_pct": -0.04,
+            "smart_money_vs_20d_adv_days": -0.13,
+            "source": "naver_est"
+          },
+          "20d": {
+            "foreign_eok": -32499.03,
+            "institution_eok": 16217.2,
+            "retail_eok": 16029.69,
+            "smart_money_vs_mcap_pct": -0.154,
+            "smart_money_vs_20d_adv_days": -0.51,
+            "source": "naver_est"
+          }
+        },
+        "fundamentals_and_filings": {
+          "status": "OK",
+          "fs_basis": "CFS / 2025연간 + 2026 3Q누적",
+          "recent_6m_filings": [
+            {
+              "date": "20261209",
+              "report_nm": "최대주주등소유주식변동신고서              "
+            },
+            {
+              "date": "20261209",
+              "report_nm": "타법인주식및출자증권취득결정              "
+            },
+            {
+              "date": "20261209",
+              "report_nm": "유상증자결정(종속회사의주요경영사항)              "
+            },
+            {
+              "date": "20261209",
+              "report_nm": "타법인주식및출자증권취득결정(종속회사의주요경영사항)              "
+            },
+            {
+              "date": "20261207",
+              "report_nm": "조회공시요구(풍문또는보도)에대한답변(미확정)              "
+            },
+            {
+              "date": "20261207",
+              "report_nm": "조회공시요구(풍문또는보도)              "
+            },
+            {
+              "date": "20261113",
+              "report_nm": "최대주주등소유주식변동신고서              "
+            },
+            {
+              "date": "20261104",
+              "report_nm": "최대주주등소유주식변동신고서              "
+            },
+            {
+              "date": "20261104",
+              "report_nm": "자기주식처분결과보고서"
+            },
+            {
+              "date": "20261029",
+              "report_nm": "주요사항보고서(자기주식처분결정)"
+            },
+            {
+              "date": "20261029",
+              "report_nm": "[기재정정]연결재무제표기준영업(잠정)실적(공정공시)              "
+            },
+            {
+              "date": "20261029",
+              "report_nm": "연결재무제표기준영업(잠정)실적(공정공시)              "
+            },
+            {
+              "date": "20261013",
+              "report_nm": "최대주주등소유주식변동신고서              "
+            },
+            {
+              "date": "20261012",
+              "report_nm": "자기주식취득결과보고서"
+            },
+            {
+              "date": "20261002",
+              "report_nm": "최대주주등소유주식변동신고서              "
+            }
+          ],
+          "ttm_financials_eok": {
+            "revenue": 5944634.9,
+            "operating_profit": 2742393.5,
+            "net_income": 452068.0,
+            "operating_cash_flow": 853151.5,
+            "total_equity": 6054439.8,
+            "op_margin_pct": 46.1,
+            "latest_interim_rev_yoy_pct": 108.8,
+            "latest_interim_op_yoy_pct": 980.3
+          },
+          "valuation": {
+            "ttm_per": 23.39,
+            "pbr": 1.75
+          }
+        }
+      },
+      "strategy": {
+        "action": "WATCH",
+        "conviction_score": 4,
+        "one_line_verdict": "중국 팹 허가는 확인할 이벤트일 뿐 매수 근거가 아니며, 현재가 180,700원은 1차 손익비가 약 1.5라 추격하지 말고 172,000~176,000원 눌림을 기다린다.",
+        "fact_and_risk_audit": {
+          "thesis_validity": "시안 NAND 팹의 장비 반입 허가가 운영 변수라는 방향성은 타당하지만, 블로거는 매출·이익 비중, 허가 거부나 조건부 승인 시의 손익 영향, 주가 반영 정도를 수치로 제시하지 않았다. 법안 통과와 서비싱 규제 강화는 제공 데이터로 확인되지 않아 미검증 전제로 취급해야 한다. 12월 31일 전후 정책 변수에만 집중해 메모리 사이클 고점, 외국인 매도, 중장기 하락 추세를 누락했다.",
+          "fundamental_and_filing_check": "TTM 매출 594.5조원, 영업이익 274.2조원(영업이익률 46.1%), 최근 누적 YoY 매출 +108.8%, 영업이익 +980.3%로 업황은 강하지만 기저효과와 피크아웃 가능성을 함께 봐야 한다. PER 23.39배, PBR 1.75배인데, 순이익 45.2조원은 영업이익 274.2조원의 약 16%에 불과해 연간치와 TTM이 섞였을 가능성이 있다. 영업현금흐름 85.3조원(영업이익의 약 31%)도 같은 검증이 필요하므로, 원공시 대조 전에는 이 PER로 고평가나 저평가를 단정할 수 없고 현금전환 악화도 확정할 수 없다. 제공된 6개월 공시 목록에는 본사의 CB·BW·유상증자가 없다. 12월 9일 유상증자는 종속회사 사안이다. 타법인 주식 취득, 자기주식 처분, 최대주주등 지분 변동, 12월 7일 미확정 해명공시는 규모·방향·내용이 제공되지 않아 원문 확인이 필요하다.",
+          "front_running_risk": "MEDIUM. 52주 고점 374,500원 대비 약 52% 낮아 과열 부담은 줄었지만, 20일 수익률 +8.27%, 저점 166,700원 대비 약 8% 반등으로 허가 갱신 기대가 일부 반영됐을 수 있다. 예상대로 승인되면 재료 소멸, 거부나 조건 강화면 갭하락 위험이 있다."
+        },
+        "volume_supply_verdict": {
+          "edge": "UNFAVORABLE",
+          "analysis": "RVOL 0.68로 반등의 거래 확인이 약하다. OBV 20일 상승은 긍정적이지만 20일 외국인 순매도 약 3.25조원을 기관 순매수 1.62조원이 절반만 흡수했고, 개인이 1.60조원을 받았다. 5일에도 외국인 -1.45조원, 기관 +1.03조원이며 수급 수치는 추정치다. 종가는 20일 VWAP 183,914원 대비 -1.75%, MA20 183,290원 아래이고, MA60 208,242원과 MA120 234,662원이 위에 있어 추세 전환은 확인되지 않았다. VWAP 아래라는 점만으로 저가 매수 우위라고 보기 어렵다."
+        },
+        "trade_plan": {
+          "timing_strategy": "현재가 신규 진입은 보류한다. 172,000~176,000원 눌림에서 일봉 지지(종가 회복)와 외국인 순매도 둔화를 확인한 뒤 분할 진입한다. KRX 연말 휴장과 신정 연휴 중 나온 정책 뉴스는 1월 4일 시가 갭으로 반영될 수 있으므로, 허가 결과 확인 전에는 비중을 평소의 절반 이하로 제한한다. 183,900원을 RVOL 1.2 이상으로 돌파하면 추격하지 말고 손익비를 다시 산정한다.",
+          "entry_zone_low": 172000,
+          "entry_zone_high": 176000,
+          "reference_entry": 174000,
+          "stop_loss": 163000,
+          "stop_loss_basis": "20일 저점 166,700원과 60일 저점 166,000원 아래에 둔다. 기준가 대비 손절폭은 11,000원(약 1.24 ATR14)이고, 진입 하단에서도 9,000원으로 1 ATR(8,850원) 이상이다. 갭하락 시에는 손절가보다 불리하게 체결될 수 있다.",
+          "target_1": 207500,
+          "target_2": 234500,
+          "target_basis": "1차는 60일 VWAP 207,838원과 MA60 208,242원 직전이며, 기준가 대비 손익비는 약 3.0(진입 상단 약 2.4)이다. 2차는 MA120 234,662원 직전이다. 183,300~183,900원의 MA20·VWAP20 저항을 먼저 돌파해야 한다. 현재가 진입 시 1차 손익비는 약 1.5로 기준 2.0에 미달한다.",
+          "invalidation_conditions": [
+            "종가 163,000원 이탈 시 지지 가설을 폐기하고, 진입 전이면 매수 계획을 취소한다.",
+            "2027년 중국 팹 장비 반입이 거부되거나 유지보수·증설을 실질적으로 제한하는 조건이 확인되면 가격과 무관하게 전략을 재검토하고 신규 진입을 중단한다."
+          ]
+        },
+        "python_quant_check": {
+          "risk_pct": 6.32,
+          "reward_1_pct": 19.25,
+          "rr_1": 3.05,
+          "rr_2": 5.5,
+          "hard_warnings": []
+        }
+      },
+      "tracking": {
+        "ret_5d": null,
+        "ret_10d": null,
+        "ret_20d": null,
+        "ret_60d": null,
+        "mfe_20d": null,
+        "mae_20d": null,
+        "outcome_20d": null
+      },
+      "post_summary": "글은 낸드 플래시 시장의 침체 국면과 중국 내 생산 시설 운영에 대한 미국의 수출 통제 강화 움직임을 다루고 있습니다. 특히 2027년 장비 반입 허가 및 미국 의회에서 통과된 수출통제현대화법이 향후 양사(삼성전자, SK하이닉스)의 중국 공장 운영에 중요한 변수로 작용할 것으로 보입니다.",
+      "post_key_points": [
+        "낸드 현물 가격은 10월 이후 6주간 31.9% 누적 하락세를 보였으며, 2027년 1분기부터 하락 사이클 진입이 예상됩니다.",
+        "SK하이닉스는 미국 공장 철회 결정을 통해 낸드 가격 하락 시점의 거액 투자 부담을 덜었으나, 중국 다롄 공장은 여전히 생산의 중요한 축을 담당하고 있습니다.",
+        "미국 의회에서 통과된 수출통제현대화법은 기존 공장 유지에 필요한 장비의 '서비싱'까지 규제 대상으로 삼아 향후 운영에 불확실성을 높이고 있습니다."
+      ],
+      "stock_thesis": "시안 공장을 포함한 중국 내 생산 시설은 여전히 중요한 비중을 차지하고 있으며, 향후 미국 정부의 장비 반입 허가 및 수출 통제 정책 변화에 따라 운영 전략을 재검토해야 할 시점입니다."
+    },
     {
       "url": "https://blog.naver.com/bambooinvesting/224525681424",
       "blog_id": "bambooinvesting",
@@ -6618,6 +7034,585 @@
         "신규 팹 증설(ID1, Tongluo 등)은 단계적으로 이루어져 즉각적인 Bit 공급 증가로 이어지지 않고, 높은 CapEx가 요구된다."
       ],
       "stock_thesis": "Micron은 UBS 컨퍼런스에서 2027·2028년 메모리 수급이 2026년보다 더 타이트할 것이라고 밝혔고, 5년 이상 장기 SCA(Take-or-Pay, Floor Price 포함)로 수요가 Lock-in되고 있다고 설명했다. HBM Trade Ratio 상승과 신규 팹의 점진적 Ramp로 대규모 CapEx에도 DRAM Bit Supply Growth는 Low 20% 수준에 그친다. Custom HBM4E·Vertical HBM과 AI Memory Hierarchy 확장으로 메모리가 Commodity에서 전략 부품으로 이동하며, 과거보다 높은 마진과 긴 공급 가시성이 구조적으로 가능하다는 것이 핵심 메시지다. 본문에 명시적 투자의견·목표가는 없으며, 매수 stance는 긍정적 논조에 근거한 분류다."
+    },
+    {
+      "url": "https://blog.naver.com/dhgusdnd44/224495896341",
+      "blog_id": "dhgusdnd44",
+      "blog_name": "happy",
+      "stock_name": "메타",
+      "market": "US",
+      "ticker": "META",
+      "action": "WATCH",
+      "blogger_stance": "관망",
+      "published_date": "2026-11-28",
+      "analyzed_date": "2026-12-21",
+      "is_backfill": true,
+      "title": "시장은 AI를 잘못 평가하고 있다 - 1부",
+      "metrics": {
+        "market": "US",
+        "official_name": "Meta Platforms, Inc.",
+        "currency": "USD",
+        "as_of_date": "2026-12-21",
+        "close": 722.49,
+        "market_cap_display": "$1,871.27B",
+        "avg_trading_val_20d": 10005.68,
+        "avg_trading_val_unit": "M USD",
+        "returns_pct": {
+          "5d": 9.61,
+          "20d": 28.92
+        },
+        "price_anchors": {
+          "ma5": 694.88,
+          "ma20": 651.65,
+          "ma60": 662.28,
+          "ma120": 640.3,
+          "vwap_20d": 652.74,
+          "vwap_60d": 661.32,
+          "vwap_20d_gap_pct": 10.69,
+          "low_20d": 567.32,
+          "high_20d": 735.88,
+          "low_60d": 558.25,
+          "high_60d": 770.68,
+          "high_52w": 779.22,
+          "low_52w": 518.97,
+          "pos_52w_pct": 78.2
+        },
+        "volatility_volume": {
+          "atr14": 25.91,
+          "atr14_pct": 3.59,
+          "rvol_20d": 0.92,
+          "obv_20d_trend": "상승(매집)"
+        },
+        "supply_demand": {
+          "held_pct_institutions": 78.8,
+          "short_pct_of_float": 2.68,
+          "short_ratio_days": 3.41
+        },
+        "fundamentals_and_filings": {
+          "trailing_pe": 24.64781,
+          "forward_pe": 20.587578,
+          "pbr": 6.869293,
+          "revenue_growth_pct": 26.1,
+          "operating_margins_pct": 37.8,
+          "free_cash_flow_musd": 16848.5
+        }
+      },
+      "strategy": {
+        "action": "WATCH",
+        "conviction_score": 4,
+        "one_line_verdict": "CDS 공포론은 근거가 빈약하지만 20일 +28.92% 급등 뒤 추격은 손익비가 안 나오니, META는 665~682달러 눌림에서만 받는다.",
+        "fact_and_risk_audit": {
+          "thesis_validity": "'CDS 60% 상승'은 기준 시점·만기·절대 bp·비교군이 없고 제공 데이터로도 확인되지 않으며, 상승률만으로는 'BBB- 수준' 추정을 검증할 수 없다. CDS 내재등급은 AI 투자용 차입에 대한 헤지 수요와 수급에도 크게 흔들리므로 공식 등급(제 지식 기준 AA-/Aa3, 현재 값 확인 필요)의 하향 신호로 단정하면 과장이다. 다만 AI 설비투자에 따른 현금흐름 압박이라는 문제의식은 유효한데, 블로거는 FCF·레버리지·만기구조 같은 핵심 근거를 제시하지 않았다.",
+          "fundamental_and_filing_check": "TTM PER 24.65배, 선행 PER 20.59배, PBR 6.87배, 매출성장률 26.1%, 영업이익률 37.8%로 손익 지표는 견조해 이 수치만으로 BBB-급 신용 훼손을 뒷받침하기 어렵다. 반면 FCF 168.49억달러는 시총 1조 8,712.7억달러 대비 수익률 약 0.90%(P/FCF 약 111배)로 매우 얇고, 이것이 실질적인 밸류에이션 약점이다. 부채·현금·이자보상배율·설비투자 데이터와 최근 6개월 공시는 제공되지 않았다. 미국 종목이라 DART가 아닌 SEC 공시(10-Q, 8-K, 424B, Form 4)가 대상이며, 회사채 발행·SPV 등 부외 조달·내부자 매도는 미점검 상태라 오버행이나 신용 리스크가 없다고 판단할 수 없다.",
+          "front_running_risk": "HIGH - 5일 +9.61%, 20일 +28.92%에 20일 VWAP 대비 +10.69%, MA20 대비 약 2.7 ATR 위라 단기 호재와 반등 기대가 상당 부분 가격에 들어갔다. CDS 우려는 최근 주가에 뚜렷한 할인으로 나타나지 않아, 신용 이슈가 다시 부각되면 되돌림 빌미가 될 수 있다."
+        },
+        "volume_supply_verdict": {
+          "edge": "NEUTRAL",
+          "analysis": "OBV 20일 상승(매집)과 MA5·20·60·120 상회는 우호적이나, RVOL 0.92로 현재 거래량은 평균 이하라 추가 돌파 동력은 확인되지 않는다. VWAP 괴리 +10.69%는 신규 진입자에게 불리하고, 20일 고점 735.88과 60일 고점 770.68이 위 저항이다. 공매도 비율 2.68%, 커버 3.41일로 숏스퀴즈 연료는 제한적이며, 기관보유 78.8%는 수준값일 뿐 최근 순매수 증거가 아니다. 20일 평균 거래대금 약 100억달러로 유동성 제약은 낮다."
+        },
+        "trade_plan": {
+          "timing_strategy": "현재가 722.49 추격 금지. 665.00~682.00 눌림(MA60 662.28·VWAP60 661.32 바로 위)에서 거래량 감소 후 일봉 종가 지지와 반등을 확인하고 분할 진입한다. 갭하락으로 구간을 관통하면 매수를 보류한다. 데이터는 12월 21일 종가 기준이므로 주문 전 현재가를 재확인하고, 연말 얇은 호가와 다음 실적발표(통상 1월 말, 일자 확인 필요) 전 비중 축소를 고려한다. 눌림 없이 오르면 놓치는 것으로 한다.",
+          "entry_zone_low": 665.0,
+          "entry_zone_high": 682.0,
+          "reference_entry": 673.0,
+          "stop_loss": 638.0,
+          "stop_loss_basis": "MA20 651.65·VWAP20 652.74 지지대와 MA120 640.30을 모두 하회하는 가격. 기준 진입가 대비 35.00달러(약 1.35 ATR14)이며, 진입구간 하단에서도 27.00달러로 1.0 ATR(25.91) 이상이다.",
+          "target_1": 770.68,
+          "target_2": 805.13,
+          "target_basis": "1차는 60일 고점 770.68로 기준가 대비 손익비 약 2.79, 진입구간 상단에서도 약 2.02다. 2차는 52주 고점 779.22에 1 ATR을 더한 확장 목표로, 779.22 돌파가 확인될 때만 유효하다. 참고로 현재가 진입 시 손절 638.00 기준 1차 손익비는 약 0.57에 불과하다.",
+          "invalidation_conditions": [
+            "일봉 종가가 638.00 아래로 마감하면 전략 폐기",
+            "SEC 공시나 신용평가사에서 등급 하향·부정적 전망, 대규모 추가 차입, FCF 적자 전환 가이던스가 확인되거나 CDS 확대가 동종 빅테크 대비 뚜렷하게 심화되면 진입 취소"
+          ]
+        },
+        "python_quant_check": {
+          "risk_pct": 5.2,
+          "reward_1_pct": 14.51,
+          "rr_1": 2.79,
+          "rr_2": 3.77,
+          "hard_warnings": [
+            "[과열경고] 최근 20거래일 +28.92% 급등 상태"
+          ]
+        }
+      },
+      "tracking": {
+        "ret_5d": null,
+        "ret_10d": null,
+        "ret_20d": null,
+        "ret_60d": null,
+        "mfe_20d": null,
+        "mae_20d": null,
+        "outcome_20d": null
+      },
+      "post_summary": "글쓴이는 현재 AI 산업의 투자 열풍이 과거 금융 위기 당시의 신용 위험 과소평가와 유사한 구조적 문제를 안고 있으며, CDS(신용 디폴트 스왑) 시장의 움직임을 통해 현재 AI 관련 기업들의 실제 신용 위험이 시장 평가보다 훨씬 낮게 반영되고 있음을 지적하고 있습니다.",
+      "post_key_points": [
+        "2008년 금융 위기 당시 서브프라임 모기지 시장의 신용 위험 과소평가가 현재 AI 산업의 투자 구조와 유사한 문제점을 보이고 있습니다.",
+        "CDS 시장의 프리미엄 급등은 데이터센터 임대인/임차인 등 AI 관련 기업들의 실제 부도 확률이 시장 평가보다 훨씬 높음을 시사합니다.",
+        "현재 거래되는 CDS 프리미엄을 역산했을 때, 일부 기업들의 실제 신용 등급은 공식 평가보다 4~7단계 이상 낮은 수준으로 거래되고 있습니다."
+      ],
+      "stock_thesis": "메타의 CDS 프리미엄은 60% 상승했으며, 이는 시장에서 추정한 신용 등급이 BBB- 수준임을 보여줍니다. 이는 공식 등급보다 낮은 수준일 수 있습니다."
+    },
+    {
+      "url": "https://blog.naver.com/dhgusdnd44/224495896341",
+      "blog_id": "dhgusdnd44",
+      "blog_name": "happy",
+      "stock_name": "코어위브",
+      "market": "US",
+      "ticker": "CRWV",
+      "action": "WATCH",
+      "blogger_stance": "관망",
+      "published_date": "2026-11-28",
+      "analyzed_date": "2026-12-21",
+      "is_backfill": true,
+      "title": "시장은 AI를 잘못 평가하고 있다 - 1부",
+      "metrics": {
+        "market": "US",
+        "official_name": "CoreWeave, Inc.",
+        "currency": "USD",
+        "as_of_date": "2026-12-21",
+        "close": 54.86,
+        "market_cap_display": "$29.43B",
+        "avg_trading_val_20d": 2748.33,
+        "avg_trading_val_unit": "M USD",
+        "returns_pct": {
+          "5d": 38.71,
+          "20d": 38.85
+        },
+        "price_anchors": {
+          "ma5": 50.08,
+          "ma20": 47.15,
+          "ma60": 58.29,
+          "ma120": 71.82,
+          "vwap_20d": 47.13,
+          "vwap_60d": 55.34,
+          "vwap_20d_gap_pct": 16.41,
+          "low_20d": 37.4,
+          "high_20d": 57.99,
+          "low_60d": 37.4,
+          "high_60d": 93.21,
+          "high_52w": 138.25,
+          "low_52w": 37.4,
+          "pos_52w_pct": 17.3
+        },
+        "volatility_volume": {
+          "atr14": 4.56,
+          "atr14_pct": 8.31,
+          "rvol_20d": 0.62,
+          "obv_20d_trend": "상승(매집)"
+        },
+        "supply_demand": {
+          "held_pct_institutions": 74.4,
+          "short_pct_of_float": 30.63,
+          "short_ratio_days": 1.35
+        },
+        "fundamentals_and_filings": {
+          "trailing_pe": null,
+          "forward_pe": -32.200237,
+          "pbr": 7.19477,
+          "revenue_growth_pct": 168.2,
+          "operating_margins_pct": -0.5,
+          "free_cash_flow_musd": -19649.4
+        }
+      },
+      "strategy": {
+        "action": "WATCH",
+        "conviction_score": 3,
+        "one_line_verdict": "부도확률 70%는 가정을 뺀 숫자고 재무 부담은 진짜라서, 5일간 38.71% 튄 54.86달러는 추격하지 말고 47달러대 눌림만 기다린다.",
+        "fact_and_risk_audit": {
+          "thesis_validity": "1,453bp에서 70.2%가 나오려면 회수율 40%, 만기 5년의 누적 위험중립 부도확률로 계산해야 하며(1년 환산 약 21.5%, 회수율 20% 가정 시 5년 약 59.7%), 실제 부도확률과는 다릅니다. CCC-도 시장 스프레드를 환산한 등급으로 봐야 하고 신용평가사의 공식 등급으로 읽으면 안 됩니다(제 지식상 공식 등급은 이보다 높았으나 최신 등급은 확인 필요). CDS 1,453bp 자체는 제공 데이터에 없어 검증하지 못했고, 11월 28일 게시 시점의 값이라 현재 수준도 알 수 없습니다.",
+          "fundamental_and_filing_check": "TTM PER은 산출되지 않고 선행 PER -32.20(적자 예상), PBR 7.19, 매출 성장률 168.2%, 영업이익률 -0.5%입니다. FCF는 -196.49억 달러로 시가총액 294.3억 달러의 약 67%, PBR로 역산한 자본(약 41억 달러)의 약 4.8배여서 외부 자금조달 의존이 핵심 리스크이며, 부도확률 수치가 과장돼 읽히더라도 신용 우려 자체는 가볍게 볼 수 없습니다. 미국 기업이라 DART 대상이 아니고 최근 6개월 SEC 공시(8-K, 10-Q, S-3, 424B, Form 4)가 제공되지 않아 전환사채, 증자, 내부자 매도 오버행과 부채 만기 구조는 미확인입니다.",
+          "front_running_risk": "HIGH. 5일 수익률 38.71%가 20일 수익률 38.85%와 거의 같아 상승이 최근 5일에 집중됐고, 20일 VWAP 대비 16.41% 높아 단기 반등분을 추격하는 위험이 큽니다. CDS 우려는 공개된 재료라 상당 부분 알려졌다고 보지만, 게시일 주가와 CDS 추이가 없어 선반영 정도를 직접 측정할 수는 없습니다."
+        },
+        "volume_supply_verdict": {
+          "edge": "UNFAVORABLE",
+          "analysis": "OBV 20일 추세는 상승이지만 RVOL이 0.62로 현재 거래 강도가 평균을 크게 밑돌아 추가 돌파를 확인해주지 못합니다. 종가는 MA5 50.08, MA20 47.15, 20일 VWAP 47.13 위에 있으나 20일 고점 57.99, MA60 58.29, 60일 VWAP 55.34가 바로 위 저항이고 MA120은 71.82입니다. 공매도 비율 30.63%는 숏커버 연료이자 강한 하락 베팅이며, 커버 일수 1.35일로는 장기 스퀴즈를 기대하기 어렵습니다(전환사채 헤지 물량이 섞였을 가능성은 확인 필요). 기관 보유 74.4%는 보유 수준일 뿐 최근 순매수의 증거가 아닙니다."
+        },
+        "trade_plan": {
+          "timing_strategy": "현재가 54.86달러 진입은 금지합니다. 지금 사서 1 ATR 손절(50.30)과 1차 목표 58.00을 적용하면 손익비가 약 0.69에 불과합니다. 47.10~48.10달러 눌림에서 일봉 지지를 확인한 뒤 분할 매수하되 평균 단가는 47.60달러 이하로 제한합니다. ATR이 주가의 8.31%이므로 포지션은 평소보다 줄이고, 갭 하락으로 손절가를 건너뛸 위험을 수량에 반영합니다. 기준일이 12월 21일이므로 주문 전에 현재가를 다시 확인합니다.",
+          "entry_zone_low": 47.1,
+          "entry_zone_high": 48.1,
+          "reference_entry": 47.6,
+          "stop_loss": 42.5,
+          "stop_loss_basis": "기준 진입가에서 5.10달러(약 1.12 ATR14) 아래이며, 진입 구간 하단에서도 1 ATR 이상입니다. MA20 47.15와 20일 VWAP 47.13 지지가 명확히 깨진 것으로 보는 선입니다.",
+          "target_1": 58.0,
+          "target_2": 71.8,
+          "target_basis": "1차는 20일 고점 57.99와 MA60 58.29가 겹치는 저항대로, 기준 진입가 대비 손익비 약 2.04입니다(구간 상단 48.10 체결 시 약 1.77이라 평균 단가 관리가 필요). 2차는 MA120 71.82 부근이며 손익비 약 4.75로, 58.29를 거래량을 동반해 돌파할 때만 유효합니다.",
+          "invalidation_conditions": [
+            "진입 전이나 후에 일봉 종가가 42.50달러를 밑돌면 전략을 폐기합니다(다음 지지 참고선은 저점 37.40).",
+            "신규 증자·전환사채 발행, 신용등급 하향, 차입 조건 악화, CDS의 1,453bp 이상 추가 확대 중 하나가 확인되면 눌림이 와도 매수하지 않습니다."
+          ]
+        },
+        "python_quant_check": {
+          "risk_pct": 10.71,
+          "reward_1_pct": 21.85,
+          "rr_1": 2.04,
+          "rr_2": 4.75,
+          "hard_warnings": [
+            "[과열경고] 최근 20거래일 +38.85% 급등 상태"
+          ]
+        }
+      },
+      "tracking": {
+        "ret_5d": null,
+        "ret_10d": null,
+        "ret_20d": null,
+        "ret_60d": null,
+        "mfe_20d": null,
+        "mae_20d": null,
+        "outcome_20d": null
+      },
+      "post_summary": "글쓴이는 현재 AI 산업의 투자 열풍이 과거 금융 위기 당시의 신용 위험 과소평가와 유사한 구조적 문제를 안고 있으며, CDS(신용 디폴트 스왑) 시장의 움직임을 통해 현재 AI 관련 기업들의 실제 신용 위험이 시장 평가보다 훨씬 낮게 반영되고 있음을 지적하고 있습니다.",
+      "post_key_points": [
+        "2008년 금융 위기 당시 서브프라임 모기지 시장의 신용 위험 과소평가가 현재 AI 산업의 투자 구조와 유사한 문제점을 보이고 있습니다.",
+        "CDS 시장의 프리미엄 급등은 데이터센터 임대인/임차인 등 AI 관련 기업들의 실제 부도 확률이 시장 평가보다 훨씬 높음을 시사합니다.",
+        "현재 거래되는 CDS 프리미엄을 역산했을 때, 일부 기업들의 실제 신용 등급은 공식 평가보다 4~7단계 이상 낮은 수준으로 거래되고 있습니다."
+      ],
+      "stock_thesis": "코어위브의 CDS 프리미엄은 1,453bp에 달하며, 이는 약 70.2%에 달하는 매우 높은 부도 확률을 시사합니다. 이는 CCC- 등급에 해당합니다."
+    },
+    {
+      "url": "https://blog.naver.com/dhgusdnd44/224495896341",
+      "blog_id": "dhgusdnd44",
+      "blog_name": "happy",
+      "stock_name": "구글",
+      "market": "US",
+      "ticker": "GOOGL",
+      "action": "WATCH",
+      "blogger_stance": "관망",
+      "published_date": "2026-11-28",
+      "analyzed_date": "2026-12-21",
+      "is_backfill": true,
+      "title": "시장은 AI를 잘못 평가하고 있다 - 1부",
+      "metrics": {
+        "market": "US",
+        "official_name": "Alphabet Inc.",
+        "currency": "USD",
+        "as_of_date": "2026-12-21",
+        "close": 290.16,
+        "market_cap_display": "$3,564.28B",
+        "avg_trading_val_20d": 10533.62,
+        "avg_trading_val_unit": "M USD",
+        "returns_pct": {
+          "5d": 8.84,
+          "20d": 9.46
+        },
+        "price_anchors": {
+          "ma5": 276.23,
+          "ma20": 280.72,
+          "ma60": 304.26,
+          "ma120": 325.44,
+          "vwap_20d": 280.87,
+          "vwap_60d": 298.33,
+          "vwap_20d_gap_pct": 3.31,
+          "low_20d": 259.0,
+          "high_20d": 301.45,
+          "low_60d": 259.0,
+          "high_60d": 359.12,
+          "high_52w": 407.79,
+          "low_52w": 259.0,
+          "pos_52w_pct": 20.9
+        },
+        "volatility_volume": {
+          "atr14": 9.02,
+          "atr14_pct": 3.11,
+          "rvol_20d": 1.01,
+          "obv_20d_trend": "상승(매집)"
+        },
+        "supply_demand": {
+          "held_pct_institutions": 80.9,
+          "short_pct_of_float": 1.49,
+          "short_ratio_days": 2.13
+        },
+        "fundamentals_and_filings": {
+          "trailing_pe": 15.155255,
+          "forward_pe": 18.745165,
+          "pbr": 5.4043174,
+          "revenue_growth_pct": 24.7,
+          "operating_margins_pct": 33.3,
+          "free_cash_flow_musd": -1162.5
+        }
+      },
+      "strategy": {
+        "action": "WATCH",
+        "conviction_score": 4,
+        "one_line_verdict": "5일 만에 8.84% 튄 자리는 추격하지 말고, 20일선·VWAP(280.7~280.9) 부근 눌림이 올 때만 받는다.",
+        "fact_and_risk_audit": {
+          "thesis_validity": "'AI 생태계의 중요 기업'이라는 말과 CDS로 신용위험 인식을 읽자는 제안만으로는 매수·매도 근거가 되지 않으며, 수치·촉매·리스크 제시가 없습니다. CDS 스프레드 수준이나 변화 데이터도 없어 핵심 논지는 검증할 수 없고, 1부 글이라 결론이 미완일 수 있습니다. CDS 확대는 채권 발행 증가에 따른 헤지 수요로도 생길 수 있어 곧바로 주가 약세 신호로 볼 수 없습니다.",
+          "fundamental_and_filing_check": "매출 성장률 24.7%, 영업이익률 33.3%는 견조하지만 FCF는 -11.63억 달러로 적자입니다(산정 기간이 명시되지 않아 TTM 여부 확인 필요). Trailing PER 15.16배보다 Forward PER 18.75배가 높아 내재 EPS가 약 19.15달러에서 15.48달러로 약 19% 줄어드는 구조입니다. 일회성 이익이 TTM에 섞였을 가능성이 있어 15배를 저평가 근거로 쓰면 안 됩니다. PBR은 5.40배입니다. 미국 종목이라 DART 대상이 아니며, 제공 데이터에는 최근 6개월 SEC 공시가 없어 오버행은 미검증입니다. 배경지식상 2026년 6월 ATM을 포함한 800억 달러대 지분 조달 계획이 발표된 것으로 알고 있으므로, 잔여 발행 물량과 회사채 발행 내역을 SEC 원문(8-K, 10-Q)에서 확인해야 합니다.",
+          "front_running_risk": "MEDIUM: 5일 +8.84%, 20일 +9.46%로 단기 반등분이 상당히 반영됐습니다. 다만 52주 범위의 20.9% 위치이고 60일선(304.26)과 120일선(325.44) 아래여서 중기 과열로 보기는 어렵습니다."
+        },
+        "volume_supply_verdict": {
+          "edge": "NEUTRAL",
+          "analysis": "OBV 상승(매집)과 20일 VWAP(280.87) 상회는 긍정적입니다. 그러나 RVOL 1.01은 평균 수준이라 돌파를 확인해 주는 거래량이 아닙니다. 현재가의 VWAP 괴리율은 +3.31%이며, 60일 VWAP(298.33), 20일 고점(301.45), 60일선(304.26)이 겹친 매물대가 바로 위에 있습니다. 기관 보유 80.9%, 유통주식 대비 공매도 1.49%(2.13일)로 수급은 안정적이지만 숏커버 상승 여력은 작습니다."
+        },
+        "trade_plan": {
+          "timing_strategy": "현재가 290.16 추격은 금지합니다. 손절을 1 ATR(281.14)로 좁게 잡아도 1차 목표까지 손익비가 약 1.56에 그칩니다. 279.10~281.40 눌림에서 거래량 감소와 지지 확인(양봉 마감 또는 전일 고가 회복) 후 분할 진입하고, 진입가는 281.40을 넘기지 않습니다. 시세는 2026-12-21 기준이므로 주문 전 갱신하고, 연말 저유동성 구간에는 비중을 줄입니다.",
+          "entry_zone_low": 279.1,
+          "entry_zone_high": 281.4,
+          "reference_entry": 280.5,
+          "stop_loss": 270.0,
+          "stop_loss_basis": "기준 진입가 대비 10.50달러(약 1.16 ATR14) 아래이며, 20일선·20일 VWAP 지지가 무너졌다고 판단하는 선입니다. 진입 구간 하단에서도 1 ATR(9.02) 이상의 여유가 있습니다.",
+          "target_1": 304.26,
+          "target_2": 325.44,
+          "target_basis": "1차는 60일선(304.26)으로 기준 진입가 대비 손익비 약 2.26, 진입 상단에서도 약 2.01입니다. 2차는 120일선(325.44)으로 손익비 약 4.28이며, 1차 목표에서 일부 익절한 뒤 잔량에 적용합니다.",
+          "invalidation_conditions": [
+            "진입 전이든 후든 일봉 종가가 270.00 아래로 마감하면 전략을 폐기하고 20일 저점 259.00 재시험 가능성을 다시 평가",
+            "SEC 공시나 실적 발표에서 추가 대규모 지분 조달, FCF 적자 확대, CAPEX 부담 급증이 확인되면 폐기(미체결 주문은 4분기 실적 발표 전에 취소 후 재검토)"
+          ]
+        },
+        "python_quant_check": {
+          "risk_pct": 3.74,
+          "reward_1_pct": 8.47,
+          "rr_1": 2.26,
+          "rr_2": 4.28,
+          "hard_warnings": []
+        }
+      },
+      "tracking": {
+        "ret_5d": null,
+        "ret_10d": null,
+        "ret_20d": null,
+        "ret_60d": null,
+        "mfe_20d": null,
+        "mae_20d": null,
+        "outcome_20d": null
+      },
+      "post_summary": "글쓴이는 현재 AI 산업의 투자 열풍이 과거 금융 위기 당시의 신용 위험 과소평가와 유사한 구조적 문제를 안고 있으며, CDS(신용 디폴트 스왑) 시장의 움직임을 통해 현재 AI 관련 기업들의 실제 신용 위험이 시장 평가보다 훨씬 낮게 반영되고 있음을 지적하고 있습니다.",
+      "post_key_points": [
+        "2008년 금융 위기 당시 서브프라임 모기지 시장의 신용 위험 과소평가가 현재 AI 산업의 투자 구조와 유사한 문제점을 보이고 있습니다.",
+        "CDS 시장의 프리미엄 급등은 데이터센터 임대인/임차인 등 AI 관련 기업들의 실제 부도 확률이 시장 평가보다 훨씬 높음을 시사합니다.",
+        "현재 거래되는 CDS 프리미엄을 역산했을 때, 일부 기업들의 실제 신용 등급은 공식 평가보다 4~7단계 이상 낮은 수준으로 거래되고 있습니다."
+      ],
+      "stock_thesis": "구글은 AI 생태계에서 중요한 역할을 하고 있으나, CDS 시장의 움직임을 통해 전반적인 신용 위험에 대한 시장의 시각을 읽어낼 필요가 있습니다."
+    },
+    {
+      "url": "https://blog.naver.com/dhgusdnd44/224495896341",
+      "blog_id": "dhgusdnd44",
+      "blog_name": "happy",
+      "stock_name": "엔비디아",
+      "market": "US",
+      "ticker": "NVDA",
+      "action": "WATCH",
+      "blogger_stance": "관망",
+      "published_date": "2026-11-28",
+      "analyzed_date": "2026-12-21",
+      "is_backfill": true,
+      "title": "시장은 AI를 잘못 평가하고 있다 - 1부",
+      "metrics": {
+        "market": "US",
+        "official_name": "NVIDIA Corporation",
+        "currency": "USD",
+        "as_of_date": "2026-12-21",
+        "close": 141.44,
+        "market_cap_display": "$3,238.32B",
+        "avg_trading_val_20d": 44571.59,
+        "avg_trading_val_unit": "M USD",
+        "returns_pct": {
+          "5d": 14.42,
+          "20d": 12.85
+        },
+        "price_anchors": {
+          "ma5": 132.59,
+          "ma20": 140.11,
+          "ma60": 182.15,
+          "ma120": 197.81,
+          "vwap_20d": 141.56,
+          "vwap_60d": 164.92,
+          "vwap_20d_gap_pct": -0.09,
+          "low_20d": 118.25,
+          "high_20d": 171.23,
+          "low_60d": 118.25,
+          "high_60d": 242.98,
+          "high_52w": 242.98,
+          "low_52w": 118.25,
+          "pos_52w_pct": 18.6
+        },
+        "volatility_volume": {
+          "atr14": 7.67,
+          "atr14_pct": 5.42,
+          "rvol_20d": 0.76,
+          "obv_20d_trend": "하락(분산)"
+        },
+        "supply_demand": {
+          "held_pct_institutions": 71.9,
+          "short_pct_of_float": 1.44,
+          "short_ratio_days": 0.95
+        },
+        "fundamentals_and_filings": {
+          "trailing_pe": 15.1948185,
+          "forward_pe": 8.117344,
+          "pbr": 12.1756,
+          "revenue_growth_pct": 103.2,
+          "operating_margins_pct": 66.1,
+          "free_cash_flow_musd": 77337.6
+        }
+      },
+      "strategy": {
+        "action": "WATCH",
+        "conviction_score": 4,
+        "one_line_verdict": "'CDS 130%'는 단위부터 틀린 재료라 버리고, 거래량 없는 5일 +14% 반등은 추격하지 말고 130~134달러 눌림 지지를 확인한 뒤에만 들어간다.",
+        "fact_and_risk_audit": {
+          "thesis_validity": "CDS 프리미엄은 통상 bp로 호가하며, 문자 그대로 130%(13,000bp)라면 부도 임박 수준이라 제공 데이터의 영업이익률 66.1%, FCF 773억 달러와 정면으로 배치됩니다. 130bp라 해도 회수율 40% 가정 시 5년 누적 내재부도확률은 약 10%로 경계할 신호일 뿐이고, '130% 상승'이라면 기준 스프레드와 기간이 필요한데 블로그 주장에는 둘 다 없습니다. CDS 원자료와 등급 상향 사실은 제공 데이터로 검증되지 않았고, CDS는 헤지 수요와 유동성에도 움직이므로 그것만으로 주가 방향을 판단할 수 없습니다.",
+          "fundamental_and_filing_check": "TTM PER 15.19배, 선행 PER 8.12배, PBR 12.18배, 매출성장률 103.2%, 영업이익률 66.1%로 이익 대비 밸류는 낮습니다. 다만 선행 PER은 주당이익이 약 9.31달러에서 17.42달러로 약 87% 늘어난다는 가정이라, 추정치가 하향되면 저평가 논리가 약해집니다. 시가총액과 PER로 역산한 순이익은 약 2,130억 달러인데 FCF는 773억 달러로 전환율이 약 36%, FCF 수익률이 약 2.4%에 그칩니다. 산출 기간과 정의 차이를 먼저 확인하고, 매출채권·재고·지분투자·공급약정을 점검해야 합니다(블로거 누락 리스크). 미국 종목이라 DART 대상이 아니며, 최근 6개월 SEC 공시(증자·회사채 발행·내부자 매도)는 데이터에 없어 오버행은 '없음'이 아니라 '미확인'입니다.",
+          "front_running_risk": "MEDIUM: 52주 고점 대비 약 42% 낮아 악재가 상당 부분 반영됐을 수 있습니다. 반면 5일 +14.42%, 20일 +12.85%로 단기 반등분은 이미 가격에 들어갔고, 52주 저점 118.25달러 대비로는 약 20% 올라 추격 시 되돌림 부담이 있습니다."
+        },
+        "volume_supply_verdict": {
+          "edge": "UNFAVORABLE",
+          "analysis": "종가 141.44달러는 20일 VWAP 141.56달러(괴리 -0.09%), 20일선 140.11달러 부근이라 방향 우위가 확인되지 않은 자리입니다. RVOL 0.76에 OBV가 하락(분산)이어서 반등에 매수 거래량이 따라붙지 않았습니다. 60일선 182.15, 120일선 197.81, 60일 VWAP 164.92달러가 모두 위에 있어 중기 추세는 하락이고 매물 부담이 큽니다. 공매도 비율 1.44%, 숏커버 일수 0.95일이라 숏스퀴즈 동력은 기대하기 어렵습니다. 기관보유 71.9%는 증감 데이터가 없어 매집 근거로 쓸 수 없습니다."
+        },
+        "trade_plan": {
+          "timing_strategy": "현재가 추격 금지. 5일선(132.59달러) 부근인 130.00~134.00달러까지 거래량이 줄며 눌린 뒤, 일봉 종가가 다시 올라서고 OBV 하락이 멈추는 것을 확인해 분할 진입합니다. 눌림 없이 오르면 RVOL 1.2 이상을 동반한 150달러 위 종가 안착 후 손익비를 새로 계산합니다. 데이터 기준일이 2026-12-21이므로 주문 전 현재가를 재확인하고, 연말 저유동성을 감안해 비중을 줄입니다.",
+          "entry_zone_low": 130.0,
+          "entry_zone_high": 134.0,
+          "reference_entry": 132.5,
+          "stop_loss": 123.3,
+          "stop_loss_basis": "기준 진입가에서 1.2 ATR14(ATR 7.67달러, 약 9.20달러) 아래입니다. 휩소 여유를 둔 손절선이며, 이탈하면 52주 저점 118.25달러 재시험 가능성을 열어둡니다. 진입 상단 134.00달러 체결 시에도 1차 손익비는 약 2.9입니다.",
+          "target_1": 164.92,
+          "target_2": 171.23,
+          "target_basis": "1차는 60일 VWAP(매물 저항, 기준 진입가 대비 손익비 약 3.5), 2차는 20일 고점(손익비 약 4.2)입니다. 중간의 140~142달러(20일선·VWAP) 돌파에 실패하면 목표 도달 가능성이 낮아지므로 비중 축소를 검토합니다.",
+          "invalidation_conditions": [
+            "일봉 종가가 123.30달러를 이탈하면 전략 폐기(진입 전 이탈 포함)",
+            "실적 가이던스·이익 추정치의 유의미한 하향, 또는 신뢰할 수 있는 원자료로 CDS 스프레드 급확대가 확인되는 경우"
+          ]
+        },
+        "python_quant_check": {
+          "risk_pct": 6.94,
+          "reward_1_pct": 24.47,
+          "rr_1": 3.53,
+          "rr_2": 4.21,
+          "hard_warnings": []
+        }
+      },
+      "tracking": {
+        "ret_5d": null,
+        "ret_10d": null,
+        "ret_20d": null,
+        "ret_60d": null,
+        "mfe_20d": null,
+        "mae_20d": null,
+        "outcome_20d": null
+      },
+      "post_summary": "글쓴이는 현재 AI 산업의 투자 열풍이 과거 금융 위기 당시의 신용 위험 과소평가와 유사한 구조적 문제를 안고 있으며, CDS(신용 디폴트 스왑) 시장의 움직임을 통해 현재 AI 관련 기업들의 실제 신용 위험이 시장 평가보다 훨씬 낮게 반영되고 있음을 지적하고 있습니다.",
+      "post_key_points": [
+        "2008년 금융 위기 당시 서브프라임 모기지 시장의 신용 위험 과소평가가 현재 AI 산업의 투자 구조와 유사한 문제점을 보이고 있습니다.",
+        "CDS 시장의 프리미엄 급등은 데이터센터 임대인/임차인 등 AI 관련 기업들의 실제 부도 확률이 시장 평가보다 훨씬 높음을 시사합니다.",
+        "현재 거래되는 CDS 프리미엄을 역산했을 때, 일부 기업들의 실제 신용 등급은 공식 평가보다 4~7단계 이상 낮은 수준으로 거래되고 있습니다."
+      ],
+      "stock_thesis": "엔비디아의 CDS 프리미엄은 130%에 달하며, 이는 높은 신용 위험을 반영하고 있습니다. 공식 등급 상향 조정에도 불구하고 시장 거래되는 신용 위험은 낮게 평가되고 있습니다."
+    },
+    {
+      "url": "https://blog.naver.com/dhgusdnd44/224495896341",
+      "blog_id": "dhgusdnd44",
+      "blog_name": "happy",
+      "stock_name": "오라클",
+      "market": "US",
+      "ticker": "ORCL",
+      "action": "WATCH",
+      "blogger_stance": "관망",
+      "published_date": "2026-11-28",
+      "analyzed_date": "2026-12-21",
+      "is_backfill": true,
+      "title": "시장은 AI를 잘못 평가하고 있다 - 1부",
+      "metrics": {
+        "market": "US",
+        "official_name": "Oracle Corporation",
+        "currency": "USD",
+        "as_of_date": "2026-12-21",
+        "close": 120.98,
+        "market_cap_display": "$370.64B",
+        "avg_trading_val_20d": 4240.91,
+        "avg_trading_val_unit": "M USD",
+        "returns_pct": {
+          "5d": 22.7,
+          "20d": 19.56
+        },
+        "price_anchors": {
+          "ma5": 116.44,
+          "ma20": 106.62,
+          "ma60": 121.49,
+          "ma120": 131.12,
+          "vwap_20d": 106.53,
+          "vwap_60d": 120.68,
+          "vwap_20d_gap_pct": 13.57,
+          "low_20d": 92.27,
+          "high_20d": 126.0,
+          "low_60d": 92.27,
+          "high_60d": 148.48,
+          "high_52w": 248.46,
+          "low_52w": 92.27,
+          "pos_52w_pct": 18.4
+        },
+        "volatility_volume": {
+          "atr14": 6.42,
+          "atr14_pct": 5.3,
+          "rvol_20d": 0.68,
+          "obv_20d_trend": "상승(매집)"
+        },
+        "supply_demand": {
+          "held_pct_institutions": 44.2,
+          "short_pct_of_float": 2.6,
+          "short_ratio_days": 1.31
+        },
+        "fundamentals_and_filings": {
+          "trailing_pe": 20.63986,
+          "forward_pe": 10.862664,
+          "pbr": 4.858236,
+          "revenue_growth_pct": 37.6,
+          "operating_margins_pct": 35.3,
+          "free_cash_flow_musd": -53859.7
+        }
+      },
+      "strategy": {
+        "action": "WATCH",
+        "conviction_score": 4,
+        "one_line_verdict": "신용 경고는 무시할 수 없지만 5일 +22.7% 급반등을 RVOL 0.68로 쫓는 건 손익비가 안 나오니, 106.50~109.80달러 눌림까지 대기.",
+        "fact_and_risk_audit": {
+          "thesis_validity": "CDS 370bp는 제공 데이터로 확인할 수 없는 블로거 인용치이며, 회수율 40%를 가정하면 약 26.5%가 나오지만 이는 1년이 아닌 5년 누적 '위험중립' 부도확률입니다. 위험프리미엄이 섞인 이 값을 신용등급의 과거 실제 부도율에 대응시켜 B+로 부르는 것은 기준이 달라 과장 소지가 크고, '공식 등급보다 낮은 신용 위험'은 문맥상 '더 높은 위험(낮은 신용도)'의 오기로 보입니다. CDS 급등은 레버리지·현금소진 우려의 신호로는 유효하나, 그것만으로 주가 방향을 정할 수 없고 CDS의 시점·만기·추세도 빠져 있습니다.",
+          "fundamental_and_filing_check": "미국 종목이라 DART 대상이 아니며 SEC 공시 내역은 제공되지 않았습니다. TTM PER 20.6배, 선행 PER 10.9배(EPS 약 90% 증가를 전제해 낙관적), PBR 4.86배, 매출 성장률 37.6%, 영업이익률 35.3%로 손익은 견조합니다. 반면 FCF는 -538.6억달러로 시총 대비 약 -14.5%여서 외부조달 의존과 차환·희석 위험이 핵심이며, 블로거는 이 현금흐름 근거를 제시하지 않았습니다. 부채 만기, 이자보상배율, 수주잔고의 고객 집중도는 데이터가 없어 미검증입니다. 제공 데이터 밖의 배경지식으로는 2026년 2월 주식연계증권·ATM을 포함한 대규모 조달계획이 발표된 바 있으므로, 최근 6개월 8-K·10-Q·424B에서 잔여 발행한도와 추가 발행 여부를 반드시 확인해야 합니다.",
+          "front_running_risk": "MEDIUM. 52주 고점 248.46달러 대비 약 51% 낮아 신용 우려는 상당 부분 가격에 반영됐을 수 있습니다. 다만 저점 92.27달러에서 약 31% 반등했고 5일 수익률이 +22.7%라 단기 반등분을 뒤늦게 추격할 위험이 있습니다."
+        },
+        "volume_supply_verdict": {
+          "edge": "UNFAVORABLE",
+          "analysis": "20일 수익률 +19.56%에 20일 VWAP(106.53) 괴리가 +13.57%로, ATR 기준 약 2.25배 이격된 단기 과열 구간입니다. OBV는 상승(매집)이지만 RVOL 0.68이라 현재 거래 강도는 반등을 확인해 주지 못합니다. 종가 120.98은 60일 VWAP(120.68)·MA60(121.49) 부근이고 위로 20일 고점 126.00, MA120 131.12가 저항입니다. 공매도 비율 2.6%, 커버 일수 1.31일로 숏스퀴즈 동력은 제한적이며, 기관보유 44.2%는 수치만으로 매수·매도 방향을 판단할 수 없습니다."
+        },
+        "trade_plan": {
+          "timing_strategy": "현재가 추격은 금지합니다. 20일 VWAP·MA20 지지대인 106.50~109.80달러까지 거래량이 줄며 눌린 뒤, 일봉 종가가 지지를 지키고 반등할 때 분할 진입합니다. 신용 이벤트나 증자 뉴스로 급락해 이 구간에 온 경우는 진입하지 않습니다. 눌림 없이 MA120(131.12)을 RVOL 1.5 이상으로 종가 돌파하면 이 플랜은 접고 새로 산정합니다.",
+          "entry_zone_low": 106.5,
+          "entry_zone_high": 109.8,
+          "reference_entry": 108.5,
+          "stop_loss": 99.5,
+          "stop_loss_basis": "기준 진입가 대비 9.00달러(약 1.40 ATR14) 아래이며, 진입구간 하단에서도 7.00달러(약 1.09 ATR)의 여유가 있습니다. MA20·20일 VWAP 지지를 ATR 1배 이상 이탈하면 반등 추세 훼손으로 봅니다. 갭 하락 시 손실이 커질 수 있어 비중을 줄여야 합니다.",
+          "target_1": 130.5,
+          "target_2": 146.0,
+          "target_basis": "1차는 MA120(131.12) 직전으로 기준 진입가 대비 손익비 약 2.44(구간 상단 진입 시 약 2.01)입니다. 2차는 60일 고점(148.48) 직전으로 손익비 약 4.17입니다. 현재가 120.98에서 같은 손절선을 쓰면 1차 손익비는 약 0.44에 불과합니다.",
+          "invalidation_conditions": [
+            "일봉 종가가 99.50달러를 이탈하면 전략 폐기(20일 저점 92.27달러 재시험 가능성)",
+            "신용등급 하향, CDS의 370bp 대비 뚜렷한 추가 확대, 또는 대규모 신규 지분·전환증권 발행 공시가 나오면 진입 전이라도 폐기"
+          ]
+        },
+        "python_quant_check": {
+          "risk_pct": 8.29,
+          "reward_1_pct": 20.28,
+          "rr_1": 2.45,
+          "rr_2": 4.17,
+          "hard_warnings": []
+        }
+      },
+      "tracking": {
+        "ret_5d": null,
+        "ret_10d": null,
+        "ret_20d": null,
+        "ret_60d": null,
+        "mfe_20d": null,
+        "mae_20d": null,
+        "outcome_20d": null
+      },
+      "post_summary": "글쓴이는 현재 AI 산업의 투자 열풍이 과거 금융 위기 당시의 신용 위험 과소평가와 유사한 구조적 문제를 안고 있으며, CDS(신용 디폴트 스왑) 시장의 움직임을 통해 현재 AI 관련 기업들의 실제 신용 위험이 시장 평가보다 훨씬 낮게 반영되고 있음을 지적하고 있습니다.",
+      "post_key_points": [
+        "2008년 금융 위기 당시 서브프라임 모기지 시장의 신용 위험 과소평가가 현재 AI 산업의 투자 구조와 유사한 문제점을 보이고 있습니다.",
+        "CDS 시장의 프리미엄 급등은 데이터센터 임대인/임차인 등 AI 관련 기업들의 실제 부도 확률이 시장 평가보다 훨씬 높음을 시사합니다.",
+        "현재 거래되는 CDS 프리미엄을 역산했을 때, 일부 기업들의 실제 신용 등급은 공식 평가보다 4~7단계 이상 낮은 수준으로 거래되고 있습니다."
+      ],
+      "stock_thesis": "오라클의 CDS 프리미엄은 370bp에 달하며, 이는 약 26.6%의 부도 확률을 시사하며, 이는 일반적인 B+ 등급에 해당합니다. 공식 등급보다 훨씬 낮은 신용 위험으로 거래되고 있습니다."
     },
     {
       "url": "https://blog.naver.com/rnjs1016k/224493899402",
