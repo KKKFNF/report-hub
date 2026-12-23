@@ -2,10 +2,19 @@
   "request_id": "req_1798003157643_gnei",
   "mode": "onboard",
   "mode_label": "전체 온보딩 (30일+종목합병+1년치+시세)",
-  "status": "running",
+  "status": "error",
   "started_at": "2026-12-23 14:20:01 KST",
-  "finished_at": null,
-  "duration_sec": null,
-  "message": "맥미니에서 '전체 온보딩 (30일+종목합병+1년치+시세)' 실행 중입니다...",
-  "log_tail": []
+  "finished_at": "2026-12-23 14:29:06 KST",
+  "duration_sec": 545,
+  "message": "실행 중 오류 발생: 명령 실패 (exit=1): sync_1y_incremental.py",
+  "log_tail": [
+    "=== 1년치 증분 수집·분석 시작 (2026-12-23 14:28:50) ===",
+    "[1Y Step 1] 12개 블로그 최근 365일 목록 및 원문 스냅샷 수집 시작",
+    "Traceback (most recent call last):",
+    "File \"/Users/jd/blog_quant/sync_1y_incremental.py\", line 93, in <module>",
+    "File \"/Users/jd/blog_quant/sync_1y_incremental.py\", line 85, in run_full_onboard",
+    "File \"/Users/jd/blog_quant/sync_1y_incremental.py\", line 59, in run_incremental_1y",
+    "File \"/Users/jd/blog_quant/backfill_1y.py\", line 205, in step1_crawl_snapshots",
+    "sqlite3.OperationalError: unable to open database file"
+  ]
 }
