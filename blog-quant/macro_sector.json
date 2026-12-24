@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24 07:30:23 KST",
+  "generated_at": "2026-12-24 11:55:42 KST",
   "lookback_days": 45,
   "counts": {
     "themes": 7,
-    "total_insights": 91,
+    "total_insights": 83,
     "multi_blogger_themes": 6
   },
   "themes": [
@@ -11,7 +11,7 @@
       "theme_code": "AI_SEMI",
       "theme_name": "AI·반도체·클라우드 인프라",
       "icon": "🤖",
-      "post_count": 33,
+      "post_count": 32,
       "blogger_count": 9,
       "bloggers": [
         "bluewater",
@@ -28,26 +28,26 @@
       "stance_counts": {
         "긍정·기회": 1,
         "경계·부정": 4,
-        "중립·관망": 28
+        "중립·관망": 27
       },
       "consensus_grade": "MIXED",
       "consensus_label": "⚔️ 시각 혼재 (긍정 1 · 경계 4)",
       "top_tags": [
         "딥시크",
         "OpenAI",
-        "JYP",
-        "SM",
-        "YG",
-        "HYBE"
+        "나우라(NAURA)",
+        "AMEC(중웨이반도체)",
+        "xAI (일론 머스크 관련)",
+        "SpaceX (스타베이스 데이터센터)"
       ],
       "proxy": {
         "symbol": "SMH",
         "label": "SMH (반도체 ETF)",
         "as_of": "2026-12-23",
         "close": 451.68,
-        "ret_5d": 10.6,
-        "ret_20d": -1.6,
-        "ret_60d": -24.5
+        "ret_5d": 4.8,
+        "ret_20d": 6.1,
+        "ret_60d": -25.4
       },
       "posts": [
         {
@@ -244,23 +244,6 @@
           "summary": "앤트로픽과 오픈AI가 공동성명을 낸 이유. 내 은행앱은 괜찮을까? 관련 매크로·산업 분석 글",
           "key_points": [],
           "affected_sectors": [],
-          "source_method": "rule"
-        },
-        {
-          "url": "https://blog.naver.com/bambooinvesting/224507772115",
-          "blog_name": "모소밤부",
-          "published_date": "2026-12-07",
-          "title": "내가 만든 AI 리서치 팀 「모소밤부 파로스",
-          "sub_topic": "내가 만든 AI 리서치 팀 「모소밤부 파로스",
-          "stance": "중립·관망",
-          "summary": "본 글은 AI 기반 리서치 시스템 '모소밤부 파로스'를 활용하여 K팝 기획사 4사(하이브, JYP, SM, YG)의 사업 경쟁력을 심층 분석한 결과를 공유하며, 투자 판단의 방향성을 제시하고 있다.",
-          "key_points": [],
-          "affected_sectors": [
-            "JYP",
-            "SM",
-            "YG",
-            "HYBE"
-          ],
           "source_method": "rule"
         },
         {
@@ -469,7 +452,7 @@
       "theme_code": "MARKET_POLICY",
       "theme_name": "증시 시황·수급·시장정책",
       "icon": "📊",
-      "post_count": 15,
+      "post_count": 13,
       "blogger_count": 8,
       "bloggers": [
         "bluewater",
@@ -484,27 +467,26 @@
       "latest_date": "2026-12-19",
       "stance_counts": {
         "긍정·기회": 0,
-        "경계·부정": 1,
-        "중립·관망": 14
+        "경계·부정": 0,
+        "중립·관망": 13
       },
-      "consensus_grade": "CAUTIOUS",
-      "consensus_label": "⚠️ 경계·리스크 우세 (1/15건)",
+      "consensus_grade": "NEUTRAL",
+      "consensus_label": "🔎 중립·관찰 (13건)",
       "top_tags": [
-        "마이크론",
-        "SK하이닉스",
-        "삼성전자",
         "코스피",
         "국장 (코스피/코스닥)",
-        "코스피 선물 / 코스닥 선물"
+        "코스피 선물 / 코스닥 선물",
+        "코스피 선물",
+        "코스닥 선물"
       ],
       "proxy": {
         "symbol": "^KS11",
         "label": "KOSPI 지수",
-        "as_of": "2026-12-21",
-        "close": 5290.34,
-        "ret_5d": 3.1,
-        "ret_20d": 12.4,
-        "ret_60d": -24.6
+        "as_of": "2026-12-24",
+        "close": 5249.64,
+        "ret_5d": 1.9,
+        "ret_20d": 11.4,
+        "ret_60d": -23.6
       },
       "posts": [
         {
@@ -517,20 +499,6 @@
           "summary": "15년간 버핏 곁에서 배운 것 - 토드 콤스 인터뷰 관련 매크로·산업 분석 글",
           "key_points": [],
           "affected_sectors": [],
-          "source_method": "rule"
-        },
-        {
-          "url": "https://blog.naver.com/ranto28/224514578748",
-          "blog_name": "메르",
-          "published_date": "2026-12-14",
-          "title": "이번주 국장에 체크해야 할 한가지가 있다면?",
-          "sub_topic": "이번주 국장에 체크해야 할 한가지가 있다면?",
-          "stance": "경계·부정",
-          "summary": "현재 메모리 시장은 낸드 플래시의 가격 하락 압력과 공급 과잉 우려가 높은 상황이며, 투자 관점에서는 단기 실적보다는 향후 공급 안정성과 회사의 미래 가이던스를 확인해야 합니다.",
-          "key_points": [],
-          "affected_sectors": [
-            "마이크론"
-          ],
           "source_method": "rule"
         },
         {
@@ -603,21 +571,6 @@
           "summary": "가치투자자들의 선생님 버핏 감사했습니다. 관련 매크로·산업 분석 글",
           "key_points": [],
           "affected_sectors": [],
-          "source_method": "rule"
-        },
-        {
-          "url": "https://blog.naver.com/ranto28/224499176543",
-          "blog_name": "메르",
-          "published_date": "2026-12-01",
-          "title": "긴급 시장안정조치 A/S (feat 증안펀드, SK하닉 자사주 매입확대)",
-          "sub_topic": "긴급 시장안정조치 A/S (feat 증안펀드, SK하닉 자사주 매",
-          "stance": "중립·관망",
-          "summary": "현재 시장 안정화 조치는 증안펀드의 출자금 납입 시작과 SK하이닉스의 자사주 매입 속도 증가가 핵심이며, 향후 추가적인 시장 지지 여력은 SK하이닉스의 3차 자사주 매입 또는 삼성전자의 미래 성과급용 자사주 매입에 달려있다.",
-          "key_points": [],
-          "affected_sectors": [
-            "SK하이닉스",
-            "삼성전자"
-          ],
           "source_method": "rule"
         },
         {
@@ -707,10 +660,9 @@
       "theme_code": "ENERGY_GEO",
       "theme_name": "에너지·원자재·해운·지정학",
       "icon": "⛽",
-      "post_count": 25,
-      "blogger_count": 6,
+      "post_count": 22,
+      "blogger_count": 5,
       "bloggers": [
-        "bluewater",
         "메르",
         "모소밤부",
         "스마트롱",
@@ -721,26 +673,23 @@
       "stance_counts": {
         "긍정·기회": 0,
         "경계·부정": 1,
-        "중립·관망": 24
+        "중립·관망": 21
       },
       "consensus_grade": "CAUTIOUS",
-      "consensus_label": "⚠️ 경계·리스크 우세 (1/25건)",
+      "consensus_label": "⚠️ 경계·리스크 우세 (1/22건)",
       "top_tags": [
         "언급 없음",
-        "레딧 (Reddit)",
         "원유 탱커(VLCC·수에즈막스) 선사 — 종목 미특정",
-        "시장 전반",
-        "SK하이닉스",
-        "삼성전자"
+        "시장 전반"
       ],
       "proxy": {
         "symbol": "XLE",
         "label": "XLE (미 에너지 ETF)",
         "as_of": "2026-12-23",
         "close": 61.54,
-        "ret_5d": 8.8,
-        "ret_20d": 3.5,
-        "ret_60d": -0.2
+        "ret_5d": 8.3,
+        "ret_20d": 2.5,
+        "ret_60d": 0.7
       },
       "posts": [
         {
@@ -890,20 +839,6 @@
           "source_method": "rule"
         },
         {
-          "url": "https://blog.naver.com/thingschange_/224511841808",
-          "blog_name": "bluewater",
-          "published_date": "2026-12-11",
-          "title": "레딧(Reddit) CEO 스티브 허프먼 인터뷰",
-          "sub_topic": "레딧(Reddit) CEO 스티브 허프먼 인터뷰",
-          "stance": "중립·관망",
-          "summary": "레딧은 높은 사용자 참여도와 수익화 잠재력을 극대화하기 위해 로그인 기반 사용 경험으로의 전환을 가속화하고 있으며, 이는 장기적인 성장에 필수적입니다.",
-          "key_points": [],
-          "affected_sectors": [
-            "레딧 (Reddit)"
-          ],
-          "source_method": "rule"
-        },
-        {
           "url": "https://blog.naver.com/ranto28/224510082754",
           "blog_name": "메르",
           "published_date": "2026-12-10",
@@ -992,34 +927,6 @@
           "source_method": "rule"
         },
         {
-          "url": "https://blog.naver.com/bambooinvesting/224500700029",
-          "blog_name": "모소밤부",
-          "published_date": "2026-12-02",
-          "title": "순천만 열차 앞에서 들은 목표주가",
-          "sub_topic": "순천만 열차 앞에서 들은 목표주가",
-          "stance": "중립·관망",
-          "summary": "증권사 목표주가는 애널리스트의 식견과 근거에 따라 달라지며, 투자자는 그 숫자에만 의존하기보다 그 숫자가 기댄 근거가 무엇인지 비판적으로 검토해야 한다.",
-          "key_points": [],
-          "affected_sectors": [
-            "SK하이닉스"
-          ],
-          "source_method": "rule"
-        },
-        {
-          "url": "https://blog.naver.com/ranto28/224497059172",
-          "blog_name": "메르",
-          "published_date": "2026-11-30",
-          "title": "삼성 휴머노이드 공개 임박, 삼성은 어떤 그림을 그리고 있을까?",
-          "sub_topic": "삼성 휴머노이드 공개 임박, 삼성은 어떤 그림을 그리고 있을까?",
-          "stance": "중립·관망",
-          "summary": "삼성전자는 CES 2027에서 자체 개발한 휴머노이드를 공개할 예정이며, 이는 단순한 움직임 시연보다는 제조 현장의 정밀 부품 조립 등 '손의 정교한 작업 능력'에 초점을 맞춘 전략적 접근으로 분석된다.",
-          "key_points": [],
-          "affected_sectors": [
-            "삼성전자"
-          ],
-          "source_method": "rule"
-        },
-        {
           "url": "https://blog.naver.com/pillion21/224497035686",
           "blog_name": "알바트로스",
           "published_date": "2026-11-29",
@@ -1058,115 +965,6 @@
       ]
     },
     {
-      "theme_code": "CHINA_CONSUMER",
-      "theme_name": "중국·소비·엔터·관광·플랫폼",
-      "icon": "🌏",
-      "post_count": 5,
-      "blogger_count": 5,
-      "bloggers": [
-        "bluewater",
-        "공대인",
-        "농구천재",
-        "메르",
-        "모소밤부"
-      ],
-      "latest_date": "2026-12-16",
-      "stance_counts": {
-        "긍정·기회": 0,
-        "경계·부정": 1,
-        "중립·관망": 4
-      },
-      "consensus_grade": "CAUTIOUS",
-      "consensus_label": "⚠️ 경계·리스크 우세 (1/5건)",
-      "top_tags": [
-        "웹툰 엔터테인먼트",
-        "SK하이닉스",
-        "호텔신라, 신세계, 파라다이스, GKL, 롯데관광개발, 하나투어, 모두투어",
-        "하이브, 에스엠, JYP, 와이지 엔터테인먼트",
-        "삼성전자, SK하이닉스"
-      ],
-      "proxy": {
-        "symbol": "KWEB",
-        "label": "KWEB (중국 인터넷 ETF)",
-        "as_of": "2026-12-23",
-        "close": 22.42,
-        "ret_5d": 3.2,
-        "ret_20d": 4.7,
-        "ret_60d": -9.1
-      },
-      "posts": [
-        {
-          "url": "https://blog.naver.com/tosoha1/224519127196",
-          "blog_name": "농구천재",
-          "published_date": "2026-12-16",
-          "title": "몇 개의 그래프들 - 외국인 의료관광 결제액, 견조한 약국 매출, 한국 화장품",
-          "sub_topic": "몇 개의 그래프들 - 외국인 의료관광 결제액, 견조한 약국 매출,",
-          "stance": "중립·관망",
-          "summary": "몇 개의 그래프들 - 외국인 의료관광 결제액, 견조한 약국 매출, 한국 화장품 관련 매크로·산업 분석 글",
-          "key_points": [],
-          "affected_sectors": [],
-          "source_method": "rule"
-        },
-        {
-          "url": "https://blog.naver.com/thingschange_/224511852382",
-          "blog_name": "bluewater",
-          "published_date": "2026-12-11",
-          "title": "WBTN 컨퍼런스 콜 (2026/12/07)",
-          "sub_topic": "WBTN 컨퍼런스 콜 (2026/12/07)",
-          "stance": "중립·관망",
-          "summary": "웹툰 엔터테인먼트는 1.6억 명의 글로벌 월간 활성 이용자를 보유한 기술 기반 스토리텔링 플랫폼이며, AI와 기술을 활용하여 전 세계의 독립 창작자들이 자신의 이야기를 시장에 선보이고 성공할 수 있는 생태계를 제공하고 있습니다.",
-          "key_points": [],
-          "affected_sectors": [
-            "웹툰 엔터테인먼트"
-          ],
-          "source_method": "rule"
-        },
-        {
-          "url": "https://blog.naver.com/ranto28/224507167574",
-          "blog_name": "메르",
-          "published_date": "2026-12-08",
-          "title": "SK하이닉스가 미국 공장을 포기한 비밀 (feat 삼성전자)",
-          "sub_topic": "SK하이닉스가 미국 공장을 포기한 비밀 (feat 삼성전자)",
-          "stance": "경계·부정",
-          "summary": "솔리다임(SK하이닉스 인수)의 미국 공장 건설 계획이 협상 결렬로 인해 철회되었으며, 이는 낸드 시장의 침체와 미국 정부의 까다로운 투자 요건이 맞물린 결과이다.",
-          "key_points": [],
-          "affected_sectors": [
-            "SK하이닉스"
-          ],
-          "source_method": "rule"
-        },
-        {
-          "url": "https://blog.naver.com/engineerinvestor/224500475264",
-          "blog_name": "공대인",
-          "published_date": "2026-12-02",
-          "title": "한한령 해제 수혜, 면세점 말고 게임&드라마",
-          "sub_topic": "한한령 해제 수혜, 면세점 말고 게임&드라마",
-          "stance": "중립·관망",
-          "summary": "한한령 해제의 실질적 수혜는 면세점이나 카지노보다는 게임 및 드라마 등 콘텐츠 산업에서 발생하고 있으며, 이는 한국 기업이 중국 시장에서 영업할 권리를 확보한 것으로 해석된다.",
-          "key_points": [],
-          "affected_sectors": [
-            "호텔신라, 신세계, 파라다이스, GKL, 롯데관광개발, 하나투어, 모두투어"
-          ],
-          "source_method": "rule"
-        },
-        {
-          "url": "https://blog.naver.com/bambooinvesting/224495476798",
-          "blog_name": "모소밤부",
-          "published_date": "2026-11-28",
-          "title": "석 달 전엔 안 오르던 엔터주가 지금 오르는 이유",
-          "sub_topic": "석 달 전엔 안 오르던 엔터주가 지금 오르는 이유",
-          "stance": "중립·관망",
-          "summary": "최근 엔터테인먼트 주가의 상승은 단순한 흐름 변화를 넘어, 시장이 다음 수익 시점을 예측하고 있다는 신호로 해석되며, 이는 반도체 시장의 현재 상황에 대한 시장의 의구심과 대비되는 양상이다.",
-          "key_points": [],
-          "affected_sectors": [
-            "하이브, 에스엠, JYP, 와이지 엔터테인먼트",
-            "삼성전자, SK하이닉스"
-          ],
-          "source_method": "rule"
-        }
-      ]
-    },
-    {
       "theme_code": "MACRO_RATES",
       "theme_name": "금리·채권·물가·거시경제",
       "icon": "🏦",
@@ -1192,9 +990,9 @@
         "label": "TLT (미 20년 국채)",
         "as_of": "2026-12-23",
         "close": 79.89,
-        "ret_5d": -2.6,
-        "ret_20d": -1.4,
-        "ret_60d": 3.3
+        "ret_5d": -1.7,
+        "ret_20d": -1.2,
+        "ret_60d": 3.8
       },
       "posts": [
         {
@@ -1323,31 +1121,48 @@
       "theme_code": "FINANCE_CREDIT",
       "theme_name": "금융·크레딧·부동산·자금조달",
       "icon": "💳",
-      "post_count": 2,
-      "blogger_count": 2,
+      "post_count": 3,
+      "blogger_count": 3,
       "bloggers": [
+        "모소밤부",
         "스마트롱",
         "좋은친구"
       ],
-      "latest_date": "2026-12-08",
+      "latest_date": "2026-12-24",
       "stance_counts": {
         "긍정·기회": 0,
         "경계·부정": 0,
-        "중립·관망": 2
+        "중립·관망": 3
       },
       "consensus_grade": "NEUTRAL",
-      "consensus_label": "🔎 중립·관찰 (2건)",
-      "top_tags": [],
+      "consensus_label": "🔎 중립·관찰 (3건)",
+      "top_tags": [
+        "소프트뱅크그룹"
+      ],
       "proxy": {
         "symbol": "XLF",
         "label": "XLF (미 금융 ETF)",
         "as_of": "2026-12-23",
         "close": 55.52,
-        "ret_5d": 5.5,
-        "ret_20d": 0.2,
-        "ret_60d": 2.9
+        "ret_5d": 4.8,
+        "ret_20d": -0.7,
+        "ret_60d": 3.2
       },
       "posts": [
+        {
+          "url": "https://blog.naver.com/bambooinvesting/224528826003",
+          "blog_name": "모소밤부",
+          "published_date": "2026-12-24",
+          "title": "손정의의 빚, 고비는 2028년이다",
+          "sub_topic": "손정의의 빚, 고비는 2028년이다",
+          "stance": "중립·관망",
+          "summary": "글쓴이는 손정의의 소프트뱅크그룹이 AI 시대를 앞당기기 위해 레버리지를 사용하고 있으나, 높은 이자 비용과 2028년이라는 먼 반납일에 대한 불확실성이 존재하며, 현재 시장에서 회사의 자산 가치 대비 주가 프리미엄이 낮게 평가받고 있음을 지적한다.",
+          "key_points": [],
+          "affected_sectors": [
+            "소프트뱅크그룹"
+          ],
+          "source_method": "rule"
+        },
         {
           "url": "https://blog.naver.com/rnjs1016k/224508900376",
           "blog_name": "스마트롱",
@@ -1375,6 +1190,65 @@
       ]
     },
     {
+      "theme_code": "CHINA_CONSUMER",
+      "theme_name": "중국·소비·엔터·관광·플랫폼",
+      "icon": "🌏",
+      "post_count": 2,
+      "blogger_count": 2,
+      "bloggers": [
+        "bluewater",
+        "농구천재"
+      ],
+      "latest_date": "2026-12-16",
+      "stance_counts": {
+        "긍정·기회": 0,
+        "경계·부정": 0,
+        "중립·관망": 2
+      },
+      "consensus_grade": "NEUTRAL",
+      "consensus_label": "🔎 중립·관찰 (2건)",
+      "top_tags": [
+        "웹툰 엔터테인먼트"
+      ],
+      "proxy": {
+        "symbol": "KWEB",
+        "label": "KWEB (중국 인터넷 ETF)",
+        "as_of": "2026-12-22",
+        "close": 22.21,
+        "ret_5d": 2.2,
+        "ret_20d": 3.7,
+        "ret_60d": -9.9
+      },
+      "posts": [
+        {
+          "url": "https://blog.naver.com/tosoha1/224519127196",
+          "blog_name": "농구천재",
+          "published_date": "2026-12-16",
+          "title": "몇 개의 그래프들 - 외국인 의료관광 결제액, 견조한 약국 매출, 한국 화장품",
+          "sub_topic": "몇 개의 그래프들 - 외국인 의료관광 결제액, 견조한 약국 매출,",
+          "stance": "중립·관망",
+          "summary": "몇 개의 그래프들 - 외국인 의료관광 결제액, 견조한 약국 매출, 한국 화장품 관련 매크로·산업 분석 글",
+          "key_points": [],
+          "affected_sectors": [],
+          "source_method": "rule"
+        },
+        {
+          "url": "https://blog.naver.com/thingschange_/224511852382",
+          "blog_name": "bluewater",
+          "published_date": "2026-12-11",
+          "title": "WBTN 컨퍼런스 콜 (2026/12/07)",
+          "sub_topic": "WBTN 컨퍼런스 콜 (2026/12/07)",
+          "stance": "중립·관망",
+          "summary": "웹툰 엔터테인먼트는 1.6억 명의 글로벌 월간 활성 이용자를 보유한 기술 기반 스토리텔링 플랫폼이며, AI와 기술을 활용하여 전 세계의 독립 창작자들이 자신의 이야기를 시장에 선보이고 성공할 수 있는 생태계를 제공하고 있습니다.",
+          "key_points": [],
+          "affected_sectors": [
+            "웹툰 엔터테인먼트"
+          ],
+          "source_method": "rule"
+        }
+      ]
+    },
+    {
       "theme_code": "FUTURE_TECH",
       "theme_name": "우주·로봇·자율주행·바이오",
       "icon": "🚀",
@@ -1395,11 +1269,11 @@
       "proxy": {
         "symbol": "BOTZ",
         "label": "BOTZ (로봇·AI ETF)",
-        "as_of": "2026-12-23",
-        "close": 31.32,
+        "as_of": "2026-12-22",
+        "close": 31.31,
         "ret_5d": 6.7,
         "ret_20d": 6.5,
-        "ret_60d": -10.8
+        "ret_60d": -10.9
       },
       "posts": [
         {

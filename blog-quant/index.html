@@ -735,6 +735,78 @@
   border-color: rgba(88, 166, 255, 0.35);
 }
 
+
+/* BQ_V7_MACRO_STYLES */
+.bq-macro-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.bq-macro-card {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  padding: 15px 16px;
+}
+.bq-macro-card.is-multi-theme { border-color: rgba(88, 166, 255, 0.45); }
+.bq-macro-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.bq-macro-title { font-size: 1.04rem; font-weight: 800; color: #f0f6fc; }
+.bq-macro-proxy {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 8px 11px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  background: #0d1117;
+  border: 1px solid #21262d;
+  font-size: 0.81rem;
+  color: #c9d1d9;
+}
+.bq-macro-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 10px; }
+.bq-macro-tag {
+  font-size: 0.72rem;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(110, 118, 129, 0.16);
+  color: #adbac7;
+  border: 1px solid #30363d;
+}
+.bq-stance-bar {
+  display: flex;
+  height: 6px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: #21262d;
+  margin-bottom: 11px;
+}
+.bq-sb-pos { background: #3fb950; }
+.bq-sb-neu { background: #8b949e; }
+.bq-sb-neg { background: #f85149; }
+.bq-macro-post {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: rgba(13, 17, 23, 0.65);
+  border: 1px solid #21262d;
+  margin-bottom: 8px;
+}
+.bq-macro-post:last-child { margin-bottom: 0; }
+.bq-mp-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 5px;
+}
+.bq-st-pos { background: rgba(63, 185, 80, 0.16); color: #56d364; border-color: rgba(63, 185, 80, 0.45); }
+.bq-st-neg { background: rgba(248, 81, 73, 0.18); color: #ff7b72; border-color: rgba(248, 81, 73, 0.45); }
+.bq-st-neu { background: rgba(139, 148, 158, 0.16); color: #c9d1d9; border-color: #30363d; }
+
 </style>
 </head>
 <body>
@@ -2031,6 +2103,247 @@ loadAnalytics1Y();
     window.addEventListener("DOMContentLoaded", mountBar);
   } else {
     mountBar();
+  }
+})();
+</script>
+
+
+<!-- BQ_V7_MACRO_SECTOR_UI -->
+<script>
+(function() {
+  let macroData = null;
+
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function pctHtml(v) {
+    if (v == null || isNaN(v)) return "-";
+    const n = Number(v);
+    return `<span class="${n >= 0 ? "bq-up" : "bq-dn"}">${n >= 0 ? "+" : ""}${n.toFixed(1)}%</span>`;
+  }
+
+  function stanceCls(st) {
+    if ((st || "").includes("긍정")) return "bq-st-pos";
+    if ((st || "").includes("경계") || (st || "").includes("부정")) return "bq-st-neg";
+    return "bq-st-neu";
+  }
+
+  function ensureMacroTab() {
+    const tabsBar = document.querySelector(".tabs");
+    if (!tabsBar || document.getElementById("tab-macro-sector")) return;
+
+    const usBtn = tabsBar.querySelector('[data-tab="market-us"]');
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "tab-btn";
+    btn.dataset.tab = "macro-sector";
+    btn.innerHTML = '🌐 매크로·산업 <span class="cnt" id="cntMacro">0</span>';
+    if (usBtn && usBtn.nextSibling) {
+      tabsBar.insertBefore(btn, usBtn.nextSibling);
+    } else {
+      tabsBar.appendChild(btn);
+    }
+
+    const panel = document.createElement("section");
+    panel.id = "tab-macro-sector";
+    panel.className = "tab-panel";
+    const usPanel = document.getElementById("tab-market-us");
+    if (usPanel && usPanel.parentElement) {
+      usPanel.parentElement.insertBefore(panel, usPanel.nextSibling);
+    } else {
+      document.body.appendChild(panel);
+    }
+
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b === btn));
+      document.querySelectorAll(".tab-panel").forEach(p => p.classList.toggle("active", p === panel));
+    });
+  }
+
+  function renderMacroPanel() {
+    const panel = document.getElementById("tab-macro-sector");
+    if (!panel || !macroData) return;
+    const themes = macroData.themes || [];
+    const cntEl = document.getElementById("cntMacro");
+    if (cntEl) cntEl.textContent = (macroData.counts && macroData.counts.total_insights) || 0;
+
+    if (!themes.length) {
+      panel.innerHTML = '<div class="empty">집계된 매크로·산업 인사이트가 없습니다. 터미널에서 <code>python3 ~/blog_quant/macro_sector_analyzer.py</code>를 실행해 주세요.</div>';
+      return;
+    }
+
+    const allBloggers = [...new Set(themes.flatMap(t => t.bloggers || []))].sort();
+    const totalIns = (macroData.counts && macroData.counts.total_insights) || 0;
+    const multiThemes = (macroData.counts && macroData.counts.multi_blogger_themes) || 0;
+    const negTotal = themes.reduce((acc, t) => acc + ((t.stance_counts && t.stance_counts["경계·부정"]) || 0), 0);
+    const posTotal = themes.reduce((acc, t) => acc + ((t.stance_counts && t.stance_counts["긍정·기회"]) || 0), 0);
+
+    panel.innerHTML = `
+      <div class="bq-market-hero">
+        <div class="bq-kpi-pill k-kr">
+          <div class="k-lbl">🌐 집계 매크로·산업 글</div>
+          <div class="k-val">${totalIns}건</div>
+        </div>
+        <div class="bq-kpi-pill k-hot">
+          <div class="k-lbl">🔥 복수 블로그 공통 테마</div>
+          <div class="k-val">${multiThemes}/${themes.length}테마</div>
+        </div>
+        <div class="bq-kpi-pill k-buy">
+          <div class="k-lbl">✅ 긍정·기회 시각</div>
+          <div class="k-val">${posTotal}건</div>
+        </div>
+        <div class="bq-kpi-pill k-div">
+          <div class="k-lbl">⚠️ 경계·리스크 시각</div>
+          <div class="k-val">${negTotal}건</div>
+        </div>
+      </div>
+
+      <div class="bq-filter-bar">
+        <select data-mf="theme">
+          <option value="ALL">전체 테마 (${themes.length})</option>
+          ${themes.map(t => `<option value="${esc(t.theme_code)}">${esc(t.icon)} ${esc(t.theme_name)} (${t.post_count})</option>`).join("")}
+        </select>
+        <select data-mf="stance">
+          <option value="ALL">전체 시각</option>
+          <option value="긍정·기회">✅ 긍정·기회</option>
+          <option value="경계·부정">⚠️ 경계·부정</option>
+          <option value="중립·관망">🔎 중립·관망</option>
+        </select>
+        <select data-mf="blogger">
+          <option value="ALL">전체 블로거</option>
+          ${allBloggers.map(b => `<option value="${esc(b)}">${esc(b)}</option>`).join("")}
+        </select>
+        <input type="text" data-mf="q" placeholder="매크로·산업·비상장사(오픈AI·금리·Capex 등) 검색..." />
+      </div>
+
+      <div class="bq-macro-grid" id="bqMacroHost"></div>
+    `;
+
+    const host = panel.querySelector("#bqMacroHost");
+    const fTheme = panel.querySelector('[data-mf="theme"]');
+    const fStance = panel.querySelector('[data-mf="stance"]');
+    const fBlogger = panel.querySelector('[data-mf="blogger"]');
+    const fQ = panel.querySelector('[data-mf="q"]');
+
+    function paint() {
+      const th = fTheme.value;
+      const st = fStance.value;
+      const bl = fBlogger.value;
+      const q = (fQ.value || "").trim().toLowerCase();
+
+      const cards = [];
+      themes.forEach(t => {
+        if (th !== "ALL" && t.theme_code !== th) return;
+        const posts = (t.posts || []).filter(p => {
+          if (st !== "ALL" && p.stance !== st) return false;
+          if (bl !== "ALL" && p.blog_name !== bl) return false;
+          if (q) {
+            const hay = `${t.theme_name} ${p.blog_name} ${p.title} ${p.sub_topic} ${p.summary} ${(p.affected_sectors || []).join(" ")}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+        if (!posts.length) return;
+
+        const pos = posts.filter(x => x.stance === "긍정·기회").length;
+        const neg = posts.filter(x => x.stance === "경계·부정").length;
+        const neu = posts.length - pos - neg;
+        const tot = posts.length || 1;
+        const px = t.proxy;
+        const proxyHtml = px ? `
+          <div class="bq-macro-proxy">
+            <span><b>벤치마크:</b> ${esc(px.label)} (${px.as_of})</span>
+            <span>현재 <b>${px.close}</b></span>
+            <span>5일 ${pctHtml(px.ret_5d)}</span>
+            <span>20일 ${pctHtml(px.ret_20d)}</span>
+            <span>60일 ${pctHtml(px.ret_60d)}</span>
+          </div>
+        ` : "";
+
+        const tagsHtml = (t.top_tags || []).length
+          ? `<div class="bq-macro-tags">${t.top_tags.map(g => `<span class="bq-macro-tag">#${esc(g)}</span>`).join("")}</div>`
+          : "";
+
+        const postsHtml = posts.map((p, pi) => {
+          const hide = pi >= 6 ? ' style="display:none" data-extra-mp="1"' : "";
+          const pts = (p.key_points || []).length
+            ? `<ul class="bq-mention-pts">${p.key_points.map(k => `<li>${esc(k)}</li>`).join("")}</ul>`
+            : "";
+          return `
+            <div class="bq-macro-post"${hide}>
+              <div class="bq-mp-top">
+                <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+                  <span class="bq-mention-blog">${esc(p.blog_name)}</span>
+                  <span class="bq-pill ${stanceCls(p.stance)}">${esc(p.stance)}</span>
+                  <span style="color:#8b949e;font-size:0.77rem">${esc(p.published_date)}</span>
+                  <span style="color:#79c0ff;font-size:0.78rem;font-weight:700">${esc(p.sub_topic || "")}</span>
+                  <span class="bq-mention-title">· ${esc(p.title)}</span>
+                </div>
+                <a class="bq-mention-link" href="${esc(p.url)}" target="_blank" rel="noopener">원문 ↗</a>
+              </div>
+              <div class="bq-mention-sum">📝 ${esc(p.summary)}</div>
+              ${pts}
+            </div>
+          `;
+        }).join("");
+
+        const moreBtn = posts.length > 6
+          ? `<button type="button" class="bq-more-btn" data-expand-theme="${esc(t.theme_code)}">+ 이전 브리핑 ${posts.length - 6}건 더보기</button>`
+          : "";
+
+        cards.push(`
+          <article class="bq-macro-card ${t.blogger_count >= 2 ? "is-multi-theme" : ""}" id="bqMacro_${esc(t.theme_code)}">
+            <div class="bq-macro-head">
+              <div class="bq-macro-title">${esc(t.icon)} ${esc(t.theme_name)}</div>
+              <div style="display:flex;gap:6px;flex-wrap:wrap">
+                <span class="bq-pill bq-pill-multi">${t.blogger_count}개 블로그 · ${posts.length}건</span>
+                <span class="bq-pill bq-pill-neutral">${esc(t.consensus_label)}</span>
+              </div>
+            </div>
+            ${proxyHtml}
+            <div class="bq-stance-bar" title="긍정 ${pos} / 중립 ${neu} / 경계 ${neg}">
+              <div class="bq-sb-pos" style="width:${(pos / tot * 100).toFixed(1)}%"></div>
+              <div class="bq-sb-neu" style="width:${(neu / tot * 100).toFixed(1)}%"></div>
+              <div class="bq-sb-neg" style="width:${(neg / tot * 100).toFixed(1)}%"></div>
+            </div>
+            ${tagsHtml}
+            <div>${postsHtml}${moreBtn}</div>
+          </article>
+        `);
+      });
+
+      host.innerHTML = cards.length ? cards.join("") : '<div class="empty">조건에 맞는 매크로·산업 브리핑이 없습니다.</div>';
+      host.querySelectorAll("[data-expand-theme]").forEach(b => {
+        b.addEventListener("click", () => {
+          const card = document.getElementById("bqMacro_" + b.dataset.expandTheme);
+          if (card) card.querySelectorAll('[data-extra-mp="1"]').forEach(el => { el.style.display = ""; });
+          b.remove();
+        });
+      });
+    }
+
+    [fTheme, fStance, fBlogger].forEach(el => el.addEventListener("change", paint));
+    fQ.addEventListener("input", paint);
+    paint();
+  }
+
+  async function bootMacro() {
+    ensureMacroTab();
+    try {
+      const r = await fetch("./macro_sector.json?t=" + Date.now());
+      if (r.ok) {
+        macroData = await r.json();
+        renderMacroPanel();
+      }
+    } catch (_) {}
+  }
+
+  if (document.readyState === "loading") {
+    window.addEventListener("DOMContentLoaded", bootMacro);
+  } else {
+    bootMacro();
   }
 })();
 </script>
