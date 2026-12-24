@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24 13:59:27 KST",
+  "generated_at": "2026-12-24 17:02:08 KST",
   "github_repo": "KKKFNF/report-hub",
   "dashboard_subdir": "blog-quant",
   "stats": {
-    "total_posts": 219,
-    "stock_posts": 83,
+    "total_posts": 221,
+    "stock_posts": 84,
     "pending_analysis": 0,
-    "today_cli_usage": 47,
+    "today_cli_usage": 48,
     "daily_cli_cap": 150
   },
   "blogs": [
@@ -94,9 +94,9 @@
       "blog_id": "cybermw",
       "blog_name": "좋은친구",
       "rss_status": "OK",
-      "total_posts": 53,
-      "stock_posts": 12,
-      "latest_published": "2026-12-23"
+      "total_posts": 55,
+      "stock_posts": 13,
+      "latest_published": "2026-12-24"
     },
     {
       "blog_id": "show0159",
@@ -108,6 +108,207 @@
     }
   ],
   "signals": [
+    {
+      "url": "https://blog.naver.com/cybermw/224529406548",
+      "blog_id": "cybermw",
+      "blog_name": "좋은친구",
+      "stock_name": "세보엠이씨",
+      "market": "KR",
+      "ticker": "011560",
+      "action": "WATCH",
+      "blogger_stance": "매수",
+      "published_date": "2026-12-24",
+      "analyzed_date": "2026-12-24",
+      "is_backfill": false,
+      "title": "세보엠이씨 연도별 수주",
+      "metrics": {
+        "market": "KR",
+        "official_name": "세보엠이씨",
+        "currency": "KRW",
+        "as_of_date": "2026-12-24",
+        "close": 23200,
+        "market_cap_display": "2,340억원",
+        "avg_trading_val_20d": 7.75,
+        "avg_trading_val_unit": "억원",
+        "returns_pct": {
+          "5d": 2.2,
+          "20d": 15.71
+        },
+        "price_anchors": {
+          "ma5": 22910,
+          "ma20": 22810,
+          "ma60": 21388,
+          "ma120": 22216,
+          "vwap_20d": 22857,
+          "vwap_60d": 22016,
+          "vwap_20d_gap_pct": 1.5,
+          "low_20d": 19900,
+          "high_20d": 24750,
+          "low_60d": 17180,
+          "high_60d": 26600,
+          "high_52w": 29300,
+          "low_52w": 13200,
+          "pos_52w_pct": 62.1
+        },
+        "volatility_volume": {
+          "atr14": 1264,
+          "atr14_pct": 5.45,
+          "rvol_20d": 1.93,
+          "obv_20d_trend": "상승(매집)"
+        },
+        "supply_demand": {
+          "5d": {
+            "foreign_eok": 2.35,
+            "institution_eok": 4.59,
+            "retail_eok": -6.5,
+            "smart_money_vs_mcap_pct": 0.296,
+            "smart_money_vs_20d_adv_days": 0.89,
+            "source": "naver_est"
+          },
+          "20d": {
+            "foreign_eok": 21.7,
+            "institution_eok": 11.83,
+            "retail_eok": -31.71,
+            "smart_money_vs_mcap_pct": 1.433,
+            "smart_money_vs_20d_adv_days": 4.33,
+            "source": "naver_est"
+          }
+        },
+        "fundamentals_and_filings": {
+          "status": "OK",
+          "fs_basis": "CFS / 2025연간 + 2026 3Q누적",
+          "recent_6m_filings": [
+            {
+              "date": "20261224",
+              "report_nm": "단일판매ㆍ공급계약체결              "
+            },
+            {
+              "date": "20261224",
+              "report_nm": "단일판매ㆍ공급계약체결              "
+            },
+            {
+              "date": "20261218",
+              "report_nm": "단일판매ㆍ공급계약체결(자율공시)              "
+            },
+            {
+              "date": "20261217",
+              "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)              "
+            },
+            {
+              "date": "20261216",
+              "report_nm": "[기재정정]단일판매ㆍ공급계약체결              "
+            },
+            {
+              "date": "20261201",
+              "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)              "
+            },
+            {
+              "date": "20261130",
+              "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)              "
+            },
+            {
+              "date": "20261125",
+              "report_nm": "주요사항보고서(자기주식취득신탁계약해지결정)"
+            },
+            {
+              "date": "20261022",
+              "report_nm": "[기재정정]단일판매ㆍ공급계약체결              "
+            },
+            {
+              "date": "20261013",
+              "report_nm": "단일판매ㆍ공급계약체결              "
+            },
+            {
+              "date": "20260914",
+              "report_nm": "단일판매ㆍ공급계약체결              "
+            },
+            {
+              "date": "20260904",
+              "report_nm": "단일판매ㆍ공급계약체결(자율공시)              "
+            },
+            {
+              "date": "20260818",
+              "report_nm": "단일판매ㆍ공급계약체결(자율공시)              "
+            },
+            {
+              "date": "20260729",
+              "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)              "
+            },
+            {
+              "date": "20260630",
+              "report_nm": "[기재정정]단일판매ㆍ공급계약체결              "
+            }
+          ],
+          "ttm_financials_eok": {
+            "revenue": 10882.2,
+            "operating_profit": 671.4,
+            "net_income": 355.6,
+            "operating_cash_flow": 698.0,
+            "total_equity": 3155.0,
+            "op_margin_pct": 6.2,
+            "latest_interim_rev_yoy_pct": 72.1,
+            "latest_interim_op_yoy_pct": 97.2
+          },
+          "valuation": {
+            "ttm_per": 6.58,
+            "pbr": 0.74
+          }
+        }
+      },
+      "strategy": {
+        "action": "WATCH",
+        "conviction_score": 6,
+        "one_line_verdict": "싸고 수급도 붙었지만 현재가 23,200원 추격은 손익비가 1.7배에 그치니, 22,500~23,000원 눌림에서만 받는다.",
+        "fact_and_risk_audit": {
+          "thesis_validity": "실적 개선은 사실에 가깝습니다(3Q누적 매출 YoY +72.1%, 영업이익 +97.2%, TTM 영업이익 671.4억). 그러나 시총은 '2,000억 미만'이 아니라 2,340억이고, TTM 분기 평균 영업이익은 약 168억이라 '분기 200억 이상'을 지속 체력으로 볼 근거는 제공 데이터에 없습니다. 연간 800억~1,000억은 TTM 대비 19~49% 증가를 전제하는데 산출 근거와 리스크 언급이 없어, 좋은 분기를 연율화한 낙관 추정일 수 있습니다.",
+          "fundamental_and_filing_check": "TTM PER 6.58배, PBR 0.74배이며 영업현금흐름 698억이 영업이익 671.4억을 웃돌아 이익의 현금 전환은 양호합니다. 다만 영업이익률이 6.2%로 얇아 마진 1%p 변동에 영업이익이 약 109억 흔들리고, 순이익 355.6억은 영업이익의 53% 수준이라 영업외손익·세금 등 괴리 원인을 확인해야 합니다. 제공된 최근 6개월 공시 목록에는 CB/BW/유상증자/지분매도가 없지만, 11/25 자사주 취득 신탁 해지로 자사주 매수 버팀목은 약해질 수 있습니다. 공급계약 기재정정이 반복되므로 금액 감액인지 기간 연장인지 원문 확인이 필요합니다. 고객·업종 집중도와 수주잔고는 제공 데이터로 검증할 수 없습니다.",
+          "front_running_risk": "MEDIUM: 20일 수익률 +15.71%, 20일 저점 19,900원 대비 약 +17%로 수주·실적 기대가 일부 반영됐습니다. 반면 20일 VWAP 괴리는 +1.5%, 5일 수익률은 +2.2%로 과열은 아니며, 52주 고점 29,300원 대비로는 약 21% 낮습니다. 12/24 공급계약 2건이 당일 거래 급증에 섞였을 수 있어 재료 소멸 매물은 경계해야 합니다."
+        },
+        "volume_supply_verdict": {
+          "edge": "FAVORABLE",
+          "analysis": "RVOL 1.93과 OBV 상승, 20일 외인 +21.7억·기관 +11.83억(합산 시총의 1.43%, 평균 거래대금 4.33일치) 대 개인 -31.71억으로 수급은 우호적입니다. 5일에도 외인·기관이 합산 +6.94억 순매수했습니다. 다만 수급은 네이버 추정치이고 20일 평균 거래대금이 7.75억에 불과해 슬리피지와 이탈 시 유동성 위험이 큽니다. 포지션은 일평균 거래대금의 5~10%(약 0.4억~0.8억) 이내를 권합니다. 가격은 5·20·60·120일선 위지만 60일선이 120일선 아래라 중기 정배열은 아직 완성되지 않았습니다."
+        },
+        "trade_plan": {
+          "timing_strategy": "현재가 추격은 금지하고 20일 VWAP(22,857원)·20일선(22,810원) 부근인 22,500~23,000원에 2~3회 분할 지정가로 대응합니다. 눌림 때 거래량이 줄고 종가가 22,500원 위에서 지지되는지 확인합니다. 눌림 없이 24,750원을 RVOL 2.0 이상으로 종가 돌파하면 추격하지 말고 손익비를 다시 산정합니다. 진입 후에도 24,750원(20일 고점)은 1차 저항이므로 돌파 실패 시 비중 일부 축소를 검토합니다.",
+          "entry_zone_low": 22500,
+          "entry_zone_high": 23000,
+          "reference_entry": 22850,
+          "stop_loss": 21200,
+          "stop_loss_basis": "60일선 21,388원 아래에 설정했습니다. 기준 진입가 대비 1,650원(약 1.31 ATR, -7.2%)이며, 진입 구간 하단에서도 1,300원으로 1.0 ATR(1,264원) 이상입니다.",
+          "target_1": 26600,
+          "target_2": 29300,
+          "target_basis": "1차는 60일 고점 26,600원(기준가 대비 손익비 약 2.27, 진입 상단 23,000원에서 2.0), 2차는 52주 고점 29,300원(손익비 약 3.9)입니다. 중간 저항 24,750원까지의 손익비는 약 1.15에 불과해 돌파가 전제된 목표입니다.",
+          "invalidation_conditions": [
+            "종가 기준 21,200원 이탈, 또는 진입 전 외인·기관 20일 수급이 순매도로 전환되며 OBV가 꺾이는 경우",
+            "주요 공급계약의 해지·대폭 감액 정정, 또는 4Q 실적에서 영업이익 급감·마진 훼손이 확인되는 경우"
+          ]
+        },
+        "python_quant_check": {
+          "risk_pct": 7.22,
+          "reward_1_pct": 16.41,
+          "rr_1": 2.27,
+          "rr_2": 3.91,
+          "hard_warnings": [
+            "[유동성부족] 20일 일평균 거래대금 7.75억원"
+          ]
+        }
+      },
+      "tracking": {
+        "ret_5d": null,
+        "ret_10d": null,
+        "ret_20d": null,
+        "ret_60d": null,
+        "mfe_20d": null,
+        "mae_20d": null,
+        "outcome_20d": null
+      },
+      "post_summary": "본문은 세보엠이씨의 최근 실적과 향후 성장 가능성에 대한 정보를 제공하며, 현재 시가총액 대비 높은 분기 영업이익을 달성하고 있어 향후 높은 수익 달성이 기대됨을 시사합니다.",
+      "post_key_points": [
+        "세보엠이씨는 시가총액 2,000억 미만 상태에서 분기 영업이익 200억을 달성했습니다.",
+        "향후 연간 800억에서 1,000억 원까지의 매출 및 이익 달성 가능성을 언급했습니다."
+      ],
+      "stock_thesis": "현재 시가총액 대비 높은 분기 영업이익을 기록하며 높은 성장 잠재력을 보여주고 있습니다. 향후 실적 개선 여지가 크다고 판단됩니다."
+    },
     {
       "url": "https://blog.naver.com/ranto28/224527682116",
       "blog_id": "ranto28",
@@ -14909,6 +15110,5 @@
       "BUY_CANDIDATE/WATCH 진입 구간 가격대의 장중 실시간 지정가 알림 연동",
       "DART CB/BW·단일판매 공시 본문의 세부 금액·희석비율 자동 파싱"
     ]
-  },
-  "market_refreshed_at": "2026-12-24 16:21:11 KST"
+  }
 }
