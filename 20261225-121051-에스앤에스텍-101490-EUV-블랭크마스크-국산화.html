@@ -1,0 +1,237 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>에스앤에스텍(101490) EUV 블랭크마스크 국산화 — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261225-121051-에스앤에스텍-101490-EUV-블랭크마스크-국산화.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-watch">🟡 관심 · 눌림 대기 ⓘ</span><span class="tip"><div class="tp-h">🟡 관심 · 눌림 대기 — 판정 방식: 결정카드(에이전트 명시)</div><div class="tp-r"><b>기준</b> 결론에 &#x27;추격 금지/자제/부적합·진입 부적합&#x27;이 있지만 눌림·분할·조건부 재진입 같은 대안 구간이 제시된 경우, 또는 손익비가 1:2 미만이거나 &#x27;확인 후 대응·대기&#x27; 등 유보 문구가 있는 경우. = 지금은 아니고, 카드의 진입 구간·조건 충족 시.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 관심 · 손익비 1:3.81</div><div class="tp-c"><b>결론 발췌</b> 삼성 EUV 블랭크마스크 2차 재평가(내년 2월)는 &#x27;디일렉&#x27; 보도로 확인된 실체 있는 촉매이나, 블로거의 3,500억 매출·10만원 복귀 논리는 삼성 전체물량 100% 점유를 전제한 과장 추정이다. 주가는 전고점 대비 −70%·역배열로 단기 재평가 베팅은 가능하나 2월 재평가가 &#x27;통과/실패&#x27; 이분법 이벤트라 현물 스윙 &#x27;관심&#x27;. 손익비 1:2.3(현재가 1:2.5), 1차 목표 40,000원(2차 47,000원). ⚠️ 리서치 참고용·블로거 의견은 참고치, 매수 강요 아님. ⓪ 실전 기준 (scorecard --brief 2026-12-24 · 사후채점 596건) • 시장 국면: 반등(KOSPI 5,246 · 20일선 5,209 위 ·…</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(결정카드): 관심</span><h1>에스앤에스텍(101490) EUV 블랭크마스크 국산화</h1>
+<div class="meta">📊 benine · 2026-12-25 12:10 · 코드 101490</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (KIS 12-25 12:10)</div><div class="kpi-v">32,750원</div></div><div class="kpi"><div class="kpi-l">시총</div><div class="kpi-v">6,982억</div></div><div class="kpi"><div class="kpi-l">PER (후행)</div><div class="kpi-v">12.05</div></div><div class="kpi"><div class="kpi-l">PBR (후행)</div><div class="kpi-v">2.25</div></div><div class="kpi"><div class="kpi-l">손익비(진입가)</div><div class="kpi-v">1:3.81</div></div><div class="kpi"><div class="kpi-l">손익비(현재가)</div><div class="kpi-v">1:2.54</div></div><div class="kpi"><div class="kpi-l">목표가</div><div class="kpi-v">40,000원</div></div></div><div class="decision"><span class="dc fut-n">현물만 · 선물 無</span><span class="dc">진입 31,000~33,000원 (도달 시 2회 분할 지정가 / 눌림 없이 오르면 MA20 34,500 종가 돌파</span><span class="dc dn">손절 29,900원</span><span class="dc up">목표 40,000원</span><span class="dc">손익비 진입 1:3.81 · 현재가 1:2.54 <span class="tt" tabindex="0"><span class="flag miss">⚠️ 본문 1:2.3</span><span class="tip"><div class="tp-h">본문 손익비와 계산 불일치</div><div class="tp-r">리포트 본문은 1:2.3로 적었지만 진입·손절·목표로 계산하면 1:3.81다. 허브는 계산값을 쓴다.</div></span></span></span><span class="dc">기간 스윙 4~8주(2월 재평가 전후까지)</span><span class="dc-src">결정카드</span></div><div class="dc-l">📅 촉매: 2027년 2월 삼성 EUV 블랭크마스크 2차 재평가(ECN 진행) · 2월 중순 FY26 잠정실적</div><div class="dc-l">🛑 반증: 종가 29,900 이탈 / 2월 재평가 ECN 중단·파티클 재미달 보도 / FY26 연간 영업이익 &lt; 430억(4Q26 분기 &lt; 90억)</div></div>
+
+<div class="body"><p>🚀 정밀 리서치 — 에스앤에스텍(101490) ※선물 無 · 코스닥</p>
+<p>📌 한줄 결론: 삼성 EUV 블랭크마스크 2차 재평가(내년 2월)는 &#x27;디일렉&#x27; 보도로 확인된 실체 있는 촉매이나, 블로거의 3,500억 매출·10만원 복귀 논리는 삼성 전체물량 100% 점유를 전제한 과장 추정이다. 주가는 전고점 대비 −70%·역배열로 단기 재평가 베팅은 가능하나 2월 재평가가 &#x27;통과/실패&#x27; 이분법 이벤트라 현물 스윙 &#x27;관심&#x27;. 손익비 1:2.3(현재가 1:2.5), 1차 목표 40,000원(2차 47,000원). ⚠️ 리서치 참고용·블로거 의견은 참고치, 매수 강요 아님.</p>
+<p>⓪ 실전 기준 (scorecard --brief 2026-12-24 · 사후채점 596건)</p>
+<ul>
+<li>시장 국면: 반등(KOSPI 5,246 · 20일선 5,209 위 · 60일선 5,502 아래) · 20일 <span class="up">+11.4%</span> · 일간 변동성 2.8% → &#x27;매수&#x27; 가능 국면이나 종목은 역배열</li>
+<li>종목 변동성: 일중 변동폭(14일) 5.2% → 손절 하한 = 진입 상단에서 7.7%(1.5배) 이상 아래 [현재가 32,750 기준 30,213 이하]</li>
+<li>60일 베타 1.65(KOSDAQ) · 20일 평균 거래대금 42억 · 직전 20일 −6.8% · 60일 고점 대비 −39.9%</li>
+<li>1회 손실예산: 자산의 0.5%(변동성 레짐 &#x27;고변동&#x27;, RV20 45%·분위 87%)</li>
+<li>최근 카드 사후실적: 발행일 종가매수 목표먼저 28%/손절먼저 64% · 구간 지정가 목표 14%/손절 79% · 지수 대비 30%/40% · 같은 반등국면 구간지정가 목표 38%/손절 50%(n=8)</li>
+<li>직전 카드 점검(이 종목):</li>
+<li>2026-12-19 08:13 &#x27;관심&#x27; · 진입 31,500~33,500(MA20 아래 눌림) · 손절 30,300 · 목표 38,800</li>
+<li>이후 실제: 최저 32,050 · 최고 34,350 → 손절 미이탈 · 목표 미도달 · 진행 중</li>
+<li>이번 달라진 사실: 12/24 디일렉 &#x27;삼성 2월 EUV 블랭크마스크 2차 재평가&#x27; 보도(ECN 절차 진행) [인용: 디일렉 2026-12-24]</li>
+<li>선물매도 점검: 해당 없음(선물 無)</li>
+</ul>
+<p>① 포착 신호</p>
+<ul>
+<li>회전율: 20일 평균 거래대금 42억 / 시총 6,982억 → 일평균 회전율 약 0.6%(코스닥 중형주로 자금유입 강도 보통)</li>
+<li>추세: MA 역배열(현재가 32,750 &lt; MA5 33,430 &lt; MA20 34,512 &lt; MA60 38,076) · 연속상승 0일 · 60일 −27%·20일 <span class="up">+4%</span> → 고점권 아님, 바닥권 반등 초입</li>
+<li>공매도: 당일 비중 4.82% · 20일 평균 9.55%(최대 24.87% 12/09) → 공매도 압력 높음, 재평가 통과시 숏커버 여지(양날)</li>
+</ul>
+<p>② 사업·급등사유</p>
+<ul>
+<li>주력: 반도체·디스플레이용 블랭크마스크(포토마스크 원재료) 제조. FY25 매출 2,437억 중 블랭크마스크 96.3%(2,348억)·신기술금융 2.9%·부동산임대 0.8% [실측: 사업보고서 2025.12 접수 20260316000487]. 26년 3Q누적은 블랭크 97.8%(1,859억)로 사실상 단일사업.</li>
+<li>수출비중 상승: FY25 수출 1,316억(54%) · 26 3Q누적 수출 1,035억(54%). 1H26 블랭크 수출 710억(<span class="up">+10.9%</span> YoY, 수출비중 56.8%) [인용: 한국IR협의회 2026-09-28].</li>
+<li>급등사유(검증): 12/24 디일렉 단독 — 삼성전자가 내년 2월 4나노 파운드리 양산공정에서 에스앤에스텍 EUV 블랭크마스크를 2차 재평가(ECN 기술변경통지 절차 진행). 4월 1차 평가때 투입분 절반 합격·나머지 파티클 기준치 초과 → 이후 공정변경·장비부품 교체·고사양 필터 적용. 삼성은 9월 호야에 공급확대 요청했으나 호야가 전량 수용 불가 입장 → 국산화 유인. 삼성 EUV 블랭크마스크 90%+를 호야 조달 [인용: 디일렉 2026-12-24, thelec.kr/news idxno=67390]. → 보도 자체는 실체 있는 사실. 단 &#x27;양산매출·수익 규모&#x27;는 아직 확정된 계약·공시가 아니라 업계 추정·기대 단계임을 구분.</li>
+<li>블로거 핵심 추정치 검증: 블로거는 &quot;내년 7,000장×장당 5천만원=3,500억 매출, 영업이익 <span class="up">+350</span>억(기존 500억<span class="up">+350</span>억=850억), 멀티플 20배 시총 2조·10만원&quot;이라 했으나 — 디일렉 실측은 &#x27;삼성 올해 EUV 블랭크마스크 총사용량 ~5,500장, 향후 3년 매년 <span class="up">+25%</span>&#x27;. 즉 블로거의 7,000장은 삼성 2027년 총수요(약 6,875장)에 근접 → 에스앤에스텍이 삼성 물량의 거의 100%를 첫 양산년에 가져간다는 비현실적 가정. 2차 평가를 밟는 신규 진입사가 첫해부터 호야(90%+)를 대체해 전량 공급하는 사례는 없음. → 블로거 매출·목표가는 &#x27;최대 상단(Bull 초과) 시나리오&#x27;로만 취급.</li>
+</ul>
+<p>③ 실적 (DART 연결 실측)</p>
+<ul>
+<li>연간(연결): FY23 매출 1,503억·OP 250.4억·NI 258.5억(OPM 16.7%) → FY24 1,760억·294.8억·303.1억(16.8%) → FY25 2,437억·503.9억·580.9억(20.7%) [실측: 사업보고서 각 연도]</li>
+<li>분기(연결·3개월): 26-1Q 매출 616.9억·OP 113.8억·NI 137.9억(OPM 18.4%) / 26-2Q 664.1억·136.0억·NI 약127.4억(세전149.6−법인세22.2, 20.5%) / 26-3Q 620.0억·114.0억·NI 79.3억(18.4%) [실측: 분기·반기보고서, 접수 20261112000291]</li>
+<li>26 3Q누적: 매출 1,901억·OP 363.8억(OPM 19.1%)·NI 약344.6억 → 연율화 OP 약485억(FY25 504억 대비 거의 flat). IR협의회 FY26 영업이익 추정 510억과 부합.</li>
+<li>★순익 분해(5원칙#5): 3Q OP(114억)는 1~2Q(114·136)와 큰 차이 없는데 3Q NI만 79.3억으로 급감 → 영업악화가 아니라 영업외(환율·지분법·평가손) 또는 세부담 요인. 영업 자체는 견조.</li>
+<li>재무건전성(연결): 26 3Q 자산 4,119억·부채 690.7억·자본 3,428.5억 → 부채비율 20.1%(FY25 29.2%에서 추가 개선, 사실상 순현금 체질). 영업CF FY25 468.8억·26 3Q누적 331.5억(흑자 견조). 이자보상배율: 이자비용 미미(별도 미집계) → &#x27;미확인(부채비율 20%로 리스크 제한적)&#x27;.</li>
+<li>가동률 83.5%(26 3Q) · EUV 양산준비 시설투자 417억(2024-12~2026-02-28 완료예정) — 2월 재평가 타이밍과 일치 [실측: 사업보고서].</li>
+</ul>
+<ul>
+<li>시점별 멀티플·RS (hist_valuation.py 실측):</li>
+<li>2022년: 평균 25,807 · PER 30.8 · PBR 2.82 · RS <span class="up">+6.3%</span>p</li>
+<li>2023년: 44,467 · PER 36.0 · PBR 4.16 · RS <span class="up">+36.0%</span>p</li>
+<li>2024년: 34,534 · PER 23.8 · PBR 2.90 · RS −23.9%p</li>
+<li>2025년: 42,332 · PER 15.1 · PBR 2.92 · RS <span class="up">+44.8%</span>p(시장 크게 초과, EUV 기대 재평가)</li>
+<li>26-1Q: 79,958 · PER 30.3 · PBR 5.21 · RS <span class="up">+36.7%</span>p(고점)</li>
+<li>26-2Q: 79,430 · PER 65.1* · PBR 4.95 · RS −14.3%p</li>
+<li>26-3Q: 42,685 · PER 84.0* · PBR 2.61 · RS −9.7%p</li>
+<li>26-4Q: 38,086 · PER n/a · PBR n/a · RS −20.9%p</li>
+</ul>
+<p>→ 해석: 25년~26 1Q 시장을 크게 이기며 PBR 5.2까지 재평가(re-rating)됐다가, 2Q 이후 4개 분기 연속 시장 열위로 디레이팅. 현재 PBR 2.25(현재가 32,750 기준)는 2022~24년 자기밴드 하단권. EUV 기대가 주가에 과도 선반영됐다 빠진 상태 → &#x27;바닥에서 촉매로 재평가&#x27; 베팅 구간이지 추격 구간 아님. <img src="https://kkkfnf.github.io/report-hub/assets/benine-101490-price-trend.png" alt="주가추이" loading="lazy" style="max-width:100%;height:auto;display:block;margin:12px auto;border:1px solid #223;border-radius:8px"></p>
+<p>④ 미래실적·컨센서스</p>
+<ul>
+<li>증권사 목표가 컨센: 최근 6개월 목표가 제시 리포트 &#x27;없음&#x27;(NR 1건). FY26/27 매출·영업이익 네이버·FnGuide 추정치 미확인 → &#x27;컨센서스 미확인(4소스: stockeasy 403·naver 추정없음·fnguide 없음·hankyung 1건)&#x27;.</li>
+<li>유일 커버: 한국IR협의회 2026-09-28 &#x27;투자의견없음·목표가 없음&#x27; — FY26 매출 2,574억(<span class="up">+5.6%</span> YoY)·영업이익 510억 추정, EUV 펠리클·HM-PSM용 블랭크마스크로 포트폴리오 확대 [인용: 한국IR협의회 2026-09-28, hankyung+naver].</li>
+<li>달성가능성: FY26 매출·OP(510억)는 3Q누적 추세(매출 1,901·OP 364억)로 &#x27;高&#x27;(연율 매출 2,535·OP 485억, 거의 도달). 단 이는 &#x27;기존사업 flat&#x27;, EUV 효과 미반영.</li>
+<li>EUV 양산매출(2027~)의 달성가능성: &#x27;中&#x27; — 디일렉 보도상 ECN 절차·2차 재평가는 사실이나 (a)계약·공시 전이고 (b)첫 양산년 점유율이 변수. 2월 재평가 통과가 1차 관문.</li>
+</ul>
+<p>⑤ 밸류에이션·목표가</p>
+<ul>
+<li>현 멀티플: PER 12.05 · PBR 2.25 · EPS(ttm) 2,718 · BPS 16,353(3Q) · 시총 6,982억 [실측: KIS/DART].</li>
+<li>peer 비교(FY25): 에스앤에스텍 PER 12.1·PBR 2.25·OPM 20.7·ROE 19.1 / 동진쎄미켐 PER 17.5·PBR 1.60·OPM 14.4 / 한솔케미칼 PER 14.1·PBR 1.84·OPM 17.7 / 원익IPS PER 40.7·PBR 3.50 [실측: peer_finder]. → OPM·ROE 최상위인데 PER은 소부장 피어 중 최저. 성장(EUV) 프리미엄이 빠진 상태.</li>
+<li>자체 목표가 산식:</li>
+<li>1차 40,000원 = PER 14.5 × EPS(ttm) 2,718 ≈ 39,400 [추정] — 소부장 피어 평균 PER·자기밴드 하단 회복분</li>
+<li>2차 47,000원 = PBR 2.9(2024~25 자기밴드 중앙) × BPS 16,353 ≈ 47,424 [추정] / 또는 FY27 Base EPS 추정 3,180 × PER 15 ≈ 47,700</li>
+<li>블로거 10만원(시총 2조)은 PER 20 × EUV 포함 EPS·멀티플 재재평가 전제 → Bull 초과 시나리오로만, Base 목표 아님.</li>
+<li>증권사 목표가: 없음(병기 불가).</li>
+</ul>
+<p>⑥ 진입전략·손익비 (선물 無 → 현물 스윙만, 레버리지 불가)</p>
+<ul>
+<li>지지/저항: 저항 MA20 34,512·MA60 38,076·20일 고가 38,000 / 지지 20일 저가 31,900·직전저 32,050·52주 저가 28,150. 52주 고점 108,400 대비 −70%(바닥권), 고점추격 위험 아님.</li>
+<li>손익비(진입 구간 상단 33,000 기준): 상승여력 (40,000−33,000)/33,000 = <span class="up">+21.2%</span> ÷ 하락폭 (33,000−29,900)/33,000 = −9.4% = 1:2.3 / 현재가 32,750 기준 <span class="up">+22.1%</span>÷−8.7% = 1:2.5 / 손익분기 승률 30.3%(=1÷(1<span class="up">+2.3</span>)) vs 최근 실제 반등국면 구간지정가 목표선도달 38%(brief, n=8) — 요구승률을 상회하나 표본 적고 전체 기저율은 14%라 &#x27;관심&#x27; 유지.</li>
+<li>손절: 29,900원 = 진입 상단 33,000 대비 −9.4% = 일중 변동폭(5.2%)의 1.8배(하한 1.5배 충족). 52주 저가(28,150) 위, 직전저(32,050)·20일 저가(31,900) 아래로 둬 노이즈 회피.</li>
+<li>진입 조건: (지정가형) 31,000~33,000원 도달 시 2회 분할(각 1/2) — 현재가 32,750이 이미 구간 상단 부근이라 32,000원 이하 눌림에서 비중 싣기 유리 / 눌림 없이 오르면: (확인형) MA20 34,500원 종가 돌파 시 추격 1/2 진입(손절 32,000). 추격 안 하면 구간 재진입 대기.</li>
+<li>선물: 無(개별주식선물 미상장, kis_futures_check 101490 재확인) → 선물 레버리지·선물매도 불가.</li>
+<li>선물매도 점검: 해당 없음(선물 無).</li>
+</ul>
+<p>⑧ 산업·제품 바텀업 실적 모델 (§9) 9-1 제품분해(FY25 연간): 블랭크마스크 2,348억(96.3%)·신기술금융 70.8억(2.9%)·부동산 18.5억(0.8%) [실측: 사업보고서]. 블랭크 중 반도체/FPD용·DUV 주력, EUV는 양산 전. 9-2 고객: &#x27;주요 매출처&#x27; 사업보고서 미공시(단기 발주·기본거래계약 방식, 수주잔고 미작성) → 고객명 미확인. 수출 54%(중국 반도체 비중 상당, IR협의회 언급). 최대 전방은 삼성전자(EUV 재평가 대상)·중국 디스플레이/반도체. 9-3 시장규모·경쟁:</p>
+<ul>
+<li>삼성 EUV 블랭크마스크 수요 2026년 ~5,500장, 향후 3년 <span class="up">+25%</span>/년 → 2027년 약 6,875장 [인용: 디일렉 2026-12-24]. 단가 수천만원~1억원(5천만원 가정) → 삼성 2027 EUV 블랭크마스크 조달액 ≈ 3,438억 [추정: 6,875×0.5억].</li>
+<li>경쟁: 글로벌 EUV 블랭크마스크 사실상 호야(일본) 90%+ 독과점, AGC 일부. 국내 양산 경쟁자 없음(에스앤에스텍이 유일 국산화 후보). → &#x27;국산 유일 후보&#x27;는 사실이나 점유율 확보는 삼성 승인·호야 대체 속도에 종속.</li>
+</ul>
+<p>9-4 단가: 사업보고서상 &#x27;큰 폭 변동 없음, 수출은 환율 영향&#x27;. EUV는 DUV 대비 고단가(장당 5천만~1억원) → 믹스 개선 레버리지. 9-5 CAPA: 가동률 83.5%, 용인 EUV 양산라인·시설투자 417억 2026-02 완료 → 양산 캐파 준비 완료 단계. 9-6 전방: 삼성 파운드리 4나노 EUV 레이어 15~16장/칩, 2027 EUV 블랭크마스크 <span class="up">+25%</span>. 호야 공급 병목이 국산화 당김. 9-7 바텀업 모델 (FY27 EUV 추가분, [추정]):</p>
+<ul>
+<li>Bear(점유 3%): 206장×0.5억 = 매출 103억 · EUV OPM 20% → OP <span class="up">+21</span>억</li>
+<li>Base(점유 7%): 481장×0.5억 = 매출 241억 · OPM 23% → OP <span class="up">+55</span>억</li>
+<li>Bull(점유 13%): 894장×0.5억 = 매출 447억 · OPM 25% → OP <span class="up">+112</span>억</li>
+<li>기존사업 FY27: 블랭크(DUV/FPD) 매출 ~2,680억(FY26 2,535억 <span class="up">+6%</span>) · OP ~520억 [추정]</li>
+<li>전사 FY27 OP: Bear ~541억 / Base ~575억 / Bull ~632억 ; FY27 Base NI ~660억 → EPS ~3,180</li>
+<li>민감도: 단가 ±10%×점유 ±5%p → Base 241억 매출이 점유 2%/12%·단가 4,500만/5,500만원 조합서 약 90억~390억으로 변동(EUV OP ±20~110억) → 전사 OP 추정의 핵심 변수는 &#x27;첫해 점유율&#x27;.</li>
+<li>블로거 3,500억/<span class="up">+350</span>억 = 점유율 ~100% 전제(Bull 13%의 약 8배) → 비현실, 미채택.</li>
+<li>★결론 문장: 2027 상반기 분기 블랭크마스크 매출에 EUV 양산분 인식 확인(분기 블랭크 매출 ≥ 700억·QoQ+) &amp; FY27 영업이익 ≥ 575억(Base)이면 논지 유지·추가매수 검토 / 2월 재평가 ECN 중단·FY26 연간 영업이익 &lt; 430억이면 폐기.</li>
+</ul>
+<p>9-8 미확인: 고객별 비중·EUV 계약금액·첫 양산 점유율·EUV 전용 ASP 실제치·EUV OPM — 전부 공시 전(IR 문의·2월 재평가 결과·FY26 사업보고서로 확인).</p>
+<p>⑦ 촉매·반증·이벤트 대응</p>
+<ul>
+<li>촉매 캘린더(날짜 확정):</li>
+<li>2027년 2월: 삼성 2차 EUV 블랭크마스크 재평가(ECN 절차 진행 중) [인용: 디일렉 2026-12-24] — 통과 여부가 1차 관문</li>
+<li>2027년 2월 중순(잠정): FY2026 연간 잠정실적 발표(전년 2026-02 패턴)</li>
+<li>2027-03-31: FY2026 사업보고서 법정기한(EUV 수주·매출 기재 여부 확인)</li>
+<li>반증 조건 3개(수치→행동):</li>
+</ul>
+<p>1) 종가 29,900원 이탈 → 전량 청산(손절) 2) 삼성 2월 재평가 재차 파티클 기준 미달·ECN 중단 보도/공시 → 논지 폐기·청산 3) FY2026 연간 영업이익 &lt; 430억(3Q누적 364억 대비 4Q 급감) → 기존 모멘텀 훼손, 비중 축소·재검토 / 분기 기준: 4Q26 연결 영업이익 &lt; 90억이면 둔화 신호</p>
+<ul>
+<li>이벤트 매트릭스(2월 재평가/실적):</li>
+<li>통과·호재 × 갭상승 → 추격 자제, 분할 익절(40,000 1차)</li>
+<li>통과 × 보합 → 보유 지속, 2차 47,000 관망</li>
+<li>미달·실패 × 갭하락 → 반증2 발동, 청산</li>
+<li>인라인 × 보합 → 손절선(29,900) 유지하며 홀드</li>
+<li>확률가중 시나리오(brief 기저율 Bear 실제 42% 출발):</li>
+<li>Bear 40%: 재평가 지연/부분실패 or 지수 조정 → 급등분 반납·52주 저가 재시험 ≈ 28,000원 [기저율 42%→40%, 근거: 촉매 통과시 하단지지 기대 소폭 하향]</li>
+<li>Base 40%: 재평가 통과 기대 유지·기존밴드 하단 회복 ≈ 40,000원 [산식: PER 14.5×EPS 2,718]</li>
+<li>Bull 20%: 통과+양산 가시화·숏커버 ≈ 47,000원 [PBR 2.9×BPS 16,353]</li>
+<li>기대수익률(i, 시나리오 가격): 0.4×(28,000/32,750−1) + 0.4×(40,000/32,750−1) + 0.2×(47,000/32,750−1) = 0.4×(−14.5%)<span class="up">+0.4</span>×(<span class="up">+22.1%</span>)<span class="up">+0.2</span>×(<span class="up">+43.5%</span>) = <span class="up">+11.8%</span></li>
+<li>기대수익률(ii, 손절 적용·반등국면 기저율): 목표선도달 38%×상승 21.2% − 손절선도달 50%×손절 9.4% = <span class="up">+8.06%</span> − 4.70% = <span class="up">+3.4%</span></li>
+<li>수급·유동성: 외국인 20일 <span class="up">+40.6</span>억·기관 20일 −71.3억·개인 <span class="up">+33.3</span>억(혼조) [실측: KIS]. 20일 평균 거래대금 42억 → 1일 체결 상한(ADV 10%) ≈ 4.2억.</li>
+<li>거래제약·오버행(R9): 시장경고·단기과열·거래정지·관리종목 지정 &#x27;없음&#x27;(KIS 현재가 경고플래그 미표시, 확인: enrich 2026-12-25). 미상환 CB/BW/EB·진행 유상증자 &#x27;미확인(주요사항보고서 정밀조회 생략, 단 부채비율 20%·순현금 체질로 전환사채 오버행 가능성 제한적)&#x27;. 공매도 20일 평균 9.55%(최대 24.87%)로 높음 → 하락시 압력·상승시 숏커버 양날.</li>
+<li>컨센서스 방향(R10): 목표가·EPS 컨센 부재 → 추정치 추이 판단 불가(미확인). 자체 Base EPS는 IR협의회 FY26 OP 510억 추정에 EUV 소폭 가산.</li>
+<li>포지션 사이징(자산 대비 %): 1회 손실예산 0.5% ÷ 손절폭 9.4% = 5.3% / Bear 손실한도 1.5% ÷ Bear 하락폭 15.2% = 9.9% / 집중상한 50% / 이벤트 전(2월 재평가) 상한 25% → 최소값 5.3% 채택. 2월 이벤트 전 분할·현물만.</li>
+</ul>
+<p>⚠️ 리서치 참고용, 매수/매도 강요 아님. 블로거·업계 추정치는 &#x27;추정&#x27; 명시. 실측 못한 값은 &#x27;미확인&#x27;. [미확인 목록] 증권사 목표가·FY26/27 EPS 컨센 / 주요 고객별 비중 / EUV 계약금액·첫해 점유율·EUV 전용 ASP·OPM / 미상환 CB/BW 유무 / 이자보상배율 [출처 목록] 디일렉 2026-12-24(thelec.kr idxno=67390) · 한국IR협의회 2026-09-28 · DART 사업보고서 20260316000487·분기보고서 20261112000291 · KIS/enrich 2026-12-25 · peer_finder·hist_valuation·scorecard brief 2026-12-24 [검산] 분기합 616.9<span class="up">+664.1</span><span class="up">+620.0</span>=1,901억=3Q누적 매출 ✓ / OP 113.8<span class="up">+136.0</span><span class="up">+114.0</span>=363.8억 ✓ / 손익비 헤더(1:2.3)=본문 상단기준 일치 ✓</p>
+<p>&lt;!-- hub:enrich:begin --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-25 12:10 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 32,750원 (<span class="up">+0.1%</span>) · 시총 6,982억 · 5일 <span class="down">-4.5%</span> / 20일 <span class="up">+4.1%</span> / 60일 <span class="down">-27.2%</span></li>
+<li>MA5 33,430원 / MA20 34,512원 / MA60 38,076원 → MA20 이격 <span class="down">-5.1%</span> · MA60 이격 <span class="down">-14.0%</span></li>
+<li>52주 고 108,400원 / 저 28,150원 → 고점 대비 <span class="down">-69.8%</span> · 20일 고 38,000원 / 저 31,900원</li>
+<li>후행 PER 12.05 / PBR 2.25 (EPS 2,718원 · BPS 14,549원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 41.6억 (5일 31.2억)</li>
+<li>외국인 순매수 5일 -9.0억 / 20일 40.6억 · 기관 5일 -0.9억 / 20일 -71.3억 · 개인 20일 33.3억</li>
+<li>개별주식선물: ❌ 미상장 → 현물만</li>
+<li>공매도 비중: 당일 4.82% (공매도 2,606주 · 0.8억) · 5일 평균 9.08% / 20일 평균 9.55% → 보합 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 24.87% (12/09) · 판정: 공매도 압력 높음(20일 평균 5%↑) · 잔고는 KIS 미제공(거래량 비중 기준, 44영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 40,000원 (<span class="up">+22.1%</span>) ÷ 하방 29,900원 (−8.7%) = <strong>1:2.54</strong>  ← 1:2 이상</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 13%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 8.7% = <strong>자산의 5.7%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 5.7%</strong></li>
+<li>유동성 참고: 20일 ADV 41.6억 · 1일 소화 한도는 ADV의 10%(4.16억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 8.7% · ATR14 1,739원 (손절폭/ATR 1.6배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 8.7% = ATR14 × 1.6배 → <strong>적정</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 30,141원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:2.78</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p class="note">출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</p>
+<p>&lt;!-- hub:enrich:end --&gt;</p>
+<p>📋 결정카드 판정: 관심 선물: 無 현재가: 32,750원 진입: 31,000~33,000원 (도달 시 2회 분할 지정가 / 눌림 없이 오르면 MA20 34,500 종가 돌파 시 추격 1/2·손절 32,000) 손절: 29,900원 목표: 1차 40,000원 (2차 47,000원) 손익비: 1:2.3 기간: 스윙 4~8주(2월 재평가 전후까지) 촉매: 2027년 2월 삼성 EUV 블랭크마스크 2차 재평가(ECN 진행) · 2월 중순 FY26 잠정실적 반증: 종가 29,900 이탈 / 2월 재평가 ECN 중단·파티클 재미달 보도 / FY26 연간 영업이익 &lt; 430억(4Q26 분기 &lt; 90억) 지수조건: 없음(반등 국면, 베타 1.65 유의) 요구승률: 30.3% (=1÷(1<span class="up">+2.3</span>)) vs 최근 실제 전체 30%·지수 대비 43%·반등국면 38%(요구승률 상회) 직전카드: 2026-12-19 관심(진입 31,500~33,500·손절 30,300·목표 38,800) → 진행 중(손절 미이탈·목표 미도달) 검증: ✅6 ⚠️1 ❌0 | 손절 거리 1.8배 · 손익비 1:2.3(구간 상단)/1:2.5(현재가) · 요구 승률 31% vs 최근 30%(지수 대비 43%·반등국면 38%로 상회) · 비중 상한 5.3%</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
