@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25 16:21:27 KST",
+  "generated_at": "2026-12-26 07:30:29 KST",
   "lookback_days": 45,
   "counts": {
     "themes": 7,
-    "total_insights": 83,
-    "multi_blogger_themes": 6
+    "total_insights": 85,
+    "multi_blogger_themes": 7
   },
   "themes": [
     {
@@ -452,26 +452,27 @@
       "theme_code": "MARKET_POLICY",
       "theme_name": "증시 시황·수급·시장정책",
       "icon": "📊",
-      "post_count": 13,
-      "blogger_count": 8,
+      "post_count": 14,
+      "blogger_count": 9,
       "bloggers": [
         "bluewater",
         "happy",
         "공대인",
+        "농구천재",
         "메르",
         "모소밤부",
         "알바트로스",
         "작은 투자자",
         "좋은친구"
       ],
-      "latest_date": "2026-12-19",
+      "latest_date": "2026-12-24",
       "stance_counts": {
         "긍정·기회": 0,
         "경계·부정": 0,
-        "중립·관망": 13
+        "중립·관망": 14
       },
       "consensus_grade": "NEUTRAL",
-      "consensus_label": "🔎 중립·관찰 (13건)",
+      "consensus_label": "🔎 중립·관찰 (14건)",
       "top_tags": [
         "코스피",
         "국장 (코스피/코스닥)",
@@ -489,6 +490,18 @@
         "ret_60d": -23.6
       },
       "posts": [
+        {
+          "url": "https://blog.naver.com/tosoha1/224529898295",
+          "blog_name": "농구천재",
+          "published_date": "2026-12-24",
+          "title": "몇 개의 그래프들 - 인터넷버블 시기 IPO, 당시의 드러켄밀러, 워렌버핏",
+          "sub_topic": "몇 개의 그래프들 - 인터넷버블 시기 IPO, 당시의 드러켄밀러,",
+          "stance": "중립·관망",
+          "summary": "글쓴이는 현재 AI 사이클의 변곡점에 대해 고민하며, 과거 인터넷 버블 시기의 투자 사례(드러켄밀러, 워렌 버핏)를 통해 현재 투자자들이 감정적 판단이나 지나친 몰입을 경계해야 함을 시사하고 있습니다.",
+          "key_points": [],
+          "affected_sectors": [],
+          "source_method": "rule"
+        },
         {
           "url": "https://blog.naver.com/thingschange_/224523309489",
           "blog_name": "bluewater",
@@ -1190,6 +1203,71 @@
       ]
     },
     {
+      "theme_code": "FUTURE_TECH",
+      "theme_name": "우주·로봇·자율주행·바이오",
+      "icon": "🚀",
+      "post_count": 2,
+      "blogger_count": 2,
+      "bloggers": [
+        "bluewater",
+        "공대인"
+      ],
+      "latest_date": "2026-12-25",
+      "stance_counts": {
+        "긍정·기회": 1,
+        "경계·부정": 0,
+        "중립·관망": 1
+      },
+      "consensus_grade": "CONSTRUCTIVE",
+      "consensus_label": "✅ 긍정·기회 우세 (1/2건)",
+      "top_tags": [
+        "Twist Bioscience",
+        "프로티나",
+        "큐리옥스바이오시스템즈",
+        "토모큐브"
+      ],
+      "proxy": {
+        "symbol": "BOTZ",
+        "label": "BOTZ (로봇·AI ETF)",
+        "as_of": "2026-12-24",
+        "close": 31.89,
+        "ret_5d": 3.0,
+        "ret_20d": 9.1,
+        "ret_60d": -9.5
+      },
+      "posts": [
+        {
+          "url": "https://blog.naver.com/engineerinvestor/224530443499",
+          "blog_name": "공대인",
+          "published_date": "2026-12-25",
+          "title": "AI 바이오, 다음 주도주가 될 수 있을까 (feat. 실험실 병목)",
+          "sub_topic": "AI 바이오, 다음 주도주가 될 수 있을까 (feat. 실험실 병",
+          "stance": "긍정·기회",
+          "summary": "AI 바이오 분야는 가설과 설계가 폭발적으로 증가하면서 물리적 실험 및 데이터 검증 단계에서 병목 현상이 발생하고 있으며, 이 병목 지점을 해결하는 실험실 장비 및 서비스 제공 업체들이 구조적 수혜를 받을 것으로 분석된다.",
+          "key_points": [],
+          "affected_sectors": [
+            "Twist Bioscience",
+            "프로티나",
+            "큐리옥스바이오시스템즈",
+            "토모큐브"
+          ],
+          "source_method": "rule"
+        },
+        {
+          "url": "https://blog.naver.com/thingschange_/224512425384",
+          "blog_name": "bluewater",
+          "published_date": "2026-12-11",
+          "title": "일반 투자자를 위한 바이오제약: 신약 개발에서 가치를 찾다 - Latticework 2026 시카고 대담 중",
+          "sub_topic": "일반 투자자를 위한 바이오제약: 신약 개발에서 가치를 찾다 - L",
+          "stance": "중립·관망",
+          "summary": "일반 투자자를 위한 바이오제약: 신약 개발에서 가치를 찾다 - Latticework 2026 시카고 대담 중 관련 매크로·산업 분석 글",
+          "key_points": [],
+          "affected_sectors": [],
+          "source_method": "rule"
+        }
+      ]
+    },
+    {
       "theme_code": "CHINA_CONSUMER",
       "theme_name": "중국·소비·엔터·관광·플랫폼",
       "icon": "🌏",
@@ -1244,48 +1322,6 @@
           "affected_sectors": [
             "웹툰 엔터테인먼트"
           ],
-          "source_method": "rule"
-        }
-      ]
-    },
-    {
-      "theme_code": "FUTURE_TECH",
-      "theme_name": "우주·로봇·자율주행·바이오",
-      "icon": "🚀",
-      "post_count": 1,
-      "blogger_count": 1,
-      "bloggers": [
-        "bluewater"
-      ],
-      "latest_date": "2026-12-11",
-      "stance_counts": {
-        "긍정·기회": 0,
-        "경계·부정": 0,
-        "중립·관망": 1
-      },
-      "consensus_grade": "NEUTRAL",
-      "consensus_label": "🔎 중립·관찰 (1건)",
-      "top_tags": [],
-      "proxy": {
-        "symbol": "BOTZ",
-        "label": "BOTZ (로봇·AI ETF)",
-        "as_of": "2026-12-24",
-        "close": 31.89,
-        "ret_5d": 3.0,
-        "ret_20d": 9.1,
-        "ret_60d": -9.5
-      },
-      "posts": [
-        {
-          "url": "https://blog.naver.com/thingschange_/224512425384",
-          "blog_name": "bluewater",
-          "published_date": "2026-12-11",
-          "title": "일반 투자자를 위한 바이오제약: 신약 개발에서 가치를 찾다 - Latticework 2026 시카고 대담 중",
-          "sub_topic": "일반 투자자를 위한 바이오제약: 신약 개발에서 가치를 찾다 - L",
-          "stance": "중립·관망",
-          "summary": "일반 투자자를 위한 바이오제약: 신약 개발에서 가치를 찾다 - Latticework 2026 시카고 대담 중 관련 매크로·산업 분석 글",
-          "key_points": [],
-          "affected_sectors": [],
           "source_method": "rule"
         }
       ]
