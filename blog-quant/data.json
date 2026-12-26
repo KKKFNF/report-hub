@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24 17:02:08 KST",
+  "generated_at": "2026-12-26 17:06:47 KST",
   "github_repo": "KKKFNF/report-hub",
   "dashboard_subdir": "blog-quant",
   "stats": {
-    "total_posts": 221,
-    "stock_posts": 84,
+    "total_posts": 237,
+    "stock_posts": 88,
     "pending_analysis": 0,
-    "today_cli_usage": 48,
+    "today_cli_usage": 9,
     "daily_cli_cap": 150
   },
   "blogs": [
@@ -14,9 +14,9 @@
       "blog_id": "thingschange_",
       "blog_name": "bluewater",
       "rss_status": "OK",
-      "total_posts": 9,
+      "total_posts": 10,
       "stock_posts": 3,
-      "latest_published": "2026-12-19"
+      "latest_published": "2026-12-24"
     },
     {
       "blog_id": "dhgusdnd44",
@@ -30,33 +30,33 @@
       "blog_id": "engineerinvestor",
       "blog_name": "공대인",
       "rss_status": "OK",
-      "total_posts": 3,
-      "stock_posts": 3,
-      "latest_published": "2026-12-20"
+      "total_posts": 4,
+      "stock_posts": 4,
+      "latest_published": "2026-12-25"
     },
     {
       "blog_id": "tosoha1",
       "blog_name": "농구천재",
       "rss_status": "OK",
-      "total_posts": 8,
+      "total_posts": 9,
       "stock_posts": 3,
-      "latest_published": "2026-12-20"
+      "latest_published": "2026-12-24"
     },
     {
       "blog_id": "ranto28",
       "blog_name": "메르",
       "rss_status": "OK",
-      "total_posts": 54,
+      "total_posts": 59,
       "stock_posts": 18,
-      "latest_published": "2026-12-24"
+      "latest_published": "2026-12-26"
     },
     {
       "blog_id": "bambooinvesting",
       "blog_name": "모소밤부",
       "rss_status": "OK",
-      "total_posts": 30,
-      "stock_posts": 18,
-      "latest_published": "2026-12-24"
+      "total_posts": 33,
+      "stock_posts": 20,
+      "latest_published": "2026-12-26"
     },
     {
       "blog_id": "centum_tiger",
@@ -70,17 +70,17 @@
       "blog_id": "rnjs1016k",
       "blog_name": "스마트롱",
       "rss_status": "OK",
-      "total_posts": 26,
+      "total_posts": 27,
       "stock_posts": 10,
-      "latest_published": "2026-12-24"
+      "latest_published": "2026-12-25"
     },
     {
       "blog_id": "pillion21",
       "blog_name": "알바트로스",
       "rss_status": "OK",
-      "total_posts": 14,
+      "total_posts": 15,
       "stock_posts": 5,
-      "latest_published": "2026-12-23"
+      "latest_published": "2026-12-25"
     },
     {
       "blog_id": "richyun0108",
@@ -94,20 +94,1487 @@
       "blog_id": "cybermw",
       "blog_name": "좋은친구",
       "rss_status": "OK",
-      "total_posts": 55,
+      "total_posts": 57,
       "stock_posts": 13,
-      "latest_published": "2026-12-24"
+      "latest_published": "2026-12-25"
     },
     {
       "blog_id": "show0159",
       "blog_name": "호빵맨의 주식일기",
       "rss_status": "OK",
-      "total_posts": 2,
-      "stock_posts": 1,
-      "latest_published": "2026-12-20"
+      "total_posts": 3,
+      "stock_posts": 2,
+      "latest_published": "2026-12-26"
     }
   ],
   "signals": [
+    {
+      "url": "https://blog.naver.com/bambooinvesting/224531351473",
+      "blog_id": "bambooinvesting",
+      "blog_name": "모소밤부",
+      "stock_name": "한화오션",
+      "market": "KR",
+      "ticker": "042660",
+      "action": "WATCH",
+      "blogger_stance": "관망",
+      "published_date": "2026-12-26",
+      "analyzed_date": "2026-12-24",
+      "is_backfill": false,
+      "title": "조선업, 수주는 늘었는데 주가는 왜 반토막일까",
+      "metrics": {
+        "market": "KR",
+        "official_name": "한화오션",
+        "currency": "KRW",
+        "as_of_date": "2026-12-24",
+        "close": 52100,
+        "market_cap_display": "15조 9,948억원",
+        "avg_trading_val_20d": 413.06,
+        "avg_trading_val_unit": "억원",
+        "returns_pct": {
+          "5d": 0.19,
+          "20d": 25.69
+        },
+        "price_anchors": {
+          "ma5": 52740,
+          "ma20": 50765,
+          "ma60": 54008,
+          "ma120": 70299,
+          "vwap_20d": 50629,
+          "vwap_60d": 56134,
+          "vwap_20d_gap_pct": 2.91,
+          "low_20d": 41250,
+          "high_20d": 54500,
+          "low_60d": 39500,
+          "high_60d": 80800,
+          "high_52w": 154800,
+          "low_52w": 39500,
+          "pos_52w_pct": 10.9
+        },
+        "volatility_volume": {
+          "atr14": 2700,
+          "atr14_pct": 5.18,
+          "rvol_20d": 0.54,
+          "obv_20d_trend": "상승(매집)"
+        },
+        "supply_demand": {
+          "5d": {
+            "foreign_eok": 12.28,
+            "institution_eok": 125.29,
+            "retail_eok": -134.45,
+            "smart_money_vs_mcap_pct": 0.086,
+            "smart_money_vs_20d_adv_days": 0.33
+          },
+          "20d": {
+            "foreign_eok": -763.23,
+            "institution_eok": 1054.36,
+            "retail_eok": -270.13,
+            "smart_money_vs_mcap_pct": 0.182,
+            "smart_money_vs_20d_adv_days": 0.7
+          }
+        },
+        "fundamentals_and_filings": {
+          "status": "OK",
+          "fs_basis": "CFS / 2025연간 + 2026 3Q누적",
+          "recent_6m_filings": [
+            {
+              "date": "20261223",
+              "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)"
+            },
+            {
+              "date": "20261221",
+              "report_nm": "주요사항보고서(자기주식처분결정)"
+            },
+            {
+              "date": "20261210",
+              "report_nm": "단일판매ㆍ공급계약체결              "
+            },
+            {
+              "date": "20261209",
+              "report_nm": "단일판매ㆍ공급계약체결              "
+            },
+            {
+              "date": "20261201",
+              "report_nm": "자기주식취득결과보고서"
+            },
+            {
+              "date": "20261123",
+              "report_nm": "주요사항보고서(자기주식취득결정)"
+            },
+            {
+              "date": "20261119",
+              "report_nm": "단일판매ㆍ공급계약체결              "
+            },
+            {
+              "date": "20261030",
+              "report_nm": "단일판매ㆍ공급계약체결              "
+            },
+            {
+              "date": "20261027",
+              "report_nm": "연결재무제표기준영업(잠정)실적(공정공시)              "
+            },
+            {
+              "date": "20261026",
+              "report_nm": "자기주식취득결과보고서"
+            },
+            {
+              "date": "20261021",
+              "report_nm": "최대주주등소유주식변동신고서              "
+            },
+            {
+              "date": "20261008",
+              "report_nm": "[기재정정]타법인주식및출자증권취득결정(자율공시)(종속회사의주요경영사항)              "
+            },
+            {
+              "date": "20261008",
+              "report_nm": "[기재정정]유상증자결정(종속회사의주요경영사항)              "
+            },
+            {
+              "date": "20261007",
+              "report_nm": "[기재정정]타법인주식및출자증권취득결정              "
+            },
+            {
+              "date": "20261007",
+              "report_nm": "[기재정정]유상증자결정(종속회사의주요경영사항)              "
+            }
+          ],
+          "ttm_financials_eok": {
+            "revenue": 153899.3,
+            "operating_profit": 19103.9,
+            "net_income": 12459.2,
+            "operating_cash_flow": 13146.7,
+            "total_equity": 74280.1,
+            "op_margin_pct": 12.4,
+            "latest_interim_rev_yoy_pct": 27.6,
+            "latest_interim_op_yoy_pct": 80.7
+          },
+          "valuation": {
+            "ttm_per": 12.84,
+            "pbr": 2.15
+          }
+        }
+      },
+      "strategy": {
+        "action": "WATCH",
+        "conviction_score": 4,
+        "one_line_verdict": "이익은 확인됐지만 20일 +25.7% 반등 뒤 거래가 말랐고 위에는 매물대라, 52,100원 추격은 버리고 49,500~49,900원 눌림과 CB 조건 확인 전까지 대기.",
+        "fact_and_risk_audit": {
+          "thesis_validity": "'수주잔고는 이익을 뒷받침하지만 시장은 수주의 질을 걱정한다'는 방향은 타당하나, 제공 데이터에는 수주잔고·신규 수주 마진·선가·중국 점유율 수치가 없어 핵심 논거는 검증되지 않았다. '올해 수주 242억달러'는 TTM 매출 15.4조원에 비해 과도하게 커 업계 합산이나 다른 기준이 섞였을 가능성을 원문과 공시로 확인해야 하며, '2028년까지 증익' 전망도 근거 추정치가 없다. 주가는 52주 고점 154,800원 대비 약 66% 하락해 '반토막'보다 깊고, 블로거는 CB·자기주식 처분 등 최근 공시 변수를 다루지 않았다.",
+          "fundamental_and_filing_check": "연결 TTM 매출 153,899억원, 영업이익 19,104억원(OPM 12.4%), 순이익 12,459억원이며 최근 누적 매출 YoY +27.6%, 영업이익 YoY +80.7%로 실적 개선은 확인된다. 영업현금흐름 13,147억원은 순이익의 약 1.06배로 양호하나 영업이익의 약 69%이고, CAPEX가 없어 FCF는 판단할 수 없다. PER 12.84배, PBR 2.15배는 시총·순이익·자본과 정합하지만, 동종업계 비교치와 이익 추정치가 없어 저평가로 단정하기 어렵고 사이클 고점 이익일 위험이 있다. 12/23 전환사채 발행결정 정정공시는 규모·전환가·리픽싱·전환청구 시점 확인 전까지 잠재 오버행으로 본다. 12/21 자기주식 처분결정은 목적과 수량 확인이 필요하다. 10월의 종속회사 유상증자와 타법인 지분취득 정정은 상장주식 직접 희석과는 구분되나 자금 소요 요인이며, 10/21 최대주주 등 소유주식 변동은 내역 확인이 필요하다. 11~12월 공급계약 공시는 긍정적이나 금액과 마진은 제공되지 않았다.",
+          "front_running_risk": "MEDIUM: 20일 저점 41,250원에서 26% 이상 올라 20일 고점 54,500원 부근까지 반등해 수주 공시 호재가 상당 부분 반영됐을 수 있다. 다만 52주 밴드 위치 10.9%, VWAP20 괴리 +2.91%여서 과열로 보기는 어렵다."
+        },
+        "volume_supply_verdict": {
+          "edge": "NEUTRAL",
+          "analysis": "OBV 20일 추세는 상승이고 20일 기관 순매수 1,054억원이 외국인 -763억원과 개인 -270억원을 받아냈다. 그러나 외국인+기관 합산은 약 291억원으로 시총의 0.18%, 20일 평균 거래대금의 0.7일분에 그쳐 추세를 바꿀 강도는 아니다. 5일은 기관 +125억원, 외국인 +12억원으로 순매수지만 5일 수익률 +0.19%, RVOL 0.54로 돌파 동력이 약하다. 종가는 VWAP20(50,629원)과 MA20(50,765원) 위이나 MA5(52,740원), MA60(54,008원), VWAP60(56,134원) 아래이고 MA120은 70,299원이다. 단기 반등은 살아 있지만 중기 하락 추세는 아직 뒤집히지 않았다."
+        },
+        "trade_plan": {
+          "timing_strategy": "12/28 이후 추격 매수 없이 49,500~49,900원 눌림을 기다린다. 해당 구간에서 거래량 감소 속에 하락이 멈추고, CB 조건에 중대한 희석 요인이 없음을 확인한 경우에만 분할 진입한다. 눌림 없이 VWAP60 56,134원을 RVOL 1.5 이상으로 종가 돌파하면 이 계획은 적용하지 않고 손익비를 새로 산정한다. 연말 수급 왜곡 가능성을 감안해 첫 비중은 작게 잡는다.",
+          "entry_zone_low": 49500,
+          "entry_zone_high": 49900,
+          "reference_entry": 49700,
+          "stop_loss": 46800,
+          "stop_loss_basis": "MA20·VWAP20 지지대를 1ATR 이상 하향 이탈하는 가격. 기준 진입가 대비 2,900원(약 1.07 ATR, -5.8%)이며 진입구간 하단에서도 1.0 ATR(2,700원)을 확보한다.",
+          "target_1": 56100,
+          "target_2": 70300,
+          "target_basis": "1차는 VWAP60(56,134원) 직하로 기준 진입가 대비 손익비 약 2.2이며, 중간의 MA60·20일 고점(54,000~54,500원)에서 저항이 나올 수 있다. 현재가 52,100원에서 1ATR 손절(49,400원)을 적용하면 손익비가 약 1.5라 WATCH다. 2차는 MA120(70,299원) 부근으로, 56,100원 안착과 거래량 회복이 전제다.",
+          "invalidation_conditions": [
+            "일봉 종가가 46,800원을 이탈하면 반등 구조 훼손으로 계획 폐기",
+            "CB 정정공시에서 큰 희석 물량, 낮은 전환가나 리픽싱 조건이 확인되거나 수주 마진·실적 가이던스가 악화되면 진입 취소"
+          ]
+        },
+        "python_quant_check": {
+          "risk_pct": 5.84,
+          "reward_1_pct": 12.88,
+          "rr_1": 2.21,
+          "rr_2": 7.1,
+          "hard_warnings": [
+            "[과열경고] 최근 20거래일 +25.69% 급등 상태"
+          ]
+        }
+      },
+      "tracking": {
+        "ret_5d": null,
+        "ret_10d": null,
+        "ret_20d": null,
+        "ret_60d": null,
+        "mfe_20d": null,
+        "mae_20d": null,
+        "outcome_20d": null
+      },
+      "post_summary": "글쓴이는 조선업계가 높은 수주 잔고를 바탕으로 향후 높은 이익을 기대할 수 있으나, 현재 주가가 이를 반영하지 못하고 있다는 점을 지적하며, 시장이 우려하는 지점은 현재의 이익이 아닌 미래의 불확실성에 있음을 분석한다. 특히 신규 수주 경쟁 심화와 중국의 높은 점유율은 향후 리스크 요인으로 작용한다.",
+      "post_key_points": [
+        "전 세계 선박 발주량은 2007년 호황기를 넘어섰으며, 2028년까지 조선 3사의 영업이익 증가가 전망된다.",
+        "현재 주가는 고점 대비 반토막 수준으로 하락했는데, 이는 향후 이익이 아닌 현재의 수주/매출 대비 비율(Book-to-Bill) 변화에 대한 시장의 우려가 반영된 것으로 보인다.",
+        "신규 수주 경쟁에서 중국의 점유율이 78% 이상을 차지하며 한국 조선업의 시장 지배력 약화가 관찰되고 있다."
+      ]
+    },
+    {
+      "url": "https://blog.naver.com/bambooinvesting/224531351473",
+      "blog_id": "bambooinvesting",
+      "blog_name": "모소밤부",
+      "stock_name": "삼성중공업",
+      "market": "KR",
+      "ticker": "010140",
+      "action": "WATCH",
+      "blogger_stance": "관망",
+      "published_date": "2026-12-26",
+      "analyzed_date": "2026-12-24",
+      "is_backfill": false,
+      "title": "조선업, 수주는 늘었는데 주가는 왜 반토막일까",
+      "metrics": {
+        "market": "KR",
+        "official_name": "삼성중공업",
+        "currency": "KRW",
+        "as_of_date": "2026-12-24",
+        "close": 15900,
+        "market_cap_display": "13조 9,480억원",
+        "avg_trading_val_20d": 551.88,
+        "avg_trading_val_unit": "억원",
+        "returns_pct": {
+          "5d": 3.11,
+          "20d": 13.73
+        },
+        "price_anchors": {
+          "ma5": 16026,
+          "ma20": 15738,
+          "ma60": 16587,
+          "ma120": 18998,
+          "vwap_20d": 15754,
+          "vwap_60d": 16572,
+          "vwap_20d_gap_pct": 0.93,
+          "low_20d": 13930,
+          "high_20d": 16810,
+          "low_60d": 13530,
+          "high_60d": 20200,
+          "high_52w": 35350,
+          "low_52w": 13530,
+          "pos_52w_pct": 10.9
+        },
+        "volatility_volume": {
+          "atr14": 614,
+          "atr14_pct": 3.86,
+          "rvol_20d": 0.46,
+          "obv_20d_trend": "상승(매집)"
+        },
+        "supply_demand": {
+          "5d": {
+            "foreign_eok": 8.45,
+            "institution_eok": 182.03,
+            "retail_eok": -161.17,
+            "smart_money_vs_mcap_pct": 0.137,
+            "smart_money_vs_20d_adv_days": 0.35
+          },
+          "20d": {
+            "foreign_eok": 209.24,
+            "institution_eok": -68.43,
+            "retail_eok": -97.18,
+            "smart_money_vs_mcap_pct": 0.101,
+            "smart_money_vs_20d_adv_days": 0.26
+          }
+        },
+        "fundamentals_and_filings": {
+          "status": "OK",
+          "fs_basis": "CFS / 2025연간 + 2026 3Q누적",
+          "recent_6m_filings": [
+            {
+              "date": "20261215",
+              "report_nm": "단일판매ㆍ공급계약체결              "
+            },
+            {
+              "date": "20261207",
+              "report_nm": "최대주주등소유주식변동신고서              "
+            },
+            {
+              "date": "20261201",
+              "report_nm": "단일판매ㆍ공급계약체결              "
+            },
+            {
+              "date": "20261116",
+              "report_nm": "단일판매ㆍ공급계약체결              "
+            },
+            {
+              "date": "20261113",
+              "report_nm": "최대주주등소유주식변동신고서              "
+            },
+            {
+              "date": "20261102",
+              "report_nm": "최대주주등소유주식변동신고서              "
+            },
+            {
+              "date": "20261029",
+              "report_nm": "연결재무제표기준영업(잠정)실적(공정공시)              "
+            },
+            {
+              "date": "20261006",
+              "report_nm": "최대주주등소유주식변동신고서              "
+            },
+            {
+              "date": "20261002",
+              "report_nm": "단일판매ㆍ공급계약체결              "
+            },
+            {
+              "date": "20260930",
+              "report_nm": "단일판매ㆍ공급계약체결              "
+            },
+            {
+              "date": "20260914",
+              "report_nm": "단일판매ㆍ공급계약체결              "
+            },
+            {
+              "date": "20260911",
+              "report_nm": "[기재정정]단일판매ㆍ공급계약체결              "
+            },
+            {
+              "date": "20260910",
+              "report_nm": "최대주주등소유주식변동신고서              "
+            },
+            {
+              "date": "20260831",
+              "report_nm": "[기재정정]단일판매ㆍ공급계약체결              "
+            },
+            {
+              "date": "20260831",
+              "report_nm": "단일판매ㆍ공급계약체결              "
+            }
+          ],
+          "ttm_financials_eok": {
+            "revenue": 121213.1,
+            "operating_profit": 12327.0,
+            "net_income": 5357.5,
+            "operating_cash_flow": 15628.5,
+            "total_equity": 41790.2,
+            "op_margin_pct": 10.2,
+            "latest_interim_rev_yoy_pct": 18.8,
+            "latest_interim_op_yoy_pct": 65.5
+          },
+          "valuation": {
+            "ttm_per": 26.03,
+            "pbr": 3.34
+          }
+        }
+      },
+      "strategy": {
+        "action": "WATCH",
+        "conviction_score": 4,
+        "one_line_verdict": "실적 개선은 숫자로 확인되지만 거래량 빠진 반등이 60일 매물대 바로 밑까지 왔으니, 15,900원 추격은 버리고 14,900~15,100원 눌림이나 거래량 실린 16,810원 돌파만 기다린다.",
+        "fact_and_risk_audit": {
+          "thesis_validity": "52주 고점 35,350원 대비 약 55% 하락했고 TTM 영업이익률 10.2%, 최근 누적 영업이익 YoY +65.5%이므로 '현재 이익보다 미래를 걱정한다'는 방향성은 그럴듯하지만, 밸류에이션 부담을 빼놓아 하락 원인을 수주 가격과 중국 경쟁으로만 설명하기에는 부족합니다. '올해 수주 242억弗'은 제공 데이터로 검증되지 않고 이 회사의 통상 연간 수주 규모에 비해 과대해 보여, 업계 합산이나 타사 수치 혼입 여부를 원문에서 확인하기 전에는 근거로 쓰면 안 됩니다. '2028년까지 영업이익 증가'도 추정치, 수주 마진, 선가 자료가 없는 전망일 뿐입니다.",
+          "fundamental_and_filing_check": "TTM 매출 12조 1,213억원, 영업이익 1조 2,327억원, 순이익 5,358억원, 영업현금흐름 1조 5,629억원으로 현금흐름은 양호합니다. 다만 순이익이 영업이익의 약 43%에 그쳐 영업외손익과 세금 내역 확인이 필요하고, CAPEX와 계약부채 자료가 없어 FCF와 현금흐름의 지속성은 판단할 수 없습니다. PER 26.03배, PBR 3.34배는 단순 계산 ROE 약 12.8%에 비해 싸지 않아, 주가가 반토막 났어도 이익 성장 지속이 이미 상당 부분 요구되는 가격입니다. 제공된 공시 목록(2026-08-31~12-15)에는 CB, BW, 유상증자가 보이지 않지만 6개월 전체를 덮지 않아 오버행이 없다고 단정할 수 없습니다. 최대주주등 소유주식 변동신고서가 5건(9/10, 10/6, 11/2, 11/13, 12/7) 있으므로 매도인지 단순 변동인지 원문 확인이 필요합니다. 공급계약 공시는 금액과 마진이 제공되지 않아 수주의 질은 미검증입니다.",
+          "front_running_risk": "MEDIUM: 20일 +13.73%로 저점 13,930원에서 이미 상당폭 반등해 최근 수주 공시의 일부는 반영된 것으로 봅니다. 52주 밴드 위치 10.9%로 과열은 아니지만 RVOL 0.46이라 추가 매수세는 확인되지 않습니다."
+        },
+        "volume_supply_verdict": {
+          "edge": "NEUTRAL",
+          "analysis": "종가 15,900원은 20일 VWAP(15,754원) 대비 +0.93%, MA20(15,738원) 위여서 단기 지지는 유지되지만, MA5(16,026원), MA60(16,587원), 60일 VWAP(16,572원), MA120(18,998원) 아래라 중기 추세는 하락입니다. OBV 20일 추세는 상승(매집)이나 RVOL 0.46으로 돌파 동력은 약합니다. 수급은 5일 기관 +182억원, 외인 +8억원, 개인 -161억원이고, 20일은 외인 +209억원, 기관 -68억원입니다. 20일 외인·기관 합산은 시총의 0.10%, 평균 거래대금의 0.26일치에 불과해 주가를 끌어올릴 강도는 아닙니다. 공매도 데이터는 제공되지 않았습니다. 현재가 진입 시 20일 고점 16,810원까지 여력 910원에 1 ATR 손절폭 614원이면 손익비가 약 1.5로 기준 미달입니다."
+        },
+        "trade_plan": {
+          "timing_strategy": "현재가 추격은 금지합니다. 1안은 14,900~15,100원 눌림에서 거래량 감소 후 일봉 종가가 지지되는 것을 확인하고 분할 진입하는 것입니다. 2안은 종가가 16,810원을 넘고 RVOL 1.5 이상이며 외인·기관이 동반 순매수하면 손익비를 다시 계산해 별도 진입을 검토하는 것입니다. 1월 하순 전후로 예상되는 4분기 실적 발표 전에는 비중을 평소의 절반 이하로 제한합니다. 아래 가격은 1안 기준이며 현재 체결 대상이 아닙니다.",
+          "entry_zone_low": 14900,
+          "entry_zone_high": 15100,
+          "reference_entry": 15000,
+          "stop_loss": 14250,
+          "stop_loss_basis": "기준 진입가에서 750원(약 1.22 ATR14), 진입 구간 하단에서도 650원(약 1.06 ATR14) 아래로 휩소 여유를 둡니다. 20일 VWAP·MA20에서 약 2.4 ATR 이탈한 자리라 눌림이 아닌 반등 실패로 판단합니다.",
+          "target_1": 16800,
+          "target_2": 18900,
+          "target_basis": "1차는 20일 고점 16,810원 직전이며 60일 VWAP·MA60 위 매물대입니다. 기준 진입가 대비 손익비 2.4이고 구간 상단 15,100원 진입 시에도 2.0입니다. 2차는 MA120(18,998원) 직전으로, 1차에서 절반 이상 청산한 뒤 거래량이 동반될 때만 보유합니다.",
+          "invalidation_conditions": [
+            "진입 전후를 불문하고 일봉 종가가 14,250원을 밑돌면 눌림 매수 전략을 폐기하고 20일 저점 13,930원 및 52주 저점 13,530원 재시험 가능성을 봅니다.",
+            "CB·BW·유상증자 또는 최대주주 측 대규모 지분매도가 확인되거나, 4분기 실적에서 영업이익률이 TTM 10.2%를 뚜렷하게 밑돌면 전략을 폐기합니다."
+          ]
+        },
+        "python_quant_check": {
+          "risk_pct": 5.0,
+          "reward_1_pct": 12.0,
+          "rr_1": 2.4,
+          "rr_2": 5.2,
+          "hard_warnings": []
+        }
+      },
+      "tracking": {
+        "ret_5d": null,
+        "ret_10d": null,
+        "ret_20d": null,
+        "ret_60d": null,
+        "mfe_20d": null,
+        "mae_20d": null,
+        "outcome_20d": null
+      },
+      "post_summary": "글쓴이는 조선업계가 높은 수주 잔고를 바탕으로 향후 높은 이익을 기대할 수 있으나, 현재 주가가 이를 반영하지 못하고 있다는 점을 지적하며, 시장이 우려하는 지점은 현재의 이익이 아닌 미래의 불확실성에 있음을 분석한다. 특히 신규 수주 경쟁 심화와 중국의 높은 점유율은 향후 리스크 요인으로 작용한다.",
+      "post_key_points": [
+        "전 세계 선박 발주량은 2007년 호황기를 넘어섰으며, 2028년까지 조선 3사의 영업이익 증가가 전망된다.",
+        "현재 주가는 고점 대비 반토막 수준으로 하락했는데, 이는 향후 이익이 아닌 현재의 수주/매출 대비 비율(Book-to-Bill) 변화에 대한 시장의 우려가 반영된 것으로 보인다.",
+        "신규 수주 경쟁에서 중국의 점유율이 78% 이상을 차지하며 한국 조선업의 시장 지배력 약화가 관찰되고 있다."
+      ]
+    },
+    {
+      "url": "https://blog.naver.com/bambooinvesting/224531351473",
+      "blog_id": "bambooinvesting",
+      "blog_name": "모소밤부",
+      "stock_name": "HD한국조선해양",
+      "market": "KR",
+      "ticker": "009540",
+      "action": "WATCH",
+      "blogger_stance": "관망",
+      "published_date": "2026-12-26",
+      "analyzed_date": "2026-12-24",
+      "is_backfill": false,
+      "title": "조선업, 수주는 늘었는데 주가는 왜 반토막일까",
+      "metrics": {
+        "market": "KR",
+        "official_name": "HD한국조선해양",
+        "currency": "KRW",
+        "as_of_date": "2026-12-24",
+        "close": 271500,
+        "market_cap_display": "19조 2,149억원",
+        "avg_trading_val_20d": 461.43,
+        "avg_trading_val_unit": "억원",
+        "returns_pct": {
+          "5d": 11.04,
+          "20d": 22.02
+        },
+        "price_anchors": {
+          "ma5": 266200,
+          "ma20": 253875,
+          "ma60": 254458,
+          "ma120": 305762,
+          "vwap_20d": 252460,
+          "vwap_60d": 255620,
+          "vwap_20d_gap_pct": 7.54,
+          "low_20d": 225000,
+          "high_20d": 278500,
+          "low_60d": 212000,
+          "high_60d": 331000,
+          "high_52w": 488000,
+          "low_52w": 212000,
+          "pos_52w_pct": 21.6
+        },
+        "volatility_volume": {
+          "atr14": 12661,
+          "atr14_pct": 4.66,
+          "rvol_20d": 0.38,
+          "obv_20d_trend": "상승(매집)"
+        },
+        "supply_demand": {
+          "5d": {
+            "foreign_eok": -241.76,
+            "institution_eok": 296.18,
+            "retail_eok": -70.56,
+            "smart_money_vs_mcap_pct": 0.028,
+            "smart_money_vs_20d_adv_days": 0.12
+          },
+          "20d": {
+            "foreign_eok": -1310.31,
+            "institution_eok": 1554.34,
+            "retail_eok": -252.65,
+            "smart_money_vs_mcap_pct": 0.127,
+            "smart_money_vs_20d_adv_days": 0.53
+          }
+        },
+        "fundamentals_and_filings": {
+          "status": "OK",
+          "fs_basis": "CFS / 2025연간 + 2026 3Q누적",
+          "recent_6m_filings": [
+            {
+              "date": "20261221",
+              "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              "
+            },
+            {
+              "date": "20261218",
+              "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              "
+            },
+            {
+              "date": "20261216",
+              "report_nm": "영업(잠정)실적(공정공시)              "
+            },
+            {
+              "date": "20261216",
+              "report_nm": "영업(잠정)실적(공정공시)(자회사의 주요경영사항)              "
+            },
+            {
+              "date": "20261216",
+              "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              "
+            },
+            {
+              "date": "20261203",
+              "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)              "
+            },
+            {
+              "date": "20261201",
+              "report_nm": "최대주주등소유주식변동신고서              "
+            },
+            {
+              "date": "20261124",
+              "report_nm": "최대주주등소유주식변동신고서              "
+            },
+            {
+              "date": "20261124",
+              "report_nm": "영업(잠정)실적(공정공시)              "
+            },
+            {
+              "date": "20261124",
+              "report_nm": "영업(잠정)실적(공정공시)(자회사의 주요경영사항)              "
+            },
+            {
+              "date": "20261123",
+              "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)              "
+            },
+            {
+              "date": "20261112",
+              "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              "
+            },
+            {
+              "date": "20261110",
+              "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              "
+            },
+            {
+              "date": "20261109",
+              "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)              "
+            },
+            {
+              "date": "20261106",
+              "report_nm": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)              "
+            }
+          ],
+          "ttm_financials_eok": {
+            "revenue": 335057.7,
+            "operating_profit": 39044.9,
+            "net_income": 29284.0,
+            "operating_cash_flow": null,
+            "total_equity": 148910.1,
+            "op_margin_pct": 11.7,
+            "latest_interim_rev_yoy_pct": 16.4,
+            "latest_interim_op_yoy_pct": null
+          },
+          "valuation": {
+            "ttm_per": 6.56,
+            "pbr": 1.29
+          }
+        }
+      },
+      "strategy": {
+        "action": "WATCH",
+        "conviction_score": 4,
+        "one_line_verdict": "PER 6.56배는 매력적이지만 20일 22% 급등 뒤 RVOL 0.38인 자리는 추격 금지, 253,000~261,000원 눌림이 올 때만 검토한다.",
+        "fact_and_risk_audit": {
+          "thesis_validity": "'수주잔고는 이익을 받치고 마진의 질이 관건'이라는 틀은 타당하지만, 선가·원가·잔고의 인도 연도별 마진 데이터가 없어 검증 가능한 주장이 아니라 일반론에 가깝다. 242억달러 수주와 '2028년까지 영업이익 증가', 중국 점유율 위험은 제공 데이터로 확인되지 않으며 전년 대비·연간 목표 대비 비교도 빠져 있다. '반토막'은 52주 고점 488,000원 대비 현재 -44.4%로 다소 과장이고, 저점 212,000원에서 이미 28% 반등한 점도 반영해야 한다.",
+          "fundamental_and_filing_check": "TTM 매출 33조 5,058억원, 영업이익 3조 9,045억원(OPM 11.7%), 순이익 2조 9,284억원, 최근 중간기 매출 YoY +16.4%이며 PER 6.56배, PBR 1.29배다. 다만 영업현금흐름과 영업이익 YoY가 결측이라 이익의 질(선수금·운전자본)은 검증 불가다. 연결 순이익과 자본총계에 비지배지분이 포함됐다면 지배주주 기준 PER·PBR은 표시값보다 높으므로 확인해야 하고, 중간지주 할인도 감안해야 한다. 제공된 공시 목록(11/6~12/21)에는 CB·BW·유상증자가 보이지 않지만 6개월 전체를 덮지 않아 오버행이 없다고 단정할 수 없다. 11/24·12/1 최대주주등 소유주식변동신고서의 매도 여부, 교환사채 등 지분 유동화 여부, 반복된 공급계약 기재정정의 금액·납기 변경 내용은 원문 확인이 필요하다.",
+          "front_running_risk": "HIGH (단기 기준: 5일 +11.04%, 20일 +22.02%, 20일 VWAP 대비 +7.54%로 반등을 상당 부분 선반영했다. 52주 밴드 위치 21.6%라 장기 가격 부담은 낮지만 단기 진입 부담과는 별개다.)"
+        },
+        "volume_supply_verdict": {
+          "edge": "NEUTRAL",
+          "analysis": "OBV 20일 추세는 상승이고 주가가 MA20(253,875원)·MA60(254,458원)·VWAP 위에 있어 단기 구조는 개선됐다. 그러나 RVOL 0.38로 현재 구간의 매수 확신이 약하고, 20일 고점 278,500원과 MA120 305,762원이 위에 남아 있다. 20일 수급은 기관 +1,554억원, 외국인 -1,310억원, 개인 -253억원이다. 외인·기관 합산 순매수는 약 244억원(시총의 0.127%, 20일 평균 거래대금의 0.53일분)에 불과해 기관 매수를 외국인 매도가 대부분 상쇄했다. 5일 합산도 약 54억원이라 급등을 수급이 강하게 뒷받침했다고 보기 어렵다. 공매도 데이터는 제공되지 않았다."
+        },
+        "trade_plan": {
+          "timing_strategy": "현재가 271,500원은 매수하지 않는다(손절 240,000원, 1차 목표 305,000원 기준 손익비 약 1.06). 253,000~261,000원으로 거래량이 줄며 눌린 뒤 종가가 VWAP·MA20·MA60 밀집대를 지키고 반등할 때 분할 진입한다. 278,500원을 RVOL 1.5 이상으로 돌파해도 즉시 추격하지 말고 돌파선 지지와 손익비를 다시 계산한다. 연말 저유동성 구간이므로 첫 진입 비중은 계획의 절반 이하로 제한한다.",
+          "entry_zone_low": 253000,
+          "entry_zone_high": 261000,
+          "reference_entry": 257000,
+          "stop_loss": 240000,
+          "stop_loss_basis": "기준 진입가 대비 17,000원(약 1.34 ATR14, -6.6%) 아래다. 20일 VWAP 252,460원과 MA20·MA60 밀집대를 1 ATR 가까이 이탈하면 단기 추세 회복 가설이 깨진 것으로 본다. 진입 하단 253,000원에서도 손절폭은 1 ATR 이상이다.",
+          "target_1": 305000,
+          "target_2": 330000,
+          "target_basis": "1차는 MA120(305,762원) 직하단으로 기준 진입가 대비 손익비 약 2.82, 진입 상단에서도 약 2.10이다. 2차는 60일 고점 331,000원 직하단으로 손익비 약 4.29다. 중간 저항인 278,500원까지의 손익비는 약 1.26에 그치므로 이 구간 돌파에 실패하면 비중 축소나 손절선 상향을 검토한다.",
+          "invalidation_conditions": [
+            "진입 전후를 불문하고 일봉 종가가 240,000원을 하회하면 전략 폐기",
+            "CB·BW·EB·유상증자·대주주 지분매도 공시가 확인되거나, 공급계약 해지·대폭 감액 정정 또는 영업현금흐름의 뚜렷한 악화가 확인되면 전략 폐기"
+          ]
+        },
+        "python_quant_check": {
+          "risk_pct": 6.61,
+          "reward_1_pct": 18.68,
+          "rr_1": 2.83,
+          "rr_2": 4.3,
+          "hard_warnings": []
+        }
+      },
+      "tracking": {
+        "ret_5d": null,
+        "ret_10d": null,
+        "ret_20d": null,
+        "ret_60d": null,
+        "mfe_20d": null,
+        "mae_20d": null,
+        "outcome_20d": null
+      },
+      "post_summary": "글쓴이는 조선업계가 높은 수주 잔고를 바탕으로 향후 높은 이익을 기대할 수 있으나, 현재 주가가 이를 반영하지 못하고 있다는 점을 지적하며, 시장이 우려하는 지점은 현재의 이익이 아닌 미래의 불확실성에 있음을 분석한다. 특히 신규 수주 경쟁 심화와 중국의 높은 점유율은 향후 리스크 요인으로 작용한다.",
+      "post_key_points": [
+        "전 세계 선박 발주량은 2007년 호황기를 넘어섰으며, 2028년까지 조선 3사의 영업이익 증가가 전망된다.",
+        "현재 주가는 고점 대비 반토막 수준으로 하락했는데, 이는 향후 이익이 아닌 현재의 수주/매출 대비 비율(Book-to-Bill) 변화에 대한 시장의 우려가 반영된 것으로 보인다.",
+        "신규 수주 경쟁에서 중국의 점유율이 78% 이상을 차지하며 한국 조선업의 시장 지배력 약화가 관찰되고 있다."
+      ]
+    },
+    {
+      "url": "https://blog.naver.com/engineerinvestor/224530443499",
+      "blog_id": "engineerinvestor",
+      "blog_name": "공대인",
+      "stock_name": "로킷헬스케어",
+      "market": "KR",
+      "ticker": "376900",
+      "action": "WATCH",
+      "blogger_stance": "중립",
+      "published_date": "2026-12-25",
+      "analyzed_date": "2026-12-24",
+      "is_backfill": false,
+      "title": "AI 바이오, 다음 주도주가 될 수 있을까 (feat. 실험실 병목)",
+      "metrics": {
+        "market": "KR",
+        "official_name": "로킷헬스케어",
+        "currency": "KRW",
+        "as_of_date": "2026-12-24",
+        "close": 21800,
+        "market_cap_display": "3,796억원",
+        "avg_trading_val_20d": 72.16,
+        "avg_trading_val_unit": "억원",
+        "returns_pct": {
+          "5d": -3.33,
+          "20d": 13.84
+        },
+        "price_anchors": {
+          "ma5": 23960,
+          "ma20": 23072,
+          "ma60": 20951,
+          "ma120": 27352,
+          "vwap_20d": 23589,
+          "vwap_60d": 20713,
+          "vwap_20d_gap_pct": -7.58,
+          "low_20d": 19500,
+          "high_20d": 27200,
+          "low_60d": 14980,
+          "high_60d": 30150,
+          "high_52w": 153800,
+          "low_52w": 14980,
+          "pos_52w_pct": 4.9
+        },
+        "volatility_volume": {
+          "atr14": 2202,
+          "atr14_pct": 10.1,
+          "rvol_20d": 1.02,
+          "obv_20d_trend": "상승(매집)"
+        },
+        "supply_demand": {
+          "5d": {
+            "foreign_eok": -9.56,
+            "institution_eok": 0.74,
+            "retail_eok": 5.81,
+            "smart_money_vs_mcap_pct": -0.232,
+            "smart_money_vs_20d_adv_days": -0.12
+          },
+          "20d": {
+            "foreign_eok": -23.26,
+            "institution_eok": 18.96,
+            "retail_eok": 1.11,
+            "smart_money_vs_mcap_pct": -0.113,
+            "smart_money_vs_20d_adv_days": -0.06
+          }
+        },
+        "fundamentals_and_filings": {
+          "status": "OK",
+          "fs_basis": "CFS / 2025연간 + 2026 3Q누적",
+          "recent_6m_filings": [
+            {
+              "date": "20261116",
+              "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)"
+            },
+            {
+              "date": "20261116",
+              "report_nm": "타법인주식및출자증권취득결정              "
+            },
+            {
+              "date": "20260723",
+              "report_nm": "전환청구권행사              (제9회차)"
+            }
+          ],
+          "ttm_financials_eok": {
+            "revenue": 319.9,
+            "operating_profit": -246.8,
+            "net_income": -214.0,
+            "operating_cash_flow": -172.3,
+            "total_equity": 248.9,
+            "op_margin_pct": -77.1,
+            "latest_interim_rev_yoy_pct": 34.5,
+            "latest_interim_op_yoy_pct": null
+          },
+          "valuation": {
+            "ttm_per": null,
+            "pbr": 15.25
+          }
+        }
+      },
+      "strategy": {
+        "action": "WATCH",
+        "conviction_score": 3,
+        "one_line_verdict": "적자에 CB 오버행을 안은 PBR 15배 종목이라 현재가 21,800원 추격은 손익비가 안 나오니, 20,700~21,200원 지지를 확인하기 전에는 손대지 않는다.",
+        "fact_and_risk_audit": {
+          "thesis_validity": "'실험실 검증 병목의 직접 수혜주로 보기 어렵다'는 결론은 보수적이지만, 제공 데이터에는 사업부문 자료가 없어 본업 거리 주장 자체는 검증할 수 없습니다. 더 큰 빈틈은 영업적자, 음(-)의 영업현금흐름, 전환사채 희석, 고PBR을 전혀 다루지 않아 '중립'이 하방 위험을 과소평가할 수 있다는 점입니다. '2025년 연결 매출 262억 원'도 제공 데이터에 2025 연간 수치가 따로 없어 확인 불가입니다(TTM 319.9억 원, 최근 분기누적 매출 YoY +34.5%).",
+          "fundamental_and_filing_check": "TTM 매출 319.9억 원, 영업손실 246.8억 원(영업이익률 -77.1%), 순손실 214.0억 원, 영업현금흐름 -172.3억 원이라 매출 성장이 아직 이익과 현금으로 이어지지 않았습니다. PER은 적자로 산출 불가, PBR 15.25배(자본 248.9억 원, 시총 3,796억 원), 단순 PSR은 약 11.9배입니다. 연간 순손실이 자본총계의 약 86% 규모여서 추가 자금조달과 희석 위험이 큽니다. 공시는 7/23 제9회차 전환청구권 행사, 11/16 전환사채 발행결정 [기재정정], 11/16 타법인 주식 취득결정이 확인됩니다. CB 규모, 전환가, 리픽싱, 전환가능 시점, 정정 사유, 취득 금액과 자금 출처는 데이터에 없으므로 진입 전 DART 원문 확인이 필수입니다. 관리종목 요건(법인세차감전손실 등) 해당 여부와 유예기간도 함께 점검해야 합니다.",
+          "front_running_risk": "MEDIUM. 20일 수익률 +13.84%로 일부 기대가 반영됐으나, 20일 고점 27,200원 대비 약 -20% 되밀렸고 5일 수익률도 -3.33%입니다. 52주 위치 4.9%는 저평가의 근거가 아니며, 52주 고점 153,800원은 수정주가 반영 여부를 확인해야 합니다."
+        },
+        "volume_supply_verdict": {
+          "edge": "NEUTRAL",
+          "analysis": "RVOL 1.02로 방향을 확정할 거래량 분출이 없습니다. OBV 20일 추세는 상승(매집)이지만 외국인은 20일 -23.26억 원, 5일 -9.56억 원 순매도입니다. 기관의 20일 순매수 +18.96억 원을 합쳐도 외인·기관 합산은 약 -4.3억 원(시총 대비 -0.113%)이고, 5일 합산은 -8.82억 원(-0.232%)입니다. 수급 충격은 크지 않으나 매수 우위라고 볼 수 없습니다. 종가는 20일 VWAP 23,589원을 7.58% 밑돌고 MA5 23,960원, MA20 23,072원 아래라 반등 시 단기 매물 부담이 있습니다. MA60 20,951원과 60일 VWAP 20,713원 위에 있어 중기 지지 시험 구간이며, MA120 27,352원은 상단 저항입니다. ATR14가 종가의 10.1%라 비중 축소가 필요합니다."
+        },
+        "trade_plan": {
+          "timing_strategy": "현재가 추격 금지. 20,700~21,200원(60일 VWAP·MA60)까지 눌린 뒤 일봉 종가가 20,950원 부근 이상에서 지지되고 매도 거래량이 줄어드는지 확인한 후 분할 진입합니다. CB 정정공시의 전환 조건을 확인하기 전에는 진입하지 않습니다. 진입 시 1회 손실이 계좌의 0.5% 이내가 되도록 수량을 정합니다. 20일 VWAP 23,589원에서 거래량을 동반해 막히면 일부 차익실현하거나 본전 관리를 검토합니다.",
+          "entry_zone_low": 20700,
+          "entry_zone_high": 21200,
+          "reference_entry": 20950,
+          "stop_loss": 18400,
+          "stop_loss_basis": "20일 저점 19,500원 아래에 둔 종가 기준 손절선입니다. 기준 진입가 대비 2,550원(약 1.16 ATR14), 진입 하단 대비 2,300원(약 1.04 ATR14)의 여유가 있습니다. 갭 하락 시에는 손실이 계획보다 커질 수 있습니다.",
+          "target_1": 27200,
+          "target_2": 30150,
+          "target_basis": "1차는 20일 고점 27,200원(MA120 27,352원 직전), 2차는 60일 고점 30,150원입니다. 기준 진입가 대비 손익비는 1차 약 2.45, 2차 약 3.61이며 진입 상단 21,200원에서도 1차 약 2.14입니다. 현재가 21,800원에서는 1차 약 1.59로 기준 2.0에 미달해 WATCH입니다. 중간 저항인 23,589원까지만 보면 손익비가 약 1.0이므로 이 저항 돌파가 목표 달성의 전제입니다.",
+          "invalidation_conditions": [
+            "일봉 종가가 19,500원(20일 저점)을 거래량 증가와 함께 이탈하면 진입 전 계획을 폐기(보유 중이면 18,400원 손절 준수)",
+            "신규 CB·유상증자 공시나 전환청구 물량 출회, 전환가 하향 등으로 희석 부담이 확대되면 가격과 무관하게 폐기"
+          ]
+        },
+        "python_quant_check": {
+          "risk_pct": 12.17,
+          "reward_1_pct": 29.83,
+          "rr_1": 2.45,
+          "rr_2": 3.61,
+          "hard_warnings": []
+        }
+      },
+      "tracking": {
+        "ret_5d": null,
+        "ret_10d": null,
+        "ret_20d": null,
+        "ret_60d": null,
+        "mfe_20d": null,
+        "mae_20d": null,
+        "outcome_20d": null
+      },
+      "post_summary": "AI 바이오 분야는 가설과 설계가 폭발적으로 증가하면서 물리적 실험 및 데이터 검증 단계에서 병목 현상이 발생하고 있으며, 이 병목 지점을 해결하는 실험실 장비 및 서비스 제공 업체들이 구조적 수혜를 받을 것으로 분석된다.",
+      "post_key_points": [
+        "AI(앤트로픽)가 생성한 생물학적 가설의 검증 과정에서 물리 실험실의 역할이 중요해지고 있으며, 이 실험 과정 자체가 새로운 병목 지점 역할을 하고 있다.",
+        "미국 시장에서는 Twist Bioscience가 AI 신약 개발 고객의 수요 증가에 힘입어 매출 성장세를 보이고 있으며, 2027 회계연도에 AI 신약 발굴 관련 매출 1억 달러를 전망하고 있다.",
+        "국내 시장에서는 프로티나, 큐리옥스바이오시스템즈, 토모큐브, 큐리오시스, 엠비디 등 각 단계별 병목을 해결하는 기업들이 시장의 주목을 받고 있으나, 계약 및 실적 확인 전 선별적 접근이 필요하다."
+      ],
+      "stock_thesis": "환자 맞춤형 3D 바이오프린팅이 주력이나, 이번 AI 바이오 실험실 검증 병목과는 본업적 거리가 있어 이번 흐름의 주도적 수혜 기업으로 보기는 어렵다."
+    },
+    {
+      "url": "https://blog.naver.com/engineerinvestor/224530443499",
+      "blog_id": "engineerinvestor",
+      "blog_name": "공대인",
+      "stock_name": "엠비디",
+      "market": "KR",
+      "ticker": "498150",
+      "action": "PASS",
+      "blogger_stance": "관망",
+      "published_date": "2026-12-25",
+      "analyzed_date": "2026-12-24",
+      "is_backfill": false,
+      "title": "AI 바이오, 다음 주도주가 될 수 있을까 (feat. 실험실 병목)",
+      "metrics": {
+        "market": "KR",
+        "official_name": "엠비디",
+        "currency": "KRW",
+        "as_of_date": "2026-12-24",
+        "close": 7070,
+        "market_cap_display": "1,014억원",
+        "avg_trading_val_20d": 66.17,
+        "avg_trading_val_unit": "억원",
+        "returns_pct": {
+          "5d": 94.5,
+          "20d": 89.29
+        },
+        "price_anchors": {
+          "ma5": 6289,
+          "ma20": 4120,
+          "ma60": 4120,
+          "ma120": 4120,
+          "vwap_20d": 4735,
+          "vwap_60d": 4844,
+          "vwap_20d_gap_pct": 49.31,
+          "low_20d": 2700,
+          "high_20d": 8000,
+          "low_60d": 2700,
+          "high_60d": 8000,
+          "high_52w": 8000,
+          "low_52w": 2700,
+          "pos_52w_pct": 82.5
+        },
+        "volatility_volume": {
+          "atr14": 774,
+          "atr14_pct": 10.94,
+          "rvol_20d": 1.54,
+          "obv_20d_trend": "상승(매집)"
+        },
+        "supply_demand": {
+          "5d": {
+            "foreign_eok": 32.94,
+            "institution_eok": -1.22,
+            "retail_eok": 16.52,
+            "smart_money_vs_mcap_pct": 3.127,
+            "smart_money_vs_20d_adv_days": 0.48
+          },
+          "20d": {
+            "foreign_eok": 42.15,
+            "institution_eok": -2.28,
+            "retail_eok": 6.04,
+            "smart_money_vs_mcap_pct": 3.932,
+            "smart_money_vs_20d_adv_days": 0.6
+          }
+        },
+        "fundamentals_and_filings": {
+          "status": "PARTIAL",
+          "recent_6m_filings": [],
+          "ttm_financials_eok": null,
+          "valuation": {}
+        }
+      },
+      "strategy": {
+        "action": "PASS",
+        "conviction_score": 2,
+        "one_line_verdict": "5일 만에 94.5% 오른 자리를 재무·공시 확인 없이 '써모피셔 계약 추진' 한 줄로 따라붙을 이유는 없으니, 지금은 패스하고 VWAP 부근까지 식은 뒤 다시 본다.",
+        "fact_and_risk_audit": {
+          "thesis_validity": "3차원 실험 자동화라는 산업 방향만으로는 엠비디의 매출·마진·점유율이 늘어난다고 볼 수 없고, 제시된 수치 근거(claimed_metrics)도 없습니다. 써모피셔 건은 '계약 추진 중'일 뿐 제공 자료상 체결 공시, 계약 금액, 공급 범위, 일정이 확인되지 않습니다. 블로거 입장도 '관망'이며 리스크 언급이 전혀 없어 매수 근거로는 부족합니다.",
+          "fundamental_and_filing_check": "검증 불가입니다. 데이터 상태가 PARTIAL이고 TTM 재무가 null이라 PER, PBR, 영업현금흐름, YoY 성장률을 산출할 수 없어 시가총액 1,014억원의 적정성을 판단할 수 없습니다. 최근 6개월 공시 목록이 비어 있지만 티커도 null이므로 CB·BW·유상증자·지분매도 오버행이 '없다'는 뜻으로 해석하면 안 됩니다. DART 원문에서 종목코드, 잠재주식, 보호예수 해제 일정, 현금 소진 속도를 직접 확인해야 합니다. 또한 MA20·60·120이 모두 4,120원으로 같은데 VWAP 20일(4,735원)과 60일(4,844원)은 달라, 상장 기간이 짧거나 데이터에 오류가 있을 수 있어 이동평균 신뢰도가 낮습니다.",
+          "front_running_risk": "HIGH. 5일 수익률 +94.5%, 20일 +89.29%로 상승분이 최근 5일에 집중됐고, 20일 VWAP 대비 +49.31% 괴리입니다. 블로그 게시일(12/25)이 급등 이후라 기대가 이미 상당 부분 가격에 반영됐을 가능성이 큽니다."
+        },
+        "volume_supply_verdict": {
+          "edge": "UNFAVORABLE",
+          "analysis": "RVOL 1.54와 OBV 상승, 외국인 순매수(5일 32.94억, 20일 42.15억)는 긍정 요인입니다. 그러나 기관은 순매도(5일 -1.22억, 20일 -2.28억)이고, 스마트머니 순매수는 20일 평균 거래대금의 0.6일치에 그칩니다. 5일간 외국인·기관·개인 합계가 약 +48억이므로, 집계가 정확하다면 그 외 주체(기타법인 등)가 같은 규모를 순매도한 것으로 추정되어 매도 주체 확인이 필요합니다. 외국인 매수의 지속성도 검증되지 않았습니다. 종가 7,070원은 고점 8,000원 대비 약 12% 아래이고 ATR이 주가의 10.94%입니다. 현 가격에서 1ATR 손절(약 6,296원)과 8,000원 목표를 잡으면 손익비가 약 1.2로 기준 2.0에 미달합니다."
+        },
+        "trade_plan": {
+          "timing_strategy": "12/28 이후 추격 매수와 갭상승 매수는 금지합니다. 20일·60일 VWAP 구간(4,735~4,844원) 부근인 4,750~4,950원까지 조정받고, 거래량이 줄면서 종가 지지가 확인되며, DART에서 오버행과 재무에 문제가 없을 때만 재검토합니다. 조건이 하나라도 빠지면 진입하지 않습니다. 현 주가 대비 30% 이상 낮은 구간이라 체결되지 않을 수 있으며, 그 경우 그대로 보냅니다.",
+          "entry_zone_low": 4750,
+          "entry_zone_high": 4950,
+          "reference_entry": 4850,
+          "stop_loss": 3950,
+          "stop_loss_basis": "기준 진입가 대비 900원(약 1.16 ATR14) 아래이며, 진입 구간 하단에서도 800원으로 1 ATR(774원) 이상입니다. MA 4,120원을 이탈해 추가로 밀리는 지점이지만, 이동평균 데이터는 신뢰도가 낮아 재확인이 필요합니다.",
+          "target_1": 7070,
+          "target_2": 8000,
+          "target_basis": "1차는 12/24 종가 7,070원 회복(기준 진입가 대비 손익비 약 2.47, 구간 상단에서도 약 2.12), 2차는 52주·20일 고점 8,000원(손익비 3.5)입니다. 밸류에이션에 근거한 목표가가 아니라 가격 앵커 기준입니다.",
+          "invalidation_conditions": [
+            "DART에서 CB·BW·유상증자, 대주주·기타법인 지분매도, 임박한 보호예수 해제 등 유의미한 오버행이 확인되거나 써모피셔 계약이 부인·무산되는 경우",
+            "종가가 3,950원을 이탈하거나, 조정 중 대량거래를 동반한 급락과 외국인 순매도 전환이 함께 나타나는 경우"
+          ]
+        },
+        "python_quant_check": {
+          "risk_pct": 18.56,
+          "reward_1_pct": 45.77,
+          "rr_1": 2.47,
+          "rr_2": 3.5,
+          "hard_warnings": [
+            "[과열경고] 최근 20거래일 +89.29% 급등 상태"
+          ]
+        }
+      },
+      "tracking": {
+        "ret_5d": null,
+        "ret_10d": null,
+        "ret_20d": null,
+        "ret_60d": null,
+        "mfe_20d": null,
+        "mae_20d": null,
+        "outcome_20d": null
+      },
+      "post_summary": "AI 바이오 분야는 가설과 설계가 폭발적으로 증가하면서 물리적 실험 및 데이터 검증 단계에서 병목 현상이 발생하고 있으며, 이 병목 지점을 해결하는 실험실 장비 및 서비스 제공 업체들이 구조적 수혜를 받을 것으로 분석된다.",
+      "post_key_points": [
+        "AI(앤트로픽)가 생성한 생물학적 가설의 검증 과정에서 물리 실험실의 역할이 중요해지고 있으며, 이 실험 과정 자체가 새로운 병목 지점 역할을 하고 있다.",
+        "미국 시장에서는 Twist Bioscience가 AI 신약 개발 고객의 수요 증가에 힘입어 매출 성장세를 보이고 있으며, 2027 회계연도에 AI 신약 발굴 관련 매출 1억 달러를 전망하고 있다.",
+        "국내 시장에서는 프로티나, 큐리옥스바이오시스템즈, 토모큐브, 큐리오시스, 엠비디 등 각 단계별 병목을 해결하는 기업들이 시장의 주목을 받고 있으나, 계약 및 실적 확인 전 선별적 접근이 필요하다."
+      ],
+      "stock_thesis": "3차원 암세포(오가노이드)에 약물을 투여하여 약효와 독성을 확인하는 실험에 사용되는 장비 및 소모품을 제공하며, 써모피셔와의 계약을 추진 중이다."
+    },
+    {
+      "url": "https://blog.naver.com/engineerinvestor/224530443499",
+      "blog_id": "engineerinvestor",
+      "blog_name": "공대인",
+      "stock_name": "큐리오시스",
+      "market": "KR",
+      "ticker": "494120",
+      "action": "WATCH",
+      "blogger_stance": "관망",
+      "published_date": "2026-12-25",
+      "analyzed_date": "2026-12-24",
+      "is_backfill": false,
+      "title": "AI 바이오, 다음 주도주가 될 수 있을까 (feat. 실험실 병목)",
+      "metrics": {
+        "market": "KR",
+        "official_name": "큐리오시스",
+        "currency": "KRW",
+        "as_of_date": "2026-12-24",
+        "close": 25250,
+        "market_cap_display": "3,846억원",
+        "avg_trading_val_20d": 51.8,
+        "avg_trading_val_unit": "억원",
+        "returns_pct": {
+          "5d": 39.12,
+          "20d": 108.16
+        },
+        "price_anchors": {
+          "ma5": 24870,
+          "ma20": 17548,
+          "ma60": 12590,
+          "ma120": 11418,
+          "vwap_20d": 19686,
+          "vwap_60d": 14999,
+          "vwap_20d_gap_pct": 28.26,
+          "low_20d": 11750,
+          "high_20d": 28400,
+          "low_60d": 6900,
+          "high_60d": 28400,
+          "high_52w": 44017,
+          "low_52w": 6900,
+          "pos_52w_pct": 49.4
+        },
+        "volatility_volume": {
+          "atr14": 2287,
+          "atr14_pct": 9.06,
+          "rvol_20d": 1.07,
+          "obv_20d_trend": "상승(매집)"
+        },
+        "supply_demand": {
+          "5d": {
+            "foreign_eok": -2.59,
+            "institution_eok": 49.04,
+            "retail_eok": -91.59,
+            "smart_money_vs_mcap_pct": 1.208,
+            "smart_money_vs_20d_adv_days": 0.9
+          },
+          "20d": {
+            "foreign_eok": -14.91,
+            "institution_eok": 59.82,
+            "retail_eok": -87.17,
+            "smart_money_vs_mcap_pct": 1.168,
+            "smart_money_vs_20d_adv_days": 0.87
+          }
+        },
+        "fundamentals_and_filings": {
+          "status": "OK",
+          "fs_basis": "CFS / 2025연간 + 2026 3Q누적",
+          "recent_6m_filings": [],
+          "ttm_financials_eok": {
+            "revenue": 86.3,
+            "operating_profit": -85.2,
+            "net_income": -83.8,
+            "operating_cash_flow": -73.5,
+            "total_equity": 221.3,
+            "op_margin_pct": -98.7,
+            "latest_interim_rev_yoy_pct": 28.6,
+            "latest_interim_op_yoy_pct": null
+          },
+          "valuation": {
+            "ttm_per": null,
+            "pbr": 17.38
+          }
+        }
+      },
+      "strategy": {
+        "action": "WATCH",
+        "conviction_score": 3,
+        "one_line_verdict": "20일에 108% 뛴 적자 장비주를 25,250원에서 쫓아가면 손익비가 안 나오니, 19,700~20,500원 눌림에서 지지를 확인하기 전까지는 손대지 않는다.",
+        "fact_and_risk_audit": {
+          "thesis_validity": "세포 자동 관찰 장비가 AI 바이오의 실험 데이터 병목을 푼다는 서사는 방향성 가설일 뿐이며, 글로벌 기업 공급계약은 상대방·금액·기간·반복매출 여부가 제시되지 않아 실적 기여를 검증할 수 없습니다. 제공된 최근 6개월 공시에도 이를 뒷받침할 항목이 없고, 블로거는 적자·현금소진·밸류에이션 리스크를 전혀 언급하지 않았습니다. 블로거의 스탠스도 '관망'이므로 이 글을 매수 근거로 쓰면 안 됩니다.",
+          "fundamental_and_filing_check": "TTM 매출 86.3억원, 영업손실 85.2억원(영업이익률 -98.7%), 순손실 83.8억원, 영업현금흐름 -73.5억원으로 PER은 산출 불가입니다. PBR은 17.38배, 시가총액 3,846억원 기준 PSR은 약 44.6배입니다. 최근 중간 매출은 전년 대비 28.6% 늘었지만 영업이익 증감률은 데이터가 없고, 이 성장률만으로는 현재 멀티플을 설명하기 어렵습니다. 자본총계 221.3억원 대비 연간 현금유출이 커서 추가 자금조달 가능성을 열어둬야 합니다(보유현금은 미제공). 최근 6개월 공시 목록은 비어 있어 신규 CB/BW/유상증자/지분매도는 확인되지 않았습니다. 다만 그 이전에 발행된 전환증권 잔량, 스톡옵션, 보호예수 해제 일정은 이 데이터로 점검할 수 없으므로 진입 전 DART 원문 확인이 필요합니다.",
+          "front_running_risk": "HIGH (5일 +39.12%, 20일 +108.16%, 20일 저점 11,750원 대비 약 2.1배, 20일선 17,548원 대비 약 +44%로 기대가 상당 부분 선반영됐습니다. 블로그 게시 전에 이미 급등한 상태입니다.)"
+        },
+        "volume_supply_verdict": {
+          "edge": "UNFAVORABLE",
+          "analysis": "종가 25,250원은 20일 VWAP 19,686원보다 28.26% 높아 최근 매수자 평균단가와의 괴리가 크고 차익실현 압력이 높은 자리입니다. OBV는 상승 추세지만 RVOL은 1.07로 평균 수준이어서, 현 가격에서 신규 매수세가 강하게 붙는다고 보기 어렵습니다. 기관은 20일 +59.82억원(이 중 5일 +49.04억원)으로 최근에 매수가 몰렸고, 외국인은 20일 -14.91억원, 개인은 -87.17억원 순매도입니다. 외국인+기관 순매수는 시총의 1.17%, 20일 평균 거래대금의 0.87일치로 의미는 있으나 기관 단독 수급이라 매도 전환 시 충격이 큽니다. ATR이 주가의 9.06%라 하루 ±2,300원 수준의 변동을 감수해야 합니다."
+        },
+        "trade_plan": {
+          "timing_strategy": "현재가 추격은 금지합니다. 25,250원에서 1 ATR 손절(약 22,960원)을 두고 20일 고점 28,400원을 목표로 하면 손익비가 약 1.4에 그칩니다. 12월 28일 이후 10거래일 안에 19,700~20,500원까지 눌리고, 조정 중 거래량이 줄며(RVOL 1 미만), 해당 구간에서 종가 지지와 기관 순매도 부재가 확인될 때만 분할 진입합니다. 갭하락이나 대량거래 음봉으로 구간에 들어오면 당일 매수하지 않습니다. 변동성과 적자를 감안해 비중은 평소보다 작게 가져갑니다. VWAP과 이평선은 매일 움직이므로 체결 전에 다시 계산합니다.",
+          "entry_zone_low": 19700,
+          "entry_zone_high": 20500,
+          "reference_entry": 20100,
+          "stop_loss": 17300,
+          "stop_loss_basis": "20일선 17,548원 아래에 설정했습니다. 기준 진입가 대비 2,800원(약 1.22 ATR, -13.9%)이며, 진입 구간 하단에서도 1 ATR 이상 여유가 있습니다.",
+          "target_1": 26900,
+          "target_2": 31500,
+          "target_basis": "1차 목표는 20일 고점 28,400원 아래의 매물 구간인 26,900원으로, 기준 진입가 대비 손익비는 약 2.4(구간 상단 진입 시 2.0)입니다. 2차 목표 31,500원은 28,400원을 거래량을 동반해 돌파할 때만 유효하며, 돌파 후 약 1.4 ATR 확장을 가정한 값입니다. 52주 고점 44,017원은 목표로 삼지 않습니다.",
+          "invalidation_conditions": [
+            "종가가 17,300원을 밑돌거나, 눌림 과정에서 대량거래와 함께 기관이 순매도로 전환하면 전략을 폐기합니다.",
+            "유상증자·CB/BW 발행, 주요주주 지분매도 공시가 나오거나 공급계약이 실체 없음 또는 미미한 규모로 확인되면 전략을 폐기합니다."
+          ]
+        },
+        "python_quant_check": {
+          "risk_pct": 13.93,
+          "reward_1_pct": 33.83,
+          "rr_1": 2.43,
+          "rr_2": 4.07,
+          "hard_warnings": [
+            "[과열경고] 최근 20거래일 +108.16% 급등 상태"
+          ]
+        }
+      },
+      "tracking": {
+        "ret_5d": null,
+        "ret_10d": null,
+        "ret_20d": null,
+        "ret_60d": null,
+        "mfe_20d": null,
+        "mae_20d": null,
+        "outcome_20d": null
+      },
+      "post_summary": "AI 바이오 분야는 가설과 설계가 폭발적으로 증가하면서 물리적 실험 및 데이터 검증 단계에서 병목 현상이 발생하고 있으며, 이 병목 지점을 해결하는 실험실 장비 및 서비스 제공 업체들이 구조적 수혜를 받을 것으로 분석된다.",
+      "post_key_points": [
+        "AI(앤트로픽)가 생성한 생물학적 가설의 검증 과정에서 물리 실험실의 역할이 중요해지고 있으며, 이 실험 과정 자체가 새로운 병목 지점 역할을 하고 있다.",
+        "미국 시장에서는 Twist Bioscience가 AI 신약 개발 고객의 수요 증가에 힘입어 매출 성장세를 보이고 있으며, 2027 회계연도에 AI 신약 발굴 관련 매출 1억 달러를 전망하고 있다.",
+        "국내 시장에서는 프로티나, 큐리옥스바이오시스템즈, 토모큐브, 큐리오시스, 엠비디 등 각 단계별 병목을 해결하는 기업들이 시장의 주목을 받고 있으나, 계약 및 실적 확인 전 선별적 접근이 필요하다."
+      ],
+      "stock_thesis": "배양기 내 살아있는 세포를 자동 관찰하는 장비를 통해 데이터 확보에 기여하고 있으며, 글로벌 생명과학 기업과 공급 계약을 체결했다."
+    },
+    {
+      "url": "https://blog.naver.com/engineerinvestor/224530443499",
+      "blog_id": "engineerinvestor",
+      "blog_name": "공대인",
+      "stock_name": "토모큐브",
+      "market": "KR",
+      "ticker": "475960",
+      "action": "WATCH",
+      "blogger_stance": "관망",
+      "published_date": "2026-12-25",
+      "analyzed_date": "2026-12-24",
+      "is_backfill": false,
+      "title": "AI 바이오, 다음 주도주가 될 수 있을까 (feat. 실험실 병목)",
+      "metrics": {
+        "market": "KR",
+        "official_name": "토모큐브",
+        "currency": "KRW",
+        "as_of_date": "2026-12-24",
+        "close": 42650,
+        "market_cap_display": "5,781억원",
+        "avg_trading_val_20d": 39.28,
+        "avg_trading_val_unit": "억원",
+        "returns_pct": {
+          "5d": 44.33,
+          "20d": 109.58
+        },
+        "price_anchors": {
+          "ma5": 39750,
+          "ma20": 30110,
+          "ma60": 29093,
+          "ma120": 30627,
+          "vwap_20d": 35364,
+          "vwap_60d": 31991,
+          "vwap_20d_gap_pct": 20.6,
+          "low_20d": 20900,
+          "high_20d": 45650,
+          "low_60d": 18790,
+          "high_60d": 45650,
+          "high_52w": 67800,
+          "low_52w": 18790,
+          "pos_52w_pct": 48.7
+        },
+        "volatility_volume": {
+          "atr14": 3671,
+          "atr14_pct": 8.61,
+          "rvol_20d": 1.32,
+          "obv_20d_trend": "상승(매집)"
+        },
+        "supply_demand": {
+          "5d": {
+            "foreign_eok": -42.73,
+            "institution_eok": 107.19,
+            "retail_eok": -67.32,
+            "smart_money_vs_mcap_pct": 1.115,
+            "smart_money_vs_20d_adv_days": 1.64
+          },
+          "20d": {
+            "foreign_eok": -51.31,
+            "institution_eok": 115.9,
+            "retail_eok": -69.99,
+            "smart_money_vs_mcap_pct": 1.117,
+            "smart_money_vs_20d_adv_days": 1.64
+          }
+        },
+        "fundamentals_and_filings": {
+          "status": "OK",
+          "fs_basis": "CFS / 2025연간 + 2026 3Q누적",
+          "recent_6m_filings": [],
+          "ttm_financials_eok": {
+            "revenue": 150.0,
+            "operating_profit": -38.6,
+            "net_income": -37.5,
+            "operating_cash_flow": -67.5,
+            "total_equity": 356.8,
+            "op_margin_pct": -25.7,
+            "latest_interim_rev_yoy_pct": 58.4,
+            "latest_interim_op_yoy_pct": null
+          },
+          "valuation": {
+            "ttm_per": null,
+            "pbr": 16.2
+          }
+        }
+      },
+      "strategy": {
+        "action": "WATCH",
+        "conviction_score": 3,
+        "one_line_verdict": "20일에 110% 오른 적자주를 PBR 16.2배에 추격할 자리가 아니니, 35,000원 안팎까지 눌림이 오기 전에는 손대지 않는다.",
+        "fact_and_risk_audit": {
+          "thesis_validity": "3차원 비염색 현미경이 AI 학습용 세포 영상 확보에 쓰인다는 설명만으로는 매출 규모, AI 관련 비중, 반복 매출, 수익화 시점을 알 수 없어 주가 근거로는 약하다. 블로거가 수치로 제시한 '5년 공급계약'은 항목명이 '큐리오시스 글로벌 계약'이라 토모큐브의 실적 근거로 인정할 수 없으며, 타사 계약과 혼동했는지 원문과 공시 확인이 필요하다. 블로거는 리스크를 하나도 적지 않아 적자, 현금 유출, 밸류에이션, 단기 급등이 모두 빠져 있다.",
+          "fundamental_and_filing_check": "TTM(연결) 매출 150.0억원, 영업손실 38.6억원(영업이익률 -25.7%), 순손실 37.5억원, 영업현금흐름 -67.5억원으로 PER은 산출할 수 없다. 최근 중간기 매출은 YoY +58.4%로 성장은 확인되지만 흑자 전환은 입증되지 않았고, 영업이익 YoY는 데이터가 없다. 시가총액 5,781억원은 자본총계 356.8억원의 16.2배, TTM 매출의 약 38.5배로 고성장 기대가 크게 반영된 수준이다. 영업현금 유출이 순손실보다 커 운전자본 부담을 점검해야 하며, 현금 잔액 데이터가 없어 자금 소진 시점과 증자 가능성은 판단할 수 없다. 제공 데이터의 최근 6개월 공시 목록은 비어 있어 CB/BW/유상증자/지분매도는 확인되지 않았으나, 오버행이 없다는 확정은 아니므로 DART 원문에서 미전환 물량과 보호예수 해제를 직접 확인해야 한다.",
+          "front_running_risk": "HIGH: 5일 +44.33%, 20일 +109.58%이고 20일 VWAP 대비 +20.6%, 20일선(30,110원) 대비 약 +42%다. 가격 데이터는 12/24 기준이고 글은 12/25 게시라 이번 급등은 글 게시 전에 이미 진행됐으며, 테마 기대가 상당 부분 선반영됐을 가능성이 높다."
+        },
+        "volume_supply_verdict": {
+          "edge": "UNFAVORABLE",
+          "analysis": "OBV는 상승(매집)이지만 RVOL 1.32배는 급등 폭에 비해 거래 확장이 강하지 않다. 기관은 20일 +115.90억원 중 +107.19억원을 최근 5일에 샀고, 외국인은 20일 -51.31억원(5일 -42.73억원), 개인은 -69.99억원 순매도다. 외국인과 기관 합산 순매수는 시총의 약 1.12%, 20일 평균 거래대금의 1.64일분으로 의미는 있으나 기관 단독 매수에 가까워 매수가 멈추면 지지력이 약해질 수 있다. 20일 평균 거래대금이 39.28억원으로 얇고 ATR이 8.61%라 급락 시 슬리피지가 크다. 종가 42,650원에서 1 ATR 손절(약 38,979원)을 두고 직전 고점 45,650원을 노리면 손익비가 약 0.8에 그쳐 추격 진입은 불리하다."
+        },
+        "trade_plan": {
+          "timing_strategy": "현재가 추격은 금지한다. 다음 거래일(12/28) 이후 20일 VWAP 부근 34,200~35,400원까지 눌리고, 하락 중 거래량이 줄며 기관 순매도 전환이 없고, 일봉 종가가 구간 안이나 위에서 지지될 때 분할 진입한다. 35,000원 기준 1차 손익비는 약 2.4다. 변동성과 유동성을 감안해 비중은 평소의 절반 이하로 하고, 눌림 없이 45,650원을 돌파하면 따라가지 말고 앵커를 다시 산출한다. 연말 휴장 전후로 호가가 얇을 수 있고, 2주 내 미체결이면 계획을 재산정한다.",
+          "entry_zone_low": 34200,
+          "entry_zone_high": 35400,
+          "reference_entry": 35000,
+          "stop_loss": 30500,
+          "stop_loss_basis": "기준 진입가 대비 4,500원(약 1.23 ATR, -12.9%) 아래이며 120일선(30,627원)을 밑도는 가격이다. 진입 구간 하단에서도 1 ATR(3,671원) 이상의 여유가 있다. 20일선(30,110원) 부근까지 밀리면 급등 추세가 훼손된 것으로 본다.",
+          "target_1": 45650,
+          "target_2": 56700,
+          "target_basis": "1차는 20일·60일 고점 45,650원으로, 기준 진입가 대비 손익비 약 2.37(구간 상단 35,400원 진입 시 약 2.09)이다. 2차 56,700원은 45,650원과 52주 고점 67,800원의 대략적인 중간값이며, 1차에서 절반 이상 익절한 뒤 돌파가 확인될 때만 노린다.",
+          "invalidation_conditions": [
+            "진입 전후를 막론하고 일봉 종가가 30,500원을 이탈하거나, 눌림 구간에서 대량 거래를 동반한 장대음봉과 기관 순매도 전환이 함께 나타나면 폐기",
+            "유상증자·CB/BW 발행·대주주 또는 FI 지분매도 공시가 나오거나, 후속 실적에서 매출 성장 둔화와 적자·현금 유출 확대가 확인되면 폐기"
+          ]
+        },
+        "python_quant_check": {
+          "risk_pct": 12.86,
+          "reward_1_pct": 30.43,
+          "rr_1": 2.37,
+          "rr_2": 4.82,
+          "hard_warnings": [
+            "[과열경고] 최근 20거래일 +109.58% 급등 상태"
+          ]
+        }
+      },
+      "tracking": {
+        "ret_5d": null,
+        "ret_10d": null,
+        "ret_20d": null,
+        "ret_60d": null,
+        "mfe_20d": null,
+        "mae_20d": null,
+        "outcome_20d": null
+      },
+      "post_summary": "AI 바이오 분야는 가설과 설계가 폭발적으로 증가하면서 물리적 실험 및 데이터 검증 단계에서 병목 현상이 발생하고 있으며, 이 병목 지점을 해결하는 실험실 장비 및 서비스 제공 업체들이 구조적 수혜를 받을 것으로 분석된다.",
+      "post_key_points": [
+        "AI(앤트로픽)가 생성한 생물학적 가설의 검증 과정에서 물리 실험실의 역할이 중요해지고 있으며, 이 실험 과정 자체가 새로운 병목 지점 역할을 하고 있다.",
+        "미국 시장에서는 Twist Bioscience가 AI 신약 개발 고객의 수요 증가에 힘입어 매출 성장세를 보이고 있으며, 2027 회계연도에 AI 신약 발굴 관련 매출 1억 달러를 전망하고 있다.",
+        "국내 시장에서는 프로티나, 큐리옥스바이오시스템즈, 토모큐브, 큐리오시스, 엠비디 등 각 단계별 병목을 해결하는 기업들이 시장의 주목을 받고 있으나, 계약 및 실적 확인 전 선별적 접근이 필요하다."
+      ],
+      "stock_thesis": "염색 없이 3차원 연속 촬영이 가능한 현미경을 공급하며 AI 학습용 세포 영상 확보에 사용되고 있으며, 글로벌 기업과 공급 계약을 체결하며 해외 판매망을 열었다."
+    },
+    {
+      "url": "https://blog.naver.com/engineerinvestor/224530443499",
+      "blog_id": "engineerinvestor",
+      "blog_name": "공대인",
+      "stock_name": "큐리옥스바이오시스템즈",
+      "market": "KR",
+      "ticker": "445680",
+      "action": "WATCH",
+      "blogger_stance": "관망",
+      "published_date": "2026-12-25",
+      "analyzed_date": "2026-12-24",
+      "is_backfill": false,
+      "title": "AI 바이오, 다음 주도주가 될 수 있을까 (feat. 실험실 병목)",
+      "metrics": {
+        "market": "KR",
+        "official_name": "큐리옥스바이오시스템즈",
+        "currency": "KRW",
+        "as_of_date": "2026-12-24",
+        "close": 54800,
+        "market_cap_display": "9,502억원",
+        "avg_trading_val_20d": 96.03,
+        "avg_trading_val_unit": "억원",
+        "returns_pct": {
+          "5d": 31.73,
+          "20d": 33.66
+        },
+        "price_anchors": {
+          "ma5": 53890,
+          "ma20": 46970,
+          "ma60": 51136,
+          "ma120": 47861,
+          "vwap_20d": 47352,
+          "vwap_60d": 50870,
+          "vwap_20d_gap_pct": 15.73,
+          "low_20d": 35350,
+          "high_20d": 59500,
+          "low_60d": 35350,
+          "high_60d": 78500,
+          "high_52w": 149200,
+          "low_52w": 31650,
+          "pos_52w_pct": 19.7
+        },
+        "volatility_volume": {
+          "atr14": 5868,
+          "atr14_pct": 10.71,
+          "rvol_20d": 0.95,
+          "obv_20d_trend": "상승(매집)"
+        },
+        "supply_demand": {
+          "5d": {
+            "foreign_eok": -6.02,
+            "institution_eok": 100.05,
+            "retail_eok": -93.85,
+            "smart_money_vs_mcap_pct": 0.989,
+            "smart_money_vs_20d_adv_days": 0.98
+          },
+          "20d": {
+            "foreign_eok": -79.84,
+            "institution_eok": 116.7,
+            "retail_eok": -47.48,
+            "smart_money_vs_mcap_pct": 0.388,
+            "smart_money_vs_20d_adv_days": 0.38
+          }
+        },
+        "fundamentals_and_filings": {
+          "status": "OK",
+          "fs_basis": "CFS / 2025연간 + 2026 3Q누적",
+          "recent_6m_filings": [
+            {
+              "date": "20261127",
+              "report_nm": "주요사항보고서(전환사채권발행결정)"
+            },
+            {
+              "date": "20261029",
+              "report_nm": "단일판매ㆍ공급계약해지              "
+            },
+            {
+              "date": "20261027",
+              "report_nm": "연결재무제표기준영업(잠정)실적(공정공시)              "
+            },
+            {
+              "date": "20260806",
+              "report_nm": "연결재무제표기준영업(잠정)실적(공정공시)              "
+            },
+            {
+              "date": "20260629",
+              "report_nm": "전환사채(해외전환사채포함)발행후만기전사채취득              (제1회차)"
+            }
+          ],
+          "ttm_financials_eok": {
+            "revenue": 58.4,
+            "operating_profit": -142.8,
+            "net_income": -150.6,
+            "operating_cash_flow": -111.1,
+            "total_equity": 413.9,
+            "op_margin_pct": -244.5,
+            "latest_interim_rev_yoy_pct": 20.9,
+            "latest_interim_op_yoy_pct": null
+          },
+          "valuation": {
+            "ttm_per": null,
+            "pbr": 22.96
+          }
+        }
+      },
+      "strategy": {
+        "action": "WATCH",
+        "conviction_score": 3,
+        "one_line_verdict": "적자 바이오툴이 5일 만에 31.7% 뛴 자리라 54,800원 추격은 손익비가 안 나오니, 47,000원 부근 눌림과 CB 조건 확인 전까지는 손대지 않는다.",
+        "fact_and_risk_audit": {
+          "thesis_validity": "세포 전처리 자동화가 수작업 편차를 줄인다는 방향은 그럴듯하지만, 오차 27.5%→8.9%는 제공 데이터로 출처·시험 조건·표본을 확인할 수 없어 검증된 수치로 볼 수 없다. 기술적 효용이 장비 채택, 소모품 반복매출, 흑자전환으로 이어지는 고리(고객사·설치대수·소모품 비중·수주)가 빠져 있다. 블로거는 '관망'이면서도 리스크를 하나도 적지 않아 적자, 고밸류, CB, 공급계약 해지가 모두 누락됐다.",
+          "fundamental_and_filing_check": "TTM 매출 58.4억원, 영업손실 142.8억원(영업이익률 -244.5%), 순손실 150.6억원, 영업현금흐름 -111.1억원이며 PER은 산출 불가다. PBR 22.96배, 시총 9,502억원은 TTM 매출의 약 163배다. 최근 중간 매출은 YoY +20.9%지만 작은 매출 기반이라 현재 몸값을 설명하기 어렵고, 영업이익 YoY는 데이터가 없다. 공시상 2026-11-27 전환사채 발행결정(희석 오버행), 10-29 단일판매·공급계약 해지(매출 가시성 훼손), 6-29 제1회차 CB 만기 전 취득이 확인된다. CB 발행금액·전환가·리픽싱·전환청구 시점과 해지 계약 규모, 보유 현금은 제공되지 않았으므로 DART 원문 확인이 필수다.",
+          "front_running_risk": "HIGH (20일 수익률 +33.66% 중 5일이 +31.73%로 급등이 최근에 몰렸고, 블로그는 그 뒤인 12-25에 게시됐다. 20일 VWAP 대비 +15.73%라 테마 기대가 상당 부분 선반영된 것으로 본다.)"
+        },
+        "volume_supply_verdict": {
+          "edge": "UNFAVORABLE",
+          "analysis": "OBV 20일 추세는 상승이고 기관이 5일간 100.05억원(20일 116.7억원)을 순매수한 점은 긍정적이다. 다만 20일 기관 매수의 대부분이 최근 5일에 집중돼 지속성은 미확인이며, 연말 수급 왜곡 가능성도 배제할 수 없다. 외국인은 5일 -6.02억원, 20일 -79.84억원 순매도다. 5일 외인+기관 순매수는 시총의 0.99%, 20일 평균 거래대금의 0.98일치지만 20일 기준은 0.39%로 약해진다. RVOL 0.95는 현재 거래량이 평균 수준이라 돌파를 뒷받침할 확장이 없다는 뜻이다. 종가는 VWAP20(47,352원)보다 15.73%(약 1.3 ATR) 위이고, 59,500원(20일 고점)과 78,500원(60일 고점)이 저항이다. 공매도 데이터는 제공되지 않았다. 현재가 진입은 1 ATR 손절(약 48,900원)과 59,500원 목표 기준 손익비가 약 0.8에 불과하다."
+        },
+        "trade_plan": {
+          "timing_strategy": "현재가 추격 금지. 12-28 이후 거래량이 줄면서(RVOL 1 미만) 46,900~47,100원까지 눌리고, 종가가 20일선 부근을 지키는지 확인한 뒤 분할 진입한다. 적자·고변동(ATR 10.71%) 종목이므로 비중은 통상의 절반 이하로 하고, 손절 시 손실액 기준으로 수량을 정한다. CB 조건을 확인하기 전에는 가격이 와도 진입하지 않는다. 이평선과 VWAP은 매일 바뀌므로 10거래일 안에 체결되지 않으면 플랜을 다시 계산한다.",
+          "entry_zone_low": 46900,
+          "entry_zone_high": 47100,
+          "reference_entry": 47000,
+          "stop_loss": 41000,
+          "stop_loss_basis": "기준 진입가에서 6,000원(약 1.02 ATR14) 아래로, 20일선(46,970원)과 VWAP20(47,352원) 지지 실패를 확인하는 변동성 기반 손절선이다. 갭하락 시에는 이 가격에 체결되지 않을 수 있다.",
+          "target_1": 59500,
+          "target_2": 78500,
+          "target_basis": "1차는 20일 고점 59,500원(기준 진입가 대비 손익비 약 2.08), 2차는 60일 고점 78,500원(약 5.25)이다. 2차는 거래량 확장을 동반해 59,500원을 종가로 돌파한 경우에만 노린다.",
+          "invalidation_conditions": [
+            "종가 41,000원 이탈 또는 거래량이 급증하며 20일선을 하향 돌파",
+            "CB 원문에서 대규모 희석·낮은 전환가·하향 리픽싱이 확인되거나, 추가 자금조달 또는 공급계약 해지 공시 발생"
+          ]
+        },
+        "python_quant_check": {
+          "risk_pct": 12.77,
+          "reward_1_pct": 26.6,
+          "rr_1": 2.08,
+          "rr_2": 5.25,
+          "hard_warnings": [
+            "[과열경고] 최근 20거래일 +33.66% 급등 상태"
+          ]
+        }
+      },
+      "tracking": {
+        "ret_5d": null,
+        "ret_10d": null,
+        "ret_20d": null,
+        "ret_60d": null,
+        "mfe_20d": null,
+        "mae_20d": null,
+        "outcome_20d": null
+      },
+      "post_summary": "AI 바이오 분야는 가설과 설계가 폭발적으로 증가하면서 물리적 실험 및 데이터 검증 단계에서 병목 현상이 발생하고 있으며, 이 병목 지점을 해결하는 실험실 장비 및 서비스 제공 업체들이 구조적 수혜를 받을 것으로 분석된다.",
+      "post_key_points": [
+        "AI(앤트로픽)가 생성한 생물학적 가설의 검증 과정에서 물리 실험실의 역할이 중요해지고 있으며, 이 실험 과정 자체가 새로운 병목 지점 역할을 하고 있다.",
+        "미국 시장에서는 Twist Bioscience가 AI 신약 개발 고객의 수요 증가에 힘입어 매출 성장세를 보이고 있으며, 2027 회계연도에 AI 신약 발굴 관련 매출 1억 달러를 전망하고 있다.",
+        "국내 시장에서는 프로티나, 큐리옥스바이오시스템즈, 토모큐브, 큐리오시스, 엠비디 등 각 단계별 병목을 해결하는 기업들이 시장의 주목을 받고 있으나, 계약 및 실적 확인 전 선별적 접근이 필요하다."
+      ],
+      "stock_thesis": "세포 분석 전처리 단계에서 자동 세척 장비를 통해 수작업 오차를 줄이고 표준 데이터를 확보하는 병목 해결에 기여하며 장비 및 소모품 수혜를 기대할 수 있다."
+    },
+    {
+      "url": "https://blog.naver.com/engineerinvestor/224530443499",
+      "blog_id": "engineerinvestor",
+      "blog_name": "공대인",
+      "stock_name": "프로티나",
+      "market": "KR",
+      "ticker": "468530",
+      "action": "WATCH",
+      "blogger_stance": "관망",
+      "published_date": "2026-12-25",
+      "analyzed_date": "2026-12-24",
+      "is_backfill": false,
+      "title": "AI 바이오, 다음 주도주가 될 수 있을까 (feat. 실험실 병목)",
+      "metrics": {
+        "market": "KR",
+        "official_name": "프로티나",
+        "currency": "KRW",
+        "as_of_date": "2026-12-24",
+        "close": 95500,
+        "market_cap_display": "1조 594억원",
+        "avg_trading_val_20d": 268.33,
+        "avg_trading_val_unit": "억원",
+        "returns_pct": {
+          "5d": 22.28,
+          "20d": 34.7
+        },
+        "price_anchors": {
+          "ma5": 93040,
+          "ma20": 75065,
+          "ma60": 58766,
+          "ma120": 44148,
+          "vwap_20d": 78974,
+          "vwap_60d": 63643,
+          "vwap_20d_gap_pct": 20.93,
+          "low_20d": 54600,
+          "high_20d": 107800,
+          "low_60d": 33700,
+          "high_60d": 107800,
+          "high_52w": 120100,
+          "low_52w": 15500,
+          "pos_52w_pct": 76.5
+        },
+        "volatility_volume": {
+          "atr14": 9179,
+          "atr14_pct": 9.61,
+          "rvol_20d": 0.62,
+          "obv_20d_trend": "상승(매집)"
+        },
+        "supply_demand": {
+          "5d": {
+            "foreign_eok": -43.99,
+            "institution_eok": 221.86,
+            "retail_eok": -170.44,
+            "smart_money_vs_mcap_pct": 1.679,
+            "smart_money_vs_20d_adv_days": 0.66
+          },
+          "20d": {
+            "foreign_eok": -108.25,
+            "institution_eok": 424.37,
+            "retail_eok": -287.56,
+            "smart_money_vs_mcap_pct": 2.984,
+            "smart_money_vs_20d_adv_days": 1.18
+          }
+        },
+        "fundamentals_and_filings": {
+          "status": "OK",
+          "fs_basis": "CFS / 2025연간 + 2026 3Q누적",
+          "recent_6m_filings": [
+            {
+              "date": "20261127",
+              "report_nm": "[기재정정]단일판매ㆍ공급계약체결              "
+            },
+            {
+              "date": "20261112",
+              "report_nm": "증권발행결과(자율공시)              (제3자배정 유상증자-전환우선주)"
+            },
+            {
+              "date": "20261104",
+              "report_nm": "주요사항보고서(유상증자결정)"
+            },
+            {
+              "date": "20261104",
+              "report_nm": "주요사항보고서(전환사채권발행결정)"
+            },
+            {
+              "date": "20260714",
+              "report_nm": "타법인주식및출자증권취득결정              "
+            }
+          ],
+          "ttm_financials_eok": {
+            "revenue": 29.5,
+            "operating_profit": -171.6,
+            "net_income": -123.9,
+            "operating_cash_flow": -80.7,
+            "total_equity": 204.0,
+            "op_margin_pct": -581.7,
+            "latest_interim_rev_yoy_pct": null,
+            "latest_interim_op_yoy_pct": null
+          },
+          "valuation": {
+            "ttm_per": null,
+            "pbr": 51.93
+          }
+        }
+      },
+      "strategy": {
+        "action": "WATCH",
+        "conviction_score": 3,
+        "one_line_verdict": "스토리는 살아 있어도 PSR 약 359배에 VWAP 대비 +21% 자리는 추격 금지, 76,000~80,000원 눌림에서 지지가 확인될 때만 소액 접근.",
+        "fact_and_risk_audit": {
+          "thesis_validity": "'AI 설계 항체의 검증 병목'은 그럴듯한 가설이지만 TTM 매출 29.5억원만으로는 병목 수혜가 실적으로 이어진다는 증거가 부족하고, 계약 금액·반복 매출 여부·고객 집중도도 제시되지 않았습니다. 블로거는 영업적자를 언급했으나 적자 규모(TTM -171.6억원, 영업이익률 -581.7%), 밸류 부담, 자금조달에 따른 희석 위험을 사실상 다루지 않았습니다. 매출 약 30억원은 TTM 29.5억원과 비슷하지만 2025년 연간 수치 자체는 제공 데이터로 별도 확인되지 않습니다.",
+          "fundamental_and_filing_check": "TTM 매출 29.5억원, 영업손실 171.6억원, 순손실 123.9억원, 영업현금흐름 -80.7억원으로 PER은 산출 불가입니다. 시총 1조 594억원 기준 PSR 약 359배, PBR 51.93배입니다. 자본총계 204억원이 11월 조달분을 반영하기 전 수치라면 실제 PBR은 달라질 수 있습니다. 영업손실보다 순손실이 약 48억원 작아 영업외손익의 일회성 여부를 확인해야 합니다. 11/4 유상증자(제3자배정 전환우선주)와 전환사채 발행 결정, 11/12 발행결과 공시가 있어 잠재 오버행이 존재합니다. 조달금액·전환가·전환청구 시작일·보호예수·리픽싱 조건은 데이터에 없어 희석률을 계산할 수 없으므로 DART 원문 확인이 필수입니다. 11/27 단일판매·공급계약 기재정정은 금액·기간 변경 여부를 확인해야 하며, 7/14 타법인 지분 취득은 자금 사용처 점검 대상입니다. 매출과 영업손익의 YoY 성장률은 데이터가 없어 성장성 검증이 불가합니다.",
+          "front_running_risk": "HIGH. 5일 +22.28%, 20일 +34.7%이고 52주 저점 15,500원 대비 약 6.2배 오른 상태입니다. 20일 VWAP 대비 +20.93%, 60일선(58,766원) 대비 약 +63%로 AI 바이오 기대가 상당 부분 선반영된 것으로 판단합니다."
+        },
+        "volume_supply_verdict": {
+          "edge": "UNFAVORABLE",
+          "analysis": "기관은 20일 +424.37억원, 5일 +221.86억원 순매수했고 OBV도 상승해 매집 흐름은 긍정적입니다. 반면 외국인은 20일 -108.25억원 순매도입니다. 외인·기관 합산 순매수는 시총의 2.98%, 20일 평균 거래대금의 1.18일치입니다. RVOL 0.62로 최근 거래량이 평소보다 적어 현 가격대의 추격 매수세는 확인되지 않습니다. 20일 VWAP 괴리 +20.93%와 ATR 9.61%를 감안하면 신규 진입자에게 불리합니다. 현재가 95,500원에서 손절을 1ATR(9,179원)로 최소화해도 20일 고점 107,800원까지의 손익비는 약 1.34에 그칩니다. 공매도 데이터는 제공되지 않았습니다."
+        },
+        "trade_plan": {
+          "timing_strategy": "현재가 추격 매수는 하지 않습니다. 76,000~80,000원(현재가 대비 약 -16~-20%, 20일선 75,065원~20일 VWAP 78,974원 부근)까지 눌릴 때 거래량이 줄며 하락이 진정되고, 종가가 76,000원 이상에서 반등하며, 기관이 순매도로 돌아서지 않았는지 확인한 뒤 분할 진입합니다. 급락 중 지정가로 받아내지 않습니다. 손절폭이 약 15%이므로 계좌 위험 0.5% 기준 비중은 약 3% 이내로 제한합니다. 12월 말은 연말 수급 왜곡 가능성이 있어 12/28~30의 신호는 보수적으로 해석합니다. 진입 전 CB·전환우선주 조건을 확인합니다.",
+          "entry_zone_low": 76000,
+          "entry_zone_high": 80000,
+          "reference_entry": 78500,
+          "stop_loss": 66500,
+          "stop_loss_basis": "기준 진입가 대비 -12,000원(약 1.31ATR)이며 진입 하단 76,000원에서도 1ATR 이상입니다. 20일선(75,065원)을 ATR에 가까운 폭으로 이탈하면 상승 추세 훼손으로 보고, 60일 VWAP(63,643원) 위에서 정리합니다. 갭하락 시에는 손절가보다 불리하게 체결될 수 있습니다.",
+          "target_1": 107800,
+          "target_2": 120100,
+          "target_basis": "1차는 20일·60일 고점 107,800원(기준가 대비 손익비 약 2.44, 진입 상단 80,000원에서도 약 2.06)이며, 2차는 52주 고점 120,100원(손익비 약 3.47)입니다. 펀더멘털 적정가가 아닌 가격 구조상의 저항선 목표입니다.",
+          "invalidation_conditions": [
+            "일봉 종가가 66,500원 아래로 내려가거나, 눌림 구간에서 거래량이 급증하며 기관이 순매도로 전환하면 전략 폐기",
+            "공급계약의 금액 축소·해지 정정, 추가 유상증자·CB 발행, 또는 대규모 전환 물량 출회가 확인되면 전략 폐기"
+          ]
+        },
+        "python_quant_check": {
+          "risk_pct": 15.29,
+          "reward_1_pct": 37.32,
+          "rr_1": 2.44,
+          "rr_2": 3.47,
+          "hard_warnings": [
+            "[과열경고] 최근 20거래일 +34.7% 급등 상태"
+          ]
+        }
+      },
+      "tracking": {
+        "ret_5d": null,
+        "ret_10d": null,
+        "ret_20d": null,
+        "ret_60d": null,
+        "mfe_20d": null,
+        "mae_20d": null,
+        "outcome_20d": null
+      },
+      "post_summary": "AI 바이오 분야는 가설과 설계가 폭발적으로 증가하면서 물리적 실험 및 데이터 검증 단계에서 병목 현상이 발생하고 있으며, 이 병목 지점을 해결하는 실험실 장비 및 서비스 제공 업체들이 구조적 수혜를 받을 것으로 분석된다.",
+      "post_key_points": [
+        "AI(앤트로픽)가 생성한 생물학적 가설의 검증 과정에서 물리 실험실의 역할이 중요해지고 있으며, 이 실험 과정 자체가 새로운 병목 지점 역할을 하고 있다.",
+        "미국 시장에서는 Twist Bioscience가 AI 신약 개발 고객의 수요 증가에 힘입어 매출 성장세를 보이고 있으며, 2027 회계연도에 AI 신약 발굴 관련 매출 1억 달러를 전망하고 있다.",
+        "국내 시장에서는 프로티나, 큐리옥스바이오시스템즈, 토모큐브, 큐리오시스, 엠비디 등 각 단계별 병목을 해결하는 기업들이 시장의 주목을 받고 있으나, 계약 및 실적 확인 전 선별적 접근이 필요하다."
+      ],
+      "stock_thesis": "AI가 설계한 항체 후보의 결합력 고속 검증 단계에서 중요한 역할을 하며, 국내 AI 연구기관과의 검증 데이터 계약을 체결했다. 시장의 주목을 받고 있으나, 시가총액 대비 영업적자 구간이라는 점을 인지해야 한다."
+    },
     {
       "url": "https://blog.naver.com/cybermw/224529406548",
       "blog_id": "cybermw",
@@ -15110,6 +16577,5 @@
       "BUY_CANDIDATE/WATCH 진입 구간 가격대의 장중 실시간 지정가 알림 연동",
       "DART CB/BW·단일판매 공시 본문의 세부 금액·희석비율 자동 파싱"
     ]
-  },
-  "market_refreshed_at": "2026-12-26 07:30:29 KST"
+  }
 }
