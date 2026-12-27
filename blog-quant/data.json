@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26 17:06:47 KST",
+  "generated_at": "2026-12-27 17:03:39 KST",
   "github_repo": "KKKFNF/report-hub",
   "dashboard_subdir": "blog-quant",
   "stats": {
-    "total_posts": 237,
-    "stock_posts": 88,
+    "total_posts": 246,
+    "stock_posts": 90,
     "pending_analysis": 0,
-    "today_cli_usage": 9,
+    "today_cli_usage": 1,
     "daily_cli_cap": 150
   },
   "blogs": [
@@ -38,25 +38,25 @@
       "blog_id": "tosoha1",
       "blog_name": "농구천재",
       "rss_status": "OK",
-      "total_posts": 9,
-      "stock_posts": 3,
-      "latest_published": "2026-12-24"
+      "total_posts": 10,
+      "stock_posts": 4,
+      "latest_published": "2026-12-27"
     },
     {
       "blog_id": "ranto28",
       "blog_name": "메르",
       "rss_status": "OK",
-      "total_posts": 59,
+      "total_posts": 61,
       "stock_posts": 18,
-      "latest_published": "2026-12-26"
+      "latest_published": "2026-12-27"
     },
     {
       "blog_id": "bambooinvesting",
       "blog_name": "모소밤부",
       "rss_status": "OK",
-      "total_posts": 33,
-      "stock_posts": 20,
-      "latest_published": "2026-12-26"
+      "total_posts": 36,
+      "stock_posts": 21,
+      "latest_published": "2026-12-27"
     },
     {
       "blog_id": "centum_tiger",
@@ -70,17 +70,17 @@
       "blog_id": "rnjs1016k",
       "blog_name": "스마트롱",
       "rss_status": "OK",
-      "total_posts": 27,
+      "total_posts": 28,
       "stock_posts": 10,
-      "latest_published": "2026-12-25"
+      "latest_published": "2026-12-27"
     },
     {
       "blog_id": "pillion21",
       "blog_name": "알바트로스",
       "rss_status": "OK",
-      "total_posts": 15,
+      "total_posts": 16,
       "stock_posts": 5,
-      "latest_published": "2026-12-25"
+      "latest_published": "2026-12-26"
     },
     {
       "blog_id": "richyun0108",
@@ -94,9 +94,9 @@
       "blog_id": "cybermw",
       "blog_name": "좋은친구",
       "rss_status": "OK",
-      "total_posts": 57,
+      "total_posts": 58,
       "stock_posts": 13,
-      "latest_published": "2026-12-25"
+      "latest_published": "2026-12-27"
     },
     {
       "blog_id": "show0159",
@@ -108,6 +108,121 @@
     }
   ],
   "signals": [
+    {
+      "url": "https://blog.naver.com/bambooinvesting/224531456981",
+      "blog_id": "bambooinvesting",
+      "blog_name": "모소밤부",
+      "stock_name": "NVIDIA",
+      "market": "US",
+      "ticker": "NVDA",
+      "action": "WATCH",
+      "blogger_stance": "중립",
+      "published_date": "2026-12-27",
+      "analyzed_date": "2026-12-24",
+      "is_backfill": false,
+      "title": "스페이스X 334조 원 주문의 실체",
+      "metrics": {
+        "market": "US",
+        "official_name": "NVIDIA Corporation",
+        "currency": "USD",
+        "as_of_date": "2026-12-24",
+        "close": 141.83,
+        "market_cap_display": "$3,403.92B",
+        "avg_trading_val_20d": 36030.09,
+        "avg_trading_val_unit": "M USD",
+        "returns_pct": {
+          "5d": 2.95,
+          "20d": -4.85
+        },
+        "price_anchors": {
+          "ma5": 140.05,
+          "ma20": 137.54,
+          "ma60": 177.72,
+          "ma120": 196.4,
+          "vwap_20d": 136.48,
+          "vwap_60d": 162.29,
+          "vwap_20d_gap_pct": 3.92,
+          "low_20d": 118.25,
+          "high_20d": 159.72,
+          "low_60d": 118.25,
+          "high_60d": 242.98,
+          "high_52w": 242.98,
+          "low_52w": 118.25,
+          "pos_52w_pct": 18.9
+        },
+        "volatility_volume": {
+          "atr14": 7.06,
+          "atr14_pct": 4.98,
+          "rvol_20d": 0.44,
+          "obv_20d_trend": "상승(매집)"
+        },
+        "supply_demand": {
+          "held_pct_institutions": 71.9,
+          "short_pct_of_float": 1.6,
+          "short_ratio_days": 1.1
+        },
+        "fundamentals_and_filings": {
+          "trailing_pe": 15.234157,
+          "forward_pe": 8.523114,
+          "pbr": 12.798232,
+          "revenue_growth_pct": 103.2,
+          "operating_margins_pct": 66.1,
+          "free_cash_flow_musd": 77337.6
+        }
+      },
+      "strategy": {
+        "action": "WATCH",
+        "conviction_score": 5,
+        "one_line_verdict": "밸류는 싸 보여도 중기 추세는 아직 하락이고 141.83달러 추격은 손익비가 약 1.2에 불과하니, 135.50~137.80달러 눌림이 올 때만 검토한다.",
+        "fact_and_risk_audit": {
+          "thesis_validity": "단일 고객 주문 뉴스만으로 급등하기 어렵다는 결론은 보수적이지만, '기존 매출 전망에 상당 부분 반영'됐다는 핵심 전제를 뒷받침할 수치가 제공되지 않았다. 제목의 334조 원은 제공 데이터로 확인되지 않으며, 확정 발주인지 여부, 인도 기간, 매출 인식 시점, 고객의 자금 조달 능력과 벤더 파이낸싱 여부도 검증되지 않았다. 블로거가 리스크를 하나도 제시하지 않아 고객 집중, AI 설비투자 둔화, 마진 하락 가능성이 통째로 빠져 있다.",
+          "fundamental_and_filing_check": "TTM PER 15.23배, 선행 PER 8.52배, PBR 12.80배, 매출 성장률 103.2%, 영업이익률 66.1%로 성장 대비 이익 밸류는 낮다. 다만 선행 PER은 EPS가 약 79% 늘어난다는 가정이어서 추정치가 하향되면 저평가 논리가 약해진다. FCF는 773억 달러로 FCF 수익률이 약 2.3%에 그치고, 시총/PER로 역산한 순이익 약 2,234억 달러의 약 35% 수준이다. FCF 산정 기준 차이일 수 있으나 매출채권, 재고, 선급·공급 약정, 투자성 지출을 10-Q에서 반드시 확인해야 한다. 미국 종목이라 DART 대상이 아니며, 최근 6개월 SEC 공시(8-K, 10-Q, Form 4)는 제공되지 않아 증자·내부자 매도 등 오버행은 '없음'이 아니라 '미확인'이다.",
+          "front_running_risk": "MEDIUM. 20일 수익률 -4.85%, 52주 고점 대비 약 -42%로 과열 선반영 흔적은 크지 않다. 그러나 20일 저점 118.25달러에서 약 20% 반등한 상태라 호재성 헤드라인에 단기 차익 매물이 나올 수 있다. 블로그(12-27)는 시세 기준일(12-24) 이후 게시물이고 주문 보도 시점은 제공되지 않아 뉴스 반영 정도는 확정할 수 없다."
+        },
+        "volume_supply_verdict": {
+          "edge": "NEUTRAL",
+          "analysis": "종가 141.83달러는 20일 VWAP 136.48달러보다 3.92% 높고 MA5(140.05)와 MA20(137.54) 위라 단기 흐름은 회복세다. 반면 MA60(177.72), MA120(196.40), 60일 VWAP(162.29) 아래여서 중기 추세는 하락이며 위쪽 매물 부담이 크다. OBV 상승은 긍정적이지만 RVOL 0.44로 반등의 거래 확인이 약하다. 12-24는 미국 증시 단축 거래일이라 RVOL이 왜곡됐을 가능성이 높으므로 정상 거래일에 재확인해야 한다. 기관 보유 71.9%는 안정적이나 추가 매수 여력을 뜻하지는 않는다. 공매도 비율 1.6%, 커버 일수 1.1일이라 숏스퀴즈 동력은 거의 없다."
+        },
+        "trade_plan": {
+          "timing_strategy": "현재가 추격은 하지 않는다. 연말 저유동성 구간이 지난 뒤 135.50~137.80달러(20일 VWAP·MA20 부근)로 눌리고, 일봉이 136.48달러 위에서 지지 마감하는 것을 확인하면 분할 진입한다. 눌림 없이 상승하면 보내고, 159.72달러를 거래량(RVOL 1.2 이상)과 함께 돌파할 때 손익비를 다시 계산한다. 다음 실적 발표 전에는 비중을 줄여 갭 리스크를 관리한다.",
+          "entry_zone_low": 135.5,
+          "entry_zone_high": 137.8,
+          "reference_entry": 137.0,
+          "stop_loss": 127.0,
+          "stop_loss_basis": "기준 진입가에서 10.00달러(약 1.42 ATR14) 아래이며, 20일 VWAP와 MA20 지지가 모두 무너진 것으로 보는 변동성 기준선이다. 구조적 저점 118.25달러를 기준으로 한 손절은 아니므로 포지션 크기를 제한해야 한다.",
+          "target_1": 159.5,
+          "target_2": 177.5,
+          "target_basis": "1차는 20일 고점 159.72달러 직전으로 기준 진입가 대비 손익비 2.25, 진입 상단 기준 약 2.01이다. 2차는 MA60 177.72달러 직전으로 손익비 약 4.05다. 현재가 141.83달러에 같은 손절을 적용하면 1차 손익비는 약 1.19다.",
+          "invalidation_conditions": [
+            "일봉 종가가 127.00달러를 이탈하면 전략을 폐기하고 118.25달러 저점 재시험 가능성을 연다.",
+            "실적·가이던스 또는 SEC 공시에서 주문 취소·지연, 현금흐름 악화, 이익 추정치 하향이 확인되면 가격과 무관하게 폐기한다."
+          ]
+        },
+        "python_quant_check": {
+          "risk_pct": 7.3,
+          "reward_1_pct": 16.42,
+          "rr_1": 2.25,
+          "rr_2": 4.05,
+          "hard_warnings": []
+        }
+      },
+      "tracking": {
+        "ret_5d": null,
+        "ret_10d": null,
+        "ret_20d": null,
+        "ret_60d": null,
+        "mfe_20d": null,
+        "mae_20d": null,
+        "outcome_20d": null
+      },
+      "post_summary": "스페이스X의 엔비디아 AI 칩 구매 전망(334조 원)은 현재 시점의 엔비디아 매출에 이미 상당 부분 반영되어 있으며, 이 주문만으로 향후 반도체 시장의 공급 과잉 우려를 해소하거나 주가 상승의 결정적 동력이 되기는 어렵다는 분석이다.",
+      "post_key_points": [
+        "스페이스X의 내년 엔비디아 AI 칩 구매액 2,500억 달러(약 334조 원)는 현재 보유 현금(약 120조 원)보다 많아 외부 차입 및 GPU 임대료 수입을 통해 충당하는 구조이다.",
+        "엔비디아의 내년 예상 매출(7,000억 달러) 대비 스페이스X의 주문액은 이미 포함된 것으로 추정되며, '온탑' 추가 주문으로 보기에는 엔비디아의 예상 매출액 대비 비중이 작다.",
+        "향후 반도체 시장의 공급 부족은 여전히 존재하지만, 시장이 우려하는 것은 2027년이 아닌 2028년 이후의 AI 투자 자금 확보 여부이다."
+      ],
+      "stock_thesis": "스페이스X의 대규모 AI 칩 구매 수요는 엔비디아의 높은 수요를 뒷받침하지만, 해당 주문이 기존 매출 전망에 이미 상당 부분 반영되어 있어 단독적인 주가 급등 동력으로 작용하기는 어렵다."
+    },
     {
       "url": "https://blog.naver.com/bambooinvesting/224531351473",
       "blog_id": "bambooinvesting",
