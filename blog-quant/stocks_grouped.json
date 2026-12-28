@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 16:02:17 KST",
+  "generated_at": "2026-12-28 16:22:27 KST",
   "counts": {
     "kr_stocks": 33,
     "us_stocks": 30,
@@ -13,10 +13,10 @@
       "live_trade": {
         "code": "WAITING",
         "state_kr": "대기",
-        "label": "⏳ 대기 (+4.1%)",
+        "label": "⏳ 대기 (+4.0%)",
         "live_action": "BUY_CANDIDATE",
-        "live_rr": 7.15,
-        "gap_from_entry_pct": 4.1,
+        "live_rr": 7.27,
+        "gap_from_entry_pct": 4.0,
         "entry_touched": false,
         "entry_touched_date": null,
         "counts_as_profit": false,
@@ -590,50 +590,50 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 178700,
+        "close": 178500,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "1,044조 7,300억원",
-        "avg_trading_val_20d": 32322.88,
+        "avg_trading_val_20d": 32343.22,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 0.51,
-          "20d": -0.45
+          "5d": 0.39,
+          "20d": -0.56
         },
         "price_anchors": {
-          "ma5": 181740,
-          "ma20": 183950,
-          "ma60": 205237,
-          "ma120": 232693,
-          "vwap_20d": 184401,
-          "vwap_60d": 204872,
-          "vwap_20d_gap_pct": -3.09,
+          "ma5": 181700,
+          "ma20": 183940,
+          "ma60": 205233,
+          "ma120": 232692,
+          "vwap_20d": 184397,
+          "vwap_60d": 204867,
+          "vwap_20d_gap_pct": -3.2,
           "low_20d": 166700,
           "high_20d": 210500,
           "low_60d": 166000,
           "high_60d": 279500,
           "high_52w": 374500,
           "low_52w": 110400,
-          "pos_52w_pct": 25.9
+          "pos_52w_pct": 25.8
         },
         "volatility_volume": {
-          "atr14": 7129,
-          "atr14_pct": 3.99,
-          "rvol_20d": 1.0,
+          "atr14": 7143,
+          "atr14_pct": 4.0,
+          "rvol_20d": 1.01,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -5589.23,
-            "institution_eok": 19766.28,
-            "retail_eok": -14500.59,
-            "smart_money_vs_mcap_pct": 0.136,
+            "foreign_eok": -5638.55,
+            "institution_eok": 19764.62,
+            "retail_eok": -14428.01,
+            "smart_money_vs_mcap_pct": 0.135,
             "smart_money_vs_20d_adv_days": 0.44
           },
           "20d": {
-            "foreign_eok": -24092.44,
-            "institution_eok": 27482.4,
-            "retail_eok": -3469.9,
+            "foreign_eok": -24141.76,
+            "institution_eok": 27480.74,
+            "retail_eok": -3397.32,
             "smart_money_vs_mcap_pct": 0.032,
             "smart_money_vs_20d_adv_days": 0.1
           }
@@ -641,7 +641,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:59:03+09:00",
+          "recalculated_at": "2026-12-28T16:20:41+09:00",
           "is_financial_sector": false,
           "induty_code": "264",
           "ni_basis": "parent",
@@ -783,7 +783,7 @@
         "state_kr": "진입 구간 도달",
         "label": "✅ 진입 구간 도달",
         "live_action": "WATCH",
-        "live_rr": 7.39,
+        "live_rr": 8.69,
         "gap_from_entry_pct": 0.0,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
@@ -1205,58 +1205,58 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 1134000,
+        "close": 1121000,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "801조 5,102억원",
-        "avg_trading_val_20d": 41057.03,
+        "avg_trading_val_20d": 41057.89,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": -7.35,
-          "20d": 2.07
+          "5d": -8.42,
+          "20d": 0.9
         },
         "price_anchors": {
-          "ma5": 1182600,
-          "ma20": 1223250,
-          "ma60": 1292717,
-          "ma120": 1524117,
-          "vwap_20d": 1235405,
-          "vwap_60d": 1285325,
-          "vwap_20d_gap_pct": -8.21,
+          "ma5": 1180000,
+          "ma20": 1222600,
+          "ma60": 1292500,
+          "ma120": 1524008,
+          "vwap_20d": 1235403,
+          "vwap_60d": 1285324,
+          "vwap_20d_gap_pct": -9.26,
           "low_20d": 1101000,
           "high_20d": 1431000,
           "low_60d": 1003000,
           "high_60d": 1855000,
           "high_52w": 2987000,
           "low_52w": 581000,
-          "pos_52w_pct": 23.0
+          "pos_52w_pct": 22.4
         },
         "volatility_volume": {
-          "atr14": 64857,
-          "atr14_pct": 5.72,
+          "atr14": 65143,
+          "atr14_pct": 5.81,
           "rvol_20d": 0.78,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 250.69,
-            "institution_eok": 15891.22,
-            "retail_eok": -15343.31,
-            "smart_money_vs_mcap_pct": 0.201,
+            "foreign_eok": 111.31,
+            "institution_eok": 15886.2,
+            "retail_eok": -15191.99,
+            "smart_money_vs_mcap_pct": 0.2,
             "smart_money_vs_20d_adv_days": 0.39
           },
           "20d": {
-            "foreign_eok": -28338.11,
-            "institution_eok": -18981.78,
-            "retail_eok": -63603.93,
-            "smart_money_vs_mcap_pct": -0.59,
-            "smart_money_vs_20d_adv_days": -1.15
+            "foreign_eok": -28477.48,
+            "institution_eok": -18986.81,
+            "retail_eok": -63452.61,
+            "smart_money_vs_mcap_pct": -0.592,
+            "smart_money_vs_20d_adv_days": -1.16
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:58:45+09:00",
+          "recalculated_at": "2026-12-28T16:20:15+09:00",
           "is_financial_sector": false,
           "induty_code": "2612",
           "ni_basis": "parent",
@@ -1396,10 +1396,10 @@
       "live_trade": {
         "code": "WAITING",
         "state_kr": "대기",
-        "label": "⏳ 대기 (+3.5%)",
+        "label": "⏳ 대기 (+3.1%)",
         "live_action": "BUY_CANDIDATE",
-        "live_rr": 1.68,
-        "gap_from_entry_pct": 3.5,
+        "live_rr": 1.76,
+        "gap_from_entry_pct": 3.1,
         "entry_touched": false,
         "entry_touched_date": null,
         "counts_as_profit": false,
@@ -1542,50 +1542,50 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 267000,
+        "close": 266000,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "18조 8,964억원",
         "avg_trading_val_20d": 458.43,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 4.91,
-          "20d": 15.58
+          "5d": 4.52,
+          "20d": 15.15
         },
         "price_anchors": {
-          "ma5": 268700,
-          "ma20": 255675,
-          "ma60": 253467,
-          "ma120": 304967,
-          "vwap_20d": 253577,
+          "ma5": 268500,
+          "ma20": 255625,
+          "ma60": 253450,
+          "ma120": 304958,
+          "vwap_20d": 253578,
           "vwap_60d": 254509,
-          "vwap_20d_gap_pct": 5.29,
+          "vwap_20d_gap_pct": 4.9,
           "low_20d": 227000,
           "high_20d": 278500,
           "low_60d": 212000,
           "high_60d": 328500,
           "high_52w": 488000,
           "low_52w": 212000,
-          "pos_52w_pct": 19.9
+          "pos_52w_pct": 19.6
         },
         "volatility_volume": {
           "atr14": 12196,
-          "atr14_pct": 4.57,
+          "atr14_pct": 4.59,
           "rvol_20d": 0.49,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -220.83,
+            "foreign_eok": -220.81,
             "institution_eok": 235.53,
-            "retail_eok": -30.95,
+            "retail_eok": -30.97,
             "smart_money_vs_mcap_pct": 0.008,
             "smart_money_vs_20d_adv_days": 0.03
           },
           "20d": {
-            "foreign_eok": -1239.49,
+            "foreign_eok": -1239.47,
             "institution_eok": 1511.29,
-            "retail_eok": -276.77,
+            "retail_eok": -276.79,
             "smart_money_vs_mcap_pct": 0.144,
             "smart_money_vs_20d_adv_days": 0.59
           }
@@ -1593,7 +1593,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:59:09+09:00",
+          "recalculated_at": "2026-12-28T16:20:49+09:00",
           "is_financial_sector": true,
           "induty_code": "64992",
           "ni_basis": "parent",
@@ -1733,10 +1733,10 @@
       "live_trade": {
         "code": "WAITING",
         "state_kr": "대기",
-        "label": "⏳ 대기 (+1.7%)",
+        "label": "⏳ 대기 (+1.6%)",
         "live_action": "BUY_CANDIDATE",
-        "live_rr": 5.41,
-        "gap_from_entry_pct": 1.7,
+        "live_rr": 5.48,
+        "gap_from_entry_pct": 1.6,
         "entry_touched": false,
         "entry_touched_date": null,
         "counts_as_profit": false,
@@ -1892,24 +1892,24 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 15170,
+        "close": 15160,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "13조 3,496억원",
-        "avg_trading_val_20d": 551.11,
+        "avg_trading_val_20d": 551.12,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": -5.36,
-          "20d": 3.76
+          "5d": -5.43,
+          "20d": 3.69
         },
         "price_anchors": {
-          "ma5": 15854,
+          "ma5": 15852,
           "ma20": 15766,
           "ma60": 16509,
-          "ma120": 18934,
-          "vwap_20d": 15798,
+          "ma120": 18933,
+          "vwap_20d": 15797,
           "vwap_60d": 16501,
-          "vwap_20d_gap_pct": -3.98,
+          "vwap_20d_gap_pct": -4.03,
           "low_20d": 14490,
           "high_20d": 16810,
           "low_60d": 13530,
@@ -1926,24 +1926,24 @@
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 46.75,
-            "institution_eok": 17.85,
-            "retail_eok": 27.81,
+            "foreign_eok": 46.09,
+            "institution_eok": 17.97,
+            "retail_eok": 28.35,
             "smart_money_vs_mcap_pct": 0.048,
             "smart_money_vs_20d_adv_days": 0.12
           },
           "20d": {
-            "foreign_eok": 205.63,
-            "institution_eok": -200.54,
-            "retail_eok": 101.46,
-            "smart_money_vs_mcap_pct": 0.004,
+            "foreign_eok": 204.96,
+            "institution_eok": -200.42,
+            "retail_eok": 102.0,
+            "smart_money_vs_mcap_pct": 0.003,
             "smart_money_vs_20d_adv_days": 0.01
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:59:12+09:00",
+          "recalculated_at": "2026-12-28T16:20:53+09:00",
           "is_financial_sector": false,
           "induty_code": "3111",
           "ni_basis": "parent",
@@ -2083,10 +2083,10 @@
       "live_trade": {
         "code": "WAITING",
         "state_kr": "대기",
-        "label": "⏳ 대기 (+8.4%)",
+        "label": "⏳ 대기 (+8.0%)",
         "live_action": "BUY_CANDIDATE",
-        "live_rr": 4.41,
-        "gap_from_entry_pct": 8.4,
+        "live_rr": 4.58,
+        "gap_from_entry_pct": 8.0,
         "entry_touched": false,
         "entry_touched_date": null,
         "counts_as_profit": false,
@@ -2234,50 +2234,50 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 50300,
+        "close": 50100,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "15조 4,126억원",
         "avg_trading_val_20d": 410.92,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": -7.71,
-          "20d": 13.42
+          "5d": -8.07,
+          "20d": 12.97
         },
         "price_anchors": {
-          "ma5": 51900,
-          "ma20": 51062,
-          "ma60": 53532,
-          "ma120": 69847,
+          "ma5": 51860,
+          "ma20": 51052,
+          "ma60": 53529,
+          "ma120": 69845,
           "vwap_20d": 51000,
           "vwap_60d": 55889,
-          "vwap_20d_gap_pct": -1.37,
+          "vwap_20d_gap_pct": -1.76,
           "low_20d": 44550,
           "high_20d": 54500,
           "low_60d": 39500,
           "high_60d": 79200,
           "high_52w": 154800,
           "low_52w": 39500,
-          "pos_52w_pct": 9.4
+          "pos_52w_pct": 9.2
         },
         "volatility_volume": {
           "atr14": 2639,
-          "atr14_pct": 5.25,
+          "atr14_pct": 5.27,
           "rvol_20d": 0.82,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
             "foreign_eok": 84.83,
-            "institution_eok": -64.4,
-            "retail_eok": -13.02,
+            "institution_eok": -64.41,
+            "retail_eok": -13.01,
             "smart_money_vs_mcap_pct": 0.013,
             "smart_money_vs_20d_adv_days": 0.05
           },
           "20d": {
             "foreign_eok": -802.25,
-            "institution_eok": 910.61,
-            "retail_eok": -82.98,
+            "institution_eok": 910.6,
+            "retail_eok": -82.97,
             "smart_money_vs_mcap_pct": 0.07,
             "smart_money_vs_20d_adv_days": 0.26
           }
@@ -2285,7 +2285,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:59:46+09:00",
+          "recalculated_at": "2026-12-28T16:21:29+09:00",
           "is_financial_sector": false,
           "induty_code": "3111",
           "ni_basis": "parent",
@@ -2427,7 +2427,7 @@
         "state_kr": "진입 구간 도달",
         "label": "✅ 진입 구간 도달",
         "live_action": "BUY_CANDIDATE",
-        "live_rr": 1.96,
+        "live_rr": 2.3,
         "gap_from_entry_pct": 0.0,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
@@ -2579,58 +2579,58 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 48350,
+        "close": 48000,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "1조 7,180억원",
         "avg_trading_val_20d": 117.93,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 5.91,
-          "20d": -3.69
+          "5d": 5.15,
+          "20d": -4.38
         },
         "price_anchors": {
-          "ma5": 47280,
-          "ma20": 47768,
-          "ma60": 43319,
-          "ma120": 43110,
+          "ma5": 47210,
+          "ma20": 47750,
+          "ma60": 43313,
+          "ma120": 43107,
           "vwap_20d": 48358,
           "vwap_60d": 44440,
-          "vwap_20d_gap_pct": -0.02,
+          "vwap_20d_gap_pct": -0.74,
           "low_20d": 45500,
           "high_20d": 53200,
           "low_60d": 35850,
           "high_60d": 54900,
           "high_52w": 79800,
           "low_52w": 35850,
-          "pos_52w_pct": 28.4
+          "pos_52w_pct": 27.6
         },
         "volatility_volume": {
           "atr14": 1704,
-          "atr14_pct": 3.52,
-          "rvol_20d": 1.0,
+          "atr14_pct": 3.55,
+          "rvol_20d": 1.01,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 22.54,
-            "institution_eok": 41.44,
-            "retail_eok": -61.37,
-            "smart_money_vs_mcap_pct": 0.372,
+            "foreign_eok": 22.24,
+            "institution_eok": 41.45,
+            "retail_eok": -61.07,
+            "smart_money_vs_mcap_pct": 0.371,
             "smart_money_vs_20d_adv_days": 0.54
           },
           "20d": {
-            "foreign_eok": 196.18,
-            "institution_eok": -19.44,
-            "retail_eok": -178.11,
-            "smart_money_vs_mcap_pct": 1.029,
+            "foreign_eok": 195.88,
+            "institution_eok": -19.43,
+            "retail_eok": -177.82,
+            "smart_money_vs_mcap_pct": 1.027,
             "smart_money_vs_20d_adv_days": 1.5
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:59:36+09:00",
+          "recalculated_at": "2026-12-28T16:21:18+09:00",
           "is_financial_sector": false,
           "induty_code": "59201",
           "ni_basis": "parent",
@@ -2931,7 +2931,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:59:23+09:00",
+          "recalculated_at": "2026-12-28T16:21:03+09:00",
           "is_financial_sector": true,
           "induty_code": "661",
           "ni_basis": "parent",
@@ -3025,16 +3025,16 @@
     },
     {
       "live_trade": {
-        "code": "TRACKING_FILLED",
-        "state_kr": "체결 후 추적",
-        "label": "🔵 체결 후 추적",
+        "code": "IN_ENTRY_ZONE",
+        "state_kr": "진입 구간 도달",
+        "label": "✅ 진입 구간 도달",
         "live_action": "WATCH",
-        "live_rr": 1.27,
-        "gap_from_entry_pct": 0.1,
+        "live_rr": 1.3,
+        "gap_from_entry_pct": 0.0,
         "entry_touched": true,
         "entry_touched_date": "2026-12-23",
         "counts_as_profit": false,
-        "note": "2026-12-23 진입 구간 체결 후 손절·목표 사이에서 유효 추적 중입니다."
+        "note": "현재 확정 종가가 제안 진입 구간 내에 위치합니다."
       },
       "rep_blog_name": "좋은친구",
       "rep_date": "2026-12-09",
@@ -3181,50 +3181,50 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 3730,
+        "close": 3725,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "3,613억원",
         "avg_trading_val_20d": 13.14,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 2.61,
-          "20d": 4.19
+          "5d": 2.48,
+          "20d": 4.05
         },
         "price_anchors": {
-          "ma5": 3732,
+          "ma5": 3731,
           "ma20": 3697,
           "ma60": 3633,
           "ma120": 3946,
           "vwap_20d": 3695,
           "vwap_60d": 3619,
-          "vwap_20d_gap_pct": 0.95,
+          "vwap_20d_gap_pct": 0.81,
           "low_20d": 3435,
           "high_20d": 3840,
           "low_60d": 3055,
           "high_60d": 4155,
           "high_52w": 6920,
           "low_52w": 3055,
-          "pos_52w_pct": 17.5
+          "pos_52w_pct": 17.3
         },
         "volatility_volume": {
           "atr14": 137,
           "atr14_pct": 3.68,
-          "rvol_20d": 0.61,
-          "obv_20d_trend": "상승(매집)"
+          "rvol_20d": 1.96,
+          "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
             "foreign_eok": 5.02,
             "institution_eok": 1.67,
-            "retail_eok": -12.1,
+            "retail_eok": -31.92,
             "smart_money_vs_mcap_pct": 0.185,
             "smart_money_vs_20d_adv_days": 0.51
           },
           "20d": {
             "foreign_eok": -12.03,
             "institution_eok": 6.78,
-            "retail_eok": -26.04,
+            "retail_eok": -45.86,
             "smart_money_vs_mcap_pct": -0.145,
             "smart_money_vs_20d_adv_days": -0.4
           }
@@ -3232,7 +3232,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:58:48+09:00",
+          "recalculated_at": "2026-12-28T16:20:20+09:00",
           "is_financial_sector": true,
           "induty_code": "66121",
           "ni_basis": "parent",
@@ -3322,8 +3322,8 @@
         "state_kr": "체결 후 추적",
         "label": "🔵 체결 후 추적",
         "live_action": "WATCH",
-        "live_rr": 2.28,
-        "gap_from_entry_pct": 2.1,
+        "live_rr": 2.68,
+        "gap_from_entry_pct": 1.4,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
         "counts_as_profit": false,
@@ -3469,58 +3469,58 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 90700,
+        "close": 90000,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "2조 766억원",
         "avg_trading_val_20d": 104.49,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 4.86,
-          "20d": -9.66
+          "5d": 4.05,
+          "20d": -10.36
         },
         "price_anchors": {
-          "ma5": 89840,
-          "ma20": 91615,
-          "ma60": 85553,
-          "ma120": 80738,
+          "ma5": 89700,
+          "ma20": 91580,
+          "ma60": 85542,
+          "ma120": 80732,
           "vwap_20d": 92687,
           "vwap_60d": 89303,
-          "vwap_20d_gap_pct": -2.14,
+          "vwap_20d_gap_pct": -2.9,
           "low_20d": 85800,
           "high_20d": 105300,
           "low_60d": 69400,
           "high_60d": 105300,
           "high_52w": 140400,
           "low_52w": 63900,
-          "pos_52w_pct": 35.0
+          "pos_52w_pct": 34.1
         },
         "volatility_volume": {
           "atr14": 4268,
-          "atr14_pct": 4.71,
+          "atr14_pct": 4.74,
           "rvol_20d": 0.47,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 21.52,
-            "institution_eok": 21.01,
-            "retail_eok": -32.12,
-            "smart_money_vs_mcap_pct": 0.205,
+            "foreign_eok": 21.43,
+            "institution_eok": 21.02,
+            "retail_eok": -32.04,
+            "smart_money_vs_mcap_pct": 0.204,
             "smart_money_vs_20d_adv_days": 0.41
           },
           "20d": {
-            "foreign_eok": 176.35,
-            "institution_eok": -144.45,
-            "retail_eok": -18.36,
-            "smart_money_vs_mcap_pct": 0.154,
-            "smart_money_vs_20d_adv_days": 0.31
+            "foreign_eok": 176.26,
+            "institution_eok": -144.44,
+            "retail_eok": -18.28,
+            "smart_money_vs_mcap_pct": 0.153,
+            "smart_money_vs_20d_adv_days": 0.3
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:59:42+09:00",
+          "recalculated_at": "2026-12-28T16:21:25+09:00",
           "is_financial_sector": false,
           "induty_code": "59201",
           "ni_basis": "parent",
@@ -3618,7 +3618,7 @@
         "state_kr": "진입 구간 도달",
         "label": "✅ 진입 구간 도달",
         "live_action": "WATCH",
-        "live_rr": 1.98,
+        "live_rr": 2.23,
         "gap_from_entry_pct": 0.0,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
@@ -3760,50 +3760,50 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 48150,
+        "close": 47900,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "9,000억원",
         "avg_trading_val_20d": 59.69,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 4.67,
-          "20d": -4.27
+          "5d": 4.13,
+          "20d": -4.77
         },
         "price_anchors": {
-          "ma5": 47200,
-          "ma20": 48005,
-          "ma60": 44194,
-          "ma120": 42727,
+          "ma5": 47150,
+          "ma20": 47992,
+          "ma60": 44190,
+          "ma120": 42725,
           "vwap_20d": 48495,
           "vwap_60d": 45521,
-          "vwap_20d_gap_pct": -0.71,
+          "vwap_20d_gap_pct": -1.23,
           "low_20d": 45500,
           "high_20d": 52250,
           "low_60d": 36800,
           "high_60d": 54600,
           "high_52w": 79000,
           "low_52w": 34300,
-          "pos_52w_pct": 31.0
+          "pos_52w_pct": 30.4
         },
         "volatility_volume": {
           "atr14": 1946,
-          "atr14_pct": 4.04,
+          "atr14_pct": 4.06,
           "rvol_20d": 0.74,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 10.07,
-            "institution_eok": 15.86,
-            "retail_eok": -20.32,
+            "foreign_eok": 10.04,
+            "institution_eok": 15.87,
+            "retail_eok": -20.3,
             "smart_money_vs_mcap_pct": 0.288,
             "smart_money_vs_20d_adv_days": 0.43
           },
           "20d": {
-            "foreign_eok": 38.06,
+            "foreign_eok": 38.03,
             "institution_eok": 13.7,
-            "retail_eok": -47.11,
+            "retail_eok": -47.09,
             "smart_money_vs_mcap_pct": 0.575,
             "smart_money_vs_20d_adv_days": 0.87
           }
@@ -3811,7 +3811,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T16:00:04+09:00",
+          "recalculated_at": "2026-12-28T16:21:48+09:00",
           "is_financial_sector": false,
           "induty_code": "59201",
           "ni_basis": "parent",
@@ -3901,7 +3901,7 @@
         "state_kr": "진입 구간 도달",
         "label": "✅ 진입 구간 도달",
         "live_action": "BUY_CANDIDATE",
-        "live_rr": 2.34,
+        "live_rr": 2.65,
         "gap_from_entry_pct": 0.0,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
@@ -3997,58 +3997,58 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 2167000,
+        "close": 2141000,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "20조 2,063억원",
-        "avg_trading_val_20d": 1092.17,
+        "avg_trading_val_20d": 1092.18,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": -1.5,
-          "20d": 26.73
+          "5d": -2.68,
+          "20d": 25.2
         },
         "price_anchors": {
-          "ma5": 2195800,
-          "ma20": 2156400,
-          "ma60": 2014733,
-          "ma120": 2402750,
+          "ma5": 2190600,
+          "ma20": 2155100,
+          "ma60": 2014300,
+          "ma120": 2402533,
           "vwap_20d": 2160305,
           "vwap_60d": 2023643,
-          "vwap_20d_gap_pct": 0.31,
+          "vwap_20d_gap_pct": -0.89,
           "low_20d": 1745000,
           "high_20d": 2496000,
           "low_60d": 1489000,
           "high_60d": 2888000,
           "high_52w": 4742000,
           "low_52w": 1489000,
-          "pos_52w_pct": 20.8
+          "pos_52w_pct": 20.0
         },
         "volatility_volume": {
-          "atr14": 102429,
-          "atr14_pct": 4.73,
-          "rvol_20d": 0.29,
+          "atr14": 103071,
+          "atr14_pct": 4.81,
+          "rvol_20d": 0.3,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 21.9,
-            "institution_eok": -25.39,
-            "retail_eok": 7.06,
-            "smart_money_vs_mcap_pct": -0.002,
+            "foreign_eok": 19.84,
+            "institution_eok": -25.29,
+            "retail_eok": 9.02,
+            "smart_money_vs_mcap_pct": -0.003,
             "smart_money_vs_20d_adv_days": -0.0
           },
           "20d": {
-            "foreign_eok": 1041.3,
-            "institution_eok": 586.34,
-            "retail_eok": -1575.06,
-            "smart_money_vs_mcap_pct": 0.806,
+            "foreign_eok": 1039.23,
+            "institution_eok": 586.45,
+            "retail_eok": -1573.1,
+            "smart_money_vs_mcap_pct": 0.805,
             "smart_money_vs_20d_adv_days": 1.49
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T16:00:27+09:00",
+          "recalculated_at": "2026-12-28T16:21:55+09:00",
           "is_financial_sector": false,
           "induty_code": "281",
           "ni_basis": "parent",
@@ -4174,16 +4174,16 @@
     },
     {
       "live_trade": {
-        "code": "TRACKING_FILLED",
-        "state_kr": "체결 후 추적",
-        "label": "🔵 체결 후 추적",
+        "code": "IN_ENTRY_ZONE",
+        "state_kr": "진입 구간 도달",
+        "label": "✅ 진입 구간 도달",
         "live_action": "WATCH",
-        "live_rr": 1.12,
-        "gap_from_entry_pct": 1.4,
+        "live_rr": 1.39,
+        "gap_from_entry_pct": 0.0,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
         "counts_as_profit": false,
-        "note": "2026-12-28 진입 구간 체결 후 손절·목표 사이에서 유효 추적 중입니다."
+        "note": "현재 확정 종가가 제안 진입 구간 내에 위치합니다."
       },
       "rep_blog_name": "공대인",
       "rep_date": "2026-12-25",
@@ -4280,58 +4280,58 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 24550,
+        "close": 24000,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "4,295억원",
         "avg_trading_val_20d": 75.07,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 8.15,
-          "20d": 18.6
+          "5d": 5.73,
+          "20d": 15.94
         },
         "price_anchors": {
-          "ma5": 24330,
-          "ma20": 23265,
-          "ma60": 20913,
-          "ma120": 27232,
+          "ma5": 24220,
+          "ma20": 23238,
+          "ma60": 20904,
+          "ma120": 27227,
           "vwap_20d": 23752,
           "vwap_60d": 20765,
-          "vwap_20d_gap_pct": 3.36,
+          "vwap_20d_gap_pct": 1.04,
           "low_20d": 20250,
           "high_20d": 27200,
           "low_60d": 14980,
           "high_60d": 30150,
           "high_52w": 153800,
           "low_52w": 14980,
-          "pos_52w_pct": 6.9
+          "pos_52w_pct": 6.5
         },
         "volatility_volume": {
           "atr14": 2270,
-          "atr14_pct": 9.24,
-          "rvol_20d": 1.51,
+          "atr14_pct": 9.46,
+          "rvol_20d": 1.53,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 1.02,
+            "foreign_eok": 0.95,
             "institution_eok": 7.72,
-            "retail_eok": -9.47,
-            "smart_money_vs_mcap_pct": 0.204,
+            "retail_eok": -9.4,
+            "smart_money_vs_mcap_pct": 0.202,
             "smart_money_vs_20d_adv_days": 0.12
           },
           "20d": {
-            "foreign_eok": -14.84,
+            "foreign_eok": -14.92,
             "institution_eok": 24.58,
-            "retail_eok": -10.89,
-            "smart_money_vs_mcap_pct": 0.227,
+            "retail_eok": -10.81,
+            "smart_money_vs_mcap_pct": 0.225,
             "smart_money_vs_20d_adv_days": 0.13
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T16:00:54+09:00",
+          "recalculated_at": "2026-12-28T16:22:02+09:00",
           "is_financial_sector": false,
           "induty_code": "21309",
           "ni_basis": "parent",
@@ -4425,8 +4425,8 @@
         "state_kr": "체결 후 추적",
         "label": "🔵 체결 후 추적",
         "live_action": "WATCH",
-        "live_rr": 0.71,
-        "gap_from_entry_pct": 2.4,
+        "live_rr": 0.64,
+        "gap_from_entry_pct": 2.9,
         "entry_touched": true,
         "entry_touched_date": "2026-12-23",
         "counts_as_profit": false,
@@ -4522,35 +4522,35 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 7300,
+        "close": 7340,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "3,022억원",
         "avg_trading_val_20d": 15.45,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 5.49,
-          "20d": 0.14
+          "5d": 6.07,
+          "20d": 0.69
         },
         "price_anchors": {
-          "ma5": 7236,
-          "ma20": 7044,
-          "ma60": 6602,
+          "ma5": 7244,
+          "ma20": 7046,
+          "ma60": 6603,
           "ma120": 6629,
           "vwap_20d": 7062,
           "vwap_60d": 6773,
-          "vwap_20d_gap_pct": 3.37,
+          "vwap_20d_gap_pct": 3.94,
           "low_20d": 6460,
           "high_20d": 7600,
           "low_60d": 5350,
           "high_60d": 7600,
           "high_52w": 9900,
           "low_52w": 5350,
-          "pos_52w_pct": 42.9
+          "pos_52w_pct": 43.7
         },
         "volatility_volume": {
           "atr14": 336,
-          "atr14_pct": 4.6,
+          "atr14_pct": 4.57,
           "rvol_20d": 0.91,
           "obv_20d_trend": "하락(분산)"
         },
@@ -4573,7 +4573,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:58:52+09:00",
+          "recalculated_at": "2026-12-28T16:20:25+09:00",
           "is_financial_sector": false,
           "induty_code": "29210",
           "ni_basis": "parent",
@@ -4671,7 +4671,7 @@
         "state_kr": "진입 구간 도달",
         "label": "✅ 진입 구간 도달",
         "live_action": "WATCH",
-        "live_rr": 8.49,
+        "live_rr": 9.57,
         "gap_from_entry_pct": 0.0,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
@@ -4768,58 +4768,58 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 159400,
+        "close": 158900,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "16조 5,474억원",
         "avg_trading_val_20d": 491.09,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": -1.3,
-          "20d": -9.74
+          "5d": -1.61,
+          "20d": -10.02
         },
         "price_anchors": {
-          "ma5": 159980,
-          "ma20": 165740,
-          "ma60": 178378,
-          "ma120": 177267,
+          "ma5": 159880,
+          "ma20": 165715,
+          "ma60": 178370,
+          "ma120": 177262,
           "vwap_20d": 166755,
           "vwap_60d": 178844,
-          "vwap_20d_gap_pct": -4.41,
+          "vwap_20d_gap_pct": -4.71,
           "low_20d": 158000,
           "high_20d": 177200,
           "low_60d": 158000,
           "high_60d": 201000,
           "high_52w": 201000,
           "low_52w": 139500,
-          "pos_52w_pct": 32.4
+          "pos_52w_pct": 31.5
         },
         "volatility_volume": {
           "atr14": 3236,
-          "atr14_pct": 2.03,
+          "atr14_pct": 2.04,
           "rvol_20d": 0.37,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 116.18,
-            "institution_eok": -285.98,
-            "retail_eok": 169.37,
+            "foreign_eok": 116.27,
+            "institution_eok": -285.99,
+            "retail_eok": 169.29,
             "smart_money_vs_mcap_pct": -0.103,
             "smart_money_vs_20d_adv_days": -0.35
           },
           "20d": {
-            "foreign_eok": 259.1,
-            "institution_eok": -888.76,
-            "retail_eok": 502.53,
-            "smart_money_vs_mcap_pct": -0.381,
+            "foreign_eok": 259.19,
+            "institution_eok": -888.77,
+            "retail_eok": 502.45,
+            "smart_money_vs_mcap_pct": -0.38,
             "smart_money_vs_20d_adv_days": -1.28
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:59:30+09:00",
+          "recalculated_at": "2026-12-28T16:21:11+09:00",
           "is_financial_sector": false,
           "induty_code": "12000",
           "ni_basis": "parent",
@@ -4917,8 +4917,8 @@
         "state_kr": "체결 후 추적",
         "label": "🔵 체결 후 추적",
         "live_action": "WATCH",
-        "live_rr": 0.9,
-        "gap_from_entry_pct": 0.6,
+        "live_rr": 0.92,
+        "gap_from_entry_pct": 0.5,
         "entry_touched": true,
         "entry_touched_date": "2026-12-23",
         "counts_as_profit": false,
@@ -5023,49 +5023,49 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 117600,
+        "close": 117500,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "4조 6,486억원",
         "avg_trading_val_20d": 92.69,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 0.86,
-          "20d": 2.26
+          "5d": 0.77,
+          "20d": 2.17
         },
         "price_anchors": {
-          "ma5": 116380,
-          "ma20": 116165,
-          "ma60": 113775,
-          "ma120": 120256,
+          "ma5": 116360,
+          "ma20": 116160,
+          "ma60": 113773,
+          "ma120": 120255,
           "vwap_20d": 115985,
           "vwap_60d": 113834,
-          "vwap_20d_gap_pct": 1.39,
+          "vwap_20d_gap_pct": 1.31,
           "low_20d": 110900,
           "high_20d": 122000,
           "low_60d": 103300,
           "high_60d": 122800,
           "high_52w": 150100,
           "low_52w": 102000,
-          "pos_52w_pct": 32.4
+          "pos_52w_pct": 32.2
         },
         "volatility_volume": {
           "atr14": 3514,
           "atr14_pct": 2.99,
-          "rvol_20d": 1.08,
+          "rvol_20d": 1.09,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
             "foreign_eok": -118.21,
-            "institution_eok": 134.59,
-            "retail_eok": -16.38,
+            "institution_eok": 134.58,
+            "retail_eok": -16.37,
             "smart_money_vs_mcap_pct": 0.035,
             "smart_money_vs_20d_adv_days": 0.18
           },
           "20d": {
             "foreign_eok": -196.22,
-            "institution_eok": 255.53,
+            "institution_eok": 255.52,
             "retail_eok": -54.77,
             "smart_money_vs_mcap_pct": 0.128,
             "smart_money_vs_20d_adv_days": 0.64
@@ -5074,7 +5074,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T16:00:15+09:00",
+          "recalculated_at": "2026-12-28T16:21:52+09:00",
           "is_financial_sector": false,
           "induty_code": "108",
           "ni_basis": "parent",
@@ -5182,10 +5182,10 @@
       "live_trade": {
         "code": "WAITING",
         "state_kr": "대기",
-        "label": "⏳ 대기 (+3.6%)",
+        "label": "⏳ 대기 (+2.3%)",
         "live_action": "WATCH",
-        "live_rr": 0.9,
-        "gap_from_entry_pct": 3.6,
+        "live_rr": 1.09,
+        "gap_from_entry_pct": 2.3,
         "entry_touched": false,
         "entry_touched_date": null,
         "counts_as_profit": false,
@@ -5289,50 +5289,50 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 314500,
+        "close": 310500,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "51조 17억원",
-        "avg_trading_val_20d": 864.4,
+        "avg_trading_val_20d": 864.45,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 6.07,
-          "20d": 21.43
+          "5d": 4.72,
+          "20d": 19.88
         },
         "price_anchors": {
-          "ma5": 316800,
-          "ma20": 300750,
-          "ma60": 293883,
-          "ma120": 327429,
+          "ma5": 316000,
+          "ma20": 300550,
+          "ma60": 293817,
+          "ma120": 327396,
           "vwap_20d": 299747,
           "vwap_60d": 293738,
-          "vwap_20d_gap_pct": 4.92,
+          "vwap_20d_gap_pct": 3.59,
           "low_20d": 262000,
           "high_20d": 329000,
           "low_60d": 236500,
           "high_60d": 353500,
           "high_52w": 565000,
           "low_52w": 234000,
-          "pos_52w_pct": 24.3
+          "pos_52w_pct": 23.1
         },
         "volatility_volume": {
-          "atr14": 14571,
-          "atr14_pct": 4.63,
+          "atr14": 14643,
+          "atr14_pct": 4.72,
           "rvol_20d": 0.89,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -1190.56,
-            "institution_eok": 1557.03,
-            "retail_eok": -362.47,
+            "foreign_eok": -1191.5,
+            "institution_eok": 1557.04,
+            "retail_eok": -361.54,
             "smart_money_vs_mcap_pct": 0.072,
             "smart_money_vs_20d_adv_days": 0.42
           },
           "20d": {
-            "foreign_eok": -2390.89,
-            "institution_eok": 2727.47,
-            "retail_eok": -351.98,
+            "foreign_eok": -2391.83,
+            "institution_eok": 2727.48,
+            "retail_eok": -351.05,
             "smart_money_vs_mcap_pct": 0.066,
             "smart_money_vs_20d_adv_days": 0.39
           }
@@ -5340,7 +5340,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:59:19+09:00",
+          "recalculated_at": "2026-12-28T16:20:59+09:00",
           "is_financial_sector": false,
           "induty_code": "467",
           "ni_basis": "parent",
@@ -5480,10 +5480,10 @@
       "live_trade": {
         "code": "WAITING",
         "state_kr": "대기",
-        "label": "⏳ 대기 (+2.4%)",
+        "label": "⏳ 대기 (+1.7%)",
         "live_action": "WATCH",
-        "live_rr": 7.57,
-        "gap_from_entry_pct": 2.4,
+        "live_rr": 8.23,
+        "gap_from_entry_pct": 1.7,
         "entry_touched": false,
         "entry_touched_date": null,
         "counts_as_profit": false,
@@ -5578,58 +5578,58 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 23950,
+        "close": 23800,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "1조 6,335억원",
-        "avg_trading_val_20d": 276.17,
+        "avg_trading_val_20d": 276.2,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": -8.24,
-          "20d": -0.62
+          "5d": -8.81,
+          "20d": -1.24
         },
         "price_anchors": {
-          "ma5": 25150,
-          "ma20": 25110,
-          "ma60": 27062,
-          "ma120": 27615,
-          "vwap_20d": 25303,
+          "ma5": 25120,
+          "ma20": 25102,
+          "ma60": 27060,
+          "ma120": 27614,
+          "vwap_20d": 25302,
           "vwap_60d": 28130,
-          "vwap_20d_gap_pct": -5.35,
+          "vwap_20d_gap_pct": -5.94,
           "low_20d": 22400,
           "high_20d": 28350,
           "low_60d": 19540,
           "high_60d": 39850,
           "high_52w": 45000,
           "low_52w": 19540,
-          "pos_52w_pct": 17.3
+          "pos_52w_pct": 16.7
         },
         "volatility_volume": {
           "atr14": 1404,
-          "atr14_pct": 5.86,
-          "rvol_20d": 0.5,
+          "atr14_pct": 5.9,
+          "rvol_20d": 0.51,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 33.07,
-            "institution_eok": -69.15,
-            "retail_eok": 33.4,
-            "smart_money_vs_mcap_pct": -0.221,
+            "foreign_eok": 33.11,
+            "institution_eok": -68.97,
+            "retail_eok": 33.17,
+            "smart_money_vs_mcap_pct": -0.22,
             "smart_money_vs_20d_adv_days": -0.13
           },
           "20d": {
-            "foreign_eok": 32.54,
-            "institution_eok": -41.38,
-            "retail_eok": -1.46,
-            "smart_money_vs_mcap_pct": -0.054,
+            "foreign_eok": 32.57,
+            "institution_eok": -41.19,
+            "retail_eok": -1.69,
+            "smart_money_vs_mcap_pct": -0.053,
             "smart_money_vs_20d_adv_days": -0.03
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:59:55+09:00",
+          "recalculated_at": "2026-12-28T16:21:40+09:00",
           "is_financial_sector": false,
           "induty_code": "29271",
           "ni_basis": "parent",
@@ -5727,7 +5727,7 @@
         "state_kr": "진입 구간 도달",
         "label": "✅ 진입 구간 도달",
         "live_action": "WATCH",
-        "live_rr": 3.77,
+        "live_rr": 4.44,
         "gap_from_entry_pct": 0.0,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
@@ -5824,50 +5824,50 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 1098000,
+        "close": 1090000,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "8조 2,712억원",
         "avg_trading_val_20d": 498.8,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": -3.85,
-          "20d": -15.67
+          "5d": -4.55,
+          "20d": -16.28
         },
         "price_anchors": {
-          "ma5": 1113000,
-          "ma20": 1205000,
-          "ma60": 1207383,
-          "ma120": 1232417,
+          "ma5": 1111400,
+          "ma20": 1204600,
+          "ma60": 1207250,
+          "ma120": 1232350,
           "vwap_20d": 1205351,
           "vwap_60d": 1210318,
-          "vwap_20d_gap_pct": -8.91,
+          "vwap_20d_gap_pct": -9.57,
           "low_20d": 1069000,
           "high_20d": 1343000,
           "low_60d": 1069000,
           "high_60d": 1343000,
           "high_52w": 1557000,
           "low_52w": 981000,
-          "pos_52w_pct": 20.3
+          "pos_52w_pct": 18.9
         },
         "volatility_volume": {
           "atr14": 43250,
-          "atr14_pct": 3.94,
+          "atr14_pct": 3.97,
           "rvol_20d": 0.84,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -82.24,
-            "institution_eok": -313.16,
-            "retail_eok": 393.9,
+            "foreign_eok": -82.22,
+            "institution_eok": -313.17,
+            "retail_eok": 393.89,
             "smart_money_vs_mcap_pct": -0.478,
             "smart_money_vs_20d_adv_days": -0.79
           },
           "20d": {
-            "foreign_eok": 610.48,
-            "institution_eok": -1557.11,
-            "retail_eok": 908.39,
+            "foreign_eok": 610.5,
+            "institution_eok": -1557.12,
+            "retail_eok": 908.38,
             "smart_money_vs_mcap_pct": -1.144,
             "smart_money_vs_20d_adv_days": -1.9
           }
@@ -5875,7 +5875,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:58:54+09:00",
+          "recalculated_at": "2026-12-28T16:20:29+09:00",
           "is_financial_sector": false,
           "induty_code": "108",
           "ni_basis": "parent",
@@ -5973,8 +5973,8 @@
         "state_kr": "체결 후 추적",
         "label": "🔵 체결 후 추적",
         "live_action": "WATCH",
-        "live_rr": 0.82,
-        "gap_from_entry_pct": 1.4,
+        "live_rr": 1.09,
+        "gap_from_entry_pct": 0.2,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
         "counts_as_profit": false,
@@ -6070,58 +6070,58 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 222000,
+        "close": 219500,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "51조 5,327억원",
-        "avg_trading_val_20d": 1069.97,
+        "avg_trading_val_20d": 1069.99,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 5.21,
-          "20d": 0.45
+          "5d": 4.03,
+          "20d": -0.68
         },
         "price_anchors": {
-          "ma5": 214000,
-          "ma20": 217425,
-          "ma60": 204558,
-          "ma120": 194443,
-          "vwap_20d": 217369,
+          "ma5": 213500,
+          "ma20": 217300,
+          "ma60": 204517,
+          "ma120": 194422,
+          "vwap_20d": 217370,
           "vwap_60d": 205446,
-          "vwap_20d_gap_pct": 2.13,
+          "vwap_20d_gap_pct": 0.98,
           "low_20d": 205000,
           "high_20d": 227500,
           "low_60d": 173700,
           "high_60d": 227500,
           "high_52w": 239244,
           "low_52w": 158500,
-          "pos_52w_pct": 78.6
+          "pos_52w_pct": 75.5
         },
         "volatility_volume": {
           "atr14": 7929,
-          "atr14_pct": 3.57,
-          "rvol_20d": 1.49,
+          "atr14_pct": 3.61,
+          "rvol_20d": 1.5,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 1116.42,
-            "institution_eok": 161.91,
-            "retail_eok": -1266.17,
-            "smart_money_vs_mcap_pct": 0.248,
+            "foreign_eok": 1109.43,
+            "institution_eok": 161.82,
+            "retail_eok": -1259.11,
+            "smart_money_vs_mcap_pct": 0.247,
             "smart_money_vs_20d_adv_days": 1.19
           },
           "20d": {
-            "foreign_eok": 3430.48,
-            "institution_eok": -1167.83,
-            "retail_eok": -2239.36,
-            "smart_money_vs_mcap_pct": 0.439,
+            "foreign_eok": 3423.49,
+            "institution_eok": -1167.93,
+            "retail_eok": -2232.3,
+            "smart_money_vs_mcap_pct": 0.438,
             "smart_money_vs_20d_adv_days": 2.11
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:59:49+09:00",
+          "recalculated_at": "2026-12-28T16:21:34+09:00",
           "is_financial_sector": false,
           "induty_code": "21100",
           "ni_basis": "parent",
@@ -6361,7 +6361,7 @@
         "volatility_volume": {
           "atr14": 921,
           "atr14_pct": 2.61,
-          "rvol_20d": 0.68,
+          "rvol_20d": 0.69,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
@@ -6383,7 +6383,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:59:06+09:00",
+          "recalculated_at": "2026-12-28T16:20:45+09:00",
           "is_financial_sector": false,
           "induty_code": "47859",
           "ni_basis": "parent",
@@ -6499,10 +6499,10 @@
       "live_trade": {
         "code": "WAITING",
         "state_kr": "대기",
-        "label": "⏳ 대기 (+4.1%)",
+        "label": "⏳ 대기 (+3.6%)",
         "live_action": "WATCH",
-        "live_rr": 1.19,
-        "gap_from_entry_pct": 4.1,
+        "live_rr": 1.26,
+        "gap_from_entry_pct": 3.6,
         "entry_touched": false,
         "entry_touched_date": null,
         "counts_as_profit": false,
@@ -6598,50 +6598,50 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 278500,
+        "close": 277000,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "2조 6,305억원",
         "avg_trading_val_20d": 200.82,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 9.43,
-          "20d": 5.69
+          "5d": 8.84,
+          "20d": 5.12
         },
         "price_anchors": {
-          "ma5": 279500,
-          "ma20": 264150,
-          "ma60": 269075,
-          "ma120": 359412,
+          "ma5": 279200,
+          "ma20": 264075,
+          "ma60": 269050,
+          "ma120": 359400,
           "vwap_20d": 263337,
           "vwap_60d": 269030,
-          "vwap_20d_gap_pct": 5.76,
+          "vwap_20d_gap_pct": 5.19,
           "low_20d": 235000,
           "high_20d": 296500,
           "low_60d": 230000,
           "high_60d": 336000,
           "high_52w": 792000,
           "low_52w": 226500,
-          "pos_52w_pct": 9.2
+          "pos_52w_pct": 8.9
         },
         "volatility_volume": {
           "atr14": 16571,
-          "atr14_pct": 5.95,
+          "atr14_pct": 5.98,
           "rvol_20d": 0.53,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -124.03,
+            "foreign_eok": -123.89,
             "institution_eok": 160.47,
-            "retail_eok": -44.63,
+            "retail_eok": -44.77,
             "smart_money_vs_mcap_pct": 0.139,
             "smart_money_vs_20d_adv_days": 0.18
           },
           "20d": {
-            "foreign_eok": 4.31,
+            "foreign_eok": 4.45,
             "institution_eok": -124.01,
-            "retail_eok": 107.75,
+            "retail_eok": 107.61,
             "smart_money_vs_mcap_pct": -0.455,
             "smart_money_vs_20d_adv_days": -0.6
           }
@@ -6649,7 +6649,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:58:57+09:00",
+          "recalculated_at": "2026-12-28T16:20:34+09:00",
           "is_financial_sector": false,
           "induty_code": "47111",
           "ni_basis": "parent",
@@ -6894,16 +6894,16 @@
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 4.1,
+            "foreign_eok": 4.13,
             "institution_eok": -14.9,
-            "retail_eok": 10.76,
+            "retail_eok": 10.73,
             "smart_money_vs_mcap_pct": -0.132,
             "smart_money_vs_20d_adv_days": -0.12
           },
           "20d": {
-            "foreign_eok": 12.24,
+            "foreign_eok": 12.26,
             "institution_eok": -310.3,
-            "retail_eok": 297.62,
+            "retail_eok": 297.59,
             "smart_money_vs_mcap_pct": -3.652,
             "smart_money_vs_20d_adv_days": -3.41
           }
@@ -6911,7 +6911,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:59:33+09:00",
+          "recalculated_at": "2026-12-28T16:21:14+09:00",
           "is_financial_sector": false,
           "induty_code": "91249",
           "ni_basis": "parent",
@@ -7027,10 +7027,10 @@
       "live_trade": {
         "code": "WAITING",
         "state_kr": "대기",
-        "label": "⏳ 대기 (+0.9%)",
+        "label": "⏳ 대기 (+1.8%)",
         "live_action": "WATCH",
-        "live_rr": 7.93,
-        "gap_from_entry_pct": 0.9,
+        "live_rr": 6.35,
+        "gap_from_entry_pct": 1.8,
         "entry_touched": false,
         "entry_touched_date": null,
         "counts_as_profit": false,
@@ -7126,58 +7126,58 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 6610,
+        "close": 6670,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "4,089억원",
         "avg_trading_val_20d": 11.12,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": -2.07,
-          "20d": -12.33
+          "5d": -1.19,
+          "20d": -11.54
         },
         "price_anchors": {
-          "ma5": 6748,
-          "ma20": 6875,
-          "ma60": 7684,
+          "ma5": 6760,
+          "ma20": 6878,
+          "ma60": 7685,
           "ma120": 8558,
           "vwap_20d": 6871,
           "vwap_60d": 7547,
-          "vwap_20d_gap_pct": -3.8,
+          "vwap_20d_gap_pct": -2.93,
           "low_20d": 6600,
           "high_20d": 7850,
           "low_60d": 6600,
           "high_60d": 8830,
           "high_52w": 15370,
           "low_52w": 6600,
-          "pos_52w_pct": 0.1
+          "pos_52w_pct": 0.8
         },
         "volatility_volume": {
           "atr14": 187,
-          "atr14_pct": 2.83,
+          "atr14_pct": 2.81,
           "rvol_20d": 1.17,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -6.95,
+            "foreign_eok": -6.92,
             "institution_eok": -6.78,
-            "retail_eok": 13.72,
-            "smart_money_vs_mcap_pct": -0.336,
-            "smart_money_vs_20d_adv_days": -1.24
+            "retail_eok": 13.69,
+            "smart_money_vs_mcap_pct": -0.335,
+            "smart_money_vs_20d_adv_days": -1.23
           },
           "20d": {
-            "foreign_eok": -14.32,
+            "foreign_eok": -14.28,
             "institution_eok": -33.03,
-            "retail_eok": 46.65,
-            "smart_money_vs_mcap_pct": -1.158,
-            "smart_money_vs_20d_adv_days": -4.26
+            "retail_eok": 46.62,
+            "smart_money_vs_mcap_pct": -1.157,
+            "smart_money_vs_20d_adv_days": -4.25
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:59:59+09:00",
+          "recalculated_at": "2026-12-28T16:21:44+09:00",
           "is_financial_sector": false,
           "induty_code": "91249",
           "ni_basis": "parent",
@@ -7289,10 +7289,10 @@
       "live_trade": {
         "code": "WAITING",
         "state_kr": "대기",
-        "label": "⏳ 대기 (+1.1%)",
+        "label": "⏳ 대기 (+0.9%)",
         "live_action": "WATCH",
-        "live_rr": 7.45,
-        "gap_from_entry_pct": 1.1,
+        "live_rr": 7.75,
+        "gap_from_entry_pct": 0.9,
         "entry_touched": false,
         "entry_touched_date": null,
         "counts_as_profit": false,
@@ -7388,31 +7388,31 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 28450,
+        "close": 28400,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "4,172억원",
         "avg_trading_val_20d": 14.05,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": -0.87,
-          "20d": -13.13
+          "5d": -1.05,
+          "20d": -13.28
         },
         "price_anchors": {
-          "ma5": 28900,
-          "ma20": 30678,
-          "ma60": 30164,
+          "ma5": 28890,
+          "ma20": 30675,
+          "ma60": 30163,
           "ma120": 30882,
           "vwap_20d": 30774,
           "vwap_60d": 32637,
-          "vwap_20d_gap_pct": -7.55,
+          "vwap_20d_gap_pct": -7.71,
           "low_20d": 28300,
           "high_20d": 33400,
           "low_60d": 26800,
           "high_60d": 39250,
           "high_52w": 51500,
           "low_52w": 26800,
-          "pos_52w_pct": 6.7
+          "pos_52w_pct": 6.5
         },
         "volatility_volume": {
           "atr14": 961,
@@ -7429,17 +7429,17 @@
             "smart_money_vs_20d_adv_days": -0.51
           },
           "20d": {
-            "foreign_eok": -6.25,
+            "foreign_eok": -6.24,
             "institution_eok": -9.51,
             "retail_eok": 17.85,
-            "smart_money_vs_mcap_pct": -0.378,
+            "smart_money_vs_mcap_pct": -0.377,
             "smart_money_vs_20d_adv_days": -1.12
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:59:39+09:00",
+          "recalculated_at": "2026-12-28T16:21:21+09:00",
           "is_financial_sector": false,
           "induty_code": "75210",
           "ni_basis": "parent",
@@ -7529,8 +7529,8 @@
         "state_kr": "체결 후 추적",
         "label": "🔵 체결 후 추적",
         "live_action": "WATCH",
-        "live_rr": 1.79,
-        "gap_from_entry_pct": 1.1,
+        "live_rr": 2.04,
+        "gap_from_entry_pct": 0.5,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
         "counts_as_profit": false,
@@ -7626,50 +7626,50 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 173800,
+        "close": 172800,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "7조 4,920억원",
         "avg_trading_val_20d": 340.09,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 1.88,
-          "20d": -8.04
+          "5d": 1.29,
+          "20d": -8.57
         },
         "price_anchors": {
-          "ma5": 175080,
-          "ma20": 178285,
-          "ma60": 169398,
-          "ma120": 176705,
+          "ma5": 174880,
+          "ma20": 178235,
+          "ma60": 169382,
+          "ma120": 176697,
           "vwap_20d": 179768,
           "vwap_60d": 169459,
-          "vwap_20d_gap_pct": -3.32,
+          "vwap_20d_gap_pct": -3.88,
           "low_20d": 166100,
           "high_20d": 196000,
           "low_60d": 136500,
           "high_60d": 196000,
           "high_52w": 405500,
           "low_52w": 136500,
-          "pos_52w_pct": 13.9
+          "pos_52w_pct": 13.5
         },
         "volatility_volume": {
           "atr14": 8271,
-          "atr14_pct": 4.76,
+          "atr14_pct": 4.79,
           "rvol_20d": 0.56,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 50.52,
+            "foreign_eok": 50.05,
             "institution_eok": 80.98,
-            "retail_eok": -118.56,
-            "smart_money_vs_mcap_pct": 0.176,
+            "retail_eok": -118.08,
+            "smart_money_vs_mcap_pct": 0.175,
             "smart_money_vs_20d_adv_days": 0.39
           },
           "20d": {
-            "foreign_eok": -204.97,
+            "foreign_eok": -205.44,
             "institution_eok": 285.5,
-            "retail_eok": -70.84,
+            "retail_eok": -70.36,
             "smart_money_vs_mcap_pct": 0.107,
             "smart_money_vs_20d_adv_days": 0.24
           }
@@ -7677,7 +7677,7 @@
         "fundamentals_and_filings": {
           "status": "CHECK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T16:00:41+09:00",
+          "recalculated_at": "2026-12-28T16:21:58+09:00",
           "is_financial_sector": false,
           "induty_code": "592",
           "ni_basis": "parent",
@@ -7793,8 +7793,8 @@
         "state_kr": "체결 후 추적",
         "label": "🔵 체결 후 추적",
         "live_action": "PASS",
-        "live_rr": 0.67,
-        "gap_from_entry_pct": 2.9,
+        "live_rr": 0.72,
+        "gap_from_entry_pct": 1.9,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
         "counts_as_profit": false,
@@ -7895,58 +7895,58 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 108000,
+        "close": 107000,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "1조 1,994억원",
         "avg_trading_val_20d": 288.75,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 30.28,
-          "20d": 55.4
+          "5d": 29.07,
+          "20d": 53.96
         },
         "price_anchors": {
-          "ma5": 98060,
-          "ma20": 76990,
-          "ma60": 59708,
-          "ma120": 44819,
-          "vwap_20d": 82003,
-          "vwap_60d": 65547,
-          "vwap_20d_gap_pct": 31.7,
+          "ma5": 97860,
+          "ma20": 76940,
+          "ma60": 59691,
+          "ma120": 44811,
+          "vwap_20d": 82004,
+          "vwap_60d": 65548,
+          "vwap_20d_gap_pct": 30.48,
           "low_20d": 54600,
           "high_20d": 112300,
           "low_60d": 33700,
           "high_60d": 112300,
           "high_52w": 120100,
           "low_52w": 15500,
-          "pos_52w_pct": 88.4
+          "pos_52w_pct": 87.5
         },
         "volatility_volume": {
           "atr14": 9871,
-          "atr14_pct": 9.14,
-          "rvol_20d": 1.87,
+          "atr14_pct": 9.23,
+          "rvol_20d": 1.88,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -11.12,
+            "foreign_eok": -10.96,
             "institution_eok": 256.19,
-            "retail_eok": -203.99,
-            "smart_money_vs_mcap_pct": 2.043,
+            "retail_eok": -205.24,
+            "smart_money_vs_mcap_pct": 2.045,
             "smart_money_vs_20d_adv_days": 0.85
           },
           "20d": {
-            "foreign_eok": -81.03,
+            "foreign_eok": -80.86,
             "institution_eok": 492.85,
-            "retail_eok": -361.27,
-            "smart_money_vs_mcap_pct": 3.434,
+            "retail_eok": -362.51,
+            "smart_money_vs_mcap_pct": 3.435,
             "smart_money_vs_20d_adv_days": 1.43
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T16:01:22+09:00",
+          "recalculated_at": "2026-12-28T16:22:09+09:00",
           "is_financial_sector": false,
           "induty_code": "701",
           "ni_basis": "total",
@@ -8046,10 +8046,10 @@
       "live_trade": {
         "code": "WAITING",
         "state_kr": "대기",
-        "label": "⏳ 대기 (+28.5%)",
+        "label": "⏳ 대기 (+25.0%)",
         "live_action": "PASS",
-        "live_rr": 0.67,
-        "gap_from_entry_pct": 28.5,
+        "live_rr": 0.83,
+        "gap_from_entry_pct": 25.0,
         "entry_touched": false,
         "entry_touched_date": null,
         "counts_as_profit": false,
@@ -8154,58 +8154,58 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 65400,
+        "close": 63600,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "1조 1,278억원",
-        "avg_trading_val_20d": 107.05,
+        "avg_trading_val_20d": 107.06,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 53.7,
-          "20d": 38.12
+          "5d": 49.47,
+          "20d": 34.32
         },
         "price_anchors": {
-          "ma5": 58460,
-          "ma20": 47872,
-          "ma60": 51266,
-          "ma120": 48053,
-          "vwap_20d": 49540,
+          "ma5": 58100,
+          "ma20": 47782,
+          "ma60": 51236,
+          "ma120": 48038,
+          "vwap_20d": 49541,
           "vwap_60d": 51389,
-          "vwap_20d_gap_pct": 32.01,
+          "vwap_20d_gap_pct": 28.38,
           "low_20d": 35350,
           "high_20d": 69600,
           "low_60d": 35350,
           "high_60d": 78500,
           "high_52w": 149200,
           "low_52w": 31650,
-          "pos_52w_pct": 28.7
+          "pos_52w_pct": 27.2
         },
         "volatility_volume": {
           "atr14": 6782,
-          "atr14_pct": 10.37,
-          "rvol_20d": 2.28,
+          "atr14_pct": 10.66,
+          "rvol_20d": 2.29,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -16.9,
+            "foreign_eok": -16.17,
             "institution_eok": 153.63,
-            "retail_eok": -135.41,
-            "smart_money_vs_mcap_pct": 1.212,
+            "retail_eok": -136.14,
+            "smart_money_vs_mcap_pct": 1.219,
             "smart_money_vs_20d_adv_days": 1.28
           },
           "20d": {
-            "foreign_eok": -81.62,
+            "foreign_eok": -80.89,
             "institution_eok": 127.35,
-            "retail_eok": -55.03,
-            "smart_money_vs_mcap_pct": 0.405,
+            "retail_eok": -55.75,
+            "smart_money_vs_mcap_pct": 0.412,
             "smart_money_vs_20d_adv_days": 0.43
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T16:01:09+09:00",
+          "recalculated_at": "2026-12-28T16:22:05+09:00",
           "is_financial_sector": false,
           "induty_code": "271",
           "ni_basis": "parent",
@@ -8301,10 +8301,10 @@
       "live_trade": {
         "code": "WAITING",
         "state_kr": "대기",
-        "label": "⏳ 대기 (+19.8%)",
+        "label": "⏳ 대기 (+20.2%)",
         "live_action": "PASS",
-        "live_rr": 0.67,
-        "gap_from_entry_pct": 19.8,
+        "live_rr": 0.65,
+        "gap_from_entry_pct": 20.2,
         "entry_touched": false,
         "entry_touched_date": null,
         "counts_as_profit": false,
@@ -8405,58 +8405,58 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 45100,
+        "close": 45250,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "6,078억원",
         "avg_trading_val_20d": 45.14,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 42.27,
-          "20d": 92.74
+          "5d": 42.74,
+          "20d": 93.38
         },
         "price_anchors": {
-          "ma5": 42430,
-          "ma20": 31195,
-          "ma60": 29265,
-          "ma120": 30724,
+          "ma5": 42460,
+          "ma20": 31202,
+          "ma60": 29268,
+          "ma120": 30725,
           "vwap_20d": 36893,
           "vwap_60d": 32806,
-          "vwap_20d_gap_pct": 22.25,
+          "vwap_20d_gap_pct": 22.65,
           "low_20d": 22900,
           "high_20d": 47300,
           "low_60d": 18790,
           "high_60d": 47300,
           "high_52w": 67800,
           "low_52w": 18790,
-          "pos_52w_pct": 53.7
+          "pos_52w_pct": 54.0
         },
         "volatility_volume": {
           "atr14": 3879,
-          "atr14_pct": 8.6,
-          "rvol_20d": 2.38,
+          "atr14_pct": 8.57,
+          "rvol_20d": 2.4,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -52.31,
-            "institution_eok": 101.56,
-            "retail_eok": -52.96,
-            "smart_money_vs_mcap_pct": 0.81,
-            "smart_money_vs_20d_adv_days": 1.09
+            "foreign_eok": -52.55,
+            "institution_eok": 103.29,
+            "retail_eok": -54.45,
+            "smart_money_vs_mcap_pct": 0.835,
+            "smart_money_vs_20d_adv_days": 1.12
           },
           "20d": {
-            "foreign_eok": -63.33,
-            "institution_eok": 110.0,
-            "retail_eok": -53.36,
-            "smart_money_vs_mcap_pct": 0.768,
-            "smart_money_vs_20d_adv_days": 1.03
+            "foreign_eok": -63.56,
+            "institution_eok": 111.73,
+            "retail_eok": -54.85,
+            "smart_money_vs_mcap_pct": 0.793,
+            "smart_money_vs_20d_adv_days": 1.07
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T16:01:34+09:00",
+          "recalculated_at": "2026-12-28T16:22:13+09:00",
           "is_financial_sector": false,
           "induty_code": "27309",
           "ni_basis": "parent",
@@ -8537,8 +8537,8 @@
         "state_kr": "체결 후 추적",
         "label": "🔵 체결 후 추적",
         "live_action": "PASS",
-        "live_rr": 0.66,
-        "gap_from_entry_pct": 2.8,
+        "live_rr": 0.71,
+        "gap_from_entry_pct": 2.1,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
         "counts_as_profit": false,
@@ -8634,58 +8634,58 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 29150,
+        "close": 28950,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "4,448억원",
         "avg_trading_val_20d": 61.73,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 43.24,
-          "20d": 129.17
+          "5d": 42.26,
+          "20d": 127.59
         },
         "price_anchors": {
-          "ma5": 26630,
-          "ma20": 18369,
-          "ma60": 12912,
-          "ma120": 11557,
+          "ma5": 26590,
+          "ma20": 18359,
+          "ma60": 12908,
+          "ma120": 11556,
           "vwap_20d": 21281,
           "vwap_60d": 16075,
-          "vwap_20d_gap_pct": 36.98,
+          "vwap_20d_gap_pct": 36.04,
           "low_20d": 11850,
           "high_20d": 30450,
           "low_60d": 6900,
           "high_60d": 30450,
           "high_52w": 44017,
           "low_52w": 6900,
-          "pos_52w_pct": 59.9
+          "pos_52w_pct": 59.4
         },
         "volatility_volume": {
           "atr14": 2585,
-          "atr14_pct": 8.87,
+          "atr14_pct": 8.93,
           "rvol_20d": 2.69,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -7.66,
+            "foreign_eok": -7.88,
             "institution_eok": 75.73,
-            "retail_eok": -118.99,
-            "smart_money_vs_mcap_pct": 1.53,
+            "retail_eok": -118.78,
+            "smart_money_vs_mcap_pct": 1.525,
             "smart_money_vs_20d_adv_days": 1.1
           },
           "20d": {
-            "foreign_eok": -19.3,
+            "foreign_eok": -19.52,
             "institution_eok": 100.21,
-            "retail_eok": -128.48,
-            "smart_money_vs_mcap_pct": 1.819,
+            "retail_eok": -128.27,
+            "smart_money_vs_mcap_pct": 1.814,
             "smart_money_vs_20d_adv_days": 1.31
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T16:01:46+09:00",
+          "recalculated_at": "2026-12-28T16:22:17+09:00",
           "is_financial_sector": false,
           "induty_code": "273",
           "ni_basis": "parent",
@@ -8890,7 +8890,7 @@
         "fundamentals_and_filings": {
           "status": "PARTIAL",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T16:01:52+09:00",
+          "recalculated_at": "2026-12-28T16:22:19+09:00",
           "is_financial_sector": false,
           "induty_code": "271",
           "recent_6m_filings": [],
@@ -9091,29 +9091,29 @@
         "volatility_volume": {
           "atr14": 1221,
           "atr14_pct": 5.29,
-          "rvol_20d": 1.97,
+          "rvol_20d": 1.98,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 7.33,
+            "foreign_eok": 7.35,
             "institution_eok": 5.02,
-            "retail_eok": -11.59,
-            "smart_money_vs_mcap_pct": 0.53,
+            "retail_eok": -11.6,
+            "smart_money_vs_mcap_pct": 0.531,
             "smart_money_vs_20d_adv_days": 1.54
           },
           "20d": {
-            "foreign_eok": 25.13,
+            "foreign_eok": 25.15,
             "institution_eok": 10.21,
-            "retail_eok": -33.85,
-            "smart_money_vs_mcap_pct": 1.517,
+            "retail_eok": -33.87,
+            "smart_money_vs_mcap_pct": 1.518,
             "smart_money_vs_20d_adv_days": 4.41
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:59:15+09:00",
+          "recalculated_at": "2026-12-28T16:20:56+09:00",
           "is_financial_sector": false,
           "induty_code": "422",
           "ni_basis": "parent",
@@ -9249,10 +9249,10 @@
       "live_trade": {
         "code": "WAITING",
         "state_kr": "대기",
-        "label": "⏳ 대기 (+1.0%)",
+        "label": "⏳ 대기 (+1.2%)",
         "live_action": "PASS",
-        "live_rr": 10.64,
-        "gap_from_entry_pct": 1.0,
+        "live_rr": 10.37,
+        "gap_from_entry_pct": 1.2,
         "entry_touched": false,
         "entry_touched_date": null,
         "counts_as_profit": false,
@@ -9348,24 +9348,24 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 7720,
+        "close": 7730,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "6,155억원",
         "avg_trading_val_20d": 66.86,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": -3.26,
-          "20d": -34.69
+          "5d": -3.13,
+          "20d": -34.6
         },
         "price_anchors": {
-          "ma5": 7956,
+          "ma5": 7958,
           "ma20": 8514,
           "ma60": 9890,
           "ma120": 11265,
           "vwap_20d": 8922,
           "vwap_60d": 9880,
-          "vwap_20d_gap_pct": -13.47,
+          "vwap_20d_gap_pct": -13.36,
           "low_20d": 7710,
           "high_20d": 11900,
           "low_60d": 7710,
@@ -9376,30 +9376,30 @@
         },
         "volatility_volume": {
           "atr14": 279,
-          "atr14_pct": 3.61,
+          "atr14_pct": 3.6,
           "rvol_20d": 0.31,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -5.98,
+            "foreign_eok": -6.09,
             "institution_eok": -6.19,
-            "retail_eok": 12.46,
-            "smart_money_vs_mcap_pct": -0.198,
+            "retail_eok": 12.57,
+            "smart_money_vs_mcap_pct": -0.2,
             "smart_money_vs_20d_adv_days": -0.18
           },
           "20d": {
-            "foreign_eok": -142.25,
+            "foreign_eok": -142.36,
             "institution_eok": -191.66,
-            "retail_eok": 318.17,
-            "smart_money_vs_mcap_pct": -5.425,
-            "smart_money_vs_20d_adv_days": -4.99
+            "retail_eok": 318.27,
+            "smart_money_vs_mcap_pct": -5.427,
+            "smart_money_vs_20d_adv_days": -5.0
           }
         },
         "fundamentals_and_filings": {
           "status": "CHECK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:59:26+09:00",
+          "recalculated_at": "2026-12-28T16:21:07+09:00",
           "is_financial_sector": false,
           "induty_code": "75210",
           "ni_basis": "parent",
@@ -9537,10 +9537,10 @@
       "live_trade": {
         "code": "WAITING",
         "state_kr": "대기",
-        "label": "⏳ 대기 (+2.1%)",
+        "label": "⏳ 대기 (+2.2%)",
         "live_action": "PASS",
-        "live_rr": 4.11,
-        "gap_from_entry_pct": 2.1,
+        "live_rr": 4.03,
+        "gap_from_entry_pct": 2.2,
         "entry_touched": false,
         "entry_touched_date": null,
         "counts_as_profit": false,
@@ -9636,35 +9636,35 @@
         "price_adjusted": true,
         "trading_days": 247,
         "insufficient_history_60d": false,
-        "close": 9260,
+        "close": 9270,
         "intraday_price": null,
         "intraday_at": null,
         "market_cap_display": "1,750억원",
         "avg_trading_val_20d": 9.03,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 0.22,
-          "20d": -8.68
+          "5d": 0.32,
+          "20d": -8.58
         },
         "price_anchors": {
-          "ma5": 9286,
+          "ma5": 9288,
           "ma20": 9698,
           "ma60": 9181,
           "ma120": 8992,
           "vwap_20d": 10043,
           "vwap_60d": 10091,
-          "vwap_20d_gap_pct": -7.8,
+          "vwap_20d_gap_pct": -7.7,
           "low_20d": 8770,
           "high_20d": 10780,
           "low_60d": 7150,
           "high_60d": 11850,
           "high_52w": 17500,
           "low_52w": 7150,
-          "pos_52w_pct": 20.4
+          "pos_52w_pct": 20.5
         },
         "volatility_volume": {
-          "atr14": 423,
-          "atr14_pct": 4.57,
+          "atr14": 427,
+          "atr14_pct": 4.61,
           "rvol_20d": 0.3,
           "obv_20d_trend": "하락(분산)"
         },
@@ -9672,22 +9672,22 @@
           "5d": {
             "foreign_eok": 1.24,
             "institution_eok": 0.17,
-            "retail_eok": -1.06,
-            "smart_money_vs_mcap_pct": 0.081,
+            "retail_eok": -1.05,
+            "smart_money_vs_mcap_pct": 0.08,
             "smart_money_vs_20d_adv_days": 0.16
           },
           "20d": {
             "foreign_eok": -1.59,
             "institution_eok": -0.78,
-            "retail_eok": 0.5,
-            "smart_money_vs_mcap_pct": -0.135,
+            "retail_eok": 0.51,
+            "smart_money_vs_mcap_pct": -0.136,
             "smart_money_vs_20d_adv_days": -0.26
           }
         },
         "fundamentals_and_filings": {
           "status": "CHECK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-28T15:59:52+09:00",
+          "recalculated_at": "2026-12-28T16:21:37+09:00",
           "is_financial_sector": false,
           "induty_code": "75210",
           "ni_basis": "parent",
