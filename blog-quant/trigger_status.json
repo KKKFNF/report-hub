@@ -1,20 +1,20 @@
 {
-  "request_id": "req_1798003157643_gnei",
-  "mode": "onboard",
-  "mode_label": "전체 온보딩 (30일+종목합병+1년치+시세)",
-  "status": "error",
-  "started_at": "2026-12-23 14:20:01 KST",
-  "finished_at": "2026-12-23 14:29:06 KST",
-  "duration_sec": 545,
-  "message": "실행 중 오류 발생: 명령 실패 (exit=1): sync_1y_incremental.py",
+  "request_id": "req_p1_1798435317",
+  "mode": "refresh",
+  "mode_label": "정량·수급·차트 즉시 갱신",
+  "status": "done",
+  "started_at": "2026-12-28 14:21:58 KST",
+  "finished_at": "2026-12-28 14:24:09 KST",
+  "duration_sec": 130,
+  "message": "완료되었습니다 (2분 10초 소요). 페이지를 새로고침하면 최신 결과가 반영됩니다.",
   "log_tail": [
-    "=== 1년치 증분 수집·분석 시작 (2026-12-23 14:28:50) ===",
-    "[1Y Step 1] 12개 블로그 최근 365일 목록 및 원문 스냅샷 수집 시작",
-    "Traceback (most recent call last):",
-    "File \"/Users/jd/blog_quant/sync_1y_incremental.py\", line 93, in <module>",
-    "File \"/Users/jd/blog_quant/sync_1y_incremental.py\", line 85, in run_full_onboard",
-    "File \"/Users/jd/blog_quant/sync_1y_incremental.py\", line 59, in run_incremental_1y",
-    "File \"/Users/jd/blog_quant/backfill_1y.py\", line 205, in step1_crawl_snapshots",
-    "sqlite3.OperationalError: unable to open database file"
+    "진행률: 45/63 (성공 45종목)",
+    "진행률: 60/63 (성공 60종목)",
+    "진행률: 63/63 (성공 63종목)",
+    "[일별 주가 차트 저장 완료] 63종목 -> charts.json",
+    "[종목 통합 분석 완료] 🇰🇷 국내 33종목(복수언급 10건) | 🇺🇸 미국 30종목(복수언급 6건) -> stocks_grouped.json 저장됨",
+    "[매크로·산업·섹터 브리핑 완료] 신규분류 0건 | 총 7개 테마 · 90건 인사이트 저장",
+    "[GitHub Pages] 일별 정량·수급 + 주가차트 배포 완료",
+    "=== 일별 자동 갱신 완료 (2026-12-28 14:24:08) ==="
   ]
 }
