@@ -1,0 +1,247 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>엔키AX(탑코미디어) — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261228-121044-엔키AX-탑코미디어.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-watch">🟡 관심 · 눌림 대기 ⓘ</span><span class="tip"><div class="tp-h">🟡 관심 · 눌림 대기 — 판정 방식: 결정카드(에이전트 명시)</div><div class="tp-r"><b>기준</b> 결론에 &#x27;추격 금지/자제/부적합·진입 부적합&#x27;이 있지만 눌림·분할·조건부 재진입 같은 대안 구간이 제시된 경우, 또는 손익비가 1:2 미만이거나 &#x27;확인 후 대응·대기&#x27; 등 유보 문구가 있는 경우. = 지금은 아니고, 카드의 진입 구간·조건 충족 시.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 관심 · 손익비 1:1.79</div><div class="tp-c"><b>결론 발췌</b> 웹툰 플랫폼(탑툰)+AI 캐릭터챗(탑툰챗)의 실적 흑자전환이 숫자로 찍히는 드문 콘텐츠 소형주. 2026 3분기 누적 영업이익 69.7억·OPM 15.9%로 턴어라운드는 [실체]. 다만 ①현재가 2,640원이 EB 교환가 2,600원 수급벽에 딱 붙어 있고 ②일중 변동폭 11.6%의 극단적 변동성 ③선물 미상장(현물만)이라, 현재가 추격은 손익비 1:0.3으로 부적합. 판정 &#x27;관심&#x27; — MA20/MA60 눌림(2,100~2,250원) 대기, 손익비 1:1.4(1차 2,900원). ⓪ 실전 기준 (scorecard --brief 실측, 2026-12-24 일봉) • 시장 국면: 반등(KOSPI 5,246 · 20일선 5,209 위 · 60…</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(결정카드): 관심</span><h1>엔키AX(탑코미디어)</h1>
+<div class="meta">📊 benine · 2026-12-28 12:10 · 코드 134580</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (KIS 12-28 12:10)</div><div class="kpi-v">2,645원</div></div><div class="kpi"><div class="kpi-l">시총</div><div class="kpi-v">1,304억</div></div><div class="kpi"><div class="kpi-l">PBR (후행)</div><div class="kpi-v">4</div></div><div class="kpi"><div class="kpi-l">손익비(진입가)</div><div class="kpi-v">1:1.79</div></div><div class="kpi"><div class="kpi-l">손익비(현재가)</div><div class="kpi-v">1:0.29</div></div><div class="kpi"><div class="kpi-l">목표가</div><div class="kpi-v">2,900원</div></div></div><div class="decision"><span class="dc fut-n">현물만 · 선물 無</span><span class="dc">진입 2100~2250원 (도달 시 지정가, 3회 분할·각 1/3 — MA20/MA60 눌림 대기)</span><span class="dc dn">손절 1,770원</span><span class="dc up">목표 2,900원</span><span class="dc">손익비 진입 1:1.79 · 현재가 1:0.29 <span class="tt" tabindex="0"><span class="flag miss">⚠️ 본문 1:1.4</span><span class="tip"><div class="tp-h">본문 손익비와 계산 불일치</div><div class="tp-r">리포트 본문은 1:1.4로 적었지만 진입·손절·목표로 계산하면 1:1.79다. 허브는 계산값을 쓴다.</div></span></span></span><span class="dc">기간 스윙 4~8주 (2월 중순 4Q 실적 촉매)</span><span class="dc-src">결정카드</span></div><div class="dc-l">📅 촉매: 2026 사업보고서 법정기한 2027-03-31(통상 2월 중순 잠정실적)</div><div class="dc-l">🛑 반증: 4Q26 연결 영업이익 &lt; 20억이면 논지 폐기·청산 / 종가 1,770원 이탈 시 청산</div></div>
+
+<div class="body"><p>🚀 정밀 리서치 — 엔키AX(구 탑코미디어, 134580)  ※선물 無(현물만·레버리지 불가)</p>
+<p>📌 한줄 결론: 웹툰 플랫폼(탑툰)+AI 캐릭터챗(탑툰챗)의 실적 흑자전환이 숫자로 찍히는 드문 콘텐츠 소형주. 2026 3분기 누적 영업이익 69.7억·OPM 15.9%로 턴어라운드는 [실체]. 다만 ①현재가 2,640원이 EB 교환가 2,600원 수급벽에 딱 붙어 있고 ②일중 변동폭 11.6%의 극단적 변동성 ③선물 미상장(현물만)이라, 현재가 추격은 손익비 1:0.3으로 부적합. 판정 &#x27;관심&#x27; — MA20/MA60 눌림(2,100~2,250원) 대기, 손익비 1:1.4(1차 2,900원).</p>
+<p>⓪ 실전 기준 (scorecard --brief 실측, 2026-12-24 일봉)</p>
+<ul>
+<li>시장 국면: 반등(KOSPI 5,246 · 20일선 5,209 위 · 60일선 5,502 아래) · KOSPI 20일 <span class="up">+11.4%</span> · 일간 변동성 2.8%</li>
+<li>종목 일중 변동폭(14일) 11.6% → 손절 하한 = 진입 상단에서 17.4%(1.5배) 이상 아래 · 참고 상한 34.8%(3배)</li>
+<li>60일 베타 0.64(KOSPI) · 20일 평균 거래대금 22억 · 직전 20일 <span class="up">+39.5%</span> · 60일 고점 대비 −21.7%</li>
+<li>1회 손실예산: 자산의 0.5%(고변동 레짐, rv20 45%·VKOSPI 41)</li>
+<li>최근 카드 사후실적(2026-09-09~12-24, 20거래일): 발행일 종가매수 목표 28%/손절 64% · 구간 지정가 목표 14%/손절 79% · 지수대비 목표 30%/손절 40% · 반등국면 구간지정가 목표 38%/손절 50%(n=8)</li>
+<li>시나리오 기저율: Bear가 이하 42% · Base가 이상 19% · Bull가 이상 14%</li>
+<li>직전 카드 점검(R8):</li>
+<li>2026-10-12 &#x27;관망&#x27;(현재가 2,295 · 진입 미권장: 순익 적자·테마 최고변동·손익비 불성립 · 손절 2,200 · 목표 -)</li>
+<li>이후 실제: 최저 1,210 · 최고 3,065 · 손절 2,200 이탈 2026-10-13(52거래일 전) · 목표 미설정</li>
+<li>이번에 달라진 사실: 2026 3분기(11/16 접수) 연결 영업이익 69.7억 누적·흑자전환 확정, 2분기 연속 OPM 20%대 → 적자 논지 해소(손절 이탈은 20거래일 밖이라 재발행 제약 R8 비해당)</li>
+<li>선물매도 점검: 해당 없음(선물 無)</li>
+</ul>
+<p>① 포착 신호</p>
+<ul>
+<li>회전율(참고): 20일 평균 거래대금 22억 / 시총 1,301억 = 일 1.7% 회전 — 소형주 치고 유동성 보통, 체급 작음</li>
+<li>추세: MA 부분 정배열(MA20 2,416 &gt; MA60 2,015, 현재가 2,640은 MA5 2,779 아래) · 20일 <span class="up">+42.6%</span> 급등 후 5일 −5.6% 숨고르기 · 60일 −12.7% · 52주 고 4,400 대비 60% 수준 · 20일 박스 1,970~2,920</li>
+<li>수급: 기관 20일 <span class="up">+33.5</span>억 순매수(뉴스 &quot;기관 5일 연속 순매수&quot; 12/16 [인용: 뉴스핌 2026-12-16]) ↔ 외국인 20일 −33.5억 순매도 · 개인 <span class="up">+6.1</span>억 [실측: KIS 투자자별]</li>
+</ul>
+<p>② 사업·급등사유</p>
+<ul>
+<li>주력 사업: 콘텐츠(웹툰) 단일 사업부문. ⒜플랫폼(자체 웹툰앱 &#x27;탑툰&#x27; 국내·일본 + AI 캐릭터 유료대화앱 &#x27;탑툰챗&#x27;) ⒝유통(일본 등 외부 플랫폼 공급). 2022년 ㈜탑코에서 일본 웹툰 유통 양수→2023년 셋톱박스 사업 양도→2025.4.1 국내외 콘텐츠 스튜디오·플랫폼 합병으로 웹툰 전업 전환, 사명 &#x27;탑코미디어→엔키AX&#x27; 변경 [실측: 분기보고서 2026.09 접수 20261113001701]</li>
+<li>급등 사유: ⒜AI 캐릭터챗 수익화가 실적에 반영되는 희소 콘텐츠주라는 테마 [실체+기대 혼재] — 증권사 2곳이 12월 초 커버 개시(한양증권 12/02 &#x27;엔키AX의 상상은 현실이 된다 — 캐릭터 챗 시장의 개화&#x27;, 그로쓰리서치 12/03 &#x27;성인 웹툰 주인공이 답장을 해주면 결제액은 2배&#x27;) [인용: fnguide 수집, 둘 다 Not Rated·목표가 없음]. ⒝실적 턴어라운드가 [실체] — 2026 2·3분기 연속 영업흑자·OPM 20%대(③ 참조). 테마성 급등이 아니라 실적이 뒷받침되는 리레이팅 성격이나, AI챗 매출 절대규모·ARPU는 회사 미공개로 블로거 추정치(국내 챗 분기 24억)는 [미확인]</li>
+</ul>
+<p>③ 실적 (DART 연결 실측) <img src="https://kkkfnf.github.io/report-hub/assets/benine-134580-price-trend.png" alt="주가·지수 추이" loading="lazy" style="max-width:100%;height:auto;display:block;margin:12px auto;border:1px solid #223;border-radius:8px"></p>
+<ul>
+<li>연간 추세(연결):</li>
+<li>2023: 매출 191.8억 / 영업 적자 / —</li>
+<li>2024: 매출 233.4억 / 영업 −37.3억 / 순이익 −47.2억 (적자 지속)</li>
+<li>2025: 매출 486.0억(<span class="up">+108%</span> YoY) / 영업 <span class="up">+36.7</span>억(흑전·OPM 7.6%) / 순이익 −23.2억 [실측: 사업보고서 2025.12 접수 20260319000016]</li>
+</ul>
+<p>· 2025 순손실은 영업흑자(<span class="up">+36.7</span>억)에도 세전 −0.9억·법인세 22.3억 — 영업외손실(이자·평가)과 법인세가 원인(영업악화 아님, 잔차 분해: 영업 <span class="up">+36.7</span> → 세전 −0.9 = 영업외 약 −37.6억)</p>
+<ul>
+<li>분기 추세(연결·3개월):</li>
+<li>2025 3Q: 매출 139.1억 / 영업 <span class="up">+16.7</span>억(OPM 12.0%)</li>
+<li>2026 1Q: 매출 118.8억 / 영업 −0.8억(BEP)</li>
+<li>2026 2Q: 매출 154.9억 / 영업 <span class="up">+36.7</span>억(OPM 23.7%)</li>
+<li>2026 3Q: 매출 164.7억(QoQ <span class="up">+6.3%</span>·YoY <span class="up">+18.4%</span>) / 영업 <span class="up">+33.8</span>억(OPM 20.5%·YoY <span class="up">+102%</span>) [실측: 분기보고서 2026.09 접수 20261113001701]</li>
+<li>2026 3분기 누적: 매출 438.4억 / 영업 <span class="up">+69.7</span>억(OPM 15.9%) / 세전 64.9억 / 순이익 약 58.7억(법인세 6.2억)</li>
+<li>사업부문 비중(2026 3Q누적): 플랫폼 353.6억(80.7%) · 유통 83.6억(19.1%) · 기타 0.1억 / 지역: 내수 287.1억(65.5%)·해외 151.3억(34.5%). 내수 플랫폼이 258.7억으로 성장엔진, 일본 유통(해외 유통 56.4억)은 비중 축소 [실측: 동 분기보고서]</li>
+<li>재무건전성(2026 3Q말 연결): 자산 660.1억 · 부채 278.8억 · 자본 381.4억 → 부채비율 73.1% · 현금성자산 234.9억 · 3분기 누적 영업활동현금흐름 <span class="up">+130.9</span>억(영업이익 69.7억 상회, 질 양호) [실측: 분기보고서 접수 20261113001701]</li>
+</ul>
+<ul>
+<li>시점별 멀티플·RS(hist_valuation 실측, 벤치마크 KOSDAQ):</li>
+<li>2022: 평균 7,551 / PBR 2.79 / RS −10.1%p</li>
+<li>2024: 평균 2,736 / 적자 / RS −33.5%p</li>
+<li>2025: 평균 2,080 / 적자 / RS −24.5%p</li>
+<li>2026 2Q: 평균 1,489 / PER 11.5(연율화*) / RS −22.4%p</li>
+<li>2026 3Q: 평균 2,215 / PER 29.1(연율화*) / 주가 <span class="up">+186.9%</span> / RS <span class="up">+194.9%</span>p</li>
+<li>2026 4Q(현재): 평균 2,031 / 주가 −12.1% / RS <span class="up">+4.8%</span>p</li>
+</ul>
+<p>※ 한줄 해석: 2022~2025 디레이팅·시장 대비 지속 열위(RS 매년 마이너스)에서 2026 3분기 흑전과 함께 RS <span class="up">+194.9%</span>p로 급반전 = 전형적 턴어라운드 리레이팅 초입. 단 hist_valuation의 PBR(3Q 0.75배)은 2025 합병 전 주식수를 쓴 왜곡치 — 현재 지배지분 BPS 661원 기준 실제 PBR은 약 4.0배(⑤ 참조). 멀티플 판단은 PBR 4.0·선행PER로 할 것</p>
+<p>④ 미래실적·컨센서스 (fnguide·naver 실측)</p>
+<ul>
+<li>FY26E: 매출 608억 / 영업이익 100억 / 순이익 74억 / EPS 150 / PER 17.6 / ROE 20.7%</li>
+<li>FY27E: 매출 684억 / 영업이익 144억 / 순이익 110억 / EPS 223 / PER 11.8 / ROE 24.9%</li>
+<li>분기 컨센 2026Q4: 매출 169억 / 영업이익 30억 / 순이익 15억</li>
+<li>목표주가: 컨센 미확인 — 커버 2곳(한양·그로쓰) 모두 Not Rated(4소스 시도: stockeasy 403·naver·fnguide·hankyung) [인용: fnguide 2026-12-28 수집]</li>
+<li>달성 가능성 판정: 中~高</li>
+<li>4Q 컨센 매출 169억은 3Q(164.7억) 런레이트 대비 <span class="up">+2.6%</span>에 불과 → 매출 달성 가능성 高. FY26 매출 608억 = 3Q누적 438.4 + 169 = 607.4억으로 산술 일치</li>
+<li>4Q 영업 30억(OPM 17.8%)은 2·3Q OPM(23.7%·20.5%)보다 보수적이나, 4분기 마케팅비 집행·콘텐츠 투자 가능성 감안 시 中. FY26 영업 100억 = 3Q누적 69.7 + 30.3</li>
+<li>FY27 영업 144억(<span class="up">+44%</span> YoY)은 AI챗 ARPU 상승·일본 재가속 가정 — 절대규모·전환율 회사 미공개로 달성 가능성 中(컨센 상향/하향 추적 필요, 현재 추정기관 표기 없음)</li>
+<li>블로거 추정(4Q 169억·FY26 영업 80~100억·FY27 144억)은 컨센과 거의 일치 [인용: 비나인 mok7593 2026-12-27, 참고용]</li>
+</ul>
+<p>⑤ 밸류에이션·목표가</p>
+<ul>
+<li>현재(2,640원): PBR 약 4.0배(BPS 661원·지배지분) · PER TTM 적자(−48, 2025 4Q 손실 포함) · 선행 PER FY26 17.6배·FY27 11.8배 [실측: enrich·fnguide]</li>
+<li>Peer(웹툰 동종) 비교 [실측: 2025 연결]:</li>
+<li>키다리스튜디오(020120): 시총 1,563억·매출 2,175억·영업 124억·OPM 5.7%·PER 23.6·PBR 0.77</li>
+<li>엔키AX: 시총 1,301억·매출 486억·영업 37억(2025)→FY26E 100억·OPM 20%대·PER(선행) 11.8~17.6</li>
+</ul>
+<p>→ 성장률·OPM은 엔키AX 우위, PBR은 4.0배로 피어(0.77) 대비 고평가 구간. 단 PBR은 자본규모 작아(자본 381억) 성장주엔 PER가 더 유효</p>
+<ul>
+<li>자체 목표가(산식 노출):</li>
+<li>Base: FY27E EPS 223 × 적정 PER 13배(콘텐츠 성장주 하단, 오버행·적자TTM 할인) = 2,900원</li>
+<li>Bull: FY27E EPS 223 × 15배(AI챗 리레이팅) = 3,345원</li>
+<li>Bear: FY26 미달(4Q 영업 &lt;20억) × 디레이팅 → 급등분 반납 1,600원</li>
+<li>증권사 목표가: 미확인(NR). 블로거 밸류(2026 영업 80~100억 시총 13~16배, 2027 144억 9배)는 [인용·추정]</li>
+</ul>
+<p>⑥ 진입전략·손익비 (※선물 無 — 현물만, 레버리지 불가)</p>
+<ul>
+<li>지지/저항: 저항 2,920(20일 고)·3,065(10월 고)·4,400(52주 고) / 지지 MA20 2,416·MA60 2,015·20일 저 1,970 / ★EB 교환가 2,600원이 현재가 바로 아래 = 교환물량 출회 시 매물벽(아래 ⑦)</li>
+<li>52주 위치: 고점 4,400 대비 60% / 저점 850 대비 <span class="up">+211%</span> → 바닥 대비 크게 올랐으나 전고 대비 중단</li>
+<li>손익비(진입 구간 상단 2,250 기준): 상승여력 1차 2,900 <span class="up">+28.9%</span> ÷ 하락폭 손절 1,770 −21.3% = 1:1.4 / 현재가 2,640 기준 1:0.3(현재가 진입 부적합) / 손익분기 승률 42% vs 최근 실제 38%(반등국면 구간지정가)·지수대비 43%</li>
+<li>손절: 1,770원 = 진입 상단 2,250 대비 −21.3% = 일중 변동폭의 1.8배(하한 1.5배 충족) = 20일 저 1,970·MA60 2,015 종가 이탈 확인 레벨</li>
+<li>진입 조건(지정가형): 2,100~2,250원 도달 시 분할(3회·각 1/3) 매수 — MA20/MA60 눌림 구간. 눌림 없이 오르면: 추격 안 함(현재가가 EB벽+MA5 아래·20일 <span class="up">+42%</span> 단기과열)</li>
+<li>선물: 개별주식선물 미상장 [실측: kis_futures_check 134580 ❌] → 레버리지 불가·현물만. 공매도(대차)도 20일 비중 3.14%로 미미</li>
+<li>선물매도 점검: 해당 없음(선물 無)</li>
+</ul>
+<p>⑧ 산업·제품 바텀업 실적 모델 (INDUSTRY_MODEL_SPEC §9)</p>
+<ul>
+<li>구조: 매출 = 플랫폼(웹툰 결제 + AI챗 결제) + 유통. 회사가 결제자수·ARPU·챗 전환율을 미공개 → 바텀업은 실측 세그먼트 매출 + OPM 가정으로 구성(결제자·ARPU 세부는 [미확인])</li>
+<li>9-1 세그먼트 실측(2026 3Q누적, 억원): 플랫폼 353.6(80.7%) / 유통 83.6(19.1%) / 기타 0.1. 플랫폼 내 국내(탑툰+탑툰챗) 258.7 추정 비중 최대</li>
+<li>9-3 경쟁·시장: AI 캐릭터챗 국내 경쟁 크래프톤(제타)·SKT·스타트업 다수, 웹툰 유료 플랫폼 레진·탑툰·봄툰 등. &#x27;성인 웹툰+AI챗 결합 수익화&#x27;는 차별 포인트이나 &#x27;국내 유일/독점&#x27;은 점유율 수치 미확보로 [미확인]</li>
+<li>9-7 바텀업 손익 모델(연결·억원):</li>
+</ul>
+<div class="tablewrap"><table><thead><tr><th>구분</th><th>매출</th><th>OPM</th><th>영업이익</th></tr></thead><tbody><tr><td>2026 3Q누적(실측)</td><td>438.4</td><td>15.9%</td><td>69.7</td></tr><tr><td>4Q26 Bear</td><td>155</td><td>10%</td><td>15</td></tr><tr><td>4Q26 Base(컨센)</td><td>169</td><td>18%</td><td>30</td></tr><tr><td>4Q26 Bull</td><td>180</td><td>22%</td><td>40</td></tr><tr><td>FY26 Bear</td><td>593</td><td>—</td><td>85</td></tr><tr><td>FY26 Base</td><td>607</td><td>16.4%</td><td>100</td></tr><tr><td>FY26 Bull</td><td>618</td><td>—</td><td>110</td></tr><tr><td>FY27 Base(컨센)</td><td>684</td><td>21%</td><td>144</td></tr></tbody></table></div>
+<ul>
+<li>민감도: 4Q OPM ±5%p → 영업이익 ±8.5억(매출 169억 기준). AI챗 매출 <span class="up">+10%</span>·일본 재가속 시 Bull</li>
+<li>결론 문장(반증 연동): 4Q26 연결 영업이익 ≥ 35억이면 논지 유지·추가매수 검토, &lt; 20억이면 폐기(컨센 30억 대비 −33%)</li>
+</ul>
+<p>⑦ 촉매·반증·이벤트 대응</p>
+<ul>
+<li>촉매 캘린더(날짜 확정): 2026 사업보고서(4Q 실적) 법정기한 2027-03-31, 통상 2월 중순 잠정실적·실적발표 — 흑자 연속성·FY26 영업 100억 달성 확인 분기점</li>
+<li>반증 조건 3개(수치→행동):</li>
+</ul>
+<ol>
+<li>4Q26 연결 영업이익 &lt; 20억(2월 중순) → 논지 폐기·전량 청산</li>
+<li>종가 1,770원 이탈 → 전량 청산(지지 붕괴)</li>
+<li>2026 4Q 연결 매출 &lt; 150억(3Q 런레이트 −9%) → 성장 둔화, 비중 축소</li>
+</ol>
+<ul>
+<li>이벤트 매트릭스(4Q 실적): [서프라이즈 영업≥35억]×[갭상승] → 2,900 돌파 추격(손절 전일 저가) / [인라인 25~35억]×[보합] → 보유·2,900 분할익절 / [쇼크 &lt;20억]×[갭하락] → 반증1 청산</li>
+<li>확률가중 시나리오(기저율 Bear 42%에서 출발):</li>
+<li>Bear 40%(기저 42%→소폭 하향, 근거: 흑자 2분기 연속으로 실적 바닥 확인): 가격 1,600원(4Q 미달×디레이팅·급등분 반납)</li>
+<li>Base 40%(근거: 4Q 컨센 매출 런레이트 <span class="up">+2.6%</span>로 달성 가능성 高): 가격 2,900원(FY27 EPS 13배)</li>
+<li>Bull 20%(근거: AI챗 ARPU·일본 재가속 시): 가격 3,345원(15배)</li>
+<li>기대수익률 (i)시나리오 가격: (1,600×0.4<span class="up">+2,900</span>×0.4<span class="up">+3,345</span>×0.2)/2,640−1 = <span class="up">+0.9%</span>(현재가 기준, 진입 2,250 기준 <span class="up">+17%</span>) (ii)손절 적용(반등 구간지정가 기저율 목표 38%/손절 50%): 0.38×28.9% − 0.50×21.3% = <span class="up">+0.3%</span></li>
+<li>수급·유동성: 외국인 20일 −33.5억·기관 <span class="up">+33.5</span>억(상반)·개인 <span class="up">+6.1</span>억 / 20일 평균 거래대금 22억 → 1일 체결 상한(ADV 10%) 약 2.2억 [실측: KIS]</li>
+<li>거래 제약·오버행(R9):</li>
+<li>시장조치: 투자주의·경고·거래정지·관리종목 지정 없음(확인: KIS 현재가·뉴스). 신용·증거금 특이 미확인</li>
+<li>오버행(★핵심): 제2회 교환사채(EB) — 2026-12-23 교환청구 115,384주 교부(발행주식의 0.23%·3억원, 교환가 2,600원) [실측: 뉴스 2026-12-23 다수]. 교환가 2,600원 = 현재가 바로 아래 → 주가가 2,600 위면 교환물량 지속 출회 가능. 잔여 교환가능주식수는 [미확인](블로거 추정 약 410만주·발행주식 8%대 [인용])</li>
+<li>컨센서스 방향(R10): 추정기관 표기 없어 3개월 전 대비 추이 미확인 — EPS 하향 신호는 없으나 할인 적용 없이 FY27 EPS 223 그대로 Base 멀티플에 사용(커버 개시 2곳 모두 12월·NR)</li>
+<li>포지션 사이징(자산 대비 %): 손실예산 0.5% ÷ 손절폭 21.3% = 2.3% / Bear 손실 한도(0.5%×3÷Bear 하락폭 29%) 5.2% / 집중 50% / 이벤트 전 25% 중 최소값 = 자산의 2.3%. 극단 변동성·오버행 감안 소액</li>
+</ul>
+<p>⚠️ 리서치 참고용, 매수/매도 강요 아님. 증권사·블로거 추정치는 &#x27;추정&#x27;, 실측 못한 값은 &#x27;미확인&#x27;. [미확인 목록] AI챗/탑툰챗 분기 매출·ARPU·결제자수 / EB 잔여 교환가능주식수(블로거 추정 410만주) / 증권사 목표가(NR) / 컨센 추정기관·3개월 추이 / AI챗 국내 점유율 / 신용·증거금 지정 여부 [출처 목록] DART 사업보고서 2025.12(20260319000016)·분기보고서 2026.09(20261113001701) / KIS 시세·투자자별 2026-12-28 / fnguide·naver 컨센 2026-12-28 / 뉴스핌 2026-12-16·파이낸스투데이 2026-12-23 / 비나인 mok7593 2026-12-27(참고) [검산] 분기합=연간: 2026 1~3Q 영업 (−0.8)<span class="up">+36.7</span><span class="up">+33.8</span>=69.7 ✓(누적 69.7 일치) / 매출 118.8<span class="up">+154.9</span><span class="up">+164.7</span>=438.4 ✓ / 손익비 산식 헤더·본문 일치(진입 상단 2,250→1차 2,900, 1:1.4)</p>
+<p>&lt;!-- hub:enrich:begin --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-28 12:10 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 2,645원 (<span class="up">+0.0%</span>) · 시총 1,304억 · 5일 <span class="down">-0.4%</span> / 20일 <span class="up">+42.9%</span> / 60일 <span class="down">-12.6%</span></li>
+<li>MA5 2,780원 / MA20 2,416원 / MA60 2,015원 → MA20 이격 <span class="up">+9.5%</span> · MA60 이격 <span class="up">+31.2%</span></li>
+<li>52주 고 4,400원 / 저 850원 → 고점 대비 <span class="down">-39.9%</span> · 20일 고 2,920원 / 저 1,970원</li>
+<li>후행 PER -48.09 / PBR 4.0 (EPS -55원 · BPS 661원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 21.9억 (5일 21.6억)</li>
+<li>외국인 순매수 5일 -9.9억 / 20일 -33.5억 · 기관 5일 2.9억 / 20일 33.5억 · 개인 20일 6.1억</li>
+<li>개별주식선물: ❌ 미상장 → 현물만</li>
+<li>공매도 비중: 당일 0.00% (공매도 0주 · 0.0억) · 5일 평균 3.05% / 20일 평균 3.14% → 보합 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 16.55% (12/17) · 판정: 특이 없음 · 잔고는 KIS 미제공(거래량 비중 기준, 42영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 2,900원 (<span class="up">+9.6%</span>) ÷ 하방 1,770원 (−33.1%) = <strong>1:0.29</strong>  ← 1:2 미만, 현재가 추격은 불리</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 13%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 33.1% = <strong>자산의 1.5%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 1.5%</strong></li>
+<li>유동성 참고: 20일 ADV 21.9억 · 1일 소화 한도는 ADV의 10%(2.19억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 33.1% · ATR14 278원 (손절폭/ATR 3.1배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 33.1% = ATR14 × 3.1배 → <strong>느슨(⚠️ 3×ATR 초과 또는 12%↑)</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 2,228원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:0.61</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p class="note">출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</p>
+<p>&lt;!-- hub:enrich:end --&gt;</p>
+<p><span id="card-134580"></span>📋 결정카드 — 엔키AX(134580) 판정: 관심 선물: 無 현재가: 2640원 진입: 2100~2250원 (도달 시 지정가, 3회 분할·각 1/3 — MA20/MA60 눌림 대기) 손절: 1770원 목표: 1차 2900원 (2차 3345원) 손익비: 1:1.4 기간: 스윙 4~8주 (2월 중순 4Q 실적 촉매) 촉매: 2026 사업보고서 법정기한 2027-03-31(통상 2월 중순 잠정실적) 반증: 4Q26 연결 영업이익 &lt; 20억이면 논지 폐기·청산 / 종가 1,770원 이탈 시 청산 지수조건: 없음 (반등 국면, 60일 베타 0.64) 요구승률: 42% (=1÷(1<span class="up">+1.4</span>)) vs 최근 실제 38%(반등국면 구간지정가)·지수대비 43% — 베타 0.64로 지수 하락 민감도 낮고 진입을 −15~20% 깊은 눌림으로 잡아 기저율 대비 유리한 지점에서만 체결 직전카드: 2026-10-12 관망 → 손절 2,200 이탈(10/13, 52거래일 전)·이후 최저 1,210·최고 3,065 검증: ✅6 ⚠️1 ❌0 | 손절 거리 1.8배 · 손익비 1:1.4(구간 상단)/1:0.3(현재가) · 요구 승률 42% vs 최근 15%(지수대비 43%) · 비중 상한 2.3%</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
