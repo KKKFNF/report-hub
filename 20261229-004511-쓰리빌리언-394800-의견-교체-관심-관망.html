@@ -1,0 +1,176 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>쓰리빌리언(394800) 의견 교체 관심→관망 — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261229-004511-쓰리빌리언-394800-의견-교체-관심-관망.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-avoid">⚪ 관망 · 회피 ⓘ</span><span class="tip"><div class="tp-h">⚪ 관망 · 회피 — 판정 방식: 결정카드(에이전트 명시)</div><div class="tp-r"><b>기준</b> 결론에 &#x27;매력 낮음/없음·회피&#x27;가 있거나, &#x27;진입 부적합·관망&#x27;이면서 대안 진입 구간이 전혀 없는 경우. = 진입 부적합.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 관망 · 손익비 1:2</div><div class="tp-c"><b>결론 발췌</b> 신규 매수는 보류하고, 보유분은 비중을 줄이는 쪽이 유리하다. 12월 28일 종가 12,830원은 낙관 가치 11,240원보다 높고 기준 가치는 4,730원이다. 11월 13일 카드의 목표가는 이 리포트로 대체한다. 6,900원 이하에서 다시 검토한다. ━━━━━━━━━━━━━━━ ⓪ 직전 카드 점검 • 2026-11-13 &#x27;관심&#x27;(진입 5,700~6,000 · 손절 5,000 · 목표 7,800 / 9,500~11,000) • 이후 실제: 11월 16일 6,000원 진입 구간 도달 → 11월 27일 1차 목표 7,800원 도달(+30.0%) [실측: 허브 일봉] • 3Q26 연결 매출 42.0억·영업손실 12.3억: 폐기 조건(38억 …</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(결정카드): 관망</span><h1>쓰리빌리언(394800) 의견 교체 관심→관망</h1>
+<div class="meta">📊 deepresearch · 2026-12-29 00:45 · 코드 394800</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (KIS 12-29 00:45)</div><div class="kpi-v">12,690원</div></div><div class="kpi"><div class="kpi-l">시총</div><div class="kpi-v">4,039억</div></div><div class="kpi"><div class="kpi-l">PBR (후행)</div><div class="kpi-v">17.08</div></div><div class="kpi"><div class="kpi-l">손익비(진입가)</div><div class="kpi-v">1:2</div></div><div class="kpi"><div class="kpi-l">손익비(현재가)</div><div class="kpi-v">1:-0.18</div></div><div class="kpi"><div class="kpi-l">목표가</div><div class="kpi-v">11,240원</div></div></div><div class="decision"><span class="dc fut-n">현물만 · 선물 無</span><span class="dc">진입 조건부. 6,900원 이하에서 재검토. 그 전 신규 매수 보류, 보유분은 비중 축소 우위</span><span class="dc dn">손절 4,730원</span><span class="dc up">목표 11,240원</span><span class="dc">손익비 진입 1:2 · 현재가 1:-0.18</span><span class="dc">기간 조건 충족 시 재평가</span><span class="dc-src">결정카드</span></div><div class="dc-l">📅 촉매: 4Q26 실적 2027년 2~3월 / 2027년 5월 13~14일 전환청구 시작</div><div class="dc-l">🛑 반증: 4Q26·1Q27 연결 매출이 연달아 48억원 초과면 관망 철회·재평가 / 텍사스 위탁보험사 계약이 2027년 안에 나오면 재평가</div></div>
+
+<div class="body"><p>🚀 정밀 리서치 — 쓰리빌리언(394800) 의견 교체: 관심 → 관망 ※개별주식선물 無(현물만·레버리지 불가)</p>
+<p>📌 한줄 결론: 신규 매수는 보류하고, 보유분은 비중을 줄이는 쪽이 유리하다. 12월 28일 종가 12,830원은 낙관 가치 11,240원보다 높고 기준 가치는 4,730원이다. 11월 13일 카드의 목표가는 이 리포트로 대체한다. 6,900원 이하에서 다시 검토한다.</p>
+<hr>
+<p>⓪ 직전 카드 점검</p>
+<ul>
+<li>2026-11-13 &#x27;관심&#x27;(진입 5,700~6,000 · 손절 5,000 · 목표 7,800 / 9,500~11,000)</li>
+<li>이후 실제: 11월 16일 6,000원 진입 구간 도달 → 11월 27일 1차 목표 7,800원 도달(<span class="up">+30.0%</span>) [실측: 허브 일봉]</li>
+<li>3Q26 연결 매출 42.0억·영업손실 12.3억: 폐기 조건(38억 미만 또는 손실 20억 초과)은 피했지만, 논지 유효 조건(45억 이상)에도 못 미쳤다</li>
+<li>이번에 달라진 것: 전환가 하향에 따른 희석, 미국 보험 첫 지급 시점, 2030년 기준 가치 평가</li>
+</ul>
+<p>① 왜 관망인가</p>
+<ul>
+<li>주가가 요구하는 것: 2030년 매출 약 1,400억원. 2025년 매출 117억원의 12배다 [추정: 2030년 매출의 5배로 평가, 할인율 14%]</li>
+<li>배수: 시가총액 4,084억원은 2026년 추정 매출 158억원의 26배. 미국 1위 GeneDx는 약 3.4배</li>
+<li>급등 폭: 12월 9일 8,250원에서 56% 상승. 12월 28일 하루 상승률은 15.8% [실측]</li>
+</ul>
+<p>② 새로 나온 사실</p>
+<ul>
+<li>전환가 하향: 전환사채 125억원과 전환우선주 175억원의 전환가가 12,501원에서 9,911원으로 내려갔다. 새로 나올 수 있는 주식은 약 303만 주, 보통주의 9.5%다. 전환은 2027년 5월 13~14일부터 가능하다 [인용: 12월 14일 공시 보도]</li>
+<li>미국 재단 협약: 12월 10일 제프리 모델 재단과 병원 13곳에 엑솜 검사를 공급하기로 했다. 절반이 텍사스 물량이지만 전체 물량과 단가는 공개되지 않았다 [인용: 회사 발표 보도]</li>
+<li>보호예수: 최대주주 등 720만 주(22.6%)가 2027년 11월 14일에 풀린다</li>
+</ul>
+<p>③ 미국 보험 매출은 언제 생기나</p>
+<ul>
+<li>텍사스 메디케이드(저소득층 공보험) 첫 지급은 2028년 하반기가 가장 유력하다(62%). 2028년 상반기 34%, 2029년 이후 4%, 2027년 안은 1% 미만 [추정: 단계별 소요 기간 모의계산]</li>
+<li>이유: 독립 검사실은 메디케어에 먼저 등록해야 하고, 텍사스 공급자 등록 적체가 90~120영업일이다</li>
+<li>회사가 말하는 2027년 하반기 매출은 병원 직접 지불이나 계약 없는 청구로도 가능하다. 메디케이드 진입과는 다르다</li>
+</ul>
+<p>미국 매출 추정(억원)</p>
+<div class="tablewrap"><table><thead><tr><th>시나리오</th><th>2027</th><th>2028</th><th>2029</th><th>2030</th><th>2031</th></tr></thead><tbody><tr><td>보수</td><td>0.1</td><td>1.4</td><td>7</td><td>20</td><td>43</td></tr><tr><td>기준</td><td>0.2</td><td>5.5</td><td>27</td><td>70</td><td>140</td></tr><tr><td>낙관</td><td>0.6</td><td>14</td><td>70</td><td>189</td><td>391</td></tr></tbody></table></div>
+<p>④ 가치 평가 [추정]</p>
+<div class="tablewrap"><table><thead><tr><th></th><th>보수</th><th>기준</th><th>낙관</th></tr></thead><tbody><tr><td>2030년 기존 사업 매출</td><td>300억</td><td>416억</td><td>692억</td></tr><tr><td>2030년 미국 매출</td><td>20억</td><td>70억</td><td>189억</td></tr><tr><td>적용 배수</td><td>3.3배</td><td>5배</td><td>7배</td></tr><tr><td>주당 가치(희석 반영)</td><td>2,250원</td><td>4,730원</td><td>11,240원</td></tr><tr><td>12,830원 대비</td><td><span class="down">-82%</span></td><td><span class="down">-63%</span></td><td><span class="down">-12%</span></td></tr></tbody></table></div>
+<ul>
+<li>확률가중(35·45·20%): 5,170원</li>
+<li>할인율은 기존 사업 14%, 미국 사업 20%. 기존 사업 할인율을 12~16%로 바꿔도 낙관 가치는 10,500~12,000원이다</li>
+<li>6,900원의 뜻: 낙관 가치까지의 상승폭이 기준 가치까지의 하락폭의 두 배가 되는 가격</li>
+</ul>
+<p>⑤ 11월 13일 리포트에서 바로잡는 것</p>
+<ul>
+<li>런웨이 1.2년 → 5년 이상: 현금만 본 계산이었다. 금융상품을 합치면 436억원이다(연 75억원 소진 가정)</li>
+<li>목표가의 주식 수: 전환 물량을 뺀 3,182만 주로 나눴다. 전환 후는 3,485만 주이고, 같은 방식의 목표가는 5,500 / 7,800 / 11,000원에서 5,000 / 7,150 / 10,000원으로 낮아진다</li>
+</ul>
+<p>⑥ 이 의견이 틀렸다고 볼 신호</p>
+<ul>
+<li>4Q26과 1Q27 매출이 연달아 48억원을 넘는다</li>
+<li>텍사스 위탁보험사 계약이 2027년 안에 나온다</li>
+<li>재단이나 텍사스 병원의 유료 물량이 연 3,000건을 넘는다</li>
+<li>고평가라는 사실만으로 하락 시점을 알 수는 없다. 가치보다 높은 주가가 오래 이어질 수 있다</li>
+</ul>
+<p>⑦ 볼 일정</p>
+<ul>
+<li>2027년 1월 2일 전후: 미국 검사 수가 인하 유예 법안 서명 여부</li>
+<li>2027년 2~3월: 4Q26 실적</li>
+<li>2027년 상반기: 오스틴 검사실 인증과 첫 검사</li>
+<li>2027년 5월 13~14일: 전환청구 시작</li>
+</ul>
+<p>[미확인 목록] · 오스틴 검사실 인증 번호 발급 여부 · 재단 협약의 물량·단가·비용 부담 주체 · 공시 원문 대조: 이번에 공시 사이트가 열리지 않아 재무정보 서비스와 기사로 확인 · 스톡옵션 잔량(가치 계산에서 제외)</p>
+<p>⚠️ 리서치 참고용이며 매수·매도 권유가 아니다.</p>
+<p>&lt;!-- hub:enrich:begin --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-29 00:45 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 12,690원 (<span class="up">+14.5%</span>) · 시총 4,039억 · 5일 <span class="up">+15.9%</span> / 20일 <span class="up">+68.8%</span> / 60일 <span class="up">+97.0%</span></li>
+<li>MA5 11,960원 / MA20 9,802원 / MA60 7,166원 → MA20 이격 <span class="up">+29.5%</span> · MA60 이격 <span class="up">+77.1%</span></li>
+<li>52주 고 18,800원 / 저 4,020원 → 고점 대비 <span class="down">-32.5%</span> · 20일 고 13,220원 / 저 7,590원</li>
+<li>후행 PER -74.21 / PBR 17.08 (EPS -171원 · BPS 743원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 108.9억 (5일 196.3억)</li>
+<li>외국인 순매수 5일 -6.7억 / 20일 -42.7억 · 기관 5일 -13.3억 / 20일 86.3억 · 개인 20일 -42.7억</li>
+<li>개별주식선물: ❌ 미상장 → 현물만</li>
+<li>공매도 비중: 당일 0.26% (공매도 4,361주 · 0.6억) · 5일 평균 1.44% / 20일 평균 2.35% → 감소 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 5.59% (12/01) · 판정: 특이 없음 · 잔고는 KIS 미제공(거래량 비중 기준, 41영업일)</li>
+</ul>
+<p><strong>손익비</strong></p>
+<ul>
+<li>현재가 12,690원가 손절 4,730~목표 11,240 구간 밖 → 라인 재설정 필요</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 13%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 62.7% = <strong>자산의 0.8%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 0.8%</strong></li>
+<li>유동성 참고: 20일 ADV 108.9억 · 1일 소화 한도는 ADV의 10%(10.89억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 62.7% · ATR14 1,409원 (손절폭/ATR 5.7배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 62.7% = ATR14 × 5.7배 → <strong>느슨(⚠️ 3×ATR 초과 또는 12%↑)</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 10,577원</li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p class="note">출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</p>
+<p>&lt;!-- hub:enrich:end --&gt;</p>
+<p><span id="card-394800"></span>📋 결정카드 — 쓰리빌리언(394800) 판정: 관망 선물: 無 현재가: 12,830원 진입: 조건부. 6,900원 이하에서 재검토. 그 전 신규 매수 보류, 보유분은 비중 축소 우위 손절: 4,730원 (기준 가치. 6,900원 진입을 가정한 값) 목표: 1차 11,240원 (낙관 가치) 손익비: 1:2.0 (6,900원 진입 가정. 현재가는 목표가보다 높아 성립하지 않음) 기간: 조건 충족 시 재평가 촉매: 4Q26 실적 2027년 2~3월 / 2027년 5월 13~14일 전환청구 시작 반증: 4Q26·1Q27 연결 매출이 연달아 48억원 초과면 관망 철회·재평가 / 텍사스 위탁보험사 계약이 2027년 안에 나오면 재평가 직전카드: 2026-11-13 관심 → 1차 목표 7,800원 도달(2026-11-27)</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
