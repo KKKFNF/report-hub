@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28 17:02:55 KST",
+  "generated_at": "2026-12-29 07:30:29 KST",
   "github_repo": "KKKFNF/report-hub",
   "dashboard_subdir": "blog-quant",
   "stats": {
     "total_posts": 255,
     "stock_posts": 91,
     "pending_analysis": 0,
-    "today_cli_usage": 50,
+    "today_cli_usage": 0,
     "daily_cli_cap": 150
   },
   "blogs": [
@@ -16688,7 +16688,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 0.2,
-        "mae_20d": -7.62,
+        "mae_20d": -7.81,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "랜섬웨어 그룹이 고영테크놀로지의 내부 기술 자료를 탈취했다고 주장하며 데이터 공개를 협상 조건으로 내걸었습니다.",
@@ -17075,7 +17075,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 2.04,
-        "mae_20d": -2.52,
+        "mae_20d": -2.67,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "삼성전자 평택 5공장(P5) 건설이 진척되며, 단순 건설 단계를 넘어 반도체 제조장비 가동에 필요한 부대장비 발주가 시작되었다.",
@@ -22881,7 +22881,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 5.75,
-        "mae_20d": -0.72,
+        "mae_20d": -0.9,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "한한령 해제의 실질적 수혜는 면세점이나 카지노보다는 게임 및 드라마 등 콘텐츠 산업에서 발생하고 있으며, 이는 한국 기업이 중국 시장에서 영업할 권리를 확보한 것으로 해석된다.",
@@ -31766,7 +31766,7 @@
       "avg_20d": null,
       "win_20d": null,
       "avg_mfe": 3.33,
-      "avg_mae": -1.99,
+      "avg_mae": -2.02,
       "target_hits": 0,
       "stop_hits": 3
     },
@@ -31832,13 +31832,13 @@
       "avg_20d": null,
       "win_20d": null,
       "avg_mfe": 4.19,
-      "avg_mae": -1.79,
+      "avg_mae": -1.82,
       "target_hits": 1,
       "stop_hits": 0
     }
   ],
   "forward_test": {
-    "generated_at": "2026-12-28T17:02:55+09:00",
+    "generated_at": "2026-12-29T07:30:29+09:00",
     "total_signals": 111,
     "backfill_excluded_count": 87,
     "system_forward": {
@@ -31848,7 +31848,7 @@
       "avg_sys_ret_20d": null,
       "filled_count": 23,
       "unfilled_rate_pct": 4.2,
-      "avg_filled_pnl_pct": 1.66,
+      "avg_filled_pnl_pct": 1.62,
       "unfilled_subsequent_ret_5d": null,
       "unfilled_subsequent_ret_20d": null
     },
@@ -31860,7 +31860,7 @@
         "avg_sys_ret_20d": null,
         "filled_count": 23,
         "unfilled_rate_pct": 4.2,
-        "avg_filled_pnl_pct": 1.66,
+        "avg_filled_pnl_pct": 1.62,
         "unfilled_subsequent_ret_5d": null,
         "unfilled_subsequent_ret_20d": null
       }
@@ -32104,7 +32104,7 @@
       "[3단계 C4] 독립 표본 100건+ · 거래비용 0.5% 차감 · 섹터 알파 95% CI 하한 > 0 채택 기준 적용"
     ],
     "grade_distribution_monitor": {
-      "record_date": "2026-12-28",
+      "record_date": "2026-12-29",
       "logic_version": "p2_b3_v1",
       "total_signals": 111,
       "distribution": {
@@ -32118,6 +32118,16 @@
       "alert_message": null,
       "history_14d": [
         {
+          "date": "2026-12-29",
+          "total": 111,
+          "BUY_CANDIDATE": 17,
+          "WATCH": 73,
+          "PASS": 21,
+          "dominant_grade": "WATCH",
+          "dominant_pct": 65.8,
+          "alert": false
+        },
+        {
           "date": "2026-12-28",
           "total": 111,
           "BUY_CANDIDATE": 17,
@@ -32129,5 +32139,6 @@
         }
       ]
     }
-  }
+  },
+  "market_refreshed_at": "2026-12-29 07:30:29 KST"
 }
