@@ -824,6 +824,21 @@
 .bq-acc-card { background:#0d1117; border:1px solid #21262d; border-radius:8px; padding:9px 11px; font-size:0.79rem; color:#c9d1d9; }
 .bq-acc-card .a-top { display:flex; justify-content:space-between; align-items:center; margin-bottom:4px; }
 
+
+/* BQ_P2_UI_COMPLETE */
+tr.bq-ci-zero td { color: #6e7681 !important; opacity: 0.72; }
+tr.bq-ci-zero b { color: #8b949e !important; }
+.bq-ci-sub { display:block; font-size:0.70rem; color:#8b949e; margin-top:2px; }
+.bq-alert-banner { background:rgba(248,81,73,0.16); border:1px solid rgba(248,81,73,0.55); color:#ff7b72; border-radius:9px; padding:10px 13px; margin-bottom:12px; font-weight:700; font-size:0.86rem; }
+.bq-score-pill { background:rgba(88,166,255,0.16); color:#79c0ff; border-color:rgba(88,166,255,0.45); }
+.bq-int-warn { background:rgba(248,81,73,0.16); color:#ff7b72; border-color:rgba(248,81,73,0.45); font-size:0.71rem; }
+.bq-b3-bd { margin-top:7px; padding:7px 9px; background:#0d1117; border:1px solid #21262d; border-radius:7px; font-size:0.76rem; color:#c9d1d9; }
+.bq-b3-bd-row { display:flex; justify-content:space-between; gap:8px; padding:2px 0; }
+.bq-funnel-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:8px; margin-bottom:12px; }
+.bq-funnel-kpi { background:#0d1117; border:1px solid #30363d; border-radius:8px; padding:9px 11px; }
+.bq-funnel-kpi .fk-l { font-size:0.74rem; color:#8b949e; }
+.bq-funnel-kpi .fk-v { font-size:1.08rem; font-weight:800; color:#f0f6fc; margin-top:2px; }
+
 </style>
 </head>
 <body>
@@ -923,7 +938,7 @@ async function handleAddBlog() {
   try {
     const { list, sha } = await fetchRemoteBlogs();
     if (list.some(b => b.blog_id.toLowerCase() === id.toLowerCase())) return setStatus(`이미 등록된 ID입니다: ${id}`, "err");
-    const upd = [...list, { blog_id: id, alias: alias || "" }];
+    const upd = [...list, { blog_id: id, alias: alias || "", added_at: new Date().toISOString().slice(0, 10) }];
     await saveRemoteBlogs(upd, sha, `feat(blog-quant): add blog ${id}`);
     LIVE_BLOGS = upd; document.getElementById("newBlogInput").value = ""; document.getElementById("newBlogAlias").value = "";
     renderBlogs(); setStatus(`✅ '${alias || id}' 등록 완료! 다음 맥미니 실행 시 자동 수집됩니다.`, "ok");
@@ -995,17 +1010,95 @@ function renderSignals() {
 }
 function renderScorecard() {
   const sc = DATA.scorecard || [];
-  if (!sc.length) { document.getElementById("scorecardArea").innerHTML = `<div class="empty">아직 5거래일 이상 경과한 사후 수익률 데이터가 없습니다.</div>`; return; }
-  document.getElementById("scorecardArea").innerHTML = `<table><thead><tr><th>블로거</th><th>건수</th><th>5일</th><th>20일</th><th>승률</th><th>MFE</th><th>MAE</th><th>목표/손절</th></tr></thead><tbody>${sc.map(r=>`<tr><td><b>${esc(r.blog_name)}</b></td><td>${r.count}</td><td>${fmtPct(r.avg_5d)}</td><td>${fmtPct(r.avg_20d)}</td><td>${r.win_20d!=null?r.win_20d.toFixed(1)+"%":"-"}</td><td>${fmtPct(r.avg_mfe)}</td><td>${fmtPct(r.avg_mae)}</td><td><span class="pos">${r.target_hits}</span>/<span class="neg">${r.stop_hits}</span></td></tr>`).join("")}</tbody></table>`;
+  const fwd = DATA.forward_test || null;
+  let htmlOut = "";
+  if (fwd) {
+    const sf = fwd.system_forward || {};
+    const preA = (fwd.pre_vs_post_added || {}).pre_added || {};
+    const postA = (fwd.pre_vs_post_added || {}).post_added || {};
+    const sn = fwd.snapshot_integrity || {};
+    const byVer = Object.entries(fwd.by_logic_version || {});
+    htmlOut += `
+      <div class="logic-card">
+        <h3>📈 B4 포워드 테스트 현황 (시스템 평가: 분석 후 시가 · 백필 ${fwd.backfill_excluded_count||0}건 제외)</h3>
+        <div class="bq-funnel-grid">
+          <div class="bq-funnel-kpi"><div class="fk-l">비백필 시스템 평가</div><div class="fk-v">${sf.count||0}건 <span style="font-size:0.75rem;color:#8b949e">(5일경과 ${sf.eval_5d_count||0})</span></div></div>
+          <div class="bq-funnel-kpi"><div class="fk-l">시스템 5일 / 20일 평균</div><div class="fk-v">${fmtPct(sf.avg_sys_ret_5d)} / ${fmtPct(sf.avg_sys_ret_20d)}</div></div>
+          <div class="bq-funnel-kpi"><div class="fk-l">체결 손익 / 미체결률</div><div class="fk-v">${fmtPct(sf.avg_filled_pnl_pct)} / ${sf.unfilled_rate_pct!=null?sf.unfilled_rate_pct+"%":"-"}</div></div>
+          <div class="bq-funnel-kpi"><div class="fk-l">미체결 이후 5일/20일</div><div class="fk-v">${fmtPct(sf.unfilled_subsequent_ret_5d)} / ${fmtPct(sf.unfilled_subsequent_ret_20d)}</div></div>
+          <div class="bq-funnel-kpi"><div class="fk-l">원문 스냅샷 무결성</div><div class="fk-v">${sn.with_snapshot||0}/${sn.total_posts||0} <span style="font-size:0.72rem;color:#8b949e">(수정 ${sn.MODIFIED||0}·삭제 ${sn.DELETED||0})</span></div></div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px">
+          <div>
+            <div class="sub" style="margin-bottom:4px"><b>로직 버전별 비백필 성과 (logic_version)</b></div>
+            <table><thead><tr><th>버전</th><th>건수</th><th>5일평균</th><th>체결손익</th><th>미체결률</th></tr></thead><tbody>
+              ${byVer.length ? byVer.map(([v, d]) => `<tr><td><b>${esc(v)}</b></td><td>${d.count}</td><td>${fmtPct(d.avg_sys_ret_5d)}</td><td>${fmtPct(d.avg_filled_pnl_pct)}</td><td>${d.unfilled_rate_pct!=null?d.unfilled_rate_pct+"%":"-"}</td></tr>`).join("") : '<tr><td colspan="5">집계 대기 중</td></tr>'}
+            </tbody></table>
+          </div>
+          <div>
+            <div class="sub" style="margin-bottom:4px"><b>블로그 추가일(added_at) 전·후 블로거 성과</b></div>
+            <table><thead><tr><th>구간</th><th>건수</th><th>게시후 5일</th><th>게시후 20일</th></tr></thead><tbody>
+              <tr><td><b>추가 전 (백필·이전)</b></td><td>${preA.count||0}</td><td>${fmtPct(preA.avg_blogger_ret_5d)}</td><td>${fmtPct(preA.avg_blogger_ret_20d)}</td></tr>
+              <tr><td><b>추가 후 (포워드)</b></td><td>${postA.count||0}</td><td>${fmtPct(postA.avg_blogger_ret_5d)}</td><td>${fmtPct(postA.avg_blogger_ret_20d)}</td></tr>
+            </tbody></table>
+          </div>
+        </div>
+      </div>`;
+  }
+  if (!sc.length) {
+    htmlOut += `<div class="empty">아직 5거래일 이상 경과한 비백필 블로거 포워드 데이터가 축적 중입니다.</div>`;
+  } else {
+    htmlOut += `<div class="logic-card"><h3>블로거별 포워드 수익률 (비백필 시스템/게시 기준)</h3><table><thead><tr><th>블로거</th><th>건수</th><th>5일</th><th>20일</th><th>승률</th><th>MFE</th><th>MAE</th><th>목표/손절</th></tr></thead><tbody>${sc.map(r=>`<tr><td><b>${esc(r.blog_name)}</b></td><td>${r.count}</td><td>${fmtPct(r.avg_5d)}</td><td>${fmtPct(r.avg_20d)}</td><td>${r.win_20d!=null?r.win_20d.toFixed(1)+"%":"-"}</td><td>${fmtPct(r.avg_mfe)}</td><td>${fmtPct(r.avg_mae)}</td><td><span class="pos">${r.target_hits}</span>/<span class="neg">${r.stop_hits}</span></td></tr>`).join("")}</tbody></table></div>`;
+  }
+  document.getElementById("scorecardArea").innerHTML = htmlOut;
 }
 function renderBlogs() {
   const map = {}; (DATA.blogs||[]).forEach(b => map[b.blog_id] = b);
-  const rows = (LIVE_BLOGS && LIVE_BLOGS.length) ? LIVE_BLOGS.map(b => { const st = map[b.blog_id]; return { blog_id:b.blog_id, blog_name:st?.blog_name||b.alias||b.blog_id, rss_status:st?.rss_status||"PENDING", total_posts:st?.total_posts??0, stock_posts:st?.stock_posts??0, latest_published:st?.latest_published||"다음 실행 시 수집" }; }) : (DATA.blogs||[]);
-  document.getElementById("blogsArea").innerHTML = `<table><thead><tr><th>블로그명</th><th>ID</th><th>RSS</th><th>수집글</th><th>종목글</th><th>최신작성일</th><th>관리</th></tr></thead><tbody>${rows.map(b=>`<tr><td><b>${esc(b.blog_name)}</b></td><td><a href="https://blog.naver.com/${esc(b.blog_id)}" target="_blank">${esc(b.blog_id)} ↗</a></td><td><span class="badge ${b.rss_status==='OK'?'b-BUY_CANDIDATE':(b.rss_status==='PENDING'?'b-WATCH':'b-PASS')}">${esc(b.rss_status)}</span></td><td>${b.total_posts}</td><td>${b.stock_posts}</td><td>${esc(b.latest_published)}</td><td><button class="btn-danger" onclick="handleDeleteBlog('${esc(b.blog_id)}')">삭제</button></td></tr>`).join("")}</tbody></table>`;
+  const fsum = (DATA.collection_funnel && DATA.collection_funnel.summary) || null;
+  const rows = (LIVE_BLOGS && LIVE_BLOGS.length) ? LIVE_BLOGS.map(b => {
+    const st = map[b.blog_id] || {};
+    return {
+      blog_id: b.blog_id, blog_name: st.blog_name || b.alias || b.blog_id,
+      rss_status: st.rss_status || "PENDING", added_at: b.added_at || st.added_at || "-",
+      total_posts: st.total_posts ?? 0, stock_posts: st.stock_posts ?? 0,
+      signal_posts: st.signal_posts ?? 0, dropped_posts: st.dropped_posts ?? 0,
+      drop_reasons: st.drop_reasons || {}, latest_published: st.latest_published || "다음 실행 시 수집"
+    };
+  }) : (DATA.blogs||[]);
+
+  const fmtDr = dr => {
+    const entries = Object.entries(dr || {});
+    return entries.length ? entries.map(([k, v]) => `${esc(k)} ${v}`).join(" · ") : "-";
+  };
+  const funnelBar = fsum ? `
+    <div class="bq-funnel-grid">
+      <div class="bq-funnel-kpi"><div class="fk-l">수집 전체 글</div><div class="fk-v">${fsum.total_posts}건</div></div>
+      <div class="bq-funnel-kpi"><div class="fk-l">종목 관련 글</div><div class="fk-v">${fsum.stock_posts}건</div></div>
+      <div class="bq-funnel-kpi"><div class="fk-l">시그널 생성 글</div><div class="fk-v" style="color:#56d364">${fsum.signal_posts}건</div></div>
+      <div class="bq-funnel-kpi"><div class="fk-l">탈락 글 (사유 기록)</div><div class="fk-v" style="color:#e3b341">${fsum.dropped_posts}건</div></div>
+      <div class="bq-funnel-kpi"><div class="fk-l">탈락 사유 분포</div><div style="font-size:0.75rem;color:#c9d1d9;margin-top:3px">${fmtDr(fsum.drop_reasons)}</div></div>
+    </div>` : "";
+
+  document.getElementById("blogsArea").innerHTML = funnelBar + `<table><thead><tr><th>블로그명</th><th>ID</th><th>추가일</th><th>RSS</th><th>수집</th><th>종목글</th><th>시그널글</th><th>탈락글</th><th>탈락 사유 (B5)</th><th>관리</th></tr></thead><tbody>${rows.map(b=>`<tr><td><b>${esc(b.blog_name)}</b></td><td><a href="https://blog.naver.com/${esc(b.blog_id)}" target="_blank">${esc(b.blog_id)} ↗</a></td><td>${esc(b.added_at||"-")}</td><td><span class="badge ${b.rss_status==='OK'?'b-BUY_CANDIDATE':(b.rss_status==='PENDING'?'b-WATCH':'b-PASS')}">${esc(b.rss_status)}</span></td><td>${b.total_posts}</td><td>${b.stock_posts}</td><td style="color:#56d364"><b>${b.signal_posts??0}</b></td><td style="color:#e3b341">${b.dropped_posts??0}</td><td style="font-size:0.76rem;color:#8b949e">${fmtDr(b.drop_reasons)}</td><td><button class="btn-danger" onclick="handleDeleteBlog('${esc(b.blog_id)}')">삭제</button></td></tr>`).join("")}</tbody></table>`;
 }
 function renderLogic() {
   const lg = DATA.system_logic||{}, c = lg.active_settings||{}, hr = c.hard_rules||{};
-  document.getElementById("logicArea").innerHTML = `
+  const gt = lg.b1_ground_truth_eval || {};
+  const gm = lg.grade_distribution_monitor || {};
+  const gdist = gm.distribution || {};
+  const alertHtml = gm.alert_over_80pct ? `<div class="bq-alert-banner">${esc(gm.alert_message || "등급 80% 쏠림 경고")}</div>` : "";
+  const gtCard = `<div class="logic-card"><h3>🎯 B1 분류기 정확도 (JD 정답 세트 ${gt.ground_truth_count||0}건 기준 · 버전 ${esc(gt.classifier_version||"-")})</h3>
+    <table><tbody>
+      <tr><th style="width:210px">스탠스 일치율</th><td><b>${gt.stance_agreement_pct!=null?gt.stance_agreement_pct+"%":"미측정"}</b> (불명 ${gt.uncertain_count||0}건 · 이중분류 일치율 ${gt.dual_run_agreement_pct!=null?gt.dual_run_agreement_pct+"%":"-"})</td></tr>
+      <tr><th>글 유형 / 종목 비중 일치율</th><td>글 유형 <b>${gt.post_type_agreement_pct!=null?gt.post_type_agreement_pct+"%":"-"}</b> · 종목 비중 <b>${gt.stock_role_agreement_pct!=null?gt.stock_role_agreement_pct+"%":"-"}</b> (평가시각 ${esc(gt.evaluated_at||"-")})</td></tr>
+    </tbody></table></div>`;
+  const gradeCard = `<div class="logic-card"><h3>⚖️ B3 일별 등급 분포 모니터 (${esc(gm.record_date||"-")} · 총 ${gm.total_signals||0}건)</h3>
+    ${alertHtml}
+    <table><tbody>
+      <tr><th style="width:210px">현재 등급 분포</th><td>BUY_CANDIDATE <b>${gdist.BUY_CANDIDATE||0}</b> · WATCH <b>${gdist.WATCH||0}</b> · PASS <b>${gdist.PASS||0}</b> (최대비중 ${esc(gm.dominant_grade||"-")} ${gm.dominant_pct!=null?gm.dominant_pct+"%":"-"})</td></tr>
+      <tr><th>규칙 점수 배점 (100점)</th><td>현재가 손익비 30 · 추세 20 · 수급·거래량 20 · 밸류에이션 20 · 과열·유동성·오버행 가드 10 (BUY ≥ 70 / WATCH 45~69 / PASS &lt; 45)</td></tr>
+    </tbody></table></div>`;
+  document.getElementById("logicArea").innerHTML = alertHtml + gtCard + gradeCard + `
     <div class="logic-card"><h3>현재 활성 설정 현황</h3><table><tbody>
       <tr><th style="width:210px">수집/백필</th><td>${esc(c.lookback_days)}</td></tr>
       <tr><th>2단계 LLM</th><td>${esc(c.step2_llm)}</td></tr>
@@ -1406,7 +1499,7 @@ loadAnalytics1Y();
               <span class="bq-mention-blog">${escH(mt.blog_name)}</span>
               ${renderBloggerBadge(mt.blog_name)}
               <span class="bq-pill bq-pill-${escH(mt.action || "WATCH")}">${escH(mt.action || "-")}</span>
-              <span class="bq-pill bq-pill-neutral">${escH(mt.stance)}</span>
+              <span class="bq-pill bq-pill-neutral">${escH(mt.stance)}</span>${mt.post_type ? `<span class="bq-pill bq-pill-neutral" style="font-size:0.71rem">${escH(mt.post_type)}·${escH(mt.stock_role||"")}</span>` : ""}${mt.integrity_status && mt.integrity_status !== "INTACT" ? `<span class="bq-pill bq-int-warn">원문 ${escH(mt.integrity_status)}</span>` : ""}
               <span style="color:#8b949e;font-size:0.78rem">${escH(mt.published_date)}</span>
               ${perfBadge}
               <span class="bq-mention-title"> · ${escH(mt.title)}</span>
@@ -1504,7 +1597,7 @@ loadAnalytics1Y();
             ${liveBadge}
             ${multiBadge}
             ${alignBadge}
-            ${item.confidence != null ? `<span class="bq-pill bq-pill-neutral">확신도 ${item.confidence}/10</span>` : ""}
+            ${item.rule_score_total != null ? `<span class="bq-pill bq-score-pill">규칙점수 ${item.rule_score_total}/100</span>` : (item.confidence != null ? `<span class="bq-pill bq-pill-neutral">확신도 ${item.confidence}/10</span>` : "")}
             ${rrDisplay ? `<span class="bq-pill bq-pill-neutral">${escH(rrDisplay)}</span>` : ""}
           </div>
           <div class="bq-sc-meta">
@@ -1545,11 +1638,12 @@ loadAnalytics1Y();
             <h4>3. 매매 전략 & 트래킹</h4>
             ${lt.label ? `<div class="bq-kv-row"><span class="bq-kv-k">체결 · 추적 상태</span><span class="bq-kv-v">${escH(lt.label)}${lt.entry_touched && lt.entry_touched_date ? ` <span style="color:#8b949e;font-size:0.74rem">(체결 ${escH(lt.entry_touched_date)})</span>` : ""}</span></div>` : ""}
             ${tp.timing ? `<div class="bq-crit-item" style="margin-top:5px"><b>타이밍:</b> ${escH(tp.timing)}</div>` : ""}
-            <div class="bq-kv-row"><span class="bq-kv-k">진입 구간</span><span class="bq-kv-v">${escH(formatTradeVal(tp.entry, cur))}</span></div>
+            <div class="bq-kv-row"><span class="bq-kv-k">진입 구간</span><span class="bq-kv-v">${escH(formatTradeVal(tp.entry, cur))}${tp.entry_touch_rate_60d != null ? ` <span style="color:#8b949e;font-size:0.74rem">(60일 도달률 ${tp.entry_touch_rate_60d}%)</span>` : ""}</span></div>${(tp.live_rr != null || tp.limit_rr != null) ? `<div class="bq-kv-row"><span class="bq-kv-k">손익비 (현재가 / 대기)</span><span class="bq-kv-v">현재가 <b>${tp.live_rr!=null?tp.live_rr+":1":"-"}</b> / 대기 <b>${tp.limit_rr!=null?tp.limit_rr+":1":"-"}</b></span></div>` : ""}
             <div class="bq-kv-row"><span class="bq-kv-k">손절가</span><span class="bq-kv-v">${escH(formatTradeVal(tp.stop_loss, cur))}</span></div>
             <div class="bq-kv-row"><span class="bq-kv-k">1차 / 2차 목표</span><span class="bq-kv-v">${escH(formatTradeVal(tp.target_1, cur))} / ${escH(formatTradeVal(tp.target_2, cur))}</span></div>
             ${tp.invalidation ? `<div class="bq-crit-item" style="margin-top:7px"><b>폐기 조건:</b> ${escH(tp.invalidation)}</div>` : ""}
             ${trkParts.length ? `<div class="bq-crit-item" style="margin-top:7px"><b>사후 수익률:</b> ${trkParts.join(" · ")}</div>` : ""}
+            ${item.score_breakdown && Object.keys(item.score_breakdown).length ? `<div class="bq-b3-bd"><b>📊 규칙 점수 내역 (${item.rule_score_total ?? "-"}/100)</b>` + Object.entries(item.score_breakdown).map(([k,v]) => `<div class="bq-b3-bd-row"><span>${escH(k)} (${escH(v.detail||"")})</span><b>${v.score}/${v.max}</b></div>`).join("") + `</div>` : ""}
           </div>
         </div>
       </article>
@@ -1765,19 +1859,27 @@ loadAnalytics1Y();
       const asymTxt = (fu.up_followup_pct != null && fu.down_followup_pct != null)
         ? `상승후속 ${fu.up_followup_pct.toFixed(0)}% vs 하락후속 ${fu.down_followup_pct.toFixed(0)}%`
         : "표본 축적 중";
+      const ci = b.ci_95 || {};
+      const fmtCi = arr => (Array.isArray(arr) && arr.length === 2) ? `<span class="bq-ci-sub">[${arr[0]>=0?"+":""}${arr[0].toFixed(1)}, ${arr[1]>=0?"+":""}${arr[1].toFixed(1)}]</span>` : "";
+      const bs = b.by_stance || {};
+      const bsBuy = bs["매수"] || {};
+      const bsNeg = bs["부정"] || {};
+      const bsNeu = bs["관망_중립"] || {};
+      const stanceTxt = `매수 ${bsBuy.count||0}건(${bsBuy.hit_rate!=null?bsBuy.hit_rate+"%":"-"}) / 부정 ${bsNeg.count||0}건(${bsNeg.hit_rate!=null?bsNeg.hit_rate+"%":"-"}) / 관망·중립 ${bsNeu.count||0}건(변동 ${bsNeu.median_ret_60d!=null?bsNeu.median_ret_60d+"%":"-"})`;
+      const rowCls = b.ci_includes_zero ? ' class="bq-ci-zero" title="95% 신뢰구간이 0을 포함하여 통계적 유의성 미확인(회색 표시)"' : '';
       return `
-        <tr>
+        <tr${rowCls}>
           <td><b>${b.rank != null ? b.rank : (idx + 1)}위</b></td>
-          <td><b>${escH(b.blog_name)}</b></td>
+          <td><b>${escH(b.blog_name)}</b>${b.ci_includes_zero ? '<span class="bq-ci-sub">CI 0포함</span>' : ''}</td>
           <td><b>${b.reliability_score != null ? b.reliability_score.toFixed(1) : "-"}</b></td>
-          <td>${b.independent_episodes}건 <span style="color:#8b949e;font-size:0.74rem">(총 ${b.total_mentions})</span></td>
-          <td>${fmtPctHtml(b.median_alpha_20d)}</td>
-          <td>${fmtPctHtml(b.median_alpha_60d)}</td>
+          <td>${b.independent_episodes}건 <span style="color:#8b949e;font-size:0.74rem">(방향 ${b.directional_episodes||0})</span></td>
+          <td>${fmtPctHtml(b.median_alpha_20d)}${fmtCi(ci.alpha_20d)}</td>
+          <td>${fmtPctHtml(b.median_alpha_60d)}${fmtCi(ci.alpha_60d)}</td>
+          <td>${fmtPctHtml(b.median_sector_alpha_60d)}${fmtCi(ci.sector_alpha_60d)}</td>
           <td>${fmtPctHtml(b.median_alpha_120d)}</td>
-          <td>${b.win_rate_60d != null ? b.win_rate_60d.toFixed(1) + "%" : "-"}</td>
+          <td>${b.win_rate_60d != null ? b.win_rate_60d.toFixed(1) + "%" : "-"}${fmtCi(ci.win_rate)}</td>
           <td>${b.payoff_ratio != null ? b.payoff_ratio.toFixed(2) + "x" : "-"}</td>
-          <td>${b.blowup_rate_20pct != null ? `<span class="${b.blowup_rate_20pct >= 25 ? "bq-dn" : ""}">${b.blowup_rate_20pct.toFixed(1)}%</span>` : "-"}</td>
-          <td>${b.avg_mdd != null ? `<span class="bq-dn">${b.avg_mdd.toFixed(1)}%</span>` : "-"}</td>
+          <td style="font-size:0.74rem;max-width:210px">${escH(stanceTxt)}</td>
           <td><span class="bq-style-pill ${stCls}" title="${escH(asymTxt)}">${escH(st)}</span></td>
         </tr>
       `;
@@ -1820,12 +1922,12 @@ loadAnalytics1Y();
                 <th>신뢰도</th>
                 <th>독립 아이디어</th>
                 <th>20일 Alpha</th>
-                <th>60일 Alpha</th>
+                <th>60일 Alpha (95%CI)</th>
+                <th>섹터 Alpha(60일)</th>
                 <th>120일 Alpha</th>
-                <th>승률(60일)</th>
+                <th>방향 적중률(95%CI)</th>
                 <th>손익비</th>
-                <th>급락(-20%)</th>
-                <th>평균 MDD</th>
+                <th>스탠스별(매수/부정/관망·중립)</th>
                 <th>후속언급 성향</th>
               </tr>
             </thead>
