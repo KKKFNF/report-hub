@@ -1,0 +1,252 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>심텍(222800) — 반도체 소부장 Tier1 딥다이브 — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261229-081207-심텍-222800-반도체-소부장-Tier1-딥다이브.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-watch">🟡 관심 · 눌림 대기 ⓘ</span><span class="tip"><div class="tp-h">🟡 관심 · 눌림 대기 — 판정 방식: 결정카드(에이전트 명시)</div><div class="tp-r"><b>기준</b> 결론에 &#x27;추격 금지/자제/부적합·진입 부적합&#x27;이 있지만 눌림·분할·조건부 재진입 같은 대안 구간이 제시된 경우, 또는 손익비가 1:2 미만이거나 &#x27;확인 후 대응·대기&#x27; 등 유보 문구가 있는 경우. = 지금은 아니고, 카드의 진입 구간·조건 충족 시.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 관심 · 손익비 1:3.67</div><div class="tp-c"><b>결론 발췌</b> 2년 적자(2023~24) → 2026 영업이익 폭증(컨센 OP 2,932억·OPM 14%)으로 턴어라운드 중인 메모리 기판 1위. HBM/DDR5 증산 + SoCAMM 신규 양산의 &#x27;이중 수혜&#x27;가 실체. 27E POR 7.3배로 성장성 대비 저평가(FY27 PER 9.9·ROE 42%). 다만 ①아직 순이익은 적자(2025 순손실 -1,646억) ②하락 국면 ③-46% 조정 후 눌림이라 지금 추격 아닌 &#x27;관심&#x27;. 손익비 1:2.5(진입 상단)·목표 123,000원. KOSPI 20일선 회복 전까지 대기. ⚠️ 리서치 참고용. 매수·매도 강요 아님. 블로거(비나인)·단일 증권사 수치는 &#x27;추정/인용&#x27;으로 구분 표기. 실측 못한 값은 &#x27;미확…</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(결정카드): 관심</span><h1>심텍(222800) — 반도체 소부장 Tier1 딥다이브</h1>
+<div class="meta">📊 benine · 2026-12-29 08:12 · 코드 222800</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (KIS 12-29 08:12)</div><div class="kpi-v">98,500원</div></div><div class="kpi"><div class="kpi-l">시총</div><div class="kpi-v">3.9조</div></div><div class="kpi"><div class="kpi-l">PBR (후행)</div><div class="kpi-v">6.39</div></div><div class="kpi"><div class="kpi-l">손익비(진입가)</div><div class="kpi-v">1:3.67</div></div><div class="kpi"><div class="kpi-l">손익비(현재가)</div><div class="kpi-v">1:2.33</div></div><div class="kpi"><div class="kpi-l">목표가</div><div class="kpi-v">123,000원</div></div></div><div class="decision"><span class="dc fut-y">⚡ 선물 有 · 레버리지 가능</span><span class="dc">진입 93,000~98,000원 (전저점 93,000~현재가, 도달 시 지정가 3회 분할)</span><span class="dc dn">손절 88,000원</span><span class="dc up">목표 123,000원</span><span class="dc">손익비 진입 1:3.67 · 현재가 1:2.33 <span class="tt" tabindex="0"><span class="flag miss">⚠️ 본문 1:2.5</span><span class="tip"><div class="tp-h">본문 손익비와 계산 불일치</div><div class="tp-r">리포트 본문은 1:2.5로 적었지만 진입·손절·목표로 계산하면 1:3.67다. 허브는 계산값을 쓴다.</div></span></span></span><span class="dc">기간 스윙 4~10주 (선물 1/14 만기 넘으면 차근월 롤오버)</span><span class="dc-src">결정카드</span></div><div class="dc-l">📅 촉매: 4Q26 실적 2027년 1월말~2월초 · SoCAMM LTA 본계약</div><div class="dc-l">🛑 반증: 4Q26 연결 영업이익 &lt; 800억 또는 종가 88,000원 이탈 시 전량 청산</div></div>
+
+<div class="body"><p>🚀 정밀 리서치 — 심텍(222800) ※선물 有 (비나인 블로그 &quot;반도체 소부장 89개사&quot; 스크리닝 → Tier1 교집합 대표주 딥다이브)</p>
+<p>📌 한줄 결론: 2년 적자(2023~24) → 2026 영업이익 폭증(컨센 OP 2,932억·OPM 14%)으로 턴어라운드 중인 메모리 기판 1위. HBM/DDR5 증산 + SoCAMM 신규 양산의 &#x27;이중 수혜&#x27;가 실체. 27E POR 7.3배로 성장성 대비 저평가(FY27 PER 9.9·ROE 42%). 다만 ①아직 순이익은 적자(2025 순손실 -1,646억) ②하락 국면 ③-46% 조정 후 눌림이라 지금 추격 아닌 &#x27;관심&#x27;. 손익비 1:2.5(진입 상단)·목표 123,000원. KOSPI 20일선 회복 전까지 대기.</p>
+<p>⚠️ 리서치 참고용. 매수·매도 강요 아님. 블로거(비나인)·단일 증권사 수치는 &#x27;추정/인용&#x27;으로 구분 표기. 실측 못한 값은 &#x27;미확인&#x27;.</p>
+<hr>
+<p>⓪ 실전 기준 (scorecard --brief 2026-12-28 · 사후 채점 600건)</p>
+<ul>
+<li>시장 국면: 하락(20일선 아래) — KOSPI 5,139 / 20일선 5,220 / 60일선 5,474. ★하락 국면이라 &#x27;매수&#x27; 판정 불가</li>
+<li>종목 변동성: 일중 변동폭(14일) 6.0% → 손절 하한 = 진입 상단에서 9.0%(1.5배) 이상. 60일 베타 1.64(KOSDAQ). 20일 평균 거래대금 802억. 직전 20일 <span class="down">-12.2%</span> · 60일 고점 대비 <span class="down">-46.1%</span></li>
+<li>1회 손실예산: 자산의 0.5%(고변동 레짐)</li>
+<li>최근 카드 사후 실적(발행 9/9~12/28): 발행일 종가 매수 목표먼저 28%/손절먼저 64% · 구간 지정가 목표 14%/손절 79% · 지수 대비 목표 30%/손절 40%. ★같은 하락 국면 구간지정가는 목표 16%/손절 76% — 발행일 즉시 매수는 불리, KOSPI 20일선 회복 대기 시 목표 52%/손절 48%로 역전</li>
+<li>직전 카드 점검(이 종목):</li>
+</ul>
+<p>① 2026-11-26 관망(진입 95,000~98,000·손절 80,000·목표 117,000) → 이후 목표 도달(12/01) ② 2026-12-23 관심(진입 93,000~97,000·손절 85,000·목표 123,000) → 진행 중(이후 최저 96,700·최고 104,800, 손절 유지·목표 미도달) ③ 이번에 달라진 사실: 12/23~24 태성이 심텍 SoCAMM 증설용 WET 장비 133억 수주 공시(머니투데이·뉴스핌 12/24) = 심텍 SoCAMM 증설 실행 확인. 손절 라인을 변동성 하한(9%)에 맞춰 88,000으로 조정</p>
+<ul>
+<li>선물매도 점검: S0 선물 有(A1H701) · S1 하락 통과 · S2 60일선 아래(<span class="down">-16.4%</span>) 통과 · 숏 기저율 1.5 손익비 목표 58%/손절 41%(지수 대비 32%/40%) · 근거 F1·F2·F3 전부 해당 없음(3Q 서프라이즈·컨센 상향) → 사실기반(F) 근거 0개라 선물매도 카드 쓰지 않음(아래 ⑥)</li>
+</ul>
+<hr>
+<p>① 포착 신호 (스크리닝 출처)</p>
+<ul>
+<li>비나인 블로그 &quot;반도체 소부장 89개사 정리&quot;(네이버 blog zalsaja, 2026-12-28)의 기판 업종. 블로거 선정 &#x27;영업이익률 2분기 연속 상승&#x27; 기판군(삼성전기·이수페타시스·심텍·대덕전자·티엘비·해성디에스) + &#x27;27E POR 7.5배&#x27;(심텍) 교집합 [인용: 비나인 블로그, 참고용]</li>
+<li>추세: 현재가 98,500 &lt; MA5 100,780 &lt; MA20 106,215 &lt; MA60 116,701 (역배열, 눌림 구간). 60일 고점 대비 <span class="down">-46.1%</span>, 직전 20일 <span class="down">-12.2%</span> → 상승추세 아님. &#x27;저평가+모멘텀&#x27; 가치 접근 성격 [실측: KIS 2026-12-28]</li>
+</ul>
+<p>② 사업·테마 검증</p>
+<ul>
+<li>사업: ㈜심텍 = PCB·반도체 패키지 기판 전문(1987년 설립). 국내 6개 공장, 중국 신태전자(Module PCB)·일본 심텍그래픽스(Substrate) [실측: 사업보고서 2025.12 접수 20260317000641]</li>
+<li>제품 비중(연결 누적, 2026 3Q누계): Package Substrate 75.0%(1조1,052억) / Module PCB 25.0%(3,677억). 패키지 기판(FC-CSP·MCP·GDDR·SiP)과 메모리 모듈 PCB가 주력 [실측: 분기보고서 2026.09 접수 20261113000938]</li>
+<li>테마 실체 = &#x27;이중 수혜&#x27;(검증된 사실): (ㄱ) HBM·DDR5 메모리 증산 → 모듈 PCB·패키지 기판 수요 ↑ (ㄴ) SoCAMM(AI 서버용 압착형 메모리 모듈) 신규 양산 → 2Q26 SoCAMM 매출 390억, LTA(장기공급계약) 추진 [인용: 메리츠증권 2026-11-09 &#x27;NDR 후기&#x27;]. 12/24 태성이 심텍 SoCAMM 증설용 WET 장비 133억 수주 공시 = 증설 실행 확인(루머 아님) [인용: 머니투데이·뉴스핌 2026-12-24]</li>
+<li>단가 실측: 인쇄회로기판 평균 단가 2026 3Q누계 1,511,075원/㎡ vs 2025년 1,127,062원/㎡ = <span class="up">+34.1%</span> → 고부가 제품믹스 개선이 숫자로 확인 [실측: 분기보고서 2026.09]</li>
+</ul>
+<p>③ 실적 (DART 연결 실측 + 추세)</p>
+<ul>
+<li>연간 매출/영업이익(OPM), 연결: [실측: 각 사업보고서]</li>
+<li>2022년 매출 1조6,975억 / OP <span class="up">+3,524</span>억 (OPM 20.8%) ← 메모리 호황 피크</li>
+<li>2023년 매출 1조419억 / OP -881억 (적자전환, 메모리 다운사이클)</li>
+<li>2024년 매출 1조2,314억 / OP -470억 (적자 지속)</li>
+<li>2025년 매출 1조4,106억 / OP <span class="up">+119</span>억 (OPM 0.8%, 흑자전환) · 당기순이익 -1,646억 · 영업활동현금흐름 -1,986억</li>
+</ul>
+<p>★ 주의: 2025년은 영업흑자지만 순이익·영업현금흐름은 여전히 적자. 부채비율 180%대의 금융·이자비용이 영업이익을 상회 → 트레일링 PER 음수(-19.9). 이 건은 &#x27;실적이 이미 좋다&#x27;가 아니라 &#x27;2026년 이익 폭증을 선반영하는 턴어라운드 베팅&#x27;이다</p>
+<ul>
+<li>2026년(진행): 3Q누계 매출 1조4,729억(이미 2025년 연간 초과) [실측: 분기보고서]. 3Q 단독 연결 매출 5,359억·영업이익 1,018억(OPM 19.0%) — 시장 컨센(3Q OP 852억) 대비 <span class="up">+19.5%</span> 서프라이즈 [인용: 메리츠증권 2026-11-04 / scorecard 브리프 실적판정]</li>
+<li>부채건전성: 2026 3Q말 부채총계 1조2,261억 / 자본총계 6,561억 → 부채비율 186.9%(2025 3Q말 198%보다 개선 방향). 흑자 전환으로 자본 확충 중이나 장치산업 특성상 여전히 높음 [실측: 분기보고서 2026.09]</li>
+<li>시점별 평균주가·RS(hist_valuation, KOSDAQ 대비) [실측]:</li>
+<li>2025년 평균 29,053원 · 주가 <span class="up">+351.9%</span> · RS <span class="up">+317.1%</span>p (대폭 재평가 구간)</li>
+<li>2026 2Q 평균 100,689원 · <span class="up">+181.1%</span> · RS <span class="up">+199.0%</span>p (급등)</li>
+<li>2026 3Q 평균 115,066원 · RS <span class="up">+3.5%</span>p</li>
+<li>2026 4Q 평균 117,843원 · <span class="down">-39.4%</span> · RS <span class="down">-21.9%</span>p (분기 내 급조정, 현재 97~98k)</li>
+</ul>
+<p>해석: 2025~26 2Q 시장을 압도적으로 이기며 멀티플 재평가(적자 탈출 선반영) → 4Q 들어 KOSDAQ 대비로도 열위 전환(차익실현·조정). PER/PBR은 적자 구간이라 n/a(순이익 변동 커 PBR을 주 지표로), 현재 PBR 6.39는 과거 밴드 상단 아닌 중단</p>
+<p><img src="https://kkkfnf.github.io/report-hub/assets/benine-222800-price-trend.png" alt="심텍 주가추이 vs KOSDAQ" loading="lazy" style="max-width:100%;height:auto;display:block;margin:12px auto;border:1px solid #223;border-radius:8px"></p>
+<p>④ 미래실적·컨센서스 (4소스 실측)</p>
+<ul>
+<li>목표가 컨센: 평균 193,333원(최고 250,000 / 최저 170,000, 6건) · 현재가 98,500 대비 상승여력 <span class="up">+96.3%</span> · 투자의견 Buy 6 / NR 6(의견평균 4.00/5) [인용: fnguide·naver 집계 2026-12-29]</li>
+<li>연간 컨센(억원·EPS원) [인용: fnguide, 추정기관 11곳]:</li>
+<li>FY26E 매출 20,447 / OP 2,932 / 순익 1,814 / EPS 4,725 / PER 20.9 / ROE 27.1%</li>
+<li>FY27E 매출 24,657 / OP 5,394 / 순익 3,913 / EPS 9,941 / PER 9.9 / ROE 42.0%</li>
+<li>FY28E 매출 29,042 / OP 6,874 / 순익 5,264 / EPS 13,283 / PER 7.4 / ROE 38.0%</li>
+<li>분기 컨센 4Q26: 매출 5,710 / OP 1,165 / 순익 670 [인용: naver]</li>
+<li>컨센 방향(R10): 당해FY 영업이익 컨센 1,400(1년 전)→1,692(6M)→2,560(3M)→2,932(현재). ★상향 추세 → 추정치 할인 불필요, 오히려 상향 모멘텀 [인용: fnguide]</li>
+<li>달성 가능성: 高(近). 근거 — 3Q 이미 OP 1,018억(연율화 시 4Q 포함 FY26 2,800억+ 런레이트) / SoCAMM LTA 증설 진행(태성 장비 수주로 확인) / 단가 <span class="up">+34%</span> 믹스 개선 실측 / 한국IR협의회 2026F 매출 2조299억·OP 2,822억(OPM 13.9%, 2025 0.8% 대비 <span class="up">+13.1%</span>p) 추정과 일치 [인용: 한국IR협의회 2026-12-21]</li>
+</ul>
+<p>⑤ 밸류에이션·목표가</p>
+<ul>
+<li>현재 멀티플: 트레일링 PER 음수(순손실), PBR 6.39 [실측]. 포워드 FY27 PER 9.9배 / 27E POR = 시총 39,187억 ÷ FY27 OP 5,394억 = 7.3배(블로거 &#x27;7.5배&#x27; 추정과 일치) [실측 시총 × 컨센 OP]</li>
+<li>Peer PBR(2025 연간): 이수페타시스 6.95 / 티엘비 7.20 / 디아이 4.58 / 심텍 6.39 → PBR상 중간. 단, 이수페타시스는 이미 OPM 18.8%로 정상화, 심텍은 턴어라운드 초기라 포워드 이익 기준이 적정 렌즈 [실측: peer_finder]</li>
+<li>자체 목표가(계산식 노출):</li>
+<li>Base: FY27E EPS 9,941원 × PER 13배(ROE 42% 성장 vs 사이클 리스크 반영 보수적) = 129,000원</li>
+<li>1차 목표 123,000원 = FY27 PER 12.4배(MA60 117,843·전고 구간 회복) / 2차 목표 145,000원 = PER 14.6배</li>
+<li>증권사 목표 평균 193,333원 병기(FY27 PER 약 19배 또는 FY28 반영 — 컨센은 공격적, 본 리포트는 스윙 1차로 보수적 채택)</li>
+</ul>
+<p>⑥ 진입전략·손익비 (선물 有)</p>
+<ul>
+<li>지지/저항: 전저점 93,000(2026-12 두 차례 지지) · 추가 지지 MA선 없음(역배열) / 저항 MA20 106,215 → MA60 116,701 → 전고 ~128,000</li>
+<li>52주 위치: 60일 고점 대비 <span class="down">-46.1%</span>(고점권 아님, 조정 구간) — 추격 리스크보다 눌림 매수 성격</li>
+<li>손익비(진입 상단 98,000 기준): 상승여력 (123,000-98,000)/98,000 = <span class="up">+25.5%</span> ÷ 하락폭 (98,000-88,000)/98,000 = 10.2% = 1:2.5 / 현재가 98,500 기준 1:2.3 / 손익분기 승률 29% vs 최근 실제 18%(지수 대비 36%, 브리프)</li>
+</ul>
+<p>★요구승률 29% &gt; 최근 실제 18% — 해소 근거(수치): (ㄱ) 하락 국면 즉시매수는 목표 16%지만 KOSPI 20일선 회복 대기 시 목표 52%/손절 48%로 역전(브리프) → 지수조건 부과 (ㄴ) 컨센 상향·3Q 서프라이즈로 실적 모멘텀 상방 (ㄷ) FY27 PER 9.9·POR 7.3 저평가 완충. 이 셋이 없으면 &#x27;관망&#x27;</p>
+<ul>
+<li>손절: 88,000원 = 진입 상단 98,000 대비 <span class="down">-10.2%</span> = 일중 변동폭 6.0%의 1.7배(하한 1.5배 충족). 전저점 93,000 하회 레벨(지지 이탈 확인)</li>
+<li>진입 조건(지정가형): 93,000~98,000원 도달 시 분할(3회, 각 1/3) / 눌림 없이 오르면: MA60(117,000) 종가 돌파 확인 전까지 추격 안 함</li>
+<li>선물 실측(futures_quote): 사용 월물 A1H701 · 최종거래일 2027-01-14(D-12거래일) / 선물가 97,500원(베이시스 <span class="down">-1.02%</span> 백워데이션)·이론가 괴리 <span class="down">-1.07%</span> / 20일 평균 명목 거래대금 100.9억·1일 체결 상한 10.1억 / 미결제 197.5억 / 유동성 판정 통과 / 증거금률 미확인. ★스윙 기간이 1/14 만기를 넘으면 차근월(2027-02) 롤오버 [실측: KIS 2026-12-29]</li>
+<li>선물매도 점검(선물 有 필수): 해당 없음 — S3 사실기반(F) 근거 0개(F1 실적쇼크 無: 3Q <span class="up">+19.5%</span> 서프라이즈 / F2 컨센 하향 無: 상향 추세 / F3 롱 카드 손절 이탈 無). 추세·국면(S1·S2·A3)만 충족해 매도 카드 쓰지 않음</li>
+</ul>
+<p>⑧ 산업·제품 바텀업 실적 모델</p>
+<ul>
+<li>9-1 매출구조(연결 누적, 2026 3Q누계): Package Substrate 75%(1조1,052억) + Module PCB 25%(3,677억) [실측: 분기보고서]</li>
+<li>9-4 단가: 인쇄회로기판 평균 1,511,075원/㎡(2026 9M) vs 1,127,062(2025) = <span class="up">+34.1%</span>. 고부가(FC-BGA급·GDDR7·SoCAMM) 믹스 전환 [실측]</li>
+<li>9-2 전방·제품: HBM/서버 DRAM 모듈 PCB, AP·GPU 패키지 기판, SoCAMM 모듈(AI 서버). SoCAMM 2Q26 매출 390억 → 램프업 [인용: 메리츠 2026-11-09]</li>
+<li>9-7 바텀업 분기 배분(억원, OPM):</li>
+<li>1H26 매출 ~9,370 / OP ~794(추정: FY26 9M-3Q 역산) [추정: 컨센·3Q 역산]</li>
+<li>3Q26 매출 5,359 / OP 1,018 / OPM 19.0% [실측 인용: 메리츠 11/04]</li>
+<li>4Q26E 매출 5,710 / OP 1,165 / OPM 20.4% [인용: naver 컨센]</li>
+<li>FY26E 매출 20,447 / OP 2,932 / OPM 14.3% [인용: fnguide 컨센]</li>
+<li>민감도: SoCAMM 양산 가속(단가↑) 시 메리츠는 &#x27;분기 OPM 30% 가능&#x27; 언급 → Bull / 메모리 조정·가동률↓ 시 OPM 10%대 초반 → Bear</li>
+<li>★결론 문장(반증 연동): 4Q26 연결 영업이익 ≥ 1,165억(컨센)이면 턴어라운드 논지 유지·추가매수 검토 / &lt; 800억이면 논지 폐기·청산. 이 임계를 결정카드 &#x27;반증&#x27;에 연동(발표 2027년 1월말~2월초 예정)</li>
+</ul>
+<p>⑦ 촉매·반증·이벤트 대응</p>
+<ul>
+<li>촉매 캘린더(날짜 확정): 2026년 사업보고서·4Q 실적 2027년 1월말~2월초(FY26 OP 2,932억 컨센 확정 여부) / SoCAMM LTA 본계약·NVIDIA 서버 전환 일정(수시 공시) / 선물 최종거래일 2027-01-14(D-12, 롤오버 분기점)</li>
+<li>반증 조건 3개(수치→행동): ① 4Q26 연결 영업이익 &lt; 800억이면 턴어라운드 논지 폐기·전량 청산 ② 종가 88,000원 이탈 시 전량 청산(지지·변동성 하한) ③ FY27 영업이익 컨센이 3개월 내 10% 이상 하향(현재 5,394억 → 4,850억 미만)이면 비중 축소</li>
+<li>이벤트 매트릭스: 4Q 실적 [쇼크(&lt;800억)→갭하락이면 청산·갭상승이면 반등 매도] / [인라인(800~1,165)→보합 유지] / [서프(&gt;1,165)→갭상승이면 2차 목표 홀드]</li>
+<li>확률가중 시나리오(현재가 98,500 기준):</li>
+<li>Bear 40%(기저율 42% → 조정, 근거: 이미 <span class="down">-46%</span> 조정·저평가 완충): 메모리 조정·SoCAMM 램프 지연, FY26 EPS 4,725×저PER 17 = 급등분 반납 → 80,000원 (<span class="down">-18.8%</span>)</li>
+<li>Base 42%: 컨센 달성·MA60 회복·전고 재도전 → 123,000원 (<span class="up">+24.9%</span>)</li>
+<li>Bull 18%: SoCAMM 본격 양산·컨센 목표 근접 → 155,000원 (<span class="up">+57.4%</span>)</li>
+<li>기대수익률 (i) 시나리오 가격: 0.40×(<span class="down">-18.8%</span>)<span class="up">+0.42</span>×24.9%<span class="up">+0.18</span>×57.4% = <span class="up">+13.3%</span></li>
+<li>기대수익률 (ii) 손절 적용(하락국면 구간지정가 기저율 목표16%/손절76%): 0.16×25.5% − 0.76×10.2% = <span class="down">-3.7%</span> → ★음수. 지수조건(KOSPI 20일선 회복, 목표52%/손절48%) 적용 시 0.52×25.5 − 0.48×10.2 = <span class="up">+8.4%</span>로 양전 → 지수조건이 진입 전제</li>
+<li>수급·유동성: 20일 평균 거래대금 802억 → 1일 체결 상한(현물 ADV 10%) 80억 / 선물 1일 체결 상한 10.1억. 외국인·기관 20일 순매수 미확인</li>
+<li>거래 제약·오버행(R9): 시장조치(투자경고·단기과열·거래정지·관리종목) 지정·예고 없음(확인: KIS 현재가·뉴스) / 오버행 — 미상환 CB·BW 잔액 및 전환가 미확인(2026 3Q 분기보고서 세부 미열람). 부채비율 186.9%로 재무 레버리지 높음은 명시. 12/28 &#x27;채무보증 종료일 2027-12-31 연장&#x27; 공시 존재(계열 지급보증) [인용: 파이낸스투데이 2026-12-28]</li>
+<li>컨센 방향(R10): FY26·FY27 OP 컨센 상향 추세 → 목표가에 할인 EPS 미적용</li>
+<li>포지션 사이징(자산 대비 %): 1회 손실예산 0.5% ÷ 손절폭 10.2% = 4.9% / Bear 손실 한도(0.5%×3 ÷ 18.8%) 8.2% / 집중상한 50% / 이벤트 전 25% 중 최소 = 자산의 4.9%(고변동 레짐이라 소액). 3회 분할, 각 1/3</li>
+</ul>
+<p>[미확인 목록] 분기별 정확 OP 분해(DART finstate 분기값 내부 불일치로 증권사 실측 인용 대체) · 외국인/기관 순매수 · 미상환 CB/BW 잔액·전환가 · 선물 위탁증거금률 · 공매도 비중 [출처 목록] 사업보고서 2025.12(20260317000641) · 분기보고서 2026.09(20261113000938) · 메리츠증권 2026-11-04/11-09 · 한국IR협의회 2026-12-21 · fnguide/naver 컨센 2026-12-29 · 머니투데이·뉴스핌 2026-12-24(태성 수주) · KIS 2026-12-28/29 [검산] 제품매출 합 2026 3Q누계 1조4,729억 = Package 1조1,052 + Module 3,677 ✅ / 손익비 헤더 1:2.5 = 본문 25.5÷10.2 ✅ / 시나리오 확률합 40<span class="up">+42</span><span class="up">+18</span>=100 ✅</p>
+<p>&lt;!-- hub:enrich:begin --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-29 08:12 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 98,500원 (<span class="up">+0.0%</span>) · 시총 3.92조 · 5일 <span class="down">-11.6%</span> / 20일 <span class="down">-11.7%</span> / 60일 <span class="down">-38.3%</span></li>
+<li>MA5 100,780원 / MA20 106,215원 / MA60 116,702원 → MA20 이격 <span class="down">-7.3%</span> · MA60 이격 <span class="down">-15.6%</span></li>
+<li>52주 고 182,600원 / 저 42,500원 → 고점 대비 <span class="down">-46.1%</span> · 20일 고 124,500원 / 저 97,300원</li>
+<li>후행 PER -19.88 / PBR 6.39 (EPS -4,955원 · BPS 15,419원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 750.9억 (5일 337.3억)</li>
+<li>외국인 순매수 5일 -34.0억 / 20일 558.8억 · 기관 5일 -122.8억 / 20일 -238.8억 · 개인 20일 -301.7억</li>
+<li>개별주식선물: ⚡ 상장 (A1H701) → 레버리지 가능</li>
+<li>공매도 비중: 당일 0.00% (공매도 0주 · 0.0억) · 5일 평균 17.52% / 20일 평균 12.09% → 증가 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 31.39% (12/23) · 판정: 공매도 압력 높음(20일 평균 5%↑) · 잔고는 KIS 미제공(거래량 비중 기준, 42영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 123,000원 (<span class="up">+24.9%</span>) ÷ 하방 88,000원 (−10.7%) = <strong>1:2.33</strong>  ← 1:2 이상</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 13%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 10.7% = <strong>자산의 4.7%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 4.7%</strong></li>
+<li>유동성 참고: 20일 ADV 750.9억 · 1일 소화 한도는 ADV의 10%(75.09억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 10.7% · ATR14 5,586원 (손절폭/ATR 1.9배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 10.7% = ATR14 × 1.9배 → <strong>적정</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 90,121원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:2.92</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p class="note">출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</p>
+<p>&lt;!-- hub:enrich:end --&gt;</p>
+<p><span id="card-222800"></span>📋 결정카드 — 심텍(222800) 판정: 관심 선물: 有 현재가: 98,500원 진입: 93,000~98,000원 (전저점 93,000~현재가, 도달 시 지정가 3회 분할) 손절: 88,000원 목표: 1차 123,000원 (2차 145,000원) 손익비: 1:2.5 기간: 스윙 4~10주 (선물 1/14 만기 넘으면 차근월 롤오버) 촉매: 4Q26 실적 2027년 1월말~2월초 · SoCAMM LTA 본계약 반증: 4Q26 연결 영업이익 &lt; 800억 또는 종가 88,000원 이탈 시 전량 청산 지수조건: KOSPI 20일선 회복 후 요구승률: 29% (=1÷(1<span class="up">+2.5</span>)) vs 최근 실제 18%(지수 대비 36%) 직전카드: 2026-12-23 관심 → 진행 중(손절 유지·목표 미도달) 검증: ✅5 ⚠️2 ❌0 · 손절 1.7배 · 손익비 1:2.5(상단)/1:2.3(현재가) · 요구 29% vs 최근 18% · 비중 상한 4.9%</p>
+<hr>
+<p>📊 Tier 분류표 (비나인 블로그 89개사 → 밸류체인 × 실적베타 × 선물상장)</p>
+<p>[Tier1 — 실적모멘텀(OPM 2분기 연속↑ or 수주잔고↑) + 27E POR 저평가 + 선물 有]  ※POR·OPM 추이는 블로거 추정, 선물·시세는 실측</p>
+<ul>
+<li>심텍(222800) 기판 — 27E POR 7.3배[실측] · OPM 2Q연속↑ · 선물有 → ★딥다이브(위)</li>
+<li>원익IPS(240810) 전공정장비 — PBR 3.46[실측, 후보 중 최저] · OPM 2Q연속↑ · 선물有 · 현재가 69,000(MA60 84,797 대비 <span class="down">-19%</span>, 눌림)</li>
+<li>테크윙(089030) OSAT테스트(핸들러·COK) — 27E POR 6.7배[추정] · 선물有 · 현재가 30,300(트레일링 PER 120, 이익 저점 통과형)</li>
+<li>솔브레인(357780) 식각·소재 — 27E POR 7.2배[추정] · 선물有</li>
+<li>코미코(183300) 세정·코팅 — 27E POR 5.6배[추정] · 선물有</li>
+<li>주성엔지니어링(036930) 전공정(ALD) — OPM 2Q연속↑ · 선물有</li>
+<li>고영(098460) 검사장비 — OPM 2Q연속↑ · 선물有</li>
+</ul>
+<p>[Tier2 — 모멘텀 강하나 밸류 부담(저평가 조건 미충족), 선물 有 → 레버리지는 가능하나 추격 주의]</p>
+<ul>
+<li>한미반도체(042700) HBM TC본더 — PBR 21.75·PER 70.9[실측] 고평가 · 선물有 · 현재가 158,300(MA60 대비 <span class="down">-14%</span>)</li>
+<li>리노공업(058470) 테스트핀·소켓 — 고밸류 성장주 · 선물有</li>
+</ul>
+<p>[Tier3 — 블로거 저평가/모멘텀 리스트에 들지만 개별주식선물 未상장 → 현물만, 레버리지 불가]  ※선물 전부 실측 확인</p>
+<ul>
+<li>이오테크닉스(레이저마커, 후공정 OPM↑) · 이수페타시스(MLB기판) · 대덕전자(기판) · 하나마이크론(OSAT, 27E POR 3.6 추정) · 파크시스템스(계측) · 기가비스(검사) · 엘티씨(27E POR 3.4) · 저스템(4.2) · 유니셈(5.4) · 프로텍(6.9) · 해성디에스(5.5) · 원익머트리얼즈(4.2) · 비에이치(6.0) · LB세미콘(2.6) · 엠케이전자(1.8) — 전부 선물無(현물 매매만, 스윙 레버리지 불가). ※솔브레인홀딩스(036830)는 선물有[실측]이라 Tier3 제외</li>
+</ul>
+<p>👉 선물 레버리지 전제 전략가 관점에서 교집합 1순위는 Tier1 중 심텍·원익IPS·테크윙·코미코·솔브레인. 밸류·모멘텀·선물유동성 3박자가 가장 뚜렷한 종목은 심텍(기판 이중 수혜 + 27E POR 7.3 + 유동성 통과)으로 판단해 딥다이브 대상으로 선정.</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
