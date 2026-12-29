@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 17:02:33 KST",
+  "generated_at": "2026-12-30 07:30:26 KST",
   "github_repo": "KKKFNF/report-hub",
   "dashboard_subdir": "blog-quant",
   "stats": {
@@ -31834,7 +31834,7 @@
     }
   ],
   "forward_test": {
-    "generated_at": "2026-12-29T17:02:33+09:00",
+    "generated_at": "2026-12-30T07:30:26+09:00",
     "total_signals": 111,
     "backfill_excluded_count": 87,
     "system_forward": {
@@ -31844,7 +31844,7 @@
       "avg_sys_ret_20d": null,
       "filled_count": 24,
       "unfilled_rate_pct": 0.0,
-      "avg_filled_pnl_pct": 2.01,
+      "avg_filled_pnl_pct": 1.96,
       "unfilled_subsequent_ret_5d": null,
       "unfilled_subsequent_ret_20d": null
     },
@@ -31856,7 +31856,7 @@
         "avg_sys_ret_20d": null,
         "filled_count": 24,
         "unfilled_rate_pct": 0.0,
-        "avg_filled_pnl_pct": 2.01,
+        "avg_filled_pnl_pct": 1.96,
         "unfilled_subsequent_ret_5d": null,
         "unfilled_subsequent_ret_20d": null
       }
@@ -31865,7 +31865,7 @@
       "pre_added": {
         "count": 89,
         "avg_blogger_ret_5d": 1.43,
-        "avg_blogger_ret_20d": 3.95
+        "avg_blogger_ret_20d": 3.96
       },
       "post_added": {
         "count": 22,
@@ -32100,7 +32100,7 @@
       "[3단계 C4] 독립 표본 100건+ · 거래비용 0.5% 차감 · 섹터 알파 95% CI 하한 > 0 채택 기준 적용"
     ],
     "grade_distribution_monitor": {
-      "record_date": "2026-12-29",
+      "record_date": "2026-12-30",
       "logic_version": "p2_b3_v1",
       "total_signals": 111,
       "distribution": {
@@ -32113,6 +32113,16 @@
       "alert_over_80pct": false,
       "alert_message": null,
       "history_14d": [
+        {
+          "date": "2026-12-30",
+          "total": 111,
+          "BUY_CANDIDATE": 17,
+          "WATCH": 73,
+          "PASS": 21,
+          "dominant_grade": "WATCH",
+          "dominant_pct": 65.8,
+          "alert": false
+        },
         {
           "date": "2026-12-29",
           "total": 111,
@@ -32135,5 +32145,6 @@
         }
       ]
     }
-  }
+  },
+  "market_refreshed_at": "2026-12-30 07:30:26 KST"
 }
