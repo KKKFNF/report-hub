@@ -1,0 +1,220 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>하이텍팜(106190) — 리서치 리포트</title>
+<style>
+:root{--bg:#0f1115;--card:#191c22;--card2:#1e222b;--bd:#2a2f3a;--tx:#e7eaee;--mut:#9aa2ad;--acc:#5db0ff;--up:#7ee7a1;--dn:#ff7b7b}
+*{box-sizing:border-box}
+body{font:16px/1.75 -apple-system,'Apple SD Gothic Neo',system-ui,Segoe UI,sans-serif;max-width:860px;margin:0 auto;padding:20px 18px 60px;color:var(--tx);background:var(--bg)}
+a{color:var(--acc)}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{background:var(--card2);color:#cdd3dc;padding:7px 13px;border-radius:9px;text-decoration:none;font-size:13px;border:1px solid var(--bd)}
+.top a:hover{border-color:var(--acc)}
+.hero{background:linear-gradient(160deg,#1c2230,#191c22);border:1px solid var(--bd);border-radius:16px;padding:24px 24px 20px;margin-bottom:18px}
+.hero h1{font-size:23px;margin:0 0 6px;letter-spacing:-.3px}
+.hero .meta{color:var(--mut);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi-l{color:var(--mut);font-size:12px;margin-bottom:3px}
+.kpi-v{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.kpi-good{border-color:rgba(126,231,161,.4);background:linear-gradient(160deg,rgba(126,231,161,.08),var(--card))}
+.kpi-good .kpi-v{color:var(--up)}
+.decision{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}
+.dc{background:var(--card);border:1px solid var(--bd);padding:4px 11px;border-radius:9px;font-size:13px;font-weight:600}
+.dc.up{color:var(--up);border-color:rgba(126,231,161,.35)} .dc.dn{color:var(--dn);border-color:rgba(255,123,123,.35)}
+.dc.fut-y{background:rgba(93,176,255,.14);color:#8fc3ff;border-color:rgba(93,176,255,.35)}
+.dc.fut-n{color:#a8b0bb}
+.dc-src{color:var(--mut);font-size:11px;margin-left:auto}
+.dc-l{color:#cdd3dc;font-size:13px;margin-top:6px}
+.charts{display:grid;gap:14px;margin:6px 0 20px}
+.chartcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 10px;height:230px;display:flex;flex-direction:column}
+.chart-t{color:#cdd3dc;font-size:13px;font-weight:600;margin-bottom:8px}
+.chartcard canvas{flex:1;min-height:0}
+.body{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px 26px 26px}
+.body h1{font-size:20px;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
+.body h2{font-size:18px;margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:8px}
+.body h2::before{content:"";width:4px;height:17px;background:var(--acc);border-radius:3px;display:inline-block}
+.body h3{font-size:15px;margin:20px 0 8px;color:#cfe3ff}
+.body p{margin:9px 0}
+.body p.note{color:var(--mut);font-size:13px;font-style:italic;background:var(--card2);border-left:3px solid var(--bd);padding:10px 14px;border-radius:6px;line-height:1.6}
+.body ul,.body ol{margin:8px 0;padding-left:22px}
+.body li{margin:5px 0}
+.body strong{color:#fff}
+.body code{background:#2a2f3a;padding:1px 6px;border-radius:5px;font-size:.9em;color:#ffd9a0}
+.body hr{border:0;border-top:1px solid var(--bd);margin:22px 0}
+.up{color:var(--up);font-weight:600} .down{color:var(--dn);font-weight:600}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--bd);padding:9px 12px;text-align:left}
+th{background:#232834;color:#dfe5ee;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(93,176,255,.06)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:26px;line-height:1.7}
+.stbadge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:8px;margin-right:6px}
+.stbadge.st-buy{background:rgba(126,231,161,.16);color:#a6f0c2;border:1px solid rgba(126,231,161,.4)}
+.stbadge.st-watch{background:rgba(255,193,107,.16);color:#ffd08a;border:1px solid rgba(255,193,107,.35)}
+.stbadge.st-avoid{background:rgba(154,162,173,.14);color:#c2c9d3;border:1px solid var(--bd)}
+.stbadge.st-short{background:rgba(255,123,123,.16);color:#ffb3b3;border:1px solid rgba(255,123,123,.4)}
+.stbadge.st-short_watch{background:rgba(255,160,90,.16);color:#ffc79a;border:1px solid rgba(255,160,90,.35)}
+
+.tt{position:relative;display:inline-block}
+.tt>.tag,.tt>.stbadge,.tt>.q{cursor:help}
+.tt .q{font-size:11.5px;font-weight:500;opacity:.75;margin-left:auto}
+.tt .tip{display:none;position:absolute;z-index:50;left:0;top:calc(100% + 6px);width:min(420px,88vw);background:#20242d;border:1px solid #3a4150;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.55);font-size:12.5px;line-height:1.55;color:#dfe5ee;font-weight:400;text-align:left;white-space:normal}
+.tt.hd .tip,.tags .tt .tip{left:auto;right:0}
+.tt:hover .tip,.tt:focus-within .tip{display:block}
+.tip .tp-h{font-weight:700;color:#fff;margin-bottom:6px}
+.tip .tp-r{margin:4px 0} .tip .tp-c{margin:6px 0;color:#c9d1dc;border-left:2px solid #3a4150;padding-left:8px}
+.tip .tp-f{margin-top:7px;color:#9aa2ad;font-size:11.5px}
+.tip b{color:#fff}
+</style></head><body>
+<div class="top"><a href="./index.html">← 전체 목록</a>
+<a href="./20261231-081147-하이텍팜-106190.md" download>⬇︎ 마크다운 다운로드</a></div>
+<div class="hero"><span class="tt" tabindex="0"><span class="stbadge st-watch">🟡 관심 · 눌림 대기 ⓘ</span><span class="tip"><div class="tp-h">🟡 관심 · 눌림 대기 — 판정 방식: 결정카드(에이전트 명시)</div><div class="tp-r"><b>기준</b> 결론에 &#x27;추격 금지/자제/부적합·진입 부적합&#x27;이 있지만 눌림·분할·조건부 재진입 같은 대안 구간이 제시된 경우, 또는 손익비가 1:2 미만이거나 &#x27;확인 후 대응·대기&#x27; 등 유보 문구가 있는 경우. = 지금은 아니고, 카드의 진입 구간·조건 충족 시.</div><div class="tp-r"><b>이 리포트에서 잡힌 근거</b> 관심 · 손익비 1:5.22</div><div class="tp-c"><b>결론 발췌</b> 밸류는 싸고(PBR 0.68배·사실상 무차입) 수주잔고 +83% 급증은 실측으로 확인되나, 2026년 이익은 오히려 YoY 감익 중이고 증권사 커버리지 0·중국 규제는 &#x27;미발동 테마&#x27;라 실체보다 기대가 앞섬 → 관심(하락 국면, KOSPI 20일선 회복 후 눌림매수). 손익비 1:3.7(진입 상단) / 1차 목표 10,500원. ⓪ 실전 기준 (scorecard --brief 2026-12-30 일봉, 표본 604건) • 시장 국면: 하락(20일선 아래) — KOSPI 5,178 / 20일선 5,216 / 60일선 5,414 · 20일 -2.0% • 종목 변동성: 일중 변동폭(14일) 4.2% → 손절 하한 = 진입 상단에서 6.3%(1…</div><div class="tp-f">기준이 결론과 어긋나 보이면 리포트 맨 끝 📋 결정카드 값을 우선 신뢰하세요(없으면 자동판정).</div></span></span><span class="meta">판정근거(결정카드): 관심</span><h1>하이텍팜(106190)</h1>
+<div class="meta">📊 benine · 2026-12-31 08:11 · 코드 106190</div>
+<div class="kpis"><div class="kpi"><div class="kpi-l">현재가 (KIS 12-31 08:11)</div><div class="kpi-v">8,540원</div></div><div class="kpi"><div class="kpi-l">시총</div><div class="kpi-v">908억</div></div><div class="kpi"><div class="kpi-l">손익비(진입가)</div><div class="kpi-v">1:5.22</div></div><div class="kpi"><div class="kpi-l">손익비(현재가)</div><div class="kpi-v">1:2.33</div></div><div class="kpi"><div class="kpi-l">목표가</div><div class="kpi-v">10,500원</div></div></div><div class="decision"><span class="dc fut-n">현물만 · 선물 無</span><span class="dc">진입 8,000~8,300원 (눌림 도달 시 지정가 분할 3회, KOSPI 20일선 회복 후)</span><span class="dc dn">손절 7,700원</span><span class="dc up">목표 10,500원</span><span class="dc">손익비 진입 1:5.22 · 현재가 1:2.33 <span class="tt" tabindex="0"><span class="flag miss">⚠️ 본문 1:3.7</span><span class="tip"><div class="tp-h">본문 손익비와 계산 불일치</div><div class="tp-r">리포트 본문은 1:3.7로 적었지만 진입·손절·목표로 계산하면 1:5.22다. 허브는 계산값을 쓴다.</div></span></span></span><span class="dc">기간 스윙 8~16주</span><span class="dc-src">결정카드</span></div><div class="dc-l">📅 촉매: 4Q26 실적(2027-02 중순경 잠정·3월 사업보고서) / 미중 통상 뉴스플로우</div><div class="dc-l">🛑 반증: 4Q26 영업이익 &lt; 25억이면 2026 100억 미달·논지 약화·비중 축소 / 종가 7,700원 이탈 시 전량 청산</div></div>
+
+<div class="body"><p>비나인 스크랩 기반 자동 딥리서치 / 블로거 의견·참고용, 매매신호 아님</p>
+<p>🚀 정밀 리서치 — 하이텍팜(106190)  ※선물 無 (개별주식선물 미상장 — 현물 스윙만, 레버리지 불가)</p>
+<p>📌 한줄 결론: 밸류는 싸고(PBR 0.68배·사실상 무차입) 수주잔고 <span class="up">+83%</span> 급증은 실측으로 확인되나, 2026년 이익은 오히려 YoY 감익 중이고 증권사 커버리지 0·중국 규제는 &#x27;미발동 테마&#x27;라 실체보다 기대가 앞섬 → 관심(하락 국면, KOSPI 20일선 회복 후 눌림매수). 손익비 1:3.7(진입 상단) / 1차 목표 10,500원.</p>
+<p>⓪ 실전 기준 (scorecard --brief 2026-12-30 일봉, 표본 604건)</p>
+<ul>
+<li>시장 국면: 하락(20일선 아래) — KOSPI 5,178 / 20일선 5,216 / 60일선 5,414 · 20일 <span class="down">-2.0%</span></li>
+<li>종목 변동성: 일중 변동폭(14일) 4.2% → 손절 하한 = 진입 상단에서 6.3%(1.5배) 이상 아래 · 60일 베타 0.37(저베타)</li>
+<li>1회 손실예산: 자산의 0.5%(고변동 레짐) · 20일 평균 거래대금 2억(유동성 얇음)</li>
+<li>최근 카드 사후 실적(20거래일): 발행일 매수 목표 28%/손절 63% · 구간 지정가 목표 14%/손절 79% · 지수 대비 목표 30%/손절 39% · 하락 국면 구간지정가 목표 16%/손절 76% · 20일선 회복 후 매수 목표 52%/손절 48%</li>
+<li>이 종목 직전 카드: 없음</li>
+<li>선물매도 점검: 선물 無 → 해당 없음</li>
+</ul>
+<p>① 포착 신호</p>
+<ul>
+<li>회전율 급등·저점 반등: 5일 <span class="up">+15.7%</span> / 20일 <span class="up">+13.6%</span> (60일 <span class="down">-15.9%</span>) [실측: enrich.py 2026-12-31]</li>
+<li>현 위치: 현재가 8,540 &gt; MA5 7,618 &gt; MA20 7,297, MA60 8,253 바로 위 탈환 시도 · 52주 저점 6,800 대비 <span class="up">+25.6%</span>, 고점 25,000 대비 <span class="down">-65.8%</span>(고점은 2026 2~3분기 스파이크) — 바닥권 1차 반등</li>
+<li>공매도 20일 평균 0.50%(특이 없음) / 외국인 20일 <span class="down">-1.4%</span>·기관 <span class="up">+2.7%</span> [실측: enrich.py]</li>
+</ul>
+<p>② 사업·급등사유</p>
+<ul>
+<li>주력: 주사제용 항생제 원료의약품(API). 카바페넴계(이미페넴·에르타페넴)가 매출 95.3%, 수출 비중 99.95%(유럽 87.4%·아시아 12.6%), 판매 직거래 98.3% [실측: 사업보고서 2025.12, 접수 20260312001020]. 전형적 수출·환노출·고객집중 구조.</li>
+<li>급등사유(검증): 아래 3층으로 분리 —</li>
+</ul>
+<p>(A) 테마(기대, 미발동): &#x27;중국이 美 반도체 규제 보복으로 원료의약품 수출 규제 카드를 쓸 수 있다&#x27;는 보도가 2026-12-30 다수 등장 [인용: 매일경제 &#x27;반도체 틀어쥔 미국…중국은 의약품 틀어쥐나&#x27; 2026-12-30 / 뉴스1 &#x27;의약품 원료, 희토류보다 센 반격 카드&#x27; 2026-12-30]. <strong>아직 규제는 발동되지 않았고 &#x27;거론&#x27; 단계</strong> — 발동 시 중국 글로벌 API 40% 공급 공백의 반사수혜 가설. 실체 아닌 테마로 분류. (B) 머크향 물량 증가(블로거 핵심 논지): &quot;머크가 항생제 특허만료로 美 체로키 공장을 단계적 폐쇄(25년 감원→26년 완전폐쇄)하고 원료 외부조달 전환, 하이텍팜 충주공장 FDA 승인으로 머크향+도파(ACS)향 물량 급증&quot;[인용: newypapa 블로그 2026-12-30]. → <strong>머크 체로키 폐쇄·충주 FDA 승인은 공개공시·뉴스로 독립 교차검증 실패(미확인). 고객명도 회사가 비공개(직거래 100%).</strong> 다만 아래 정황은 DART로 실측 확인됨(③). (C) 실체(실측): 수주잔고 2025말 211.7억→2026 3Q말 387.4억(<span class="up">+83.0%</span>), 가동률 62.8%→72.5%, 2Q26 영업이익 62.9억(OPM 26.9%) 깜짝 — &#x27;무엇인가 대형 신규 물량&#x27;이 2026년 유입된 것은 사실. 그 출처가 머크인지는 미확인이나, 물량 모멘텀 자체는 실측.</p>
+<p>③ 실적 (DART 실측 — 전부 별도. 연결 미작성)</p>
+<ul>
+<li>연간 매출/영업이익/OPM [실측: 사업보고서]</li>
+<li>2023: 767.7억 / 100.9억 / 13.1%</li>
+<li>2024: 775.1억 / 155.6억 / 20.1% (피크)</li>
+<li>2025: 701.8억 / 128.6억 / 18.3% (매출 <span class="down">-9.5%</span>, 영익 <span class="down">-17.4%</span> 감익)</li>
+<li>분기 단일(별도, 씽크풀 3Q 속보와 일치) [실측: 분기보고서]</li>
+<li>3Q25 178.7억/39.1억(21.9%) → 3Q26 186.8억/11.0억(5.9%) : 매출 <span class="up">+4.6%</span>인데 영익 <span class="down">-72%</span></li>
+<li>1Q26 141.3억/-11.0억(적자) · 2Q26 233.8억/62.9억(26.9%·머크향 급증 구간) · 3Q26 186.8억/11.0억(환율 급락·프랑스 파업 이연)</li>
+<li>9M26 누적 영익 62.9억 vs 9M25 96.9억 → <strong>YoY <span class="down">-35.1%</span></strong> (매출은 561.9 vs 561.5로 <span class="up">+0.1%</span> 보합). 매출 보합·이익 급감의 원인은 1Q 적자와 3Q 이연. 블로거 &#x27;26년 100억&#x27;은 4Q26에 37억(=100-62.9) 필요 — 4Q25 31.7억 대비 다소 높은 수준이라 달성 시 <strong>여전히 2024·2025보다 낮은 감익年</strong>임을 유의.</li>
+<li>재무건전성: 부채비율 26.2%(23)→17.0%(24)→9.9%(25) 지속 개선, 사실상 무차입·순현금 추정(현금 규모 미확인) → 이자보상배율 사실상 무의미(매우 높음) [실측: 사업보고서]</li>
+<li>영업현금흐름: 157억(24)→219.5억(25) 양호 → <strong>2026 3Q누적 -37.5억(음전)</strong>. 수주잔고·재고 확대에 따른 운전자본 증가로 추정(정확 사유 미확인) — 이익의 질 측면 주의.</li>
+<li>제품단가(이미페넴 수출, 원/kg): 333만(23)→328만(24)→290만(25)→<strong>303만(26, <span class="up">+4.3%</span>)</strong> / 원재료 케토이미 33.1만→38.2만(26)·팔라듐 상승 → 원가 압박 공존 [실측: 사업보고서·분기보고서]</li>
+</ul>
+<p>시점별 밸류에이션·RS (hist_valuation.py, 벤치마크 KOSDAQ)</p>
+<ul>
+<li>2022 평균 7,235 / PER 8.7 / PBR 0.51 / RS <span class="up">+14.4%</span>p</li>
+<li>2023 평균 8,983 / PER 11.8 / PBR 0.89 / RS <span class="up">+0.5%</span>p</li>
+<li>2024 평균 13,164 / PER 10.2 / PBR 1.17 / RS <span class="up">+71.9%</span>p</li>
+<li>2025 평균 13,276 / PER 12.3 / PBR 1.08 / RS <span class="down">-51.7%</span>p</li>
+<li>2026 2Q 평균 16,612 / PBR 1.32 (고점) → 2026 3Q 11,025 / PBR 0.88 → 4Q 8,315 / PBR n/a</li>
+</ul>
+<p>해석: 2024 대형 아웃퍼폼(<span class="up">+72%</span>p) 후 2025~2026 급격한 디레이팅. 현재 PBR 0.68배는 5년 밴드 최하단(2022 저점 0.51배) 근접 — 멀티플은 바닥권. 단 RS가 2025 이후 추세적 열위라 &#x27;싸다&#x27;가 곧 반등은 아님.</p>
+<p>④ 미래실적·컨센서스</p>
+<ul>
+<li>증권사 추정·목표가: <strong>컨센 미확인(4소스 시도 — stockeasy 403·naver/fnguide/hankyung 0건).</strong> 애널리스트 정식 커버리지 사실상 전무 → 추정치는 전적으로 블로거/자체 추정이며 검증 난도 높음.</li>
+<li>블로거 추정(추정): 26년 영익 100억 → 27년 200억, 27 Fwd PER 3~5배(시총 790억 기준).</li>
+<li>자체 달성가능성 판정:</li>
+<li>2026년 100억: <strong>달성가능성 中</strong> — 9M 62.9억 + 4Q 37억 필요. 4Q25 31.7억·2Q26 62.9억 전례로 4Q 머크향 재개+환율 안정 시 가능. 단 100억도 YoY <span class="down">-22%</span> 감익.</li>
+<li>2027년 200억(더블링): <strong>달성가능성 低~中</strong> — 가동률 72.5%(룸 27.5%)·수주잔고 <span class="up">+83%</span>는 우호적이나, 커버리지 0·2026 이익 변동성 극심·환율/프랑스 파업식 이연 리스크·OCF 음전이 상존. 더블링은 머크향 램프가 &#x27;구조적 연간물량&#x27;으로 확정돼야 성립 — 현재는 분기 단위로 들쭉날쭉.</li>
+</ul>
+<p>⑤ 밸류에이션·목표가</p>
+<ul>
+<li>현 멀티플: 발행주식 약 1,063만주. 2025 EPS 1,079·BPS 12,532 기준 → <strong>Trailing PER 7.9배 / PBR 0.68배</strong> [실측]. peer_finder 자동피어는 반도체·화장품 오매칭이라 비교 부적합 → 자기 과거밴드(PER 8.7~16.8·PBR 0.51~1.32) 사용.</li>
+<li>자체 목표가(산식 노출):</li>
+<li>보수(2026E): 영익 100억→순익 약 95억(순현금 금융수익·저세율 반영 추정)→EPS 894 × 자기평균 PER 10배 = 8,940원(≈현재가)</li>
+<li>Base(정상화): 영익 150억(100·200 중간, 머크 램프 부분 실현)→순익 약 132억→EPS 1,242 × 8.5배 = <strong>10,560원</strong> → 1차 목표 10,500원 채택(PBR 환산 0.84배, 2024말 수준)</li>
+<li>Bull(2027 더블링 실현): 영익 200억→순익 약 175억→EPS 1,646 × 8배(불확실성 할인) = 13,170원 → 2차 목표 12,500원(보수 채택)</li>
+<li>증권사 목표가: 없음(컨센 미확인). 블로거 암시가 27 PER 3~5배(=영익 200억 전제) — 영익 200억이 &#x27;실현된다면&#x27; 현재가가 5배 내외로 싼 것은 산술적으로 맞으나, 그 200억이 가장 큰 가정.</li>
+</ul>
+<p>⑥ 진입전략·손익비</p>
+<ul>
+<li>지지/저항: 지지 MA60 8,253 → MA20 7,297 → lo20 6,920/52주저점 6,800. 저항 8,540(hi20·당일고가) → 2026 3Q 평균권 11,000. 현재가는 바닥권 1차 반등으로 MA60 탈환 시도 중(고점권 아님).</li>
+<li>손익비(진입 구간 상단 8,300 기준): 상승여력 (10,500-8,300)/8,300 = <strong>26.5%</strong> ÷ 하락폭 (8,300-7,700)/8,300 = <strong>7.2%</strong> = <strong>1:3.7</strong> / 현재가(8,540) 기준 상승 23.0% ÷ 하락 9.8% = 1:2.3 / 손익분기 승률 1/(1<span class="up">+3.7</span>)=<strong>21%</strong> vs 최근 실제 목표선도달 18%(지수 대비 36%)</li>
+<li>평균 대비 우위 근거(요구승률 21%&gt;실제 18% 해소): ①PBR 0.68배=5년 밴드 최하단(저점 0.51배) 근접·사실상 무차입 순현금 → 하방 완충이 평균 카드보다 큼 ②수주잔고 <span class="up">+83%</span>·가동률 룸 27.5%는 실측 모멘텀 ③60일 베타 0.37(저베타)로 하락장 민감도 낮음 ④단, 이 우위는 &#x27;지수조건 충족 후&#x27;에만 유효(아래 기대수익)</li>
+<li>손절: 7,700원 = 진입 상단 8,300 대비 <span class="down">-7.2%</span> = 일중 변동폭 4.2%의 1.7배(하한 1.5배 충족) = MA60 하향이탈<span class="up">+7,900</span> 지지 붕괴 확인선</li>
+<li>진입 조건(지정가형): <strong>8,000~8,300원 눌림 도달 시 분할 매수(3회·각 1/3).</strong> 눌림 없이 오르면: 8,800원 종가 돌파여도 추격 안 함(유동성 2억·고변동). 단 <strong>하락 국면이므로 KOSPI 20일선 회복 전에는 진입 보류</strong>(⑦ 기대수익 참조).</li>
+<li>(선물) 개별주식선물 미상장 → 레버리지 불가, 현물만. 선물 시세·월물 항목 전부 해당 없음.</li>
+<li>선물매도 점검: 해당 없음(선물 無).</li>
+</ul>
+<p>⑧ 산업·제품 바텀업 실적 모델 9-1 제품분해 [실측 사업보고서]: 카바페넴계 668.8억(95.3%)·세팔로스포린 1.4억(0.2%)·기타 31.6억(4.5%). 사실상 단일제품(이미페넴·에르타페넴). 9-2 고객·납품: 수출 직거래 98.3%, <strong>고객명 전량 비공개.</strong> 블로거는 머크·도파(ACS) 주장이나 공시 미확인 — 고객 집중도 리스크(소수 글로벌 완제의약품사 추정)는 명확하나 수치 미확인. 9-3 시장규모·경쟁: 글로벌 카바페넴 API TAM <strong>미확인</strong>(산업리포트 확보 실패). 중국 API 글로벌 40% 공급은 블로거 인용(단일 출처). 국내 경쟁·점유율 미확인. 9-4 단가: 이미페넴 수출단가 303만원/kg(2026, <span class="up">+4.3%</span> YoY)·원재료 상승 병존 → 단가 전가력 &#x27;보통&#x27;(연단위·환율 연동). 9-5 CAPA·가동률·수주: 가동률 72.5%(룸 27.5%)·수주잔고 387.4억(<span class="up">+83%</span>) [실측]. 증설계획 미확인. 9-6 전방수요: 머크 체로키 외주전환 가설(미확인) → 소요량 산식화 불가(고객물량 비공개). 9-7 바텀업 모델(연간 영업이익, 억원) [추정: 가동률×OPM 복원]</p>
+<ul>
+<li>Bear: 매출 680 / OPM 13% / 영익 88 (머크 이연 지속·환역풍)</li>
+<li>Base: 매출 805 / OPM 18% / 영익 145 (가동률 85%·머크 부분 정상화)</li>
+<li>Bull: 매출 870 / OPM 23% / 영익 200 (가동률 90%+·환안정, 블로거 시나리오)</li>
+</ul>
+<p>민감도: 단가 ±10%×점유율(물량) ±5%p → 영익 ±25~40억. 환율 1분기 이연 → 분기 영익 -20~30억(3Q26 실증).</p>
+<ul>
+<li><strong>결론 문장(반증 연동): 4Q26 영업이익 ≥ 37억이면 2026 100억 달성·논지 유지·추가검토, &lt; 25억이면 2026 100억 미달·논지 약화·비중 축소.</strong></li>
+</ul>
+<p>⑦ 촉매·반증·이벤트 대응</p>
+<ul>
+<li>촉매 캘린더(날짜 확정만): 4Q26 실적(2027년 2월 중순경 잠정·3월 사업보고서 법정기한) / 미중 통상 뉴스플로우(중국 API 규제 &#x27;발동&#x27; 여부 — 날짜 미정) / 환율(원/유로, 머크향 유럽수출 직결)</li>
+<li>반증 조건 3개(수치→행동): ①4Q26 영업이익 &lt; 25억 → 논지 약화·비중 축소 ②종가 7,700원 이탈 → 전량 청산 ③중국 규제가 &#x27;발동 없이&#x27; 뉴스에서 소멸<span class="up">+1</span>Q27 영익 적자 재발 → 테마 프리미엄 반납, 전량 청산</li>
+<li>이벤트 매트릭스: 4Q 실적 [쇼크(&lt;25억)/인라인(25~37)/서프(&gt;37)] × 당일 [갭하락/보합/갭상승] → 쇼크·갭하락=청산 / 인라인·보합=홀드 / 서프·갭상승=2차목표 상향. 중국규제 실제발동+갭상승=테마 급등(단 발동 미가정)</li>
+<li>확률가중 시나리오(기저율 Bear 42%에서 출발):</li>
+<li>Bear 35%(기저 42%→밸류 바닥·순현금으로 하방 완충 근거로 하향): 가격 6,500원(PBR 0.52배·52주 저점권 복귀, 100억 미달+테마 소멸). 현재가 대비 <span class="down">-23.9%</span></li>
+<li>Base 45%: 10,500원(<span class="up">+23.0%</span>)</li>
+<li>Bull 20%: 12,500원(<span class="up">+46.4%</span>, 200억 가시화)</li>
+</ul>
+<p>기대수익률 (i)시나리오 가격: -23.9×0.35 + 23.0×0.45 + 46.4×0.20 = <strong><span class="up">+11.3%</span></strong> (ii)손절적용(하락국면 기저율): 목표선도달 16%×26.5% − 손절선도달 76%×7.2% = <strong>-1.2%(음수)</strong> → <strong>무조건 진입 금지. KOSPI 20일선 회복 후 진입 시 52%×26.5%−48%×7.2%=<span class="up">+10.3%</span>로 전환</strong>(지수조건 필수 근거).</p>
+<ul>
+<li>수급·유동성: 20일 평균 거래대금 2억 → 1일 체결 상한(ADV 10%) 약 0.2억으로 매우 얇음 — 분할·지정가 필수, 대량 진입 부적합. 외국인 20일 <span class="down">-1.4%</span>·기관 <span class="up">+2.7%</span>.</li>
+<li>거래 제약·오버행(R9): KIS 응답 기준 투자경고·단기과열·거래정지·관리종목 지정 없음(확인: enrich.py 공매도·시세). 미상환 CB/BW/EB·진행 유상증자·보호예수는 <strong>미확인</strong>(주요사항보고서 전수조회 미실시) — 소형주 특성상 확인 권장.</li>
+<li>컨센서스 방향(R10): 커버리지 0 → 추정치 추이 산출 불가. 목표가는 자체 정상화 EPS(영익 150억 Base)로 산출, 컨센 복사 아님.</li>
+<li>포지션 사이징(자산 대비 %): 손실예산 0.5% ÷ 손절폭 7.2% = <strong>6.9%</strong> / Bear 손실한도 0.5%×3 ÷ Bear 하락폭(진입 8,300→6,500 <span class="down">-21.7%</span>) = 6.9% / 집중상한 50% / 이벤트 전 25% → <strong>최소값 약 7%.</strong> 유동성(1일 체결 0.2억)이 실제 상한일 수 있음.</li>
+</ul>
+<p>⚠️ 리서치 참고용. 블로거·자체 추정치는 &#x27;추정&#x27;, 증권사 추정은 &#x27;컨센 미확인&#x27;. 실측 못한 값은 &#x27;미확인&#x27;. [미확인 목록] 머크 체로키 폐쇄·충주공장 FDA 승인(독립 교차검증 실패) / 고객명(비공개) / 1Q26 적자 사유 / 영업CF 음전 정확 사유 / 순현금 규모 / 글로벌 카바페넴 TAM·점유율 / 증권사 컨센·목표가 / CB·BW·보호예수 오버행 / 증설계획 [출처 목록] 사업보고서 2025.12(접수 20260312001020) · 분기보고서 2026.09(접수 20261116001908) · enrich.py 2026-12-31 · hist_valuation.py · 매일경제·뉴스1·씽크풀 2026-12-28~30 · newypapa 블로그 2026-12-30 [검산] 9M26 영익 =1Q(-11.0)<span class="up">+2</span>Q(62.9)<span class="up">+3</span>Q(11.0)=62.9 ✓ / 2025 분기합 25.6<span class="up">+32.2</span><span class="up">+39.1</span><span class="up">+31.7</span>=128.6=연간 ✓ / 손익비 산식 헤더·본문 1:3.7 일치 ✓ / 시나리오 확률합 35<span class="up">+45</span><span class="up">+20</span>=100 ✓</p>
+<p>&lt;!-- hub:enrich:begin --&gt;</p>
+<h2 id="enrich">📐 실전 체크 (자동 실측 · KIS 2026-12-31 08:11 · 추정 0건)</h2>
+<p class="note">리포트 적재 시 허브가 KIS API로 자동 산출한 블록. 본문 수치와 다르면 이 블록이 최신.</p>
+<p><strong>시세 위치</strong></p>
+<ul>
+<li>현재가 8,540원 (<span class="up">+16.5%</span>) · 시총 908억 · 5일 <span class="up">+15.7%</span> / 20일 <span class="up">+13.6%</span> / 60일 <span class="down">-15.9%</span></li>
+<li>MA5 7,618원 / MA20 7,297원 / MA60 8,253원 → MA20 이격 <span class="up">+17.0%</span> · MA60 이격 <span class="up">+3.5%</span></li>
+<li>52주 고 25,000원 / 저 6,800원 → 고점 대비 <span class="down">-65.8%</span> · 20일 고 8,540원 / 저 6,920원</li>
+<li>후행 PER 0.0 / PBR 0.0 (EPS 0원 · BPS 0원)</li>
+</ul>
+<p><strong>수급·유동성</strong></p>
+<ul>
+<li>20일 평균 거래대금 2.2억 (5일 3.3억)</li>
+<li>외국인 순매수 5일 -1.9억 / 20일 -1.4억 · 기관 5일 2.7억 / 20일 2.7억 · 개인 20일 1.4억</li>
+<li>개별주식선물: ❌ 미상장 → 현물만</li>
+<li>공매도 비중: 당일 0.36% (공매도 483주 · 0.0억) · 5일 평균 0.83% / 20일 평균 0.50% → 증가 · 20일 평균 상회 연속 0일</li>
+<li>공매도 20일 최대 3.09% (12/24) · 판정: 특이 없음 · 잔고는 KIS 미제공(거래량 비중 기준, 42영업일)</li>
+</ul>
+<p><strong>손익비 (현재가 기준 재계산)</strong></p>
+<ul>
+<li>상방 10,500원 (<span class="up">+23.0%</span>) ÷ 하방 7,700원 (−9.8%) = <strong>1:2.33</strong>  ← 1:2 이상</li>
+</ul>
+<p><strong>포지션 사이징 (자산 대비 비중 · 1회 손실예산 0.5% 기준)</strong></p>
+<ul>
+<li>변동성 레짐 고변동(상위 17%) → 리스크 예산 0.5%</li>
+<li>리스크예산 비중: 손실예산 0.5% ÷ 손절폭 9.8% = <strong>자산의 5.1%</strong></li>
+<li>집중상한 50% · 이벤트 전 상한 25%</li>
+<li>채택 = 최소값 → <strong>리스크예산(0.5%÷손절폭) 자산의 5.1%</strong></li>
+<li>유동성 참고: 20일 ADV 2.2억 · 1일 소화 한도는 ADV의 10%(0.22억) — 진입금액이 이보다 크면 분할 일수 = 진입금액 ÷ 이 값</li>
+<li>⚠️ 손절폭 9.8% · ATR14 307원 (손절폭/ATR 2.7배)</li>
+</ul>
+<p><strong>손절 적정성 검사</strong> (현재가 기준)</p>
+<ul>
+<li>카드 손절폭 9.8% = ATR14 × 2.7배 → <strong>적정</strong> (권장 1.5~3배, ≤10%)</li>
+<li>구조적 타이트 손절 대안 7,925원(max(진입−2ATR, 20일 저가, −10%)) 기준 손익비 <strong>1:3.19</strong></li>
+<li>원칙: 손절이 3×ATR 를 넘으면 손익비가 아니라 진입 위치가 문제 — 목표를 올리지 말고 진입을 손절선 가까이 낮춰라</li>
+</ul>
+<p class="note">출처: KIS OpenAPI(현재가 FHKST01010100·일봉 FHKST03010100·투자자별 FHKST01010900·공매도 FHPST04830000, 투자자 데이터 30영업일) · 한투 개별주식선물 마스터. 값 조작·추정 없음.</p>
+<p>&lt;!-- hub:enrich:end --&gt;</p>
+<p><span id="card-106190"></span>📋 결정카드 — 하이텍팜(106190) 판정: 관심 선물: 無 현재가: 8,540원 진입: 8,000~8,300원 (눌림 도달 시 지정가 분할 3회, KOSPI 20일선 회복 후) 손절: 7,700원 목표: 1차 10,500원 (2차 12,500원) 손익비: 1:3.7 기간: 스윙 8~16주 촉매: 4Q26 실적(2027-02 중순경 잠정·3월 사업보고서) / 미중 통상 뉴스플로우 반증: 4Q26 영업이익 &lt; 25억이면 2026 100억 미달·논지 약화·비중 축소 / 종가 7,700원 이탈 시 전량 청산 지수조건: KOSPI 20일선 회복 후 요구승률: 21% (=1÷(1<span class="up">+3.7</span>)) vs 최근 실제 16% 직전카드: 없음 검증: ✅4 ⚠️2 ❌0 | 손절 거리 1.7배 · 손익비 1:3.7(구간 상단)/1:2.3(현재가) · 요구 승률 21% vs 최근 18% · 비중 상한 6.9%</p></div>
+<div class="foot">🐤 춘식이 리서치 허브 · 자동 생성 리포트<br>⚠️ 참고용. 매수·매도 권유 아님. 수치 태그 [실측/추정/인용] 확인 후 판단.</div>
+
+</body></html>
