@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 07:30:25 KST",
+  "generated_at": "2026-12-30 14:41:30 KST",
   "counts": {
     "kr_stocks": 33,
     "us_stocks": 30,
@@ -13,10 +13,10 @@
       "live_trade": {
         "code": "WAITING",
         "state_kr": "대기",
-        "label": "⏳ 대기 (+5.5%)",
+        "label": "⏳ 대기 (+5.2%)",
         "live_action": "WATCH",
-        "live_rr": 6.05,
-        "gap_from_entry_pct": 5.5,
+        "live_rr": 6.27,
+        "gap_from_entry_pct": 5.2,
         "entry_touched": false,
         "entry_touched_date": null,
         "counts_as_profit": false,
@@ -588,52 +588,52 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 180900,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 180400,
+        "intraday_price": 175800,
+        "intraday_at": "2026-12-30T14:39:52+09:00",
         "market_cap_display": "1,058조 7,611억원",
-        "avg_trading_val_20d": 31393.44,
+        "avg_trading_val_20d": 31424.05,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": -2.85,
-          "20d": -5.34
+          "5d": -3.11,
+          "20d": -5.6
         },
         "price_anchors": {
-          "ma5": 180760,
-          "ma20": 183460,
-          "ma60": 203683,
-          "ma120": 231625,
-          "vwap_20d": 183926,
-          "vwap_60d": 203674,
-          "vwap_20d_gap_pct": -1.65,
+          "ma5": 180660,
+          "ma20": 183435,
+          "ma60": 203675,
+          "ma120": 231621,
+          "vwap_20d": 183922,
+          "vwap_60d": 203667,
+          "vwap_20d_gap_pct": -1.91,
           "low_20d": 166700,
           "high_20d": 210500,
           "low_60d": 166000,
           "high_60d": 279500,
           "high_52w": 374500,
-          "low_52w": 110900,
-          "pos_52w_pct": 26.6
+          "low_52w": 112400,
+          "pos_52w_pct": 25.9
         },
         "volatility_volume": {
           "atr14": 6871,
-          "atr14_pct": 3.8,
-          "rvol_20d": 0.82,
+          "atr14_pct": 3.81,
+          "rvol_20d": 0.84,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -6235.39,
-            "institution_eok": 14607.14,
-            "retail_eok": -8789.56,
+            "foreign_eok": -6236.36,
+            "institution_eok": 14607.15,
+            "retail_eok": -8785.14,
             "smart_money_vs_mcap_pct": 0.079,
             "smart_money_vs_20d_adv_days": 0.27
           },
           "20d": {
-            "foreign_eok": -37651.56,
-            "institution_eok": 29846.24,
-            "retail_eok": 7712.29,
+            "foreign_eok": -37652.53,
+            "institution_eok": 29846.25,
+            "retail_eok": 7716.72,
             "smart_money_vs_mcap_pct": -0.074,
             "smart_money_vs_20d_adv_days": -0.25
           }
@@ -641,7 +641,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:59+09:00",
+          "recalculated_at": "2026-12-30T14:39:57+09:00",
           "is_financial_sector": false,
           "induty_code": "264",
           "ni_basis": "parent",
@@ -783,8 +783,8 @@
         "state_kr": "체결 후 추적",
         "label": "🔵 체결 후 추적",
         "live_action": "WATCH",
-        "live_rr": 7.21,
-        "gap_from_entry_pct": 1.5,
+        "live_rr": 7.85,
+        "gap_from_entry_pct": 0.9,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
         "counts_as_profit": false,
@@ -841,9 +841,8 @@
         "스마트롱"
       ],
       "stance_counts": {
-        "관망": 6,
-        "중립": 2,
-        "불명": 1
+        "관망": 7,
+        "중립": 2
       },
       "is_multi_blogger": true,
       "is_multi_mention": true,
@@ -1012,7 +1011,7 @@
           "published_date": "2026-12-10",
           "title": "메모리 반도체 슈퍼사이클 균열에 대한 생각(feat. 블룸버그)",
           "url": "https://blog.naver.com/rnjs1016k/224510567964",
-          "stance": "불명",
+          "stance": "관망",
           "action": "WATCH",
           "confidence": 3,
           "one_line_verdict": "현재가 1,179,000원 추격은 손익비가 안 나온다. 자사주 매입 버팀목이 빠졌을 수 있으니 1,045,000~1,070,000원 지지 확인 전까지는 관망.",
@@ -1041,9 +1040,9 @@
               "value": "5~60%"
             }
           ],
-          "post_type": "종목 분석",
+          "post_type": "뉴스 해설",
           "stock_role": "주제 종목",
-          "evidence_quote": "삼성전자와 SK하이닉스 같은 기업들은 지난 2, 3분기 영업이익률 80%, 90%를 찍으면서 환호와 함께 우려를 표했음.",
+          "evidence_quote": "P는 피크가 맞긴 한듯. 수요파괴를 불러올 정도 레벨이라... 결국 이번 AI 반도체 사이클도 이걸로 피크아웃인 걸까?",
           "integrity_status": "INTACT",
           "days_since": 20
         },
@@ -1203,60 +1202,60 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 1163000,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 1156000,
+        "intraday_price": 1120000,
+        "intraday_at": "2026-12-30T14:39:30+09:00",
         "market_cap_display": "817조 7,666억원",
-        "avg_trading_val_20d": 38017.98,
+        "avg_trading_val_20d": 38045.11,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": -6.74,
-          "20d": -6.89
+          "5d": -7.3,
+          "20d": -7.45
         },
         "price_anchors": {
-          "ma5": 1162800,
-          "ma20": 1218200,
-          "ma60": 1281383,
-          "ma120": 1513475,
-          "vwap_20d": 1235190,
-          "vwap_60d": 1278710,
-          "vwap_20d_gap_pct": -5.84,
+          "ma5": 1161400,
+          "ma20": 1217850,
+          "ma60": 1281267,
+          "ma120": 1513417,
+          "vwap_20d": 1235132,
+          "vwap_60d": 1278684,
+          "vwap_20d_gap_pct": -6.41,
           "low_20d": 1101000,
           "high_20d": 1431000,
           "low_60d": 1003000,
           "high_60d": 1855000,
           "high_52w": 2987000,
-          "low_52w": 584000,
-          "pos_52w_pct": 24.1
+          "low_52w": 590000,
+          "pos_52w_pct": 23.6
         },
         "volatility_volume": {
           "atr14": 64000,
-          "atr14_pct": 5.5,
-          "rvol_20d": 0.69,
+          "atr14_pct": 5.54,
+          "rvol_20d": 0.7,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -2227.42,
-            "institution_eok": 10813.02,
-            "retail_eok": -7918.91,
-            "smart_money_vs_mcap_pct": 0.105,
-            "smart_money_vs_20d_adv_days": 0.23
+            "foreign_eok": -2293.82,
+            "institution_eok": 10814.93,
+            "retail_eok": -7854.49,
+            "smart_money_vs_mcap_pct": 0.104,
+            "smart_money_vs_20d_adv_days": 0.22
           },
           "20d": {
-            "foreign_eok": -46154.33,
-            "institution_eok": -11859.52,
-            "retail_eok": -44762.94,
-            "smart_money_vs_mcap_pct": -0.709,
+            "foreign_eok": -46220.73,
+            "institution_eok": -11857.61,
+            "retail_eok": -44698.52,
+            "smart_money_vs_mcap_pct": -0.71,
             "smart_money_vs_20d_adv_days": -1.53
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:25+09:00",
+          "recalculated_at": "2026-12-30T14:39:41+09:00",
           "is_financial_sector": false,
           "induty_code": "2612",
           "ni_basis": "parent",
@@ -1396,10 +1395,10 @@
       "live_trade": {
         "code": "WAITING",
         "state_kr": "대기",
-        "label": "⏳ 대기 (+5.0%)",
+        "label": "⏳ 대기 (+4.8%)",
         "live_action": "BUY_CANDIDATE",
-        "live_rr": 1.55,
-        "gap_from_entry_pct": 5.0,
+        "live_rr": 1.59,
+        "gap_from_entry_pct": 4.8,
         "entry_touched": false,
         "entry_touched_date": null,
         "counts_as_profit": false,
@@ -1540,52 +1539,52 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 273000,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 272500,
+        "intraday_price": 274500,
+        "intraday_at": "2026-12-30T14:40:00+09:00",
         "market_cap_display": "19조 3,211억원",
-        "avg_trading_val_20d": 436.07,
+        "avg_trading_val_20d": 436.14,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 3.61,
-          "20d": 14.47
+          "5d": 3.42,
+          "20d": 14.26
         },
         "price_anchors": {
-          "ma5": 271000,
-          "ma20": 257500,
-          "ma60": 252625,
-          "ma120": 304262,
-          "vwap_20d": 255396,
+          "ma5": 270900,
+          "ma20": 257475,
+          "ma60": 252617,
+          "ma120": 304258,
+          "vwap_20d": 255398,
           "vwap_60d": 253951,
-          "vwap_20d_gap_pct": 6.89,
+          "vwap_20d_gap_pct": 6.7,
           "low_20d": 238500,
           "high_20d": 278500,
           "low_60d": 212000,
           "high_60d": 328000,
           "high_52w": 488000,
           "low_52w": 212000,
-          "pos_52w_pct": 22.1
+          "pos_52w_pct": 21.9
         },
         "volatility_volume": {
           "atr14": 11786,
-          "atr14_pct": 4.32,
+          "atr14_pct": 4.33,
           "rvol_20d": 0.48,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -164.29,
+            "foreign_eok": -164.73,
             "institution_eok": 213.22,
-            "retail_eok": -56.31,
+            "retail_eok": -55.86,
             "smart_money_vs_mcap_pct": 0.025,
             "smart_money_vs_20d_adv_days": 0.11
           },
           "20d": {
-            "foreign_eok": -1262.37,
+            "foreign_eok": -1262.81,
             "institution_eok": 1533.37,
-            "retail_eok": -281.57,
+            "retail_eok": -281.13,
             "smart_money_vs_mcap_pct": 0.14,
             "smart_money_vs_20d_adv_days": 0.62
           }
@@ -1593,7 +1592,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:11+09:00",
+          "recalculated_at": "2026-12-30T14:40:04+09:00",
           "is_financial_sector": true,
           "induty_code": "64992",
           "ni_basis": "parent",
@@ -1735,7 +1734,7 @@
         "state_kr": "진입 구간 도달",
         "label": "✅ 진입 구간 도달",
         "live_action": "BUY_CANDIDATE",
-        "live_rr": 3.68,
+        "live_rr": 3.84,
         "gap_from_entry_pct": 0.0,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
@@ -1890,52 +1889,52 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 15850,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 15810,
+        "intraday_price": 15930,
+        "intraday_at": "2026-12-30T14:40:04+09:00",
         "market_cap_display": "13조 5,535억원",
-        "avg_trading_val_20d": 526.82,
+        "avg_trading_val_20d": 527.26,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": -1.31,
-          "20d": 5.18
+          "5d": -1.56,
+          "20d": 4.91
         },
         "price_anchors": {
-          "ma5": 15818,
-          "ma20": 15806,
-          "ma60": 16445,
+          "ma5": 15810,
+          "ma20": 15804,
+          "ma60": 16444,
           "ma120": 18870,
           "vwap_20d": 15870,
-          "vwap_60d": 16462,
-          "vwap_20d_gap_pct": -0.13,
+          "vwap_60d": 16461,
+          "vwap_20d_gap_pct": -0.38,
           "low_20d": 14855,
           "high_20d": 16810,
           "low_60d": 13530,
           "high_60d": 20150,
           "high_52w": 35350,
           "low_52w": 13530,
-          "pos_52w_pct": 10.6
+          "pos_52w_pct": 10.4
         },
         "volatility_volume": {
           "atr14": 589,
-          "atr14_pct": 3.72,
-          "rvol_20d": 0.75,
+          "atr14_pct": 3.73,
+          "rvol_20d": 0.77,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 154.07,
+            "foreign_eok": 154.38,
             "institution_eok": 69.19,
-            "retail_eok": -134.55,
+            "retail_eok": -134.86,
             "smart_money_vs_mcap_pct": 0.165,
             "smart_money_vs_20d_adv_days": 0.42
           },
           "20d": {
-            "foreign_eok": 359.23,
+            "foreign_eok": 359.54,
             "institution_eok": -74.97,
-            "retail_eok": -177.86,
+            "retail_eok": -178.17,
             "smart_money_vs_mcap_pct": 0.21,
             "smart_money_vs_20d_adv_days": 0.54
           }
@@ -1943,7 +1942,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:16+09:00",
+          "recalculated_at": "2026-12-30T14:40:08+09:00",
           "is_financial_sector": false,
           "induty_code": "3111",
           "ni_basis": "parent",
@@ -2085,8 +2084,8 @@
         "state_kr": "체결 후 추적",
         "label": "🔵 체결 후 추적",
         "live_action": "BUY_CANDIDATE",
-        "live_rr": 4.08,
-        "gap_from_entry_pct": 1.5,
+        "live_rr": 4.24,
+        "gap_from_entry_pct": 1.2,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
         "counts_as_profit": false,
@@ -2232,52 +2231,52 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 52700,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 52500,
+        "intraday_price": 53000,
+        "intraday_at": "2026-12-30T14:40:37+09:00",
         "market_cap_display": "16조 1,173억원",
-        "avg_trading_val_20d": 410.46,
+        "avg_trading_val_20d": 411.1,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 0.76,
-          "20d": 13.21
+          "5d": 0.38,
+          "20d": 12.78
         },
         "price_anchors": {
-          "ma5": 51920,
-          "ma20": 51355,
-          "ma60": 53096,
-          "ma120": 69393,
-          "vwap_20d": 51301,
-          "vwap_60d": 55686,
-          "vwap_20d_gap_pct": 2.73,
+          "ma5": 51880,
+          "ma20": 51345,
+          "ma60": 53092,
+          "ma120": 69391,
+          "vwap_20d": 51303,
+          "vwap_60d": 55685,
+          "vwap_20d_gap_pct": 2.33,
           "low_20d": 47000,
           "high_20d": 54500,
           "low_60d": 39500,
           "high_60d": 79200,
           "high_52w": 154800,
           "low_52w": 39500,
-          "pos_52w_pct": 11.4
+          "pos_52w_pct": 11.3
         },
         "volatility_volume": {
           "atr14": 2621,
-          "atr14_pct": 4.97,
-          "rvol_20d": 0.82,
+          "atr14_pct": 4.99,
+          "rvol_20d": 0.84,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 180.92,
+            "foreign_eok": 181.04,
             "institution_eok": 46.69,
-            "retail_eok": -215.29,
+            "retail_eok": -213.57,
             "smart_money_vs_mcap_pct": 0.141,
             "smart_money_vs_20d_adv_days": 0.55
           },
           "20d": {
-            "foreign_eok": -720.19,
+            "foreign_eok": -720.07,
             "institution_eok": 936.03,
-            "retail_eok": -186.57,
+            "retail_eok": -184.85,
             "smart_money_vs_mcap_pct": 0.134,
             "smart_money_vs_20d_adv_days": 0.53
           }
@@ -2285,7 +2284,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:07+09:00",
+          "recalculated_at": "2026-12-30T14:40:40+09:00",
           "is_financial_sector": false,
           "induty_code": "3111",
           "ni_basis": "parent",
@@ -2427,8 +2426,8 @@
         "state_kr": "체결 후 추적",
         "label": "🔵 체결 후 추적",
         "live_action": "BUY_CANDIDATE",
-        "live_rr": 1.87,
-        "gap_from_entry_pct": 0.1,
+        "live_rr": 1.79,
+        "gap_from_entry_pct": 0.3,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
         "counts_as_profit": false,
@@ -2483,8 +2482,7 @@
         "모소밤부"
       ],
       "stance_counts": {
-        "중립": 1,
-        "관망": 1
+        "관망": 2
       },
       "is_multi_blogger": false,
       "is_multi_mention": true,
@@ -2517,7 +2515,7 @@
           "published_date": "2026-12-07",
           "title": "내가 만든 AI 리서치 팀 「모소밤부 파로스",
           "url": "https://blog.naver.com/bambooinvesting/224507772115",
-          "stance": "중립",
+          "stance": "관망",
           "action": "WATCH",
           "confidence": 4,
           "one_line_verdict": "마진은 진짜지만 이익 성장이 멈췄고 거래량도 말라 있어, 47,400원은 쫓지 말고 43,200~44,300원 지지 확인까지 대기.",
@@ -2540,7 +2538,7 @@
           ],
           "post_type": "종목 분석",
           "stock_role": "주제 종목",
-          "evidence_quote": "다시 봐도 사업 경쟁력 1위는 JYP였다. 최근 1년 영업이익률이 17.7%로 4사 가운데 가장 높고, 투자한 자본으로 버는 이익(ROIC)도 가장 크다.",
+          "evidence_quote": "다시 봐도 사업 경쟁력 1위는 JYP였다.",
           "integrity_status": "INTACT",
           "days_since": 23
         },
@@ -2577,60 +2575,60 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 48450,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 48550,
+        "intraday_price": 53300,
+        "intraday_at": "2026-12-30T14:40:28+09:00",
         "market_cap_display": "1조 7,269억원",
-        "avg_trading_val_20d": 108.5,
+        "avg_trading_val_20d": 108.61,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 4.53,
-          "20d": -6.65
+          "5d": 4.75,
+          "20d": -6.45
         },
         "price_anchors": {
-          "ma5": 47620,
-          "ma20": 47575,
-          "ma60": 43491,
-          "ma120": 43067,
+          "ma5": 47640,
+          "ma20": 47580,
+          "ma60": 43492,
+          "ma120": 43068,
           "vwap_20d": 48049,
-          "vwap_60d": 44499,
-          "vwap_20d_gap_pct": 0.83,
+          "vwap_60d": 44500,
+          "vwap_20d_gap_pct": 1.04,
           "low_20d": 45500,
           "high_20d": 53200,
           "low_60d": 35850,
           "high_60d": 54900,
           "high_52w": 79800,
           "low_52w": 35850,
-          "pos_52w_pct": 28.7
+          "pos_52w_pct": 28.9
         },
         "volatility_volume": {
           "atr14": 1643,
-          "atr14_pct": 3.39,
-          "rvol_20d": 0.64,
+          "atr14_pct": 3.38,
+          "rvol_20d": 0.66,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 12.54,
-            "institution_eok": 48.97,
-            "retail_eok": -59.25,
-            "smart_money_vs_mcap_pct": 0.356,
+            "foreign_eok": 12.79,
+            "institution_eok": 49.03,
+            "retail_eok": -59.56,
+            "smart_money_vs_mcap_pct": 0.358,
             "smart_money_vs_20d_adv_days": 0.57
           },
           "20d": {
-            "foreign_eok": 157.79,
-            "institution_eok": -48.26,
-            "retail_eok": -111.69,
-            "smart_money_vs_mcap_pct": 0.634,
+            "foreign_eok": 158.04,
+            "institution_eok": -48.2,
+            "retail_eok": -112.0,
+            "smart_money_vs_mcap_pct": 0.636,
             "smart_money_vs_20d_adv_days": 1.01
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:53+09:00",
+          "recalculated_at": "2026-12-30T14:40:32+09:00",
           "is_financial_sector": false,
           "induty_code": "59201",
           "ni_basis": "parent",
@@ -2720,7 +2718,7 @@
         "state_kr": "진입 구간 도달",
         "label": "✅ 진입 구간 도달",
         "live_action": "BUY_CANDIDATE",
-        "live_rr": 1.69,
+        "live_rr": 1.66,
         "gap_from_entry_pct": 0.0,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
@@ -2860,60 +2858,60 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 48500,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 48550,
+        "intraday_price": 52000,
+        "intraday_at": "2026-12-30T14:40:53+09:00",
         "market_cap_display": "9,102억원",
-        "avg_trading_val_20d": 57.53,
+        "avg_trading_val_20d": 57.55,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 4.19,
-          "20d": -5.83
+          "5d": 4.3,
+          "20d": -5.73
         },
         "price_anchors": {
-          "ma5": 47530,
-          "ma20": 47840,
+          "ma5": 47540,
+          "ma20": 47842,
           "ma60": 44308,
           "ma120": 42776,
           "vwap_20d": 48339,
           "vwap_60d": 45604,
-          "vwap_20d_gap_pct": 0.33,
+          "vwap_20d_gap_pct": 0.44,
           "low_20d": 45500,
           "high_20d": 52250,
           "low_60d": 36800,
           "high_60d": 54600,
           "high_52w": 79000,
           "low_52w": 34300,
-          "pos_52w_pct": 31.8
+          "pos_52w_pct": 31.9
         },
         "volatility_volume": {
           "atr14": 1921,
           "atr14_pct": 3.96,
-          "rvol_20d": 0.42,
+          "rvol_20d": 0.43,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 2.25,
-            "institution_eok": 14.61,
-            "retail_eok": -11.22,
+            "foreign_eok": 2.18,
+            "institution_eok": 14.64,
+            "retail_eok": -11.18,
             "smart_money_vs_mcap_pct": 0.185,
             "smart_money_vs_20d_adv_days": 0.29
           },
           "20d": {
-            "foreign_eok": 39.41,
-            "institution_eok": -9.67,
-            "retail_eok": -25.37,
-            "smart_money_vs_mcap_pct": 0.327,
+            "foreign_eok": 39.33,
+            "institution_eok": -9.64,
+            "retail_eok": -25.33,
+            "smart_money_vs_mcap_pct": 0.326,
             "smart_money_vs_20d_adv_days": 0.52
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:35+09:00",
+          "recalculated_at": "2026-12-30T14:40:56+09:00",
           "is_financial_sector": false,
           "induty_code": "59201",
           "ni_basis": "parent",
@@ -3003,8 +3001,8 @@
         "state_kr": "체결 후 추적",
         "label": "🔵 체결 후 추적",
         "live_action": "WATCH",
-        "live_rr": 1.08,
-        "gap_from_entry_pct": 0.9,
+        "live_rr": 1.0,
+        "gap_from_entry_pct": 1.3,
         "entry_touched": true,
         "entry_touched_date": "2026-12-23",
         "counts_as_profit": false,
@@ -3059,8 +3057,7 @@
         "좋은친구"
       ],
       "stance_counts": {
-        "불명": 1,
-        "중립": 1
+        "중립": 2
       },
       "is_multi_blogger": false,
       "is_multi_mention": true,
@@ -3093,7 +3090,7 @@
           "published_date": "2026-12-09",
           "title": "모덱서스와 다올투자증권",
           "url": "https://blog.naver.com/cybermw/224509425821",
-          "stance": "불명",
+          "stance": "중립",
           "action": "WATCH",
           "confidence": 4,
           "one_line_verdict": "PBR 0.29배만 보고 덤빌 자리가 아니다. 거래가 마른 이평 밀집대라 추격은 접고, 인수 조건을 확인한 뒤 3,590~3,610원 눌림에서만 검토한다.",
@@ -3109,9 +3106,9 @@
               "value": "지분 100%"
             }
           ],
-          "post_type": "뉴스 해설",
+          "post_type": "스크랩",
           "stock_role": "주제 종목",
-          "evidence_quote": "자본시장대전환위원회가 유진투자증권의 다올투자증권 인수를 정면으로 비판했다.",
+          "evidence_quote": "유진투자증권(001200)의 다올투자증권(030210) 인수와 관련해",
           "integrity_status": "INTACT",
           "days_since": 21
         },
@@ -3153,60 +3150,60 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 3760,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 3775,
+        "intraday_price": 3750,
+        "intraday_at": "2026-12-30T14:39:41+09:00",
         "market_cap_display": "3,662억원",
-        "avg_trading_val_20d": 13.57,
+        "avg_trading_val_20d": 13.58,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 1.9,
-          "20d": 0.4
+          "5d": 2.3,
+          "20d": 0.8
         },
         "price_anchors": {
-          "ma5": 3749,
-          "ma20": 3698,
+          "ma5": 3752,
+          "ma20": 3699,
           "ma60": 3628,
-          "ma120": 3940,
+          "ma120": 3941,
           "vwap_20d": 3698,
           "vwap_60d": 3612,
-          "vwap_20d_gap_pct": 1.68,
+          "vwap_20d_gap_pct": 2.08,
           "low_20d": 3435,
           "high_20d": 3840,
           "low_60d": 3055,
           "high_60d": 4155,
           "high_52w": 6920,
           "low_52w": 3055,
-          "pos_52w_pct": 18.2
+          "pos_52w_pct": 18.6
         },
         "volatility_volume": {
-          "atr14": 130,
-          "atr14_pct": 3.47,
-          "rvol_20d": 0.27,
+          "atr14": 131,
+          "atr14_pct": 3.46,
+          "rvol_20d": 0.28,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 2.22,
+            "foreign_eok": 2.18,
             "institution_eok": 1.6,
-            "retail_eok": -31.73,
-            "smart_money_vs_mcap_pct": 0.104,
+            "retail_eok": -31.69,
+            "smart_money_vs_mcap_pct": 0.103,
             "smart_money_vs_20d_adv_days": 0.28
           },
           "20d": {
-            "foreign_eok": -10.28,
+            "foreign_eok": -10.31,
             "institution_eok": 6.47,
-            "retail_eok": -49.44,
-            "smart_money_vs_mcap_pct": -0.104,
+            "retail_eok": -49.4,
+            "smart_money_vs_mcap_pct": -0.105,
             "smart_money_vs_20d_adv_days": -0.28
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:32+09:00",
+          "recalculated_at": "2026-12-30T14:39:44+09:00",
           "is_financial_sector": true,
           "induty_code": "66121",
           "ni_basis": "parent",
@@ -3296,7 +3293,7 @@
         "state_kr": "진입 구간 도달",
         "label": "✅ 진입 구간 도달",
         "live_action": "WATCH",
-        "live_rr": 2.27,
+        "live_rr": 2.17,
         "gap_from_entry_pct": 0.0,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
@@ -3441,60 +3438,60 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 90800,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 91000,
+        "intraday_price": 96500,
+        "intraday_at": "2026-12-30T14:40:34+09:00",
         "market_cap_display": "2조 857억원",
-        "avg_trading_val_20d": 98.36,
+        "avg_trading_val_20d": 98.44,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 4.25,
-          "20d": -12.36
+          "5d": 4.48,
+          "20d": -12.16
         },
         "price_anchors": {
-          "ma5": 90400,
-          "ma20": 90930,
-          "ma60": 85753,
-          "ma120": 80855,
-          "vwap_20d": 91856,
-          "vwap_60d": 89491,
-          "vwap_20d_gap_pct": -1.15,
+          "ma5": 90440,
+          "ma20": 90940,
+          "ma60": 85757,
+          "ma120": 80857,
+          "vwap_20d": 91855,
+          "vwap_60d": 89492,
+          "vwap_20d_gap_pct": -0.93,
           "low_20d": 85800,
           "high_20d": 105300,
           "low_60d": 69400,
           "high_60d": 105300,
           "high_52w": 140400,
           "low_52w": 63900,
-          "pos_52w_pct": 35.2
+          "pos_52w_pct": 35.4
         },
         "volatility_volume": {
           "atr14": 4239,
-          "atr14_pct": 4.67,
-          "rvol_20d": 0.54,
+          "atr14_pct": 4.66,
+          "rvol_20d": 0.55,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 6.42,
-            "institution_eok": 35.97,
-            "retail_eok": -32.17,
-            "smart_money_vs_mcap_pct": 0.203,
+            "foreign_eok": 6.12,
+            "institution_eok": 36.03,
+            "retail_eok": -31.93,
+            "smart_money_vs_mcap_pct": 0.202,
             "smart_money_vs_20d_adv_days": 0.43
           },
           "20d": {
-            "foreign_eok": 171.55,
-            "institution_eok": -159.2,
-            "retail_eok": 1.42,
-            "smart_money_vs_mcap_pct": 0.059,
-            "smart_money_vs_20d_adv_days": 0.13
+            "foreign_eok": 171.25,
+            "institution_eok": -159.15,
+            "retail_eok": 1.66,
+            "smart_money_vs_mcap_pct": 0.058,
+            "smart_money_vs_20d_adv_days": 0.12
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:03+09:00",
+          "recalculated_at": "2026-12-30T14:40:37+09:00",
           "is_financial_sector": false,
           "induty_code": "59201",
           "ni_basis": "parent",
@@ -3592,8 +3589,8 @@
         "state_kr": "체결 후 추적",
         "label": "🔵 체결 후 추적",
         "live_action": "PASS",
-        "live_rr": 0.67,
-        "gap_from_entry_pct": 2.8,
+        "live_rr": 0.83,
+        "gap_from_entry_pct": 1.7,
         "entry_touched": true,
         "entry_touched_date": "2026-12-23",
         "counts_as_profit": false,
@@ -3648,8 +3645,7 @@
         "좋은친구"
       ],
       "stance_counts": {
-        "불명": 1,
-        "중립": 1
+        "중립": 2
       },
       "is_multi_blogger": false,
       "is_multi_mention": true,
@@ -3682,7 +3678,7 @@
           "published_date": "2026-12-09",
           "title": "모덱서스와 다올투자증권",
           "url": "https://blog.naver.com/cybermw/224509425821",
-          "stance": "불명",
+          "stance": "중립",
           "action": "WATCH",
           "confidence": 3,
           "one_line_verdict": "저PBR은 맞지만 100% 공개매수는 아직 제안일 뿐이니, 4,055원 추격은 접고 3,860~3,920원 눌림에서 거래량과 딜 공시를 확인한 뒤에만 검토한다.",
@@ -3702,7 +3698,7 @@
               "value": "50%+1주"
             }
           ],
-          "post_type": "뉴스 해설",
+          "post_type": "스크랩",
           "stock_role": "주제 종목",
           "evidence_quote": "자본시장대전환위원회가 유진투자증권의 다올투자증권 인수를 정면으로 비판했다.",
           "integrity_status": "INTACT",
@@ -3750,37 +3746,37 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 4175,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 4130,
+        "intraday_price": 4035,
+        "intraday_at": "2026-12-30T14:40:15+09:00",
         "market_cap_display": "2,543억원",
         "avg_trading_val_20d": 28.63,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 2.58,
-          "20d": 4.64
+          "5d": 1.47,
+          "20d": 3.51
         },
         "price_anchors": {
-          "ma5": 4106,
-          "ma20": 4028,
-          "ma60": 3712,
-          "ma120": 3706,
+          "ma5": 4097,
+          "ma20": 4026,
+          "ma60": 3711,
+          "ma120": 3705,
           "vwap_20d": 4028,
           "vwap_60d": 3925,
-          "vwap_20d_gap_pct": 3.65,
+          "vwap_20d_gap_pct": 2.53,
           "low_20d": 3600,
           "high_20d": 4500,
           "low_60d": 3020,
           "high_60d": 4500,
           "high_52w": 5740,
           "low_52w": 3005,
-          "pos_52w_pct": 42.8
+          "pos_52w_pct": 41.1
         },
         "volatility_volume": {
           "atr14": 170,
-          "atr14_pct": 4.08,
+          "atr14_pct": 4.12,
           "rvol_20d": 0.34,
           "obv_20d_trend": "하락(분산)"
         },
@@ -3803,7 +3799,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:32+09:00",
+          "recalculated_at": "2026-12-30T14:40:18+09:00",
           "is_financial_sector": true,
           "induty_code": "661",
           "ni_basis": "parent",
@@ -3957,7 +3953,7 @@
         "스마트롱"
       ],
       "stance_counts": {
-        "불명": 1
+        "관망": 1
       },
       "is_multi_blogger": false,
       "is_multi_mention": false,
@@ -3969,7 +3965,7 @@
           "published_date": "2026-12-24",
           "title": "효성중공업 진흥건설 매각",
           "url": "https://blog.naver.com/rnjs1016k/224528637472",
-          "stance": "불명",
+          "stance": "관망",
           "action": "WATCH",
           "confidence": 4,
           "one_line_verdict": "진흥 매각은 확인부터 해야 할 재료이고 20일 +37% 뒤 현재가 2,210,000원은 손익비가 안 나오니, 2,100,000~2,130,000원 눌림에서만 본다.",
@@ -3982,7 +3978,7 @@
           "claimed_metrics": [],
           "post_type": "뉴스 해설",
           "stock_role": "주제 종목",
-          "evidence_quote": "성사되면 효성중공업은 리레이팅 받아야겠네. 족쇄 하나 푸는 거니까...",
+          "evidence_quote": "그래도 성사되면 효성중공업은 리레이팅 받아야겠네. 족쇄 하나 푸는 거니까...",
           "integrity_status": "INTACT",
           "days_since": 6
         }
@@ -3995,13 +3991,13 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
         "close": 2290000,
-        "intraday_price": null,
-        "intraday_at": null,
+        "intraday_price": 2218000,
+        "intraday_at": "2026-12-30T14:40:58+09:00",
         "market_cap_display": "21조 4,744억원",
-        "avg_trading_val_20d": 1065.21,
+        "avg_trading_val_20d": 1066.45,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
           "5d": 2.97,
@@ -4012,9 +4008,9 @@
           "ma20": 2175250,
           "ma60": 2005667,
           "ma120": 2393900,
-          "vwap_20d": 2187704,
-          "vwap_60d": 2018035,
-          "vwap_20d_gap_pct": 4.68,
+          "vwap_20d": 2187816,
+          "vwap_60d": 2018124,
+          "vwap_20d_gap_pct": 4.67,
           "low_20d": 1898000,
           "high_20d": 2496000,
           "low_60d": 1489000,
@@ -4026,29 +4022,29 @@
         "volatility_volume": {
           "atr14": 105714,
           "atr14_pct": 4.62,
-          "rvol_20d": 0.82,
+          "rvol_20d": 0.84,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 415.83,
-            "institution_eok": 58.25,
-            "retail_eok": -466.3,
-            "smart_money_vs_mcap_pct": 0.221,
+            "foreign_eok": 420.36,
+            "institution_eok": 57.65,
+            "retail_eok": -470.14,
+            "smart_money_vs_mcap_pct": 0.223,
             "smart_money_vs_20d_adv_days": 0.45
           },
           "20d": {
-            "foreign_eok": 1156.58,
-            "institution_eok": 593.09,
-            "retail_eok": -1694.85,
-            "smart_money_vs_mcap_pct": 0.815,
+            "foreign_eok": 1161.12,
+            "institution_eok": 592.5,
+            "retail_eok": -1698.69,
+            "smart_money_vs_mcap_pct": 0.817,
             "smart_money_vs_20d_adv_days": 1.64
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:46+09:00",
+          "recalculated_at": "2026-12-30T14:41:02+09:00",
           "is_financial_sector": false,
           "induty_code": "281",
           "ni_basis": "parent",
@@ -4178,8 +4174,8 @@
         "state_kr": "체결 후 추적",
         "label": "🔵 체결 후 추적",
         "live_action": "WATCH",
-        "live_rr": 0.7,
-        "gap_from_entry_pct": 6.9,
+        "live_rr": 0.73,
+        "gap_from_entry_pct": 6.5,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
         "counts_as_profit": false,
@@ -4278,26 +4274,26 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 26400,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 26300,
+        "intraday_price": 27250,
+        "intraday_at": "2026-12-30T14:41:05+09:00",
         "market_cap_display": "4,610억원",
-        "avg_trading_val_20d": 82.52,
+        "avg_trading_val_20d": 82.95,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": -1.68,
-          "20d": 14.29
+          "5d": -2.05,
+          "20d": 13.85
         },
         "price_anchors": {
-          "ma5": 24190,
-          "ma20": 23418,
-          "ma60": 20872,
-          "ma120": 27116,
-          "vwap_20d": 24198,
-          "vwap_60d": 20987,
-          "vwap_20d_gap_pct": 9.1,
+          "ma5": 24170,
+          "ma20": 23412,
+          "ma60": 20870,
+          "ma120": 27115,
+          "vwap_20d": 24209,
+          "vwap_60d": 20997,
+          "vwap_20d_gap_pct": 8.64,
           "low_20d": 20250,
           "high_20d": 28650,
           "low_60d": 14980,
@@ -4308,30 +4304,30 @@
         },
         "volatility_volume": {
           "atr14": 2430,
-          "atr14_pct": 9.21,
-          "rvol_20d": 2.58,
+          "atr14_pct": 9.24,
+          "rvol_20d": 2.65,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 14.28,
-            "institution_eok": 14.34,
-            "retail_eok": -28.97,
-            "smart_money_vs_mcap_pct": 0.621,
-            "smart_money_vs_20d_adv_days": 0.35
+            "foreign_eok": 11.55,
+            "institution_eok": 14.35,
+            "retail_eok": -26.25,
+            "smart_money_vs_mcap_pct": 0.562,
+            "smart_money_vs_20d_adv_days": 0.31
           },
           "20d": {
-            "foreign_eok": 15.69,
+            "foreign_eok": 12.96,
             "institution_eok": 32.83,
-            "retail_eok": -49.09,
-            "smart_money_vs_mcap_pct": 1.053,
-            "smart_money_vs_20d_adv_days": 0.59
+            "retail_eok": -46.36,
+            "smart_money_vs_mcap_pct": 0.993,
+            "smart_money_vs_20d_adv_days": 0.55
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:57+09:00",
+          "recalculated_at": "2026-12-30T14:41:08+09:00",
           "is_financial_sector": false,
           "induty_code": "21309",
           "ni_basis": "parent",
@@ -4425,7 +4421,7 @@
         "state_kr": "진입 구간 도달",
         "label": "✅ 진입 구간 도달",
         "live_action": "WATCH",
-        "live_rr": 8.72,
+        "live_rr": 9.16,
         "gap_from_entry_pct": 0.0,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
@@ -4520,33 +4516,33 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 160000,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 159800,
+        "intraday_price": 160700,
+        "intraday_at": "2026-12-30T14:40:21+09:00",
         "market_cap_display": "16조 5,889억원",
-        "avg_trading_val_20d": 451.24,
+        "avg_trading_val_20d": 451.3,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": -0.12,
-          "20d": -8.31
+          "5d": -0.25,
+          "20d": -8.42
         },
         "price_anchors": {
-          "ma5": 159980,
-          "ma20": 165025,
-          "ma60": 178137,
-          "ma120": 177142,
-          "vwap_20d": 165691,
-          "vwap_60d": 178714,
-          "vwap_20d_gap_pct": -3.43,
+          "ma5": 159940,
+          "ma20": 165015,
+          "ma60": 178133,
+          "ma120": 177141,
+          "vwap_20d": 165690,
+          "vwap_60d": 178713,
+          "vwap_20d_gap_pct": -3.55,
           "low_20d": 157800,
           "high_20d": 174500,
           "low_60d": 157800,
           "high_60d": 201000,
           "high_52w": 201000,
           "low_52w": 139500,
-          "pos_52w_pct": 33.3
+          "pos_52w_pct": 33.0
         },
         "volatility_volume": {
           "atr14": 3136,
@@ -4556,16 +4552,16 @@
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 142.26,
+            "foreign_eok": 142.19,
             "institution_eok": -228.31,
-            "retail_eok": 83.65,
+            "retail_eok": 83.72,
             "smart_money_vs_mcap_pct": -0.052,
             "smart_money_vs_20d_adv_days": -0.19
           },
           "20d": {
-            "foreign_eok": 425.03,
+            "foreign_eok": 424.96,
             "institution_eok": -871.2,
-            "retail_eok": 410.49,
+            "retail_eok": 410.56,
             "smart_money_vs_mcap_pct": -0.269,
             "smart_money_vs_20d_adv_days": -0.99
           }
@@ -4573,7 +4569,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:43+09:00",
+          "recalculated_at": "2026-12-30T14:40:24+09:00",
           "is_financial_sector": false,
           "induty_code": "12000",
           "ni_basis": "parent",
@@ -4775,11 +4771,11 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
         "close": 118700,
-        "intraday_price": null,
-        "intraday_at": null,
+        "intraday_price": 119600,
+        "intraday_at": "2026-12-30T14:40:56+09:00",
         "market_cap_display": "4조 6,842억원",
         "avg_trading_val_20d": 90.64,
         "avg_trading_val_unit": "억원",
@@ -4811,16 +4807,16 @@
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -93.96,
+            "foreign_eok": -93.92,
             "institution_eok": 119.08,
-            "retail_eok": -25.11,
+            "retail_eok": -25.16,
             "smart_money_vs_mcap_pct": 0.054,
             "smart_money_vs_20d_adv_days": 0.28
           },
           "20d": {
-            "foreign_eok": -198.82,
+            "foreign_eok": -198.77,
             "institution_eok": 287.45,
-            "retail_eok": -82.44,
+            "retail_eok": -82.49,
             "smart_money_vs_mcap_pct": 0.189,
             "smart_money_vs_20d_adv_days": 0.98
           }
@@ -4828,7 +4824,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:40+09:00",
+          "recalculated_at": "2026-12-30T14:40:58+09:00",
           "is_financial_sector": false,
           "induty_code": "108",
           "ni_basis": "parent",
@@ -5041,13 +5037,13 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
         "close": 310500,
-        "intraday_price": null,
-        "intraday_at": null,
+        "intraday_price": 297500,
+        "intraday_at": "2026-12-30T14:40:11+09:00",
         "market_cap_display": "50조 2,720억원",
-        "avg_trading_val_20d": 851.27,
+        "avg_trading_val_20d": 851.79,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
           "5d": -1.9,
@@ -5058,9 +5054,9 @@
           "ma20": 302250,
           "ma60": 293225,
           "ma120": 326362,
-          "vwap_20d": 302204,
-          "vwap_60d": 293443,
-          "vwap_20d_gap_pct": 2.75,
+          "vwap_20d": 302209,
+          "vwap_60d": 293446,
+          "vwap_20d_gap_pct": 2.74,
           "low_20d": 271000,
           "high_20d": 329000,
           "low_60d": 236500,
@@ -5072,29 +5068,29 @@
         "volatility_volume": {
           "atr14": 13643,
           "atr14_pct": 4.39,
-          "rvol_20d": 1.02,
+          "rvol_20d": 1.03,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -972.41,
+            "foreign_eok": -977.17,
             "institution_eok": 1002.23,
-            "retail_eok": -34.71,
-            "smart_money_vs_mcap_pct": 0.006,
-            "smart_money_vs_20d_adv_days": 0.04
+            "retail_eok": -29.95,
+            "smart_money_vs_mcap_pct": 0.005,
+            "smart_money_vs_20d_adv_days": 0.03
           },
           "20d": {
-            "foreign_eok": -2405.18,
+            "foreign_eok": -2409.94,
             "institution_eok": 2632.87,
-            "retail_eok": -243.73,
-            "smart_money_vs_mcap_pct": 0.045,
-            "smart_money_vs_20d_adv_days": 0.27
+            "retail_eok": -238.98,
+            "smart_money_vs_mcap_pct": 0.044,
+            "smart_money_vs_20d_adv_days": 0.26
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:26+09:00",
+          "recalculated_at": "2026-12-30T14:40:15+09:00",
           "is_financial_sector": false,
           "induty_code": "467",
           "ni_basis": "parent",
@@ -5234,10 +5230,10 @@
       "live_trade": {
         "code": "WAITING",
         "state_kr": "대기",
-        "label": "⏳ 대기 (+6.4%)",
+        "label": "⏳ 대기 (+6.8%)",
         "live_action": "WATCH",
-        "live_rr": 5.16,
-        "gap_from_entry_pct": 6.4,
+        "live_rr": 4.95,
+        "gap_from_entry_pct": 6.8,
         "entry_touched": false,
         "entry_touched_date": null,
         "counts_as_profit": false,
@@ -5330,65 +5326,69 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 24900,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 25000,
+        "intraday_price": 25650,
+        "intraday_at": "2026-12-30T14:40:47+09:00",
         "market_cap_display": "1조 7,051억원",
-        "avg_trading_val_20d": 265.9,
+        "avg_trading_val_20d": 266.38,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": -5.68,
-          "20d": -0.99
+          "5d": -5.3,
+          "20d": -0.6
         },
         "price_anchors": {
-          "ma5": 24800,
-          "ma20": 25085,
-          "ma60": 26908,
-          "ma120": 27570,
-          "vwap_20d": 25316,
-          "vwap_60d": 27892,
-          "vwap_20d_gap_pct": -1.64,
+          "ma5": 24820,
+          "ma20": 25090,
+          "ma60": 26909,
+          "ma120": 27571,
+          "vwap_20d": 25315,
+          "vwap_60d": 27891,
+          "vwap_20d_gap_pct": -1.24,
           "low_20d": 22400,
           "high_20d": 28350,
           "low_60d": 19540,
           "high_60d": 39850,
           "high_52w": 45000,
           "low_52w": 19540,
-          "pos_52w_pct": 21.1
+          "pos_52w_pct": 21.4
         },
         "volatility_volume": {
-          "atr14": 1400,
-          "atr14_pct": 5.62,
-          "rvol_20d": 0.44,
+          "atr14": 1404,
+          "atr14_pct": 5.61,
+          "rvol_20d": 0.48,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 57.61,
-            "institution_eok": -75.96,
-            "retail_eok": 15.57,
+            "foreign_eok": 57.38,
+            "institution_eok": -75.86,
+            "retail_eok": 15.7,
             "smart_money_vs_mcap_pct": -0.108,
             "smart_money_vs_20d_adv_days": -0.07
           },
           "20d": {
-            "foreign_eok": 76.94,
-            "institution_eok": -57.81,
-            "retail_eok": -28.86,
-            "smart_money_vs_mcap_pct": 0.112,
+            "foreign_eok": 76.71,
+            "institution_eok": -57.71,
+            "retail_eok": -28.72,
+            "smart_money_vs_mcap_pct": 0.111,
             "smart_money_vs_20d_adv_days": 0.07
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:24+09:00",
+          "recalculated_at": "2026-12-30T14:40:50+09:00",
           "is_financial_sector": false,
           "induty_code": "29271",
           "ni_basis": "parent",
           "fs_basis": "CFS / 2025연간 + 2026 3Q누적",
           "recent_6m_filings": [
+            {
+              "date": "20261229",
+              "report_nm": "자기주식처분결과보고서"
+            },
             {
               "date": "20261103",
               "report_nm": "연결재무제표기준영업(잠정)실적(공정공시)              "
@@ -5576,13 +5576,13 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
         "close": 1115000,
-        "intraday_price": null,
-        "intraday_at": null,
+        "intraday_price": 1114000,
+        "intraday_at": "2026-12-30T14:39:47+09:00",
         "market_cap_display": "8조 4,219억원",
-        "avg_trading_val_20d": 482.79,
+        "avg_trading_val_20d": 483.07,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
           "5d": -0.8,
@@ -5593,8 +5593,8 @@
           "ma20": 1194000,
           "ma60": 1205383,
           "ma120": 1232358,
-          "vwap_20d": 1194184,
-          "vwap_60d": 1208926,
+          "vwap_20d": 1194135,
+          "vwap_60d": 1208908,
           "vwap_20d_gap_pct": -6.63,
           "low_20d": 1069000,
           "high_20d": 1343000,
@@ -5607,29 +5607,29 @@
         "volatility_volume": {
           "atr14": 41393,
           "atr14_pct": 3.71,
-          "rvol_20d": 0.78,
+          "rvol_20d": 0.79,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -134.77,
+            "foreign_eok": -133.29,
             "institution_eok": 7.44,
-            "retail_eok": 125.92,
-            "smart_money_vs_mcap_pct": -0.151,
+            "retail_eok": 124.5,
+            "smart_money_vs_mcap_pct": -0.149,
             "smart_money_vs_20d_adv_days": -0.26
           },
           "20d": {
-            "foreign_eok": 537.07,
+            "foreign_eok": 538.54,
             "institution_eok": -1496.6,
-            "retail_eok": 918.99,
-            "smart_money_vs_mcap_pct": -1.139,
-            "smart_money_vs_20d_adv_days": -1.99
+            "retail_eok": 917.57,
+            "smart_money_vs_mcap_pct": -1.138,
+            "smart_money_vs_20d_adv_days": -1.98
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:46+09:00",
+          "recalculated_at": "2026-12-30T14:39:49+09:00",
           "is_financial_sector": false,
           "induty_code": "108",
           "ni_basis": "parent",
@@ -5822,13 +5822,13 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
         "close": 224000,
-        "intraday_price": null,
-        "intraday_at": null,
+        "intraday_price": 233000,
+        "intraday_at": "2026-12-30T14:40:40+09:00",
         "market_cap_display": "52조 1,130억원",
-        "avg_trading_val_20d": 1045.44,
+        "avg_trading_val_20d": 1046.34,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
           "5d": 7.95,
@@ -5839,9 +5839,9 @@
           "ma20": 217400,
           "ma60": 205195,
           "ma120": 194759,
-          "vwap_20d": 217357,
-          "vwap_60d": 205985,
-          "vwap_20d_gap_pct": 3.06,
+          "vwap_20d": 217362,
+          "vwap_60d": 205989,
+          "vwap_20d_gap_pct": 3.05,
           "low_20d": 205000,
           "high_20d": 227500,
           "low_60d": 173700,
@@ -5853,29 +5853,29 @@
         "volatility_volume": {
           "atr14": 7821,
           "atr14_pct": 3.49,
-          "rvol_20d": 0.92,
+          "rvol_20d": 0.93,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 929.53,
+            "foreign_eok": 929.24,
             "institution_eok": 572.93,
-            "retail_eok": -1496.91,
+            "retail_eok": -1496.62,
             "smart_money_vs_mcap_pct": 0.288,
             "smart_money_vs_20d_adv_days": 1.44
           },
           "20d": {
-            "foreign_eok": 3185.97,
+            "foreign_eok": 3185.68,
             "institution_eok": -869.31,
-            "retail_eok": -2290.75,
-            "smart_money_vs_mcap_pct": 0.445,
-            "smart_money_vs_20d_adv_days": 2.22
+            "retail_eok": -2290.46,
+            "smart_money_vs_mcap_pct": 0.444,
+            "smart_money_vs_20d_adv_days": 2.21
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:13+09:00",
+          "recalculated_at": "2026-12-30T14:40:44+09:00",
           "is_financial_sector": false,
           "induty_code": "21100",
           "ni_basis": "parent",
@@ -5989,8 +5989,8 @@
         "state_kr": "체결 후 추적",
         "label": "🔵 체결 후 추적",
         "live_action": "WATCH",
-        "live_rr": 2.67,
-        "gap_from_entry_pct": 1.8,
+        "live_rr": 2.55,
+        "gap_from_entry_pct": 2.0,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
         "counts_as_profit": false,
@@ -6084,60 +6084,60 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 35800,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 35850,
+        "intraday_price": 36500,
+        "intraday_at": "2026-12-30T14:39:57+09:00",
         "market_cap_display": "1조 4,070억원",
-        "avg_trading_val_20d": 50.16,
+        "avg_trading_val_20d": 50.19,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 0.56,
-          "20d": -8.21
+          "5d": 0.7,
+          "20d": -8.08
         },
         "price_anchors": {
-          "ma5": 35850,
-          "ma20": 36002,
-          "ma60": 36601,
+          "ma5": 35860,
+          "ma20": 36005,
+          "ma60": 36602,
           "ma120": 40205,
           "vwap_20d": 36086,
-          "vwap_60d": 36730,
-          "vwap_20d_gap_pct": -0.79,
+          "vwap_60d": 36729,
+          "vwap_20d_gap_pct": -0.65,
           "low_20d": 34550,
           "high_20d": 39400,
           "low_60d": 33800,
           "high_60d": 39800,
           "high_52w": 70300,
           "low_52w": 33800,
-          "pos_52w_pct": 5.5
+          "pos_52w_pct": 5.6
         },
         "volatility_volume": {
           "atr14": 857,
           "atr14_pct": 2.39,
-          "rvol_20d": 0.67,
+          "rvol_20d": 0.68,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -8.85,
+            "foreign_eok": -8.72,
             "institution_eok": -15.7,
-            "retail_eok": 25.92,
-            "smart_money_vs_mcap_pct": -0.175,
+            "retail_eok": 25.78,
+            "smart_money_vs_mcap_pct": -0.174,
             "smart_money_vs_20d_adv_days": -0.49
           },
           "20d": {
-            "foreign_eok": -67.3,
+            "foreign_eok": -67.16,
             "institution_eok": -134.34,
-            "retail_eok": 202.4,
-            "smart_money_vs_mcap_pct": -1.433,
-            "smart_money_vs_20d_adv_days": -4.02
+            "retail_eok": 202.26,
+            "smart_money_vs_mcap_pct": -1.432,
+            "smart_money_vs_20d_adv_days": -4.01
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:05+09:00",
+          "recalculated_at": "2026-12-30T14:40:00+09:00",
           "is_financial_sector": false,
           "induty_code": "47859",
           "ni_basis": "parent",
@@ -6253,10 +6253,10 @@
       "live_trade": {
         "code": "WAITING",
         "state_kr": "대기",
-        "label": "⏳ 대기 (+7.3%)",
+        "label": "⏳ 대기 (+7.1%)",
         "live_action": "WATCH",
-        "live_rr": 0.97,
-        "gap_from_entry_pct": 7.3,
+        "live_rr": 0.99,
+        "gap_from_entry_pct": 7.1,
         "entry_touched": false,
         "entry_touched_date": null,
         "counts_as_profit": false,
@@ -6350,60 +6350,60 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 287500,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 287000,
+        "intraday_price": 293000,
+        "intraday_at": "2026-12-30T14:39:49+09:00",
         "market_cap_display": "2조 7,108억원",
-        "avg_trading_val_20d": 195.4,
+        "avg_trading_val_20d": 195.45,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 9.94,
-          "20d": 7.08
+          "5d": 9.75,
+          "20d": 6.89
         },
         "price_anchors": {
-          "ma5": 284300,
-          "ma20": 265000,
-          "ma60": 268292,
-          "ma120": 355908,
-          "vwap_20d": 263706,
-          "vwap_60d": 268485,
-          "vwap_20d_gap_pct": 9.02,
+          "ma5": 284200,
+          "ma20": 264975,
+          "ma60": 268283,
+          "ma120": 355904,
+          "vwap_20d": 263712,
+          "vwap_60d": 268486,
+          "vwap_20d_gap_pct": 8.83,
           "low_20d": 235000,
           "high_20d": 296500,
           "low_60d": 230000,
           "high_60d": 333000,
           "high_52w": 792000,
           "low_52w": 226500,
-          "pos_52w_pct": 10.8
+          "pos_52w_pct": 10.7
         },
         "volatility_volume": {
           "atr14": 15714,
-          "atr14_pct": 5.47,
-          "rvol_20d": 0.47,
+          "atr14_pct": 5.48,
+          "rvol_20d": 0.48,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -122.96,
+            "foreign_eok": -122.34,
             "institution_eok": 173.43,
-            "retail_eok": -57.9,
-            "smart_money_vs_mcap_pct": 0.186,
+            "retail_eok": -58.52,
+            "smart_money_vs_mcap_pct": 0.188,
             "smart_money_vs_20d_adv_days": 0.26
           },
           "20d": {
-            "foreign_eok": -44.38,
+            "foreign_eok": -43.76,
             "institution_eok": -97.27,
-            "retail_eok": 128.89,
-            "smart_money_vs_mcap_pct": -0.523,
+            "retail_eok": 128.27,
+            "smart_money_vs_mcap_pct": -0.52,
             "smart_money_vs_20d_adv_days": -0.72
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:52+09:00",
+          "recalculated_at": "2026-12-30T14:39:52+09:00",
           "is_financial_sector": false,
           "induty_code": "47111",
           "ni_basis": "parent",
@@ -6517,8 +6517,8 @@
         "state_kr": "체결 후 추적",
         "label": "🔵 체결 후 추적",
         "live_action": "WATCH",
-        "live_rr": 6.93,
-        "gap_from_entry_pct": 2.0,
+        "live_rr": 7.12,
+        "gap_from_entry_pct": 1.9,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
         "counts_as_profit": false,
@@ -6612,60 +6612,60 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 9140,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 9130,
+        "intraday_price": 9230,
+        "intraday_at": "2026-12-30T14:40:24+09:00",
         "market_cap_display": "8,503억원",
-        "avg_trading_val_20d": 83.86,
+        "avg_trading_val_20d": 83.93,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 0.0,
-          "20d": -19.89
+          "5d": -0.11,
+          "20d": -19.98
         },
         "price_anchors": {
-          "ma5": 9030,
+          "ma5": 9028,
           "ma20": 9392,
           "ma60": 9901,
           "ma120": 10026,
-          "vwap_20d": 9678,
+          "vwap_20d": 9677,
           "vwap_60d": 10253,
-          "vwap_20d_gap_pct": -5.56,
+          "vwap_20d_gap_pct": -5.65,
           "low_20d": 8790,
           "high_20d": 11610,
           "low_60d": 8790,
           "high_60d": 12050,
           "high_52w": 21850,
           "low_52w": 8790,
-          "pos_52w_pct": 2.7
+          "pos_52w_pct": 2.6
         },
         "volatility_volume": {
           "atr14": 250,
           "atr14_pct": 2.74,
-          "rvol_20d": 0.44,
+          "rvol_20d": 0.46,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 15.21,
+            "foreign_eok": 15.62,
             "institution_eok": -9.86,
-            "retail_eok": -5.37,
-            "smart_money_vs_mcap_pct": 0.063,
-            "smart_money_vs_20d_adv_days": 0.06
+            "retail_eok": -5.79,
+            "smart_money_vs_mcap_pct": 0.068,
+            "smart_money_vs_20d_adv_days": 0.07
           },
           "20d": {
-            "foreign_eok": 26.83,
+            "foreign_eok": 27.24,
             "institution_eok": -272.04,
-            "retail_eok": 244.48,
-            "smart_money_vs_mcap_pct": -2.884,
+            "retail_eok": 244.06,
+            "smart_money_vs_mcap_pct": -2.879,
             "smart_money_vs_20d_adv_days": -2.92
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:48+09:00",
+          "recalculated_at": "2026-12-30T14:40:28+09:00",
           "is_financial_sector": false,
           "induty_code": "91249",
           "ni_basis": "parent",
@@ -6702,10 +6702,6 @@
             {
               "date": "20260724",
               "report_nm": "최대주주등소유주식변동신고서              "
-            },
-            {
-              "date": "20260702",
-              "report_nm": "연결재무제표기준영업(잠정)실적(공정공시)              "
             }
           ],
           "ttm_financials_eok": {
@@ -6779,16 +6775,16 @@
     },
     {
       "live_trade": {
-        "code": "TRACKING_FILLED",
-        "state_kr": "체결 후 추적",
-        "label": "🔵 체결 후 추적",
+        "code": "IN_ENTRY_ZONE",
+        "state_kr": "진입 구간 도달",
+        "label": "✅ 진입 구간 도달",
         "live_action": "WATCH",
-        "live_rr": 7.63,
-        "gap_from_entry_pct": 0.1,
+        "live_rr": 7.96,
+        "gap_from_entry_pct": 0.0,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
         "counts_as_profit": false,
-        "note": "2026-12-28 진입 구간 체결 후 손절·목표 사이에서 유효 추적 중입니다."
+        "note": "현재 확정 종가가 제안 진입 구간 내에 위치합니다."
       },
       "rep_blog_name": "공대인",
       "rep_date": "2026-12-02",
@@ -6878,60 +6874,60 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 6700,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 6690,
+        "intraday_price": 6710,
+        "intraday_at": "2026-12-30T14:40:50+09:00",
         "market_cap_display": "4,132억원",
-        "avg_trading_val_20d": 11.05,
+        "avg_trading_val_20d": 11.06,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": -1.18,
-          "20d": -11.61
+          "5d": -1.33,
+          "20d": -11.74
         },
         "price_anchors": {
-          "ma5": 6732,
-          "ma20": 6831,
+          "ma5": 6730,
+          "ma20": 6830,
           "ma60": 7650,
-          "ma120": 8526,
+          "ma120": 8525,
           "vwap_20d": 6843,
           "vwap_60d": 7522,
-          "vwap_20d_gap_pct": -2.09,
+          "vwap_20d_gap_pct": -2.24,
           "low_20d": 6560,
           "high_20d": 7850,
           "low_60d": 6560,
           "high_60d": 8760,
-          "high_52w": 15250,
+          "high_52w": 15180,
           "low_52w": 6560,
-          "pos_52w_pct": 1.6
+          "pos_52w_pct": 1.5
         },
         "volatility_volume": {
-          "atr14": 183,
-          "atr14_pct": 2.73,
-          "rvol_20d": 0.57,
+          "atr14": 184,
+          "atr14_pct": 2.74,
+          "rvol_20d": 0.6,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -5.07,
+            "foreign_eok": -4.95,
             "institution_eok": -7.83,
-            "retail_eok": 12.89,
-            "smart_money_vs_mcap_pct": -0.312,
-            "smart_money_vs_20d_adv_days": -1.17
+            "retail_eok": 12.77,
+            "smart_money_vs_mcap_pct": -0.309,
+            "smart_money_vs_20d_adv_days": -1.16
           },
           "20d": {
-            "foreign_eok": -11.04,
+            "foreign_eok": -10.93,
             "institution_eok": -34.31,
-            "retail_eok": 44.66,
-            "smart_money_vs_mcap_pct": -1.097,
-            "smart_money_vs_20d_adv_days": -4.1
+            "retail_eok": 44.54,
+            "smart_money_vs_mcap_pct": -1.095,
+            "smart_money_vs_20d_adv_days": -4.09
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:29+09:00",
+          "recalculated_at": "2026-12-30T14:40:53+09:00",
           "is_financial_sector": false,
           "induty_code": "91249",
           "ni_basis": "parent",
@@ -6963,10 +6959,6 @@
             },
             {
               "date": "20260804",
-              "report_nm": "영업(잠정)실적(공정공시)              "
-            },
-            {
-              "date": "20260702",
               "report_nm": "영업(잠정)실적(공정공시)              "
             }
           ],
@@ -7140,13 +7132,13 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
         "close": 28800,
-        "intraday_price": null,
-        "intraday_at": null,
+        "intraday_price": 29050,
+        "intraday_at": "2026-12-30T14:40:32+09:00",
         "market_cap_display": "4,231억원",
-        "avg_trading_val_20d": 13.06,
+        "avg_trading_val_20d": 13.07,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
           "5d": -0.86,
@@ -7158,7 +7150,7 @@
           "ma60": 30143,
           "ma120": 30848,
           "vwap_20d": 30580,
-          "vwap_60d": 32637,
+          "vwap_60d": 32636,
           "vwap_20d_gap_pct": -5.82,
           "low_20d": 28150,
           "high_20d": 33400,
@@ -7171,29 +7163,29 @@
         "volatility_volume": {
           "atr14": 914,
           "atr14_pct": 3.17,
-          "rvol_20d": 0.24,
+          "rvol_20d": 0.25,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -7.19,
+            "foreign_eok": -7.26,
             "institution_eok": -1.06,
-            "retail_eok": 8.23,
-            "smart_money_vs_mcap_pct": -0.195,
-            "smart_money_vs_20d_adv_days": -0.63
+            "retail_eok": 8.3,
+            "smart_money_vs_mcap_pct": -0.197,
+            "smart_money_vs_20d_adv_days": -0.64
           },
           "20d": {
-            "foreign_eok": -12.74,
+            "foreign_eok": -12.81,
             "institution_eok": -8.79,
-            "retail_eok": 23.54,
-            "smart_money_vs_mcap_pct": -0.509,
+            "retail_eok": 23.61,
+            "smart_money_vs_mcap_pct": -0.511,
             "smart_money_vs_20d_adv_days": -1.65
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:58+09:00",
+          "recalculated_at": "2026-12-30T14:40:34+09:00",
           "is_financial_sector": false,
           "induty_code": "75210",
           "ni_basis": "parent",
@@ -7283,8 +7275,8 @@
         "state_kr": "체결 후 추적",
         "label": "🔵 체결 후 추적",
         "live_action": "WATCH",
-        "live_rr": 1.65,
-        "gap_from_entry_pct": 2.4,
+        "live_rr": 1.58,
+        "gap_from_entry_pct": 2.6,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
         "counts_as_profit": false,
@@ -7378,52 +7370,52 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 175900,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 176200,
+        "intraday_price": 191100,
+        "intraday_at": "2026-12-30T14:41:02+09:00",
         "market_cap_display": "7조 5,911억원",
-        "avg_trading_val_20d": 324.35,
+        "avg_trading_val_20d": 324.58,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 2.93,
-          "20d": -7.62
+          "5d": 3.1,
+          "20d": -7.46
         },
         "price_anchors": {
-          "ma5": 175780,
-          "ma20": 177485,
-          "ma60": 169692,
-          "ma120": 176450,
-          "vwap_20d": 178881,
-          "vwap_60d": 169668,
-          "vwap_20d_gap_pct": -1.67,
+          "ma5": 175840,
+          "ma20": 177500,
+          "ma60": 169697,
+          "ma120": 176452,
+          "vwap_20d": 178879,
+          "vwap_60d": 169669,
+          "vwap_20d_gap_pct": -1.5,
           "low_20d": 166100,
           "high_20d": 196000,
           "low_60d": 136500,
           "high_60d": 196000,
           "high_52w": 405500,
           "low_52w": 136500,
-          "pos_52w_pct": 14.6
+          "pos_52w_pct": 14.8
         },
         "volatility_volume": {
           "atr14": 7979,
-          "atr14_pct": 4.54,
-          "rvol_20d": 0.6,
+          "atr14_pct": 4.53,
+          "rvol_20d": 0.62,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 101.08,
+            "foreign_eok": 100.83,
             "institution_eok": 89.29,
-            "retail_eok": -173.74,
-            "smart_money_vs_mcap_pct": 0.251,
+            "retail_eok": -173.49,
+            "smart_money_vs_mcap_pct": 0.25,
             "smart_money_vs_20d_adv_days": 0.59
           },
           "20d": {
-            "foreign_eok": -157.12,
+            "foreign_eok": -157.37,
             "institution_eok": 275.05,
-            "retail_eok": -106.55,
+            "retail_eok": -106.29,
             "smart_money_vs_mcap_pct": 0.155,
             "smart_money_vs_20d_adv_days": 0.36
           }
@@ -7431,7 +7423,7 @@
         "fundamentals_and_filings": {
           "status": "CHECK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:52+09:00",
+          "recalculated_at": "2026-12-30T14:41:05+09:00",
           "is_financial_sector": false,
           "induty_code": "592",
           "ni_basis": "parent",
@@ -7545,10 +7537,10 @@
       "live_trade": {
         "code": "WAITING",
         "state_kr": "대기",
-        "label": "⏳ 대기 (+24.5%)",
+        "label": "⏳ 대기 (+24.7%)",
         "live_action": "PASS",
-        "live_rr": 0.67,
-        "gap_from_entry_pct": 24.5,
+        "live_rr": 0.65,
+        "gap_from_entry_pct": 24.7,
         "entry_touched": false,
         "entry_touched_date": null,
         "counts_as_profit": false,
@@ -7647,60 +7639,60 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 107800,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 108000,
+        "intraday_price": 110400,
+        "intraday_at": "2026-12-30T14:41:10+09:00",
         "market_cap_display": "1조 1,994억원",
-        "avg_trading_val_20d": 306.17,
+        "avg_trading_val_20d": 306.73,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 8.67,
-          "20d": 56.01
+          "5d": 8.87,
+          "20d": 56.3
         },
         "price_anchors": {
-          "ma5": 99540,
-          "ma20": 78865,
-          "ma60": 60624,
-          "ma120": 45486,
-          "vwap_20d": 84529,
-          "vwap_60d": 67005,
-          "vwap_20d_gap_pct": 27.53,
+          "ma5": 99580,
+          "ma20": 78875,
+          "ma60": 60628,
+          "ma120": 45488,
+          "vwap_20d": 84562,
+          "vwap_60d": 67031,
+          "vwap_20d_gap_pct": 27.72,
           "low_20d": 54600,
           "high_20d": 119100,
           "low_60d": 33700,
           "high_60d": 119100,
           "high_52w": 120100,
           "low_52w": 15500,
-          "pos_52w_pct": 88.2
+          "pos_52w_pct": 88.4
         },
         "volatility_volume": {
           "atr14": 10250,
-          "atr14_pct": 9.51,
-          "rvol_20d": 1.3,
+          "atr14_pct": 9.49,
+          "rvol_20d": 1.32,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -23.91,
+            "foreign_eok": -21.12,
             "institution_eok": 152.24,
-            "retail_eok": -60.6,
-            "smart_money_vs_mcap_pct": 1.07,
-            "smart_money_vs_20d_adv_days": 0.42
+            "retail_eok": -63.38,
+            "smart_money_vs_mcap_pct": 1.093,
+            "smart_money_vs_20d_adv_days": 0.43
           },
           "20d": {
-            "foreign_eok": -112.68,
+            "foreign_eok": -109.9,
             "institution_eok": 489.41,
-            "retail_eok": -295.63,
-            "smart_money_vs_mcap_pct": 3.141,
-            "smart_money_vs_20d_adv_days": 1.23
+            "retail_eok": -298.41,
+            "smart_money_vs_mcap_pct": 3.164,
+            "smart_money_vs_20d_adv_days": 1.24
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:23:07+09:00",
+          "recalculated_at": "2026-12-30T14:41:14+09:00",
           "is_financial_sector": false,
           "induty_code": "701",
           "ni_basis": "total",
@@ -7802,8 +7794,8 @@
         "state_kr": "체결 후 추적",
         "label": "🔵 체결 후 추적",
         "live_action": "PASS",
-        "live_rr": 0.67,
-        "gap_from_entry_pct": 2.9,
+        "live_rr": 0.64,
+        "gap_from_entry_pct": 3.3,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
         "counts_as_profit": false,
@@ -7906,60 +7898,60 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 70700,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 71000,
+        "intraday_price": 79200,
+        "intraday_at": "2026-12-30T14:41:08+09:00",
         "market_cap_display": "1조 2,261억원",
-        "avg_trading_val_20d": 113.83,
+        "avg_trading_val_20d": 114.04,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 26.7,
-          "20d": 41.4
+          "5d": 27.24,
+          "20d": 42.0
         },
         "price_anchors": {
-          "ma5": 61240,
-          "ma20": 48858,
-          "ma60": 51444,
-          "ma120": 48283,
-          "vwap_20d": 50755,
-          "vwap_60d": 51723,
-          "vwap_20d_gap_pct": 39.3,
+          "ma5": 61300,
+          "ma20": 48872,
+          "ma60": 51449,
+          "ma120": 48286,
+          "vwap_20d": 50782,
+          "vwap_60d": 51731,
+          "vwap_20d_gap_pct": 39.81,
           "low_20d": 35350,
           "high_20d": 71700,
           "low_60d": 35350,
           "high_60d": 78500,
           "high_52w": 149200,
           "low_52w": 31650,
-          "pos_52w_pct": 33.2
+          "pos_52w_pct": 33.5
         },
         "volatility_volume": {
           "atr14": 6693,
-          "atr14_pct": 9.47,
-          "rvol_20d": 1.19,
+          "atr14_pct": 9.43,
+          "rvol_20d": 1.21,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -103.2,
-            "institution_eok": 137.94,
-            "retail_eok": -39.91,
-            "smart_money_vs_mcap_pct": 0.283,
+            "foreign_eok": -102.44,
+            "institution_eok": 137.99,
+            "retail_eok": -40.91,
+            "smart_money_vs_mcap_pct": 0.29,
             "smart_money_vs_20d_adv_days": 0.31
           },
           "20d": {
-            "foreign_eok": -94.43,
-            "institution_eok": 159.45,
-            "retail_eok": -75.92,
-            "smart_money_vs_mcap_pct": 0.53,
-            "smart_money_vs_20d_adv_days": 0.57
+            "foreign_eok": -93.67,
+            "institution_eok": 159.5,
+            "retail_eok": -76.92,
+            "smart_money_vs_mcap_pct": 0.537,
+            "smart_money_vs_20d_adv_days": 0.58
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:23:02+09:00",
+          "recalculated_at": "2026-12-30T14:41:10+09:00",
           "is_financial_sector": false,
           "induty_code": "271",
           "ni_basis": "parent",
@@ -8055,10 +8047,10 @@
       "live_trade": {
         "code": "WAITING",
         "state_kr": "대기",
-        "label": "⏳ 대기 (+14.7%)",
+        "label": "⏳ 대기 (+15.4%)",
         "live_action": "PASS",
-        "live_rr": 0.66,
-        "gap_from_entry_pct": 14.7,
+        "live_rr": 0.63,
+        "gap_from_entry_pct": 15.4,
         "entry_touched": false,
         "entry_touched_date": null,
         "counts_as_profit": false,
@@ -8157,60 +8149,60 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 44000,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 44250,
+        "intraday_price": 46500,
+        "intraday_at": "2026-12-30T14:41:14+09:00",
         "market_cap_display": "5,909억원",
-        "avg_trading_val_20d": 47.9,
+        "avg_trading_val_20d": 47.98,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 5.77,
-          "20d": 77.42
+          "5d": 6.37,
+          "20d": 78.43
         },
         "price_anchors": {
-          "ma5": 42820,
-          "ma20": 32132,
-          "ma60": 29382,
-          "ma120": 30803,
-          "vwap_20d": 37575,
-          "vwap_60d": 33116,
-          "vwap_20d_gap_pct": 17.1,
+          "ma5": 42870,
+          "ma20": 32145,
+          "ma60": 29386,
+          "ma120": 30805,
+          "vwap_20d": 37584,
+          "vwap_60d": 33124,
+          "vwap_20d_gap_pct": 17.74,
           "low_20d": 23700,
           "high_20d": 47300,
           "low_60d": 18790,
           "high_60d": 47300,
           "high_52w": 67800,
           "low_52w": 18790,
-          "pos_52w_pct": 51.4
+          "pos_52w_pct": 51.9
         },
         "volatility_volume": {
           "atr14": 3814,
-          "atr14_pct": 8.67,
-          "rvol_20d": 1.11,
+          "atr14_pct": 8.62,
+          "rvol_20d": 1.13,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -47.61,
+            "foreign_eok": -47.75,
             "institution_eok": 58.2,
-            "retail_eok": -11.89,
-            "smart_money_vs_mcap_pct": 0.179,
+            "retail_eok": -11.97,
+            "smart_money_vs_mcap_pct": 0.177,
             "smart_money_vs_20d_adv_days": 0.22
           },
           "20d": {
-            "foreign_eok": -68.81,
+            "foreign_eok": -68.95,
             "institution_eok": 117.23,
-            "retail_eok": -54.36,
-            "smart_money_vs_mcap_pct": 0.82,
+            "retail_eok": -54.44,
+            "smart_money_vs_mcap_pct": 0.817,
             "smart_money_vs_20d_adv_days": 1.01
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:23:12+09:00",
+          "recalculated_at": "2026-12-30T14:41:17+09:00",
           "is_financial_sector": false,
           "induty_code": "27309",
           "ni_basis": "parent",
@@ -8291,8 +8283,8 @@
         "state_kr": "체결 후 추적",
         "label": "🔵 체결 후 추적",
         "live_action": "PASS",
-        "live_rr": 0.66,
-        "gap_from_entry_pct": 2.8,
+        "live_rr": 0.61,
+        "gap_from_entry_pct": 3.6,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
         "counts_as_profit": false,
@@ -8386,60 +8378,60 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 29650,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 29900,
+        "intraday_price": 30250,
+        "intraday_at": "2026-12-30T14:41:17+09:00",
         "market_cap_display": "4,555억원",
-        "avg_trading_val_20d": 72.12,
+        "avg_trading_val_20d": 72.32,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 12.95,
-          "20d": 122.1
+          "5d": 13.9,
+          "20d": 123.97
         },
         "price_anchors": {
-          "ma5": 27310,
-          "ma20": 19184,
-          "ma60": 13233,
-          "ma120": 11701,
-          "vwap_20d": 22441,
-          "vwap_60d": 17000,
-          "vwap_20d_gap_pct": 32.12,
+          "ma5": 27360,
+          "ma20": 19196,
+          "ma60": 13237,
+          "ma120": 11703,
+          "vwap_20d": 22456,
+          "vwap_60d": 17014,
+          "vwap_20d_gap_pct": 33.15,
           "low_20d": 11850,
           "high_20d": 31700,
           "low_60d": 6900,
           "high_60d": 31700,
           "high_52w": 44017,
           "low_52w": 6900,
-          "pos_52w_pct": 61.3
+          "pos_52w_pct": 62.0
         },
         "volatility_volume": {
           "atr14": 2631,
-          "atr14_pct": 8.87,
-          "rvol_20d": 1.93,
+          "atr14_pct": 8.8,
+          "rvol_20d": 2.39,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -27.63,
+            "foreign_eok": -26.74,
             "institution_eok": 75.99,
-            "retail_eok": -98.67,
-            "smart_money_vs_mcap_pct": 1.062,
-            "smart_money_vs_20d_adv_days": 0.67
+            "retail_eok": -60.8,
+            "smart_money_vs_mcap_pct": 1.081,
+            "smart_money_vs_20d_adv_days": 0.68
           },
           "20d": {
-            "foreign_eok": -44.45,
+            "foreign_eok": -43.56,
             "institution_eok": 116.56,
-            "retail_eok": -121.98,
-            "smart_money_vs_mcap_pct": 1.583,
-            "smart_money_vs_20d_adv_days": 1.0
+            "retail_eok": -84.11,
+            "smart_money_vs_mcap_pct": 1.603,
+            "smart_money_vs_20d_adv_days": 1.01
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:23:17+09:00",
+          "recalculated_at": "2026-12-30T14:41:20+09:00",
           "is_financial_sector": false,
           "induty_code": "273",
           "ni_basis": "parent",
@@ -8552,7 +8544,7 @@
         "공대인"
       ],
       "stance_counts": {
-        "매수": 1
+        "중립": 1
       },
       "is_multi_blogger": false,
       "is_multi_mention": false,
@@ -8564,7 +8556,7 @@
           "published_date": "2026-12-25",
           "title": "AI 바이오, 다음 주도주가 될 수 있을까 (feat. 실험실 병목)",
           "url": "https://blog.naver.com/engineerinvestor/224530443499",
-          "stance": "매수",
+          "stance": "중립",
           "action": "PASS",
           "confidence": 2,
           "one_line_verdict": "5일 만에 94.5% 오른 자리를 재무·공시 확인 없이 '써모피셔 계약 추진' 한 줄로 따라붙을 이유는 없으니, 지금은 패스하고 VWAP 부근까지 식은 뒤 다시 본다.",
@@ -8576,9 +8568,9 @@
           ],
           "stock_thesis": "3차원 암세포(오가노이드)에 약물을 투여하여 약효와 독성을 확인하는 실험에 사용되는 장비 및 소모품을 제공하며, 써모피셔와의 계약을 추진 중이다.",
           "claimed_metrics": [],
-          "post_type": "종목 분석",
-          "stock_role": "주제 종목",
-          "evidence_quote": "AI가 똑똑해지려고 루프를 돌릴수록 실험실 주문이 끝없이 누적되는 구조다.",
+          "post_type": "뉴스 해설",
+          "stock_role": "부수 언급",
+          "evidence_quote": "3차원 암세포 약효 시험 단계에는 엠비디가 있다.",
           "integrity_status": "INTACT",
           "days_since": 5
         }
@@ -8594,8 +8586,8 @@
         "trading_days": 25,
         "insufficient_history_60d": true,
         "close": 9500,
-        "intraday_price": null,
-        "intraday_at": null,
+        "intraday_price": 10230,
+        "intraday_at": "2026-12-30T14:41:20+09:00",
         "market_cap_display": "1,362억원",
         "avg_trading_val_20d": 78.94,
         "avg_trading_val_unit": "억원",
@@ -8644,7 +8636,7 @@
         "fundamentals_and_filings": {
           "status": "PARTIAL",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:23:21+09:00",
+          "recalculated_at": "2026-12-30T14:41:21+09:00",
           "is_financial_sector": false,
           "induty_code": "271",
           "recent_6m_filings": [],
@@ -8707,7 +8699,7 @@
         "state_kr": "진입 구간 도달",
         "label": "✅ 진입 구간 도달",
         "live_action": "PASS",
-        "live_rr": 1.34,
+        "live_rr": 1.53,
         "gap_from_entry_pct": 0.0,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
@@ -8814,60 +8806,60 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 23100,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 22950,
+        "intraday_price": 23200,
+        "intraday_at": "2026-12-30T14:40:08+09:00",
         "market_cap_display": "2,320억원",
-        "avg_trading_val_20d": 8.21,
+        "avg_trading_val_20d": 8.22,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": -0.86,
-          "20d": 6.94
+          "5d": -1.5,
+          "20d": 6.25
         },
         "price_anchors": {
-          "ma5": 22900,
-          "ma20": 22982,
-          "ma60": 21331,
-          "ma120": 22168,
+          "ma5": 22870,
+          "ma20": 22975,
+          "ma60": 21328,
+          "ma120": 22167,
           "vwap_20d": 22935,
           "vwap_60d": 21529,
-          "vwap_20d_gap_pct": 0.72,
+          "vwap_20d_gap_pct": 0.07,
           "low_20d": 21400,
           "high_20d": 24750,
           "low_60d": 17180,
           "high_60d": 25850,
           "high_52w": 29300,
           "low_52w": 13200,
-          "pos_52w_pct": 61.5
+          "pos_52w_pct": 60.6
         },
         "volatility_volume": {
           "atr14": 1193,
-          "atr14_pct": 5.16,
-          "rvol_20d": 1.17,
+          "atr14_pct": 5.2,
+          "rvol_20d": 1.18,
           "obv_20d_trend": "상승(매집)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 8.1,
+            "foreign_eok": 8.05,
             "institution_eok": 4.15,
-            "retail_eok": -11.33,
-            "smart_money_vs_mcap_pct": 0.528,
-            "smart_money_vs_20d_adv_days": 1.49
+            "retail_eok": -11.28,
+            "smart_money_vs_mcap_pct": 0.526,
+            "smart_money_vs_20d_adv_days": 1.48
           },
           "20d": {
-            "foreign_eok": 25.49,
+            "foreign_eok": 25.44,
             "institution_eok": 10.2,
-            "retail_eok": -34.21,
-            "smart_money_vs_mcap_pct": 1.538,
-            "smart_money_vs_20d_adv_days": 4.35
+            "retail_eok": -34.17,
+            "smart_money_vs_mcap_pct": 1.537,
+            "smart_money_vs_20d_adv_days": 4.34
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:21+09:00",
+          "recalculated_at": "2026-12-30T14:40:11+09:00",
           "is_financial_sector": false,
           "induty_code": "422",
           "ni_basis": "parent",
@@ -9003,10 +8995,10 @@
       "live_trade": {
         "code": "WAITING",
         "state_kr": "대기",
-        "label": "⏳ 대기 (+2.8%)",
+        "label": "⏳ 대기 (+2.4%)",
         "live_action": "PASS",
-        "live_rr": 0.69,
-        "gap_from_entry_pct": 2.8,
+        "live_rr": 0.75,
+        "gap_from_entry_pct": 2.4,
         "entry_touched": false,
         "entry_touched_date": null,
         "counts_as_profit": false,
@@ -9100,60 +9092,60 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 7310,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 7280,
+        "intraday_price": 7430,
+        "intraday_at": "2026-12-30T14:39:44+09:00",
         "market_cap_display": "3,002억원",
-        "avg_trading_val_20d": 14.87,
+        "avg_trading_val_20d": 14.91,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": 2.67,
-          "20d": -2.27
+          "5d": 2.25,
+          "20d": -2.67
         },
         "price_anchors": {
-          "ma5": 7266,
-          "ma20": 7034,
-          "ma60": 6617,
+          "ma5": 7260,
+          "ma20": 7032,
+          "ma60": 6616,
           "ma120": 6637,
           "vwap_20d": 7046,
           "vwap_60d": 6781,
-          "vwap_20d_gap_pct": 3.75,
+          "vwap_20d_gap_pct": 3.32,
           "low_20d": 6460,
           "high_20d": 7600,
           "low_60d": 5350,
           "high_60d": 7600,
           "high_52w": 9900,
           "low_52w": 5350,
-          "pos_52w_pct": 43.1
+          "pos_52w_pct": 42.4
         },
         "volatility_volume": {
           "atr14": 330,
-          "atr14_pct": 4.51,
-          "rvol_20d": 0.31,
+          "atr14_pct": 4.53,
+          "rvol_20d": 0.35,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": 4.84,
+            "foreign_eok": 4.75,
             "institution_eok": -0.84,
-            "retail_eok": -4.32,
-            "smart_money_vs_mcap_pct": 0.133,
-            "smart_money_vs_20d_adv_days": 0.27
+            "retail_eok": -4.23,
+            "smart_money_vs_mcap_pct": 0.13,
+            "smart_money_vs_20d_adv_days": 0.26
           },
           "20d": {
-            "foreign_eok": 2.86,
+            "foreign_eok": 2.78,
             "institution_eok": -12.67,
-            "retail_eok": -0.22,
-            "smart_money_vs_mcap_pct": -0.327,
+            "retail_eok": -0.14,
+            "smart_money_vs_mcap_pct": -0.329,
             "smart_money_vs_20d_adv_days": -0.66
           }
         },
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:39+09:00",
+          "recalculated_at": "2026-12-30T14:39:46+09:00",
           "is_financial_sector": false,
           "induty_code": "29210",
           "ni_basis": "parent",
@@ -9251,8 +9243,8 @@
         "state_kr": "체결 후 추적",
         "label": "🔵 체결 후 추적",
         "live_action": "PASS",
-        "live_rr": 9.43,
-        "gap_from_entry_pct": 1.5,
+        "live_rr": 8.98,
+        "gap_from_entry_pct": 1.8,
         "entry_touched": true,
         "entry_touched_date": "2026-12-28",
         "counts_as_profit": false,
@@ -9346,60 +9338,60 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 8040,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 8060,
+        "intraday_price": 8180,
+        "intraday_at": "2026-12-30T14:40:18+09:00",
         "market_cap_display": "6,410억원",
-        "avg_trading_val_20d": 65.11,
+        "avg_trading_val_20d": 65.15,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": -1.83,
-          "20d": -28.98
+          "5d": -1.59,
+          "20d": -28.8
         },
         "price_anchors": {
-          "ma5": 7930,
-          "ma20": 8350,
+          "ma5": 7934,
+          "ma20": 8352,
           "ma60": 9832,
           "ma120": 11205,
-          "vwap_20d": 8839,
-          "vwap_60d": 9856,
-          "vwap_20d_gap_pct": -9.04,
+          "vwap_20d": 8838,
+          "vwap_60d": 9855,
+          "vwap_20d_gap_pct": -8.8,
           "low_20d": 7710,
           "high_20d": 11600,
           "low_60d": 7710,
           "high_60d": 12190,
           "high_52w": 27700,
           "low_52w": 7710,
-          "pos_52w_pct": 1.7
+          "pos_52w_pct": 1.8
         },
         "volatility_volume": {
           "atr14": 296,
-          "atr14_pct": 3.69,
-          "rvol_20d": 0.21,
+          "atr14_pct": 3.68,
+          "rvol_20d": 0.22,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -7.86,
+            "foreign_eok": -7.72,
             "institution_eok": -2.84,
-            "retail_eok": 11.02,
-            "smart_money_vs_mcap_pct": -0.167,
+            "retail_eok": 10.88,
+            "smart_money_vs_mcap_pct": -0.165,
             "smart_money_vs_20d_adv_days": -0.16
           },
           "20d": {
-            "foreign_eok": -141.9,
+            "foreign_eok": -141.76,
             "institution_eok": -179.27,
-            "retail_eok": 306.01,
-            "smart_money_vs_mcap_pct": -5.011,
+            "retail_eok": 305.87,
+            "smart_money_vs_mcap_pct": -5.008,
             "smart_money_vs_20d_adv_days": -4.93
           }
         },
         "fundamentals_and_filings": {
           "status": "CHECK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:37+09:00",
+          "recalculated_at": "2026-12-30T14:40:21+09:00",
           "is_financial_sector": false,
           "induty_code": "75210",
           "ni_basis": "parent",
@@ -9535,7 +9527,7 @@
         "state_kr": "진입 구간 도달",
         "label": "✅ 진입 구간 도달",
         "live_action": "PASS",
-        "live_rr": 4.13,
+        "live_rr": 4.29,
         "gap_from_entry_pct": 0.0,
         "entry_touched": true,
         "entry_touched_date": "2026-12-29",
@@ -9630,60 +9622,60 @@
         "price_asof": "2026-12-29",
         "price_type": "CONFIRMED",
         "price_adjusted": true,
-        "trading_days": 247,
+        "trading_days": 246,
         "insufficient_history_60d": false,
-        "close": 9080,
-        "intraday_price": null,
-        "intraday_at": null,
+        "close": 9060,
+        "intraday_price": 9130,
+        "intraday_at": "2026-12-30T14:40:45+09:00",
         "market_cap_display": "1,716억원",
-        "avg_trading_val_20d": 8.68,
+        "avg_trading_val_20d": 8.69,
         "avg_trading_val_unit": "억원",
         "returns_pct": {
-          "5d": -0.66,
-          "20d": -13.11
+          "5d": -0.88,
+          "20d": -13.3
         },
         "price_anchors": {
-          "ma5": 9292,
-          "ma20": 9634,
-          "ma60": 9195,
+          "ma5": 9288,
+          "ma20": 9633,
+          "ma60": 9194,
           "ma120": 8999,
-          "vwap_20d": 10001,
+          "vwap_20d": 10000,
           "vwap_60d": 10090,
-          "vwap_20d_gap_pct": -9.21,
+          "vwap_20d_gap_pct": -9.4,
           "low_20d": 8770,
           "high_20d": 10780,
           "low_60d": 7150,
           "high_60d": 11850,
           "high_52w": 17500,
           "low_52w": 7150,
-          "pos_52w_pct": 18.6
+          "pos_52w_pct": 18.5
         },
         "volatility_volume": {
           "atr14": 444,
-          "atr14_pct": 4.89,
-          "rvol_20d": 0.5,
+          "atr14_pct": 4.9,
+          "rvol_20d": 0.52,
           "obv_20d_trend": "하락(분산)"
         },
         "supply_demand": {
           "5d": {
-            "foreign_eok": -0.46,
+            "foreign_eok": -0.45,
             "institution_eok": 0.72,
-            "retail_eok": -0.09,
-            "smart_money_vs_mcap_pct": 0.015,
+            "retail_eok": -0.1,
+            "smart_money_vs_mcap_pct": 0.016,
             "smart_money_vs_20d_adv_days": 0.03
           },
           "20d": {
-            "foreign_eok": -7.08,
+            "foreign_eok": -7.07,
             "institution_eok": -1.58,
-            "retail_eok": 7.18,
+            "retail_eok": 7.16,
             "smart_money_vs_mcap_pct": -0.504,
-            "smart_money_vs_20d_adv_days": -1.0
+            "smart_money_vs_20d_adv_days": -0.99
           }
         },
         "fundamentals_and_filings": {
           "status": "CHECK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:18+09:00",
+          "recalculated_at": "2026-12-30T14:40:47+09:00",
           "is_financial_sector": false,
           "induty_code": "75210",
           "ni_basis": "parent",
@@ -9929,9 +9921,9 @@
           ],
           "stock_thesis": "스페이스X의 대규모 AI 칩 구매 수요는 엔비디아의 높은 수요를 뒷받침하지만, 해당 주문이 기존 매출 전망에 이미 상당 부분 반영되어 있어 단독적인 주가 급등 동력으로 작용하기는 어렵다.",
           "claimed_metrics": [],
-          "post_type": "종목 분석",
+          "post_type": "뉴스 해설",
           "stock_role": "주제 종목",
-          "evidence_quote": "그래서 이 주문을 직접 분석해 봤다. 분석을 마치고 보니 맨 처음 의문과 맨 마지막 의문은 사실 같은 질문이었다.",
+          "evidence_quote": "이 주문은 엔비디아의 기존 매출 전망에 이미 반영된 것일까,",
           "integrity_status": "INTACT",
           "days_since": 3
         },
@@ -9988,8 +9980,8 @@
             }
           ],
           "post_type": "뉴스 해설",
-          "stock_role": "부수 언급",
-          "evidence_quote": "1979년 1월 30일, IBM이 4300 시리즈를 발표함.",
+          "stock_role": "주제 종목",
+          "evidence_quote": "금융회사들이 안심하고 돈을 빌려줄 수 있도록 엔비디아가 GPU의 잔존가치를 보증하는 구조임.",
           "integrity_status": "INTACT",
           "days_since": 11
         },
@@ -10413,9 +10405,8 @@
       ],
       "stance_counts": {
         "관망": 3,
-        "불명": 1,
-        "매수": 2,
-        "중립": 1
+        "중립": 3,
+        "매수": 1
       },
       "is_multi_blogger": true,
       "is_multi_mention": true,
@@ -10507,7 +10498,7 @@
           "published_date": "2026-12-18",
           "title": "Micron Technology FY1Q27 Q&A 요약",
           "url": "https://blog.naver.com/cybermw/224521173431",
-          "stance": "불명",
+          "stance": "중립",
           "action": "WATCH",
           "confidence": 5,
           "one_line_verdict": "실적은 흠잡기 어렵지만 20일 +34.6% 반등이 저거래량·OBV 분산으로 올라온 자리라 800달러 추격은 손익비 1.3에 불과하고, 715~728달러 눌림 전까지는 관망이다.",
@@ -10560,9 +10551,9 @@
               "value": "PC 16GB, 스마트폰 12GB"
             }
           ],
-          "post_type": "종목 분석",
+          "post_type": "스크랩",
           "stock_role": "주제 종목",
-          "evidence_quote": "CY2027~2028 DRAM 수급은 CY2026보다 더 타이트하고, NAND는 CY2026 수준의 타이트한 수급이 지속될 전망.",
+          "evidence_quote": "[대신증권 류형근/김진형] 반도체 Micron Technology FY1Q27 Q&A 요약",
           "integrity_status": "INTACT",
           "days_since": 12
         },
@@ -10674,7 +10665,7 @@
           "published_date": "2026-12-02",
           "title": "Micron UBS Global Technology & AI Conference",
           "url": "https://blog.naver.com/cybermw/224500889441",
-          "stance": "매수",
+          "stance": "중립",
           "action": "WATCH",
           "confidence": 4,
           "one_line_verdict": "장기 스토리는 살아 있지만 20일 +34.56% 급반등 뒤 거래량 없이 매물대 밑에 있는 자리라 800달러 추격은 손익비가 안 나오니, 727달러 부근 눌림이나 888달러 돌파 확인까지 대기.",
@@ -10731,9 +10722,9 @@
               "value": "$35B"
             }
           ],
-          "post_type": "종목 분석",
+          "post_type": "스크랩",
           "stock_role": "주제 종목",
-          "evidence_quote": "Demand는 강하고 Supply는 제한적인 환경 지속. Micron은 2027년과 2028년 수급이 2026년보다 더 Tight할 것으로 판단하며, CQ4 Pricing도 강한 수급 환경과 부합하는 흐름이라고 설명.",
+          "evidence_quote": "Micron은 2027년과 2028년 수급이 2026년보다 더 Tight할 것으로 판단",
           "integrity_status": "INTACT",
           "days_since": 28
         },
@@ -10910,7 +10901,7 @@
       ],
       "stance_counts": {
         "관망": 2,
-        "매수": 1
+        "중립": 1
       },
       "is_multi_blogger": true,
       "is_multi_mention": true,
@@ -10978,7 +10969,7 @@
           "published_date": "2026-12-02",
           "title": "앤트로픽 주가가 바닥을 찍고 올라오는 이유는?",
           "url": "https://blog.naver.com/ranto28/224500694625",
-          "stance": "매수",
+          "stance": "중립",
           "action": "WATCH",
           "confidence": 3,
           "one_line_verdict": "지수 편입 재료는 이미 소진 국면이고 148.50달러 추격은 1차 손익비 0.64짜리 자리라, 115.50~120.50달러 눌림이 오기 전엔 손대지 않는다.",
@@ -11007,9 +10998,9 @@
               "value": "127억 달러"
             }
           ],
-          "post_type": "종목 분석",
+          "post_type": "뉴스 해설",
           "stock_role": "주제 종목",
-          "evidence_quote": "지수에 들어가는 순간 펀드들이 기계적으로 앤트로픽 주식을 사기 시작함.",
+          "evidence_quote": "주가 흐름을 한두가지 이유로 해석할 수는 없지만, 늘 그렇듯이 수급관점으로 정리해 봅니다.",
           "integrity_status": "INTACT",
           "days_since": 28
         },
@@ -11514,9 +11505,9 @@
           ],
           "stock_thesis": "자체적인 테라팹 구축을 통해 AI 칩 등 첨단 제품의 생산을 시도하고 있으며, 이를 위해 숙련된 엔지니어 확보 및 첨단 공정 기술 확보에 집중하고 있다.",
           "claimed_metrics": [],
-          "post_type": "종목 분석",
-          "stock_role": "주제 종목",
-          "evidence_quote": "테슬라와 스페이스X가 짓는 반도체 공장 테라팹은 아예 본공장을 텍사스 전력망에 잇지 않고, 부지 안에 가스발전소와 대형 배터리를 짓기로 했다.",
+          "post_type": "뉴스 해설",
+          "stock_role": "부수 언급",
+          "evidence_quote": "그를 데려간 회사는? 테슬라였다.",
           "integrity_status": "INTACT",
           "days_since": 10
         },
@@ -13464,7 +13455,7 @@
         "좋은친구"
       ],
       "stance_counts": {
-        "부정": 1
+        "중립": 1
       },
       "is_multi_blogger": false,
       "is_multi_mention": false,
@@ -13476,7 +13467,7 @@
           "published_date": "2026-11-25",
           "title": "아이칸엔터프라이즈(IEP)",
           "url": "https://blog.naver.com/cybermw/224492175558",
-          "stance": "부정",
+          "stance": "중립",
           "action": "WATCH",
           "confidence": 3,
           "one_line_verdict": "2027년 5월 14억달러 만기 해법이 확인되기 전에는 2.44달러 추격 매수 금지, 1.95~2.10달러에서 지지가 확인될 때만 소액 투기적 접근.",
@@ -13517,9 +13508,9 @@
               "value": "약 20억달러"
             }
           ],
-          "post_type": "뉴스 해설",
+          "post_type": "스크랩",
           "stock_role": "주제 종목",
-          "evidence_quote": "아이칸의 경우 레버리지 위에 레버리지를 쌓은 것이 문제다",
+          "evidence_quote": "IEP의 회사채 잔액은 약 44억달러(약 6조원)로, 내년 5월 만기가 돌아오는 14억달러 규모의 회사채를 차환할 수 있을지 불확실",
           "integrity_status": "INTACT",
           "days_since": 35
         }
@@ -14918,7 +14909,7 @@
         "스마트롱"
       ],
       "stance_counts": {
-        "불명": 1
+        "관망": 1
       },
       "is_multi_blogger": false,
       "is_multi_mention": false,
@@ -14930,7 +14921,7 @@
           "published_date": "2026-12-02",
           "title": "트랜스오션-발라리스 인수 완료",
           "url": "https://blog.naver.com/rnjs1016k/224501710132",
-          "stance": "불명",
+          "stance": "관망",
           "action": "WATCH",
           "confidence": 3,
           "one_line_verdict": "합병으로 덩치가 커진 것과 주당 가치가 커진 것은 다른 얘기라, 거래량 없는 5일 +14.92% 반등은 추격하지 말고 4.60~4.75 눌림과 저항 돌파 여부를 확인한다.",
@@ -14971,7 +14962,7 @@
               "value": "11억 달러 (전액이 이번 신규 수주는 아니라고 언급)"
             }
           ],
-          "post_type": "종목 분석",
+          "post_type": "뉴스 해설",
           "stock_role": "주제 종목",
           "evidence_quote": "RIG 주주들에게 조금 불리할 수도 있는 조건이긴 한데. 뭐, 별로 큰 의미는 없다고 봄.",
           "integrity_status": "INTACT",
@@ -15850,9 +15841,9 @@
               "value": "기존 예상 40명·1년 → 5~6명·65일"
             }
           ],
-          "post_type": "뉴스 해설",
-          "stock_role": "부수 언급",
-          "evidence_quote": "AI 기업들은 그다음을 이을 기업용 킬러 애플리케이션을 찾는 데 어려움을 겪어왔다.",
+          "post_type": "스크랩",
+          "stock_role": "주제 종목",
+          "evidence_quote": "AWS는 2027년과 2028년 각각 40%의 매출 성장을 예상하며",
           "integrity_status": "INTACT",
           "days_since": 13
         }
@@ -16245,7 +16236,7 @@
         "농구천재"
       ],
       "stance_counts": {
-        "매수": 1
+        "중립": 1
       },
       "is_multi_blogger": false,
       "is_multi_mention": false,
@@ -16257,7 +16248,7 @@
           "published_date": "2026-12-10",
           "title": "몇 개의 그래프들  - SW 및 플랫폼 기업들의 주가 차별화",
           "url": "https://blog.naver.com/tosoha1/224511268341",
-          "stance": "매수",
+          "stance": "중립",
           "action": "WATCH",
           "confidence": 4,
           "one_line_verdict": "AI 순풍 스토리는 볼 만하지만 20일 +40% 뒤 52주 고점 턱밑에서 추격하면 손익비가 안 나오니, $153~156 눌림 전까지는 총알을 아낀다.",
@@ -16286,8 +16277,8 @@
               "value": "64% 높음"
             }
           ],
-          "post_type": "종목 분석",
-          "stock_role": "주제 종목",
+          "post_type": "지나가는 언급",
+          "stock_role": "부수 언급",
           "evidence_quote": "AI에이전트가 자체 구축 쇼핑몰 비지니스에 순방향임을 밝히고 있음.",
           "integrity_status": "INTACT",
           "days_since": 20
@@ -16901,9 +16892,9 @@
               "value": "2028년 말"
             }
           ],
-          "post_type": "뉴스 해설",
+          "post_type": "스크랩",
           "stock_role": "주제 종목",
-          "evidence_quote": "나는 양자컴퓨팅이 2028년 말에 도래할 것으로 생각해 왔다. 많은 사람은 2030년 말로 예상하지만, 우리는 2028년 말까지 준비를 완료하기 위해 총력을 기울이고 있다.",
+          "evidence_quote": "버라이즌(VZ) CEO – 사이버보안 및 양자컴퓨팅 관련 ( 12월 7일 UBS 글로벌 미디어·통신 콘퍼런스 )",
           "integrity_status": "INTACT",
           "days_since": 22
         }

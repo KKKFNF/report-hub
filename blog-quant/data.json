@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30 07:30:26 KST",
+  "generated_at": "2026-12-30 14:41:32 KST",
   "github_repo": "KKKFNF/report-hub",
   "dashboard_subdir": "blog-quant",
   "stats": {
     "total_posts": 260,
     "stock_posts": 93,
     "pending_analysis": 0,
-    "today_cli_usage": 0,
+    "today_cli_usage": 20,
     "daily_cli_cap": 150
   },
   "blogs": [
@@ -221,9 +221,9 @@
         }
       },
       "blogger_stance": "관망",
-      "post_type": "종목 분석",
+      "post_type": "뉴스 해설",
       "stock_role": "주제 종목",
-      "evidence_quote": "그래서 이 주문을 직접 분석해 봤다. 분석을 마치고 보니 맨 처음 의문과 맨 마지막 의문은 사실 같은 질문이었다.",
+      "evidence_quote": "이 주문은 엔비디아의 기존 매출 전망에 이미 반영된 것일까,",
       "integrity_status": "INTACT",
       "published_date": "2026-12-27",
       "published_at": "2026-12-27T00:00:00+09:00",
@@ -386,8 +386,8 @@
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
-        "mfe_20d": null,
-        "mae_20d": null,
+        "mfe_20d": 3.24,
+        "mae_20d": 0.48,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "스페이스X의 엔비디아 AI 칩 구매 전망(334조 원)은 현재 시점의 엔비디아 매출에 이미 상당 부분 반영되어 있으며, 이 주문만으로 향후 반도체 시장의 공급 과잉 우려를 해소하거나 주가 상승의 결정적 동력이 되기는 어렵다는 분석이다.",
@@ -506,7 +506,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:07+09:00",
+          "recalculated_at": "2026-12-30T14:40:40+09:00",
           "is_financial_sector": false,
           "induty_code": "3111",
           "ni_basis": "parent",
@@ -892,7 +892,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:16+09:00",
+          "recalculated_at": "2026-12-30T14:40:08+09:00",
           "is_financial_sector": false,
           "induty_code": "3111",
           "ni_basis": "parent",
@@ -1275,7 +1275,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:11+09:00",
+          "recalculated_at": "2026-12-30T14:40:04+09:00",
           "is_financial_sector": true,
           "induty_code": "64992",
           "ni_basis": "parent",
@@ -1658,7 +1658,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:57+09:00",
+          "recalculated_at": "2026-12-30T14:41:08+09:00",
           "is_financial_sector": false,
           "induty_code": "21309",
           "ni_basis": "parent",
@@ -1877,10 +1877,10 @@
           "detail": "20일 +89.29%(-8), VWAP괴리 +49.31%(-3)"
         }
       },
-      "blogger_stance": "매수",
-      "post_type": "종목 분석",
-      "stock_role": "주제 종목",
-      "evidence_quote": "AI가 똑똑해지려고 루프를 돌릴수록 실험실 주문이 끝없이 누적되는 구조다.",
+      "blogger_stance": "중립",
+      "post_type": "뉴스 해설",
+      "stock_role": "부수 언급",
+      "evidence_quote": "3차원 암세포 약효 시험 단계에는 엠비디가 있다.",
       "integrity_status": "INTACT",
       "published_date": "2026-12-25",
       "published_at": "2026-12-25T00:00:00+09:00",
@@ -1948,7 +1948,7 @@
         "fundamentals_and_filings": {
           "status": "PARTIAL",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:23:21+09:00",
+          "recalculated_at": "2026-12-30T14:41:21+09:00",
           "is_financial_sector": false,
           "induty_code": "271",
           "recent_6m_filings": [],
@@ -2188,7 +2188,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:23:17+09:00",
+          "recalculated_at": "2026-12-30T14:41:20+09:00",
           "is_financial_sector": false,
           "induty_code": "273",
           "ni_basis": "parent",
@@ -2453,7 +2453,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:23:12+09:00",
+          "recalculated_at": "2026-12-30T14:41:17+09:00",
           "is_financial_sector": false,
           "induty_code": "27309",
           "ni_basis": "parent",
@@ -2718,7 +2718,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:23:02+09:00",
+          "recalculated_at": "2026-12-30T14:41:10+09:00",
           "is_financial_sector": false,
           "induty_code": "271",
           "ni_basis": "parent",
@@ -3021,7 +3021,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:23:07+09:00",
+          "recalculated_at": "2026-12-30T14:41:14+09:00",
           "is_financial_sector": false,
           "induty_code": "701",
           "ni_basis": "total",
@@ -3331,7 +3331,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:21+09:00",
+          "recalculated_at": "2026-12-30T14:40:11+09:00",
           "is_financial_sector": false,
           "induty_code": "422",
           "ni_basis": "parent",
@@ -3807,8 +3807,8 @@
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
-        "mfe_20d": 1.44,
-        "mae_20d": 0.46,
+        "mfe_20d": 1.5,
+        "mae_20d": 0.35,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "노보노디스크와 일라이릴리가 차세대 비만치료제 시장에서 치열한 경쟁을 벌이고 있으며, 각 회사는 각기 다른 기전과 임상 결과를 바탕으로 시장 우위를 점하려 하고 있다. 특히 노보노디스크의 글렘웨이와 일라이릴리의 레타트루타이드가 높은 체중 감량 효과를 보이며 경쟁 구도를 형성하고 있다.",
@@ -4237,7 +4237,7 @@
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
-        "mfe_20d": 1.62,
+        "mfe_20d": 2.24,
         "mae_20d": -1.65,
         "outcome_20d": "TRACKING_FILLED"
       },
@@ -4286,10 +4286,10 @@
           "detail": "20일 +37.27%(-5)"
         }
       },
-      "blogger_stance": "불명",
+      "blogger_stance": "관망",
       "post_type": "뉴스 해설",
       "stock_role": "주제 종목",
-      "evidence_quote": "성사되면 효성중공업은 리레이팅 받아야겠네. 족쇄 하나 푸는 거니까...",
+      "evidence_quote": "그래도 성사되면 효성중공업은 리레이팅 받아야겠네. 족쇄 하나 푸는 거니까...",
       "integrity_status": "INTACT",
       "published_date": "2026-12-24",
       "published_at": "2026-12-24T00:00:00+09:00",
@@ -4359,7 +4359,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:46+09:00",
+          "recalculated_at": "2026-12-30T14:41:02+09:00",
           "is_financial_sector": false,
           "induty_code": "281",
           "ni_basis": "parent",
@@ -4816,7 +4816,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": -1.57,
-        "mae_20d": -5.17,
+        "mae_20d": -7.32,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "주요 메모리 제조사들(삼성, SK, 마이크론)이 빅테크 고객사들과의 장기 공급 계약(LTA) 기간을 5년에서 7년으로 연장하거나 신규 체결하며 향후 매출 인식 기간을 늘리고 있음.",
@@ -4937,7 +4937,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:25+09:00",
+          "recalculated_at": "2026-12-30T14:39:41+09:00",
           "is_financial_sector": false,
           "induty_code": "2612",
           "ni_basis": "parent",
@@ -5323,7 +5323,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:59+09:00",
+          "recalculated_at": "2026-12-30T14:39:57+09:00",
           "is_financial_sector": false,
           "induty_code": "264",
           "ni_basis": "parent",
@@ -5711,7 +5711,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:59+09:00",
+          "recalculated_at": "2026-12-30T14:39:57+09:00",
           "is_financial_sector": false,
           "induty_code": "264",
           "ni_basis": "parent",
@@ -6099,7 +6099,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:25+09:00",
+          "recalculated_at": "2026-12-30T14:39:41+09:00",
           "is_financial_sector": false,
           "induty_code": "2612",
           "ni_basis": "parent",
@@ -6485,7 +6485,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:59+09:00",
+          "recalculated_at": "2026-12-30T14:39:57+09:00",
           "is_financial_sector": false,
           "induty_code": "264",
           "ni_basis": "parent",
@@ -6873,7 +6873,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:39+09:00",
+          "recalculated_at": "2026-12-30T14:39:46+09:00",
           "is_financial_sector": false,
           "induty_code": "29210",
           "ni_basis": "parent",
@@ -7171,7 +7171,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:25+09:00",
+          "recalculated_at": "2026-12-30T14:39:41+09:00",
           "is_financial_sector": false,
           "induty_code": "2612",
           "ni_basis": "parent",
@@ -7557,7 +7557,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:59+09:00",
+          "recalculated_at": "2026-12-30T14:39:57+09:00",
           "is_financial_sector": false,
           "induty_code": "264",
           "ni_basis": "parent",
@@ -8088,9 +8088,9 @@
         }
       },
       "blogger_stance": "중립",
-      "post_type": "종목 분석",
-      "stock_role": "주제 종목",
-      "evidence_quote": "테슬라와 스페이스X가 짓는 반도체 공장 테라팹은 아예 본공장을 텍사스 전력망에 잇지 않고, 부지 안에 가스발전소와 대형 배터리를 짓기로 했다.",
+      "post_type": "뉴스 해설",
+      "stock_role": "부수 언급",
+      "evidence_quote": "그를 데려간 회사는? 테슬라였다.",
       "integrity_status": "INTACT",
       "published_date": "2026-12-20",
       "published_at": "2026-12-20T00:00:00+09:00",
@@ -8377,7 +8377,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:59+09:00",
+          "recalculated_at": "2026-12-30T14:39:57+09:00",
           "is_financial_sector": false,
           "induty_code": "264",
           "ni_basis": "parent",
@@ -8694,8 +8694,8 @@
       },
       "blogger_stance": "중립",
       "post_type": "뉴스 해설",
-      "stock_role": "부수 언급",
-      "evidence_quote": "1979년 1월 30일, IBM이 4300 시리즈를 발표함.",
+      "stock_role": "주제 종목",
+      "evidence_quote": "금융회사들이 안심하고 돈을 빌려줄 수 있도록 엔비디아가 GPU의 잔존가치를 보증하는 구조임.",
       "integrity_status": "INTACT",
       "published_date": "2026-12-19",
       "published_at": "2026-12-19T00:00:00+09:00",
@@ -9194,7 +9194,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:43+09:00",
+          "recalculated_at": "2026-12-30T14:40:24+09:00",
           "is_financial_sector": false,
           "induty_code": "12000",
           "ni_basis": "parent",
@@ -9587,7 +9587,7 @@
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
-        "mfe_20d": 9.58,
+        "mfe_20d": 13.72,
         "mae_20d": -4.0,
         "outcome_20d": "TARGET1_HIT"
       },
@@ -10022,7 +10022,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 3.31,
-        "mae_20d": -4.33,
+        "mae_20d": -6.5,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "마이크론의 이번 실적 발표는 시장 컨센서스를 상회하는 견조한 실적을 기록했으며, 다음 분기 가이던스 유지 및 장기 공급 계약 증가 등 긍정적인 신호를 보냈다.",
@@ -10070,10 +10070,10 @@
           "detail": "20일 +34.56%(-5)"
         }
       },
-      "blogger_stance": "불명",
-      "post_type": "종목 분석",
+      "blogger_stance": "중립",
+      "post_type": "스크랩",
       "stock_role": "주제 종목",
-      "evidence_quote": "CY2027~2028 DRAM 수급은 CY2026보다 더 타이트하고, NAND는 CY2026 수준의 타이트한 수급이 지속될 전망.",
+      "evidence_quote": "[대신증권 류형근/김진형] 반도체 Micron Technology FY1Q27 Q&A 요약",
       "integrity_status": "INTACT",
       "published_date": "2026-12-18",
       "published_at": "2026-12-18T00:00:00+09:00",
@@ -10238,7 +10238,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 3.31,
-        "mae_20d": -4.33,
+        "mae_20d": -6.5,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "마이크론은 HBM 성장에 힘입어 클린룸 공간 부족을 겪고 있으며, 2027년 이후에도 DRAM과 NAND 모두 수요가 공급을 초과할 것으로 전망한다.",
@@ -10287,9 +10287,9 @@
         }
       },
       "blogger_stance": "중립",
-      "post_type": "뉴스 해설",
-      "stock_role": "부수 언급",
-      "evidence_quote": "AI 기업들은 그다음을 이을 기업용 킬러 애플리케이션을 찾는 데 어려움을 겪어왔다.",
+      "post_type": "스크랩",
+      "stock_role": "주제 종목",
+      "evidence_quote": "AWS는 2027년과 2028년 각각 40%의 매출 성장을 예상하며",
       "integrity_status": "INTACT",
       "published_date": "2026-12-17",
       "published_at": "2026-12-17T00:00:00+09:00",
@@ -10575,7 +10575,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:40+09:00",
+          "recalculated_at": "2026-12-30T14:40:58+09:00",
           "is_financial_sector": false,
           "induty_code": "108",
           "ni_basis": "parent",
@@ -10991,7 +10991,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 3.31,
-        "mae_20d": -4.33,
+        "mae_20d": -6.5,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "현재 메모리 시장은 낸드 플래시의 가격 하락 압력과 공급 과잉 우려가 높은 상황이며, 투자 관점에서는 단기 실적보다는 향후 공급 안정성과 회사의 미래 가이던스를 확인해야 합니다.",
@@ -11636,7 +11636,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 5.29,
-        "mae_20d": -1.14,
+        "mae_20d": -4.22,
         "outcome_20d": "EXPIRED_UNFILLED"
       },
       "post_summary": "레딧은 높은 사용자 참여도와 수익화 잠재력을 극대화하기 위해 로그인 기반 사용 경험으로의 전환을 가속화하고 있으며, 이는 장기적인 성장에 필수적입니다.",
@@ -12708,7 +12708,7 @@
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
-        "mfe_20d": 2.44,
+        "mfe_20d": 3.44,
         "mae_20d": -0.67,
         "outcome_20d": "TARGET1_HIT"
       },
@@ -12926,7 +12926,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 3.31,
-        "mae_20d": -4.33,
+        "mae_20d": -6.5,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "AI 주도 메모리 슈퍼사이클의 정점 시그널이 나타나고 있으며, 과거와 달리 공급사들은 이미 수요 둔화 가능성을 예측하고 대응책을 마련 중이다.",
@@ -12974,10 +12974,10 @@
           "detail": "경고 없음"
         }
       },
-      "blogger_stance": "불명",
-      "post_type": "종목 분석",
+      "blogger_stance": "관망",
+      "post_type": "뉴스 해설",
       "stock_role": "주제 종목",
-      "evidence_quote": "삼성전자와 SK하이닉스 같은 기업들은 지난 2, 3분기 영업이익률 80%, 90%를 찍으면서 환호와 함께 우려를 표했음.",
+      "evidence_quote": "P는 피크가 맞긴 한듯. 수요파괴를 불러올 정도 레벨이라... 결국 이번 AI 반도체 사이클도 이걸로 피크아웃인 걸까?",
       "integrity_status": "INTACT",
       "published_date": "2026-12-10",
       "published_at": "2026-12-10T00:00:00+09:00",
@@ -13047,7 +13047,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:25+09:00",
+          "recalculated_at": "2026-12-30T14:39:41+09:00",
           "is_financial_sector": false,
           "induty_code": "2612",
           "ni_basis": "parent",
@@ -13433,7 +13433,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:59+09:00",
+          "recalculated_at": "2026-12-30T14:39:57+09:00",
           "is_financial_sector": false,
           "induty_code": "264",
           "ni_basis": "parent",
@@ -13916,7 +13916,7 @@
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
-        "mfe_20d": 3.61,
+        "mfe_20d": 4.99,
         "mae_20d": 0.15,
         "outcome_20d": "TARGET1_HIT"
       },
@@ -14132,7 +14132,7 @@
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
-        "mfe_20d": 3.43,
+        "mfe_20d": 5.04,
         "mae_20d": -1.33,
         "outcome_20d": "TRACKING_FILLED"
       },
@@ -14349,7 +14349,7 @@
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
-        "mfe_20d": 2.98,
+        "mfe_20d": 3.74,
         "mae_20d": -1.27,
         "outcome_20d": "TARGET1_HIT"
       },
@@ -14563,7 +14563,7 @@
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
-        "mfe_20d": 2.9,
+        "mfe_20d": 3.67,
         "mae_20d": -0.49,
         "outcome_20d": "TRACKING_FILLED"
       },
@@ -14777,7 +14777,7 @@
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
-        "mfe_20d": 1.0,
+        "mfe_20d": 1.7,
         "mae_20d": -1.52,
         "outcome_20d": "TRACKING_FILLED"
       },
@@ -14991,7 +14991,7 @@
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
-        "mfe_20d": 1.08,
+        "mfe_20d": 1.75,
         "mae_20d": -0.78,
         "outcome_20d": "TRACKING_FILLED"
       },
@@ -15254,9 +15254,9 @@
           "detail": "20일 +40.36%(-8)"
         }
       },
-      "blogger_stance": "매수",
-      "post_type": "종목 분석",
-      "stock_role": "주제 종목",
+      "blogger_stance": "중립",
+      "post_type": "지나가는 언급",
+      "stock_role": "부수 언급",
       "evidence_quote": "AI에이전트가 자체 구축 쇼핑몰 비지니스에 순방향임을 밝히고 있음.",
       "integrity_status": "INTACT",
       "published_date": "2026-12-10",
@@ -15471,10 +15471,10 @@
           "detail": "경고 없음"
         }
       },
-      "blogger_stance": "불명",
-      "post_type": "뉴스 해설",
+      "blogger_stance": "중립",
+      "post_type": "스크랩",
       "stock_role": "주제 종목",
-      "evidence_quote": "자본시장대전환위원회가 유진투자증권의 다올투자증권 인수를 정면으로 비판했다.",
+      "evidence_quote": "유진투자증권(001200)의 다올투자증권(030210) 인수와 관련해",
       "integrity_status": "INTACT",
       "published_date": "2026-12-09",
       "published_at": "2026-12-09T00:00:00+09:00",
@@ -15544,7 +15544,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:32+09:00",
+          "recalculated_at": "2026-12-30T14:39:44+09:00",
           "is_financial_sector": true,
           "induty_code": "66121",
           "ni_basis": "parent",
@@ -15752,8 +15752,8 @@
           "detail": "경고 없음"
         }
       },
-      "blogger_stance": "불명",
-      "post_type": "뉴스 해설",
+      "blogger_stance": "중립",
+      "post_type": "스크랩",
       "stock_role": "주제 종목",
       "evidence_quote": "자본시장대전환위원회가 유진투자증권의 다올투자증권 인수를 정면으로 비판했다.",
       "integrity_status": "INTACT",
@@ -15825,7 +15825,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:32+09:00",
+          "recalculated_at": "2026-12-30T14:40:18+09:00",
           "is_financial_sector": true,
           "induty_code": "661",
           "ni_basis": "parent",
@@ -16124,7 +16124,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:59+09:00",
+          "recalculated_at": "2026-12-30T14:39:57+09:00",
           "is_financial_sector": false,
           "induty_code": "264",
           "ni_basis": "parent",
@@ -16511,12 +16511,16 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:24+09:00",
+          "recalculated_at": "2026-12-30T14:40:50+09:00",
           "is_financial_sector": false,
           "induty_code": "29271",
           "ni_basis": "parent",
           "fs_basis": "CFS / 2025연간 + 2026 3Q누적",
           "recent_6m_filings": [
+            {
+              "date": "20261229",
+              "report_nm": "자기주식처분결과보고서"
+            },
             {
               "date": "20261103",
               "report_nm": "연결재무제표기준영업(잠정)실적(공정공시)              "
@@ -16808,7 +16812,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:26+09:00",
+          "recalculated_at": "2026-12-30T14:40:15+09:00",
           "is_financial_sector": false,
           "induty_code": "467",
           "ni_basis": "parent",
@@ -17195,7 +17199,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:59+09:00",
+          "recalculated_at": "2026-12-30T14:39:57+09:00",
           "is_financial_sector": false,
           "induty_code": "264",
           "ni_basis": "parent",
@@ -17582,7 +17586,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:25+09:00",
+          "recalculated_at": "2026-12-30T14:39:41+09:00",
           "is_financial_sector": false,
           "induty_code": "2612",
           "ni_basis": "parent",
@@ -18112,9 +18116,9 @@
         }
       },
       "blogger_stance": "중립",
-      "post_type": "뉴스 해설",
+      "post_type": "스크랩",
       "stock_role": "주제 종목",
-      "evidence_quote": "나는 양자컴퓨팅이 2028년 말에 도래할 것으로 생각해 왔다. 많은 사람은 2030년 말로 예상하지만, 우리는 2028년 말까지 준비를 완료하기 위해 총력을 기울이고 있다.",
+      "evidence_quote": "버라이즌(VZ) CEO – 사이버보안 및 양자컴퓨팅 관련 ( 12월 7일 UBS 글로벌 미디어·통신 콘퍼런스 )",
       "integrity_status": "INTACT",
       "published_date": "2026-12-08",
       "published_at": "2026-12-08T00:00:00+09:00",
@@ -18399,7 +18403,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:35+09:00",
+          "recalculated_at": "2026-12-30T14:40:56+09:00",
           "is_financial_sector": false,
           "induty_code": "59201",
           "ni_basis": "parent",
@@ -18681,7 +18685,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:03+09:00",
+          "recalculated_at": "2026-12-30T14:40:37+09:00",
           "is_financial_sector": false,
           "induty_code": "59201",
           "ni_basis": "parent",
@@ -18906,10 +18910,10 @@
           "detail": "경고 없음"
         }
       },
-      "blogger_stance": "중립",
+      "blogger_stance": "관망",
       "post_type": "종목 분석",
       "stock_role": "주제 종목",
-      "evidence_quote": "다시 봐도 사업 경쟁력 1위는 JYP였다. 최근 1년 영업이익률이 17.7%로 4사 가운데 가장 높고, 투자한 자본으로 버는 이익(ROIC)도 가장 크다.",
+      "evidence_quote": "다시 봐도 사업 경쟁력 1위는 JYP였다.",
       "integrity_status": "INTACT",
       "published_date": "2026-12-07",
       "published_at": "2026-12-07T00:00:00+09:00",
@@ -18979,7 +18983,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:53+09:00",
+          "recalculated_at": "2026-12-30T14:40:32+09:00",
           "is_financial_sector": false,
           "induty_code": "59201",
           "ni_basis": "parent",
@@ -19261,7 +19265,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:32+09:00",
+          "recalculated_at": "2026-12-30T14:39:44+09:00",
           "is_financial_sector": true,
           "induty_code": "66121",
           "ni_basis": "parent",
@@ -19543,7 +19547,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:32+09:00",
+          "recalculated_at": "2026-12-30T14:40:18+09:00",
           "is_financial_sector": true,
           "induty_code": "661",
           "ni_basis": "parent",
@@ -19843,7 +19847,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:13+09:00",
+          "recalculated_at": "2026-12-30T14:40:44+09:00",
           "is_financial_sector": false,
           "induty_code": "21100",
           "ni_basis": "parent",
@@ -20177,7 +20181,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:46+09:00",
+          "recalculated_at": "2026-12-30T14:39:49+09:00",
           "is_financial_sector": false,
           "induty_code": "108",
           "ni_basis": "parent",
@@ -20567,7 +20571,7 @@
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
-        "mfe_20d": 1.08,
+        "mfe_20d": 1.75,
         "mae_20d": -0.78,
         "outcome_20d": "TRACKING_FILLED"
       },
@@ -20689,7 +20693,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:25+09:00",
+          "recalculated_at": "2026-12-30T14:39:41+09:00",
           "is_financial_sector": false,
           "induty_code": "2612",
           "ni_basis": "parent",
@@ -21075,7 +21079,7 @@
         "fundamentals_and_filings": {
           "status": "CHECK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:18+09:00",
+          "recalculated_at": "2026-12-30T14:40:47+09:00",
           "is_financial_sector": false,
           "induty_code": "75210",
           "ni_basis": "parent",
@@ -21343,7 +21347,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:58+09:00",
+          "recalculated_at": "2026-12-30T14:40:34+09:00",
           "is_financial_sector": false,
           "induty_code": "75210",
           "ni_basis": "parent",
@@ -21624,7 +21628,7 @@
         "fundamentals_and_filings": {
           "status": "CHECK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:37+09:00",
+          "recalculated_at": "2026-12-30T14:40:21+09:00",
           "is_financial_sector": false,
           "induty_code": "75210",
           "ni_basis": "parent",
@@ -21998,7 +22002,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:29+09:00",
+          "recalculated_at": "2026-12-30T14:40:53+09:00",
           "is_financial_sector": false,
           "induty_code": "91249",
           "ni_basis": "parent",
@@ -22030,10 +22034,6 @@
             },
             {
               "date": "20260804",
-              "report_nm": "영업(잠정)실적(공정공시)              "
-            },
-            {
-              "date": "20260702",
               "report_nm": "영업(잠정)실적(공정공시)              "
             }
           ],
@@ -22327,7 +22327,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:48+09:00",
+          "recalculated_at": "2026-12-30T14:40:28+09:00",
           "is_financial_sector": false,
           "induty_code": "91249",
           "ni_basis": "parent",
@@ -22364,10 +22364,6 @@
             {
               "date": "20260724",
               "report_nm": "최대주주등소유주식변동신고서              "
-            },
-            {
-              "date": "20260702",
-              "report_nm": "연결재무제표기준영업(잠정)실적(공정공시)              "
             }
           ],
           "ttm_financials_eok": {
@@ -22668,7 +22664,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:52+09:00",
+          "recalculated_at": "2026-12-30T14:39:52+09:00",
           "is_financial_sector": false,
           "induty_code": "47111",
           "ni_basis": "parent",
@@ -22997,7 +22993,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:05+09:00",
+          "recalculated_at": "2026-12-30T14:40:00+09:00",
           "is_financial_sector": false,
           "induty_code": "47859",
           "ni_basis": "parent",
@@ -23334,7 +23330,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:07+09:00",
+          "recalculated_at": "2026-12-30T14:40:40+09:00",
           "is_financial_sector": false,
           "induty_code": "3111",
           "ni_basis": "parent",
@@ -23722,7 +23718,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:11+09:00",
+          "recalculated_at": "2026-12-30T14:40:04+09:00",
           "is_financial_sector": true,
           "induty_code": "64992",
           "ni_basis": "parent",
@@ -24108,7 +24104,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:16+09:00",
+          "recalculated_at": "2026-12-30T14:40:08+09:00",
           "is_financial_sector": false,
           "induty_code": "3111",
           "ni_basis": "parent",
@@ -24421,8 +24417,8 @@
           "detail": "경고 없음"
         }
       },
-      "blogger_stance": "불명",
-      "post_type": "종목 분석",
+      "blogger_stance": "관망",
+      "post_type": "뉴스 해설",
       "stock_role": "주제 종목",
       "evidence_quote": "RIG 주주들에게 조금 불리할 수도 있는 조건이긴 한데. 뭐, 별로 큰 의미는 없다고 봄.",
       "integrity_status": "INTACT",
@@ -24587,7 +24583,7 @@
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
-        "mfe_20d": -2.4,
+        "mfe_20d": -1.4,
         "mae_20d": -5.4,
         "outcome_20d": "TRACKING_FILLED"
       },
@@ -24636,10 +24632,10 @@
           "detail": "20일 +67.02%(-8), VWAP괴리 +28.72%(-3)"
         }
       },
-      "blogger_stance": "매수",
-      "post_type": "종목 분석",
+      "blogger_stance": "중립",
+      "post_type": "뉴스 해설",
       "stock_role": "주제 종목",
-      "evidence_quote": "지수에 들어가는 순간 펀드들이 기계적으로 앤트로픽 주식을 사기 시작함.",
+      "evidence_quote": "주가 흐름을 한두가지 이유로 해석할 수는 없지만, 늘 그렇듯이 수급관점으로 정리해 봅니다.",
       "integrity_status": "INTACT",
       "published_date": "2026-12-02",
       "published_at": "2026-12-02T00:00:00+09:00",
@@ -24853,10 +24849,10 @@
           "detail": "20일 +34.56%(-5)"
         }
       },
-      "blogger_stance": "매수",
-      "post_type": "종목 분석",
+      "blogger_stance": "중립",
+      "post_type": "스크랩",
       "stock_role": "주제 종목",
-      "evidence_quote": "Demand는 강하고 Supply는 제한적인 환경 지속. Micron은 2027년과 2028년 수급이 2026년보다 더 Tight할 것으로 판단하며, CQ4 Pricing도 강한 수급 환경과 부합하는 흐름이라고 설명.",
+      "evidence_quote": "Micron은 2027년과 2028년 수급이 2026년보다 더 Tight할 것으로 판단",
       "integrity_status": "INTACT",
       "published_date": "2026-12-02",
       "published_at": "2026-12-02T00:00:00+09:00",
@@ -25021,7 +25017,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 3.31,
-        "mae_20d": -4.33,
+        "mae_20d": -6.5,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "Micron은 2027년과 2028년 메모리 수급이 2026년보다 더 타이트할 것으로 예상하며, 이는 강력한 수요와 제한적인 공급 환경이 지속됨을 의미한다.",
@@ -25142,7 +25138,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:59+09:00",
+          "recalculated_at": "2026-12-30T14:39:57+09:00",
           "is_financial_sector": false,
           "induty_code": "264",
           "ni_basis": "parent",
@@ -25530,7 +25526,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:25+09:00",
+          "recalculated_at": "2026-12-30T14:39:41+09:00",
           "is_financial_sector": false,
           "induty_code": "2612",
           "ni_basis": "parent",
@@ -25916,7 +25912,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:59+09:00",
+          "recalculated_at": "2026-12-30T14:39:57+09:00",
           "is_financial_sector": false,
           "induty_code": "264",
           "ni_basis": "parent",
@@ -26304,7 +26300,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:25+09:00",
+          "recalculated_at": "2026-12-30T14:39:41+09:00",
           "is_financial_sector": false,
           "induty_code": "2612",
           "ni_basis": "parent",
@@ -26689,7 +26685,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:59+09:00",
+          "recalculated_at": "2026-12-30T14:39:57+09:00",
           "is_financial_sector": false,
           "induty_code": "264",
           "ni_basis": "parent",
@@ -27076,7 +27072,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:35+09:00",
+          "recalculated_at": "2026-12-30T14:40:56+09:00",
           "is_financial_sector": false,
           "induty_code": "59201",
           "ni_basis": "parent",
@@ -27357,7 +27353,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:21:53+09:00",
+          "recalculated_at": "2026-12-30T14:40:32+09:00",
           "is_financial_sector": false,
           "induty_code": "59201",
           "ni_basis": "parent",
@@ -27638,7 +27634,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:03+09:00",
+          "recalculated_at": "2026-12-30T14:40:37+09:00",
           "is_financial_sector": false,
           "induty_code": "59201",
           "ni_basis": "parent",
@@ -27935,7 +27931,7 @@
         "fundamentals_and_filings": {
           "status": "CHECK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:22:52+09:00",
+          "recalculated_at": "2026-12-30T14:41:05+09:00",
           "is_financial_sector": false,
           "induty_code": "592",
           "ni_basis": "parent",
@@ -28366,7 +28362,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 1.31,
-        "mae_20d": -1.77,
+        "mae_20d": -2.1,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "글쓴이는 현재 AI 산업의 투자 열풍이 과거 금융 위기 당시의 신용 위험 과소평가와 유사한 구조적 문제를 안고 있으며, CDS(신용 디폴트 스왑) 시장의 움직임을 통해 현재 AI 관련 기업들의 실제 신용 위험이 시장 평가보다 훨씬 낮게 반영되고 있음을 지적하고 있습니다.",
@@ -28582,7 +28578,7 @@
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
-        "mfe_20d": 11.95,
+        "mfe_20d": 16.17,
         "mae_20d": 4.86,
         "outcome_20d": "TARGET1_HIT"
       },
@@ -28798,7 +28794,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 1.32,
-        "mae_20d": -0.89,
+        "mae_20d": -1.77,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "글쓴이는 현재 AI 산업의 투자 열풍이 과거 금융 위기 당시의 신용 위험 과소평가와 유사한 구조적 문제를 안고 있으며, CDS(신용 디폴트 스왑) 시장의 움직임을 통해 현재 AI 관련 기업들의 실제 신용 위험이 시장 평가보다 훨씬 낮게 반영되고 있음을 지적하고 있습니다.",
@@ -29228,7 +29224,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 3.12,
-        "mae_20d": -1.45,
+        "mae_20d": -2.01,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "글쓴이는 현재 AI 산업의 투자 열풍이 과거 금융 위기 당시의 신용 위험 과소평가와 유사한 구조적 문제를 안고 있으며, CDS(신용 디폴트 스왑) 시장의 움직임을 통해 현재 AI 관련 기업들의 실제 신용 위험이 시장 평가보다 훨씬 낮게 반영되고 있음을 지적하고 있습니다.",
@@ -29349,7 +29345,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:25+09:00",
+          "recalculated_at": "2026-12-30T14:39:41+09:00",
           "is_financial_sector": false,
           "induty_code": "2612",
           "ni_basis": "parent",
@@ -29735,7 +29731,7 @@
         "fundamentals_and_filings": {
           "status": "OK",
           "calc_version": "p1",
-          "recalculated_at": "2026-12-29T16:20:59+09:00",
+          "recalculated_at": "2026-12-30T14:39:57+09:00",
           "is_financial_sector": false,
           "induty_code": "264",
           "ni_basis": "parent",
@@ -30218,7 +30214,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 3.31,
-        "mae_20d": -4.33,
+        "mae_20d": -6.5,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "본 글은 메모리 반도체 업황 하락 사이클 진입 시점의 마이크론 컨퍼런스 콜 내용을 분석하며, B2B 기업이 하락 국면에서 시장 상황을 공식적으로 언급하는 시점의 어려움과 시장의 현실적 괴리를 보여준다.",
@@ -30480,10 +30476,10 @@
           "detail": "경고 없음"
         }
       },
-      "blogger_stance": "부정",
-      "post_type": "뉴스 해설",
+      "blogger_stance": "중립",
+      "post_type": "스크랩",
       "stock_role": "주제 종목",
-      "evidence_quote": "아이칸의 경우 레버리지 위에 레버리지를 쌓은 것이 문제다",
+      "evidence_quote": "IEP의 회사채 잔액은 약 44억달러(약 6조원)로, 내년 5월 만기가 돌아오는 14억달러 규모의 회사채를 차환할 수 있을지 불확실",
       "integrity_status": "INTACT",
       "published_date": "2026-11-25",
       "published_at": "2026-11-25T00:00:00+09:00",
@@ -30645,7 +30641,7 @@
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
-        "mfe_20d": 13.03,
+        "mfe_20d": 23.11,
         "mae_20d": -6.72,
         "outcome_20d": "TRACKING_FILLED"
       },
@@ -30859,7 +30855,7 @@
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
-        "mfe_20d": 2.86,
+        "mfe_20d": 4.72,
         "mae_20d": -0.06,
         "outcome_20d": "TRACKING_FILLED"
       },
@@ -31720,7 +31716,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 4.11,
-        "mae_20d": 0.26,
+        "mae_20d": 0.1,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "테무가 최근 조용해진 것은 광고 집행을 줄이고 비용 효율화에 돌입했음을 의미하며, 이는 단순한 침체가 아닌 사업 모델의 고도화 단계로 해석된다.",
@@ -31740,7 +31736,7 @@
       "avg_20d": null,
       "win_20d": null,
       "avg_mfe": 5.29,
-      "avg_mae": -1.14,
+      "avg_mae": -4.22,
       "target_hits": 0,
       "stop_hits": 0
     },
@@ -31750,8 +31746,8 @@
       "avg_5d": null,
       "avg_20d": null,
       "win_20d": null,
-      "avg_mfe": 4.98,
-      "avg_mae": 0.72,
+      "avg_mfe": 5.83,
+      "avg_mae": 0.36,
       "target_hits": 1,
       "stop_hits": 0
     },
@@ -31772,30 +31768,30 @@
       "avg_5d": null,
       "avg_20d": null,
       "win_20d": null,
-      "avg_mfe": 2.49,
-      "avg_mae": -1.51,
+      "avg_mfe": 3.15,
+      "avg_mae": -1.73,
       "target_hits": 3,
       "stop_hits": 0
     },
     {
       "blog_name": "메르",
-      "count": 9,
+      "count": 13,
       "avg_5d": null,
       "avg_20d": null,
       "win_20d": null,
-      "avg_mfe": 4.48,
-      "avg_mae": -2.84,
-      "target_hits": 1,
+      "avg_mfe": 5.89,
+      "avg_mae": -3.18,
+      "target_hits": 3,
       "stop_hits": 0
     },
     {
       "blog_name": "모소밤부",
-      "count": 17,
+      "count": 20,
       "avg_5d": null,
       "avg_20d": null,
       "win_20d": null,
-      "avg_mfe": 4.26,
-      "avg_mae": -2.18,
+      "avg_mfe": 3.97,
+      "avg_mae": -2.08,
       "target_hits": 1,
       "stop_hits": 0
     },
@@ -31805,8 +31801,8 @@
       "avg_5d": null,
       "avg_20d": null,
       "win_20d": null,
-      "avg_mfe": 2.57,
-      "avg_mae": -3.38,
+      "avg_mfe": 2.83,
+      "avg_mae": -3.58,
       "target_hits": 0,
       "stop_hits": 0
     },
@@ -31823,18 +31819,18 @@
     },
     {
       "blog_name": "좋은친구",
-      "count": 15,
+      "count": 16,
       "avg_5d": null,
       "avg_20d": null,
       "win_20d": null,
-      "avg_mfe": 4.06,
-      "avg_mae": -2.1,
+      "avg_mfe": 4.71,
+      "avg_mae": -2.51,
       "target_hits": 2,
       "stop_hits": 0
     }
   ],
   "forward_test": {
-    "generated_at": "2026-12-30T07:30:26+09:00",
+    "generated_at": "2026-12-30T14:41:32+09:00",
     "total_signals": 111,
     "backfill_excluded_count": 87,
     "system_forward": {
@@ -31844,7 +31840,7 @@
       "avg_sys_ret_20d": null,
       "filled_count": 24,
       "unfilled_rate_pct": 0.0,
-      "avg_filled_pnl_pct": 1.96,
+      "avg_filled_pnl_pct": 1.56,
       "unfilled_subsequent_ret_5d": null,
       "unfilled_subsequent_ret_20d": null
     },
@@ -31856,7 +31852,7 @@
         "avg_sys_ret_20d": null,
         "filled_count": 24,
         "unfilled_rate_pct": 0.0,
-        "avg_filled_pnl_pct": 1.96,
+        "avg_filled_pnl_pct": 1.56,
         "unfilled_subsequent_ret_5d": null,
         "unfilled_subsequent_ret_20d": null
       }
@@ -31864,8 +31860,8 @@
     "pre_vs_post_added": {
       "pre_added": {
         "count": 89,
-        "avg_blogger_ret_5d": 1.43,
-        "avg_blogger_ret_20d": 3.96
+        "avg_blogger_ret_5d": 0.89,
+        "avg_blogger_ret_20d": 5.32
       },
       "post_added": {
         "count": 22,
@@ -32038,20 +32034,20 @@
         "overheat_guard": "20거래일 수익률 > +25.0% 시 가드 점수 감점 및 경고",
         "liquidity_guard": "일평균 거래대금 KR 10.0억 / US $5.0M 미만 시 PASS 강제"
       },
-      "schedule": "국내 시세·포워드갱신 16:05 · 미국 07:30 · 메인 파이프라인 17:00 · 1년 증분 23:00 · 원격감시 1분",
+      "schedule": "국내 시세·포워드갱신 20:15(NXT 마감 후) · 미국 07:30 · 메인 파이프라인 17:00 · 1년 증분 23:00 · 원격감시 1분",
       "blog_management": "웹 '3. 블로그 추가·관리' 탭 (blog_id 단일 키 · added_at 기록 · 6종 탈락 사유 수집 깔때기)",
       "phase2_measurement": "B1(단일 mention_events·이중분류·JD 50건 일치율) · B2(스탠스별 적중·섹터알파·종목클러스터 95% CI) · B3(종목당 단일 계획·100점 규칙점수·80% 쏠림 경고) · B4(이중 포워드테스트·비백필 시스템평가·원문 수정/삭제 감지) · B5(6종 탈락 사유 깔때기)"
     },
     "b1_ground_truth_eval": {
-      "evaluated_at": "2026-12-28T15:50:34+09:00",
-      "classifier_version": "b1_dual_v1",
+      "evaluated_at": "2026-12-30T14:21:53+09:00",
+      "classifier_version": "b1_dual_v2",
       "ground_truth_count": 50,
       "matched_count": 50,
-      "stance_agreement_pct": 30.0,
-      "post_type_agreement_pct": 36.0,
-      "stock_role_agreement_pct": 68.0,
-      "dual_run_agreement_pct": 66.0,
-      "uncertain_count": 17
+      "stance_agreement_pct": 72.0,
+      "post_type_agreement_pct": 70.0,
+      "stock_role_agreement_pct": 92.0,
+      "dual_run_agreement_pct": 92.0,
+      "uncertain_count": 4
     },
     "b3_scoring_spec": {
       "weights": {
@@ -32146,5 +32142,5 @@
       ]
     }
   },
-  "market_refreshed_at": "2026-12-30 07:30:26 KST"
+  "market_refreshed_at": "2026-12-30 14:41:32 KST"
 }
