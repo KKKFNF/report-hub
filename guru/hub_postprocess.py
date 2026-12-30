@@ -58,7 +58,7 @@ def _badge(row: dict) -> str:
 def _patch_nav(s: str) -> str:
     if 'href="./guru.html"' in s:
         return s
-    return re.sub(r'(<div class="nav">.*?)(</div>)', lambda m: m.group(1) + '<a href="./guru.html">🧭 투자구루 판단</a>' + m.group(2), s, count=1, flags=re.S)
+    return re.sub(r'(<div class="nav">.*?)(</div>)', lambda m: m.group(1) + '<a href="./guru.html">🧭 투자구루 판단</a><a href="./blog-quant/">📊 블로그 퀀트</a>' + m.group(2), s, count=1, flags=re.S)
 
 
 def _patch_chips(s: str) -> str:
