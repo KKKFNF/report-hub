@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30 14:41:32 KST",
+  "generated_at": "2026-12-30 17:03:02 KST",
   "lookback_days": 45,
   "counts": {
     "themes": 7,
-    "total_insights": 98,
+    "total_insights": 101,
     "multi_blogger_themes": 7
   },
   "themes": [
@@ -11,7 +11,7 @@
       "theme_code": "AI_SEMI",
       "theme_name": "AI·반도체·클라우드 인프라",
       "icon": "🤖",
-      "post_count": 35,
+      "post_count": 36,
       "blogger_count": 9,
       "bloggers": [
         "bluewater",
@@ -28,7 +28,7 @@
       "stance_counts": {
         "긍정·기회": 1,
         "경계·부정": 4,
-        "중립·관망": 30
+        "중립·관망": 31
       },
       "consensus_grade": "MIXED",
       "consensus_label": "⚔️ 시각 혼재 (긍정 1 · 경계 4)",
@@ -58,6 +58,18 @@
           "sub_topic": "월가 \"빅테크로 헷지하세요\"",
           "stance": "중립·관망",
           "summary": "월가 투자 전략가들은 현재 AI 시장의 변동성 속에서 하이퍼스케일러 기업들(대형 클라우드 인프라 제공 기업)이 가장 높은 위험 대비 수익률을 제공하는 투자처라고 분석하며, 이들의 견고한 시장 지배력을 강조하고 있습니다.",
+          "key_points": [],
+          "affected_sectors": [],
+          "source_method": "rule"
+        },
+        {
+          "url": "https://blog.naver.com/cybermw/224535956802",
+          "blog_name": "좋은친구",
+          "published_date": "2026-12-29",
+          "title": "돈의 흐름",
+          "sub_topic": "돈의 흐름",
+          "stance": "중립·관망",
+          "summary": "글쓴이는 2027년에는 코스닥 시장이 더 좋을 것이라는 조심스러운 예측을 밝히며, 현재 시장 상황이 AI 혁명 시대의 버블 시기에 놓여 있음을 시사하고 있습니다.",
           "key_points": [],
           "affected_sectors": [],
           "source_method": "rule"
@@ -520,7 +532,7 @@
         "symbol": "^KS11",
         "label": "KOSPI 지수",
         "as_of": "2026-12-30",
-        "close": 5176.38,
+        "close": 5177.8,
         "ret_5d": 0.1,
         "ret_20d": -2.0,
         "ret_60d": -26.1
@@ -709,7 +721,7 @@
       "theme_code": "ENERGY_GEO",
       "theme_name": "에너지·원자재·해운·지정학",
       "icon": "⛽",
-      "post_count": 28,
+      "post_count": 29,
       "blogger_count": 5,
       "bloggers": [
         "메르",
@@ -718,14 +730,14 @@
         "알바트로스",
         "좋은친구"
       ],
-      "latest_date": "2026-12-29",
+      "latest_date": "2026-12-30",
       "stance_counts": {
         "긍정·기회": 0,
         "경계·부정": 2,
-        "중립·관망": 26
+        "중립·관망": 27
       },
       "consensus_grade": "CAUTIOUS",
-      "consensus_label": "⚠️ 경계·리스크 우세 (2/28건)",
+      "consensus_label": "⚠️ 경계·리스크 우세 (2/29건)",
       "top_tags": [
         "언급 없음",
         "원유 탱커(VLCC·수에즈막스) 선사 — 종목 미특정",
@@ -741,6 +753,18 @@
         "ret_60d": 1.1
       },
       "posts": [
+        {
+          "url": "https://blog.naver.com/ranto28/224534806586",
+          "blog_name": "메르",
+          "published_date": "2026-12-30",
+          "title": "올해 주식투자가 잘되지 않은 분들에게 추천하는 음식",
+          "sub_topic": "올해 주식투자가 잘되지 않은 분들에게 추천하는 음식",
+          "stance": "중립·관망",
+          "summary": "글쓴이는 올해 주식 투자에서 어려움을 겪은 사람들에게 '메밀 100% 순면'을 먹으며 불운을 끊어내고 새해를 맞이하는 것을 비유적으로 추천하고 있습니다. 이는 마치 메밀이 가진 '돈을 끌어모으거나 불운을 끊어내는' 상징적 의미와 연결됩니다.",
+          "key_points": [],
+          "affected_sectors": [],
+          "source_method": "rule"
+        },
         {
           "url": "https://blog.naver.com/ranto28/224534260397",
           "blog_name": "메르",
@@ -1089,7 +1113,7 @@
       "theme_code": "MACRO_RATES",
       "theme_name": "금리·채권·물가·거시경제",
       "icon": "🏦",
-      "post_count": 11,
+      "post_count": 12,
       "blogger_count": 4,
       "bloggers": [
         "happy",
@@ -1097,14 +1121,14 @@
         "스마트롱",
         "좋은친구"
       ],
-      "latest_date": "2026-12-27",
+      "latest_date": "2026-12-30",
       "stance_counts": {
         "긍정·기회": 0,
         "경계·부정": 0,
-        "중립·관망": 11
+        "중립·관망": 12
       },
       "consensus_grade": "NEUTRAL",
-      "consensus_label": "🔎 중립·관찰 (11건)",
+      "consensus_label": "🔎 중립·관찰 (12건)",
       "top_tags": [],
       "proxy": {
         "symbol": "TLT",
@@ -1116,6 +1140,18 @@
         "ret_60d": 3.8
       },
       "posts": [
+        {
+          "url": "https://blog.naver.com/dhgusdnd44/224536659374",
+          "blog_name": "happy",
+          "published_date": "2026-12-30",
+          "title": "흥미로운 데이터 12-7 (중국, 미국 주택, CoT)",
+          "sub_topic": "흥미로운 데이터 12-7 (중국, 미국 주택, CoT)",
+          "stance": "중립·관망",
+          "summary": "본문은 중국 AI 시장의 어려움, 미국 주택 시장의 잠재적 회복 시점, 그리고 AI 보안 및 내부 작동 방식의 진화에 대한 다양한 기술적/거시적 관찰을 담고 있습니다. 특정 종목에 대한 직접적인 투자 조언은 포함되어 있지 않습니다.",
+          "key_points": [],
+          "affected_sectors": [],
+          "source_method": "rule"
+        },
         {
           "url": "https://blog.naver.com/rnjs1016k/224532600360",
           "blog_name": "스마트롱",
