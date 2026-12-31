@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31 07:30:26 KST",
+  "generated_at": "2026-12-31 17:04:04 KST",
   "counts": {
-    "kr_stocks": 33,
+    "kr_stocks": 34,
     "us_stocks": 30,
     "kr_multi": 10,
     "us_multi": 7,
@@ -4414,6 +4414,261 @@
         "risk_pct": 12.7,
         "reward_1_pct": 58.13,
         "entry_touch_rate_60d": 38.3
+      },
+      "tracking": {}
+    },
+    {
+      "live_trade": {
+        "code": "WAITING",
+        "state_kr": "대기",
+        "label": "⏳ 대기 (+1.0%)",
+        "live_action": "WATCH",
+        "live_rr": 0.83,
+        "gap_from_entry_pct": 1.0,
+        "entry_touched": false,
+        "entry_touched_date": null,
+        "counts_as_profit": false,
+        "note": "아직 진입 구간에 도달하지 않아 체결 대기 중입니다."
+      },
+      "rep_blog_name": "공대인",
+      "rep_date": "2026-12-30",
+      "market": "KR",
+      "ticker": "170920",
+      "stock_name": "엘티씨",
+      "official_name": "엘티씨",
+      "latest_date": "2026-12-30",
+      "action": "WATCH",
+      "confidence": 6,
+      "rr_ratio": 1.2,
+      "live_rr": 0.83,
+      "limit_rr": 1.2,
+      "entry_touch_rate_60d": null,
+      "rule_score_total": 61,
+      "score_breakdown": {
+        "live_rr": {
+          "score": 8,
+          "max": 30,
+          "detail": "현재가 R:R 0.83:1 / 대기 R:R 1.2:1"
+        },
+        "trend": {
+          "score": 20,
+          "max": 20,
+          "detail": "종가>MA20(+7), MA20>MA60(+7), 종가>VWAP20(+6)"
+        },
+        "supply_volume": {
+          "score": 8,
+          "max": 20,
+          "detail": "OBV 상승(+4), RVOL 2.02(+4)"
+        },
+        "valuation": {
+          "score": 15,
+          "max": 20,
+          "detail": "PER 16.0x, 영익YoY +177.3%, PBR 2.79x"
+        },
+        "risk_guards": {
+          "score": 10,
+          "max": 10,
+          "detail": "경고 없음"
+        }
+      },
+      "hard_warnings": [],
+      "one_line_verdict": "추세는 살아 있지만 지정가 R:R 1.2, 현재가 R:R 0.83에 ATR이 10%라 추격 매수는 금지하고, 눌림과 인수 조건 확인 전까지 관망한다.",
+      "post_count": 1,
+      "blogger_count": 1,
+      "bloggers": [
+        "공대인"
+      ],
+      "stance_counts": {
+        "관망": 1
+      },
+      "is_multi_blogger": false,
+      "is_multi_mention": false,
+      "synthesis": null,
+      "mentions": [
+        {
+          "blog_id": "engineerinvestor",
+          "blog_name": "공대인",
+          "published_date": "2026-12-30",
+          "title": "창원기전의 엘티씨 인수, 저평가 풀릴까?",
+          "url": "https://blog.naver.com/engineerinvestor/224537261190",
+          "stance": "관망",
+          "action": "WATCH",
+          "confidence": 6,
+          "one_line_verdict": "추세는 살아 있지만 지정가 R:R 1.2, 현재가 R:R 0.83에 ATR이 10%라 추격 매수는 금지하고, 눌림과 인수 조건 확인 전까지 관망한다.",
+          "post_summary": "창원기전이 엘티씨의 경영권을 인수하며 엘티씨의 저평가 해소 가능성이 제기되고 있으나, 향후 엘에스이의 이익 배분 구조가 어떻게 바뀔지에 따라 실제 주주 가치 상승 여부가 결정될 것으로 보인다.",
+          "post_key_points": [
+            "엘티씨는 자회사(엘에스이, 엘티씨에이엠 등)의 높은 이익을 내고 있으나, 지분 구조상 엘티씨 주주 몫은 제한적이었으며, 이는 시장에서 저평가되는 주요 원인이었다.",
+            "창원기전은 엘티씨의 최대주주가 되면서 엘에스이 지분까지 확보하며 그룹의 지배력을 강화했고, 이는 엘티씨의 저평가 해소라는 거래 목적과 맞물려 있다.",
+            "엘에스이의 높은 이익 중 엘티씨 주주에게 돌아가는 비율은 인수 후에도 당장 변동이 없을 수 있으며, 향후 지분 구조 개편이 관건이다."
+          ],
+          "stock_thesis": "엘티씨는 자회사들의 높은 실적을 바탕으로 잠재적 가치를 가지고 있으나, 기존의 복잡한 지분 구조로 인해 그 가치가 시장에 제대로 반영되지 못하고 있었다. 창원기전의 인수는 이러한 저평가를 해소할 기회가 될 수 있다.",
+          "claimed_metrics": [
+            {
+              "metric": "엘에스이 3분기 매출",
+              "value": "2,444억 원"
+            },
+            {
+              "metric": "엘에스이 3분기 순이익",
+              "value": "380억 원"
+            }
+          ],
+          "post_type": "종목 분석",
+          "stock_role": "주제 종목",
+          "evidence_quote": "엘티씨는 반도체 세정장비 및 소재 자회사들을 보유하고 있으나, 지분 구조상 실적 대비 저평가되어 있었다. 창원기전의 인수는 이 저평가를 해소할 기회가 될 수 있으나, 인수 후에도 엘티씨 주주 몫의 이익 배분 구조는 유지된다.",
+          "integrity_status": "INTACT",
+          "days_since": 1
+        }
+      ],
+      "market_data": {
+        "market": "KR",
+        "official_name": "엘티씨",
+        "currency": "KRW",
+        "as_of_date": "2026-12-30",
+        "price_asof": "2026-12-30",
+        "price_type": "CONFIRMED",
+        "price_adjusted": true,
+        "trading_days": 247,
+        "insufficient_history_60d": false,
+        "close": 40250,
+        "intraday_price": null,
+        "intraday_at": null,
+        "market_cap_display": "4,226억원",
+        "avg_trading_val_20d": 130.42,
+        "avg_trading_val_unit": "억원",
+        "returns_pct": {
+          "5d": 12.12,
+          "20d": 4.14
+        },
+        "price_anchors": {
+          "ma5": 39880,
+          "ma20": 37825,
+          "ma60": 35104,
+          "ma120": 37054,
+          "vwap_20d": 39050,
+          "vwap_60d": 35394,
+          "vwap_20d_gap_pct": 3.07,
+          "low_20d": 31800,
+          "high_20d": 48000,
+          "low_60d": 23400,
+          "high_60d": 48000,
+          "high_52w": 60700,
+          "low_52w": 18000,
+          "pos_52w_pct": 52.1
+        },
+        "volatility_volume": {
+          "atr14": 4029,
+          "atr14_pct": 10.01,
+          "rvol_20d": 2.02,
+          "obv_20d_trend": "상승(매집)"
+        },
+        "supply_demand": {
+          "5d": {
+            "foreign_eok": -119.34,
+            "institution_eok": 30.4,
+            "retail_eok": 96.83,
+            "smart_money_vs_mcap_pct": -2.105,
+            "smart_money_vs_20d_adv_days": -0.68
+          },
+          "20d": {
+            "foreign_eok": -151.76,
+            "institution_eok": 136.79,
+            "retail_eok": 12.52,
+            "smart_money_vs_mcap_pct": -0.354,
+            "smart_money_vs_20d_adv_days": -0.11
+          }
+        },
+        "fundamentals_and_filings": {
+          "status": "OK",
+          "calc_version": "p1",
+          "recalculated_at": "2026-12-31T17:02:37+09:00",
+          "is_financial_sector": false,
+          "induty_code": "20119",
+          "ni_basis": "parent",
+          "fs_basis": "CFS / 2025연간 + 2026 3Q누적",
+          "recent_6m_filings": [
+            {
+              "date": "20261229",
+              "report_nm": "최대주주변경을수반하는주식양수도계약체결              "
+            }
+          ],
+          "ttm_financials_eok": {
+            "revenue": 4592.2,
+            "operating_profit": 696.3,
+            "net_income": 264.1,
+            "operating_cash_flow": 801.8,
+            "total_equity": 1514.5,
+            "op_margin_pct": 15.2,
+            "latest_interim_rev_yoy_pct": 72.5,
+            "latest_interim_op_yoy_pct": 177.3
+          },
+          "valuation": {
+            "ttm_per": 16.0,
+            "pbr": 2.79
+          },
+          "check_reasons": []
+        }
+      },
+      "critiques": [
+        {
+          "label": "논리",
+          "text": "2026-12-29 '최대주주변경을 수반하는 주식양수도계약' 공시로 인수 이벤트는 확인되지만, 계약 체결은 거래 종결이 아니며 최대주주 교체만으로 자회사 지분 구조가 개편되거나 이익 배분이 늘지는 않는다. 블로거는 저평가 해소 경로(지분 정리, 배당, 합병 등)를 구체적으로 입증하지 못했고, 양수도 가격·자금 조달·주식담보·잔금 일정은 제공 자료에 없다. 엘에스이 3분기 매출 2,444억 원과 순이익 380억 원도 제공 데이터로는 검증할 수 없으며, 자회사 실적을 그대로 엘티씨 주주 몫으로 보면 과대평가가 된다."
+        },
+        {
+          "label": "재무·공시",
+          "text": "TTM 매출 4,592억 원, 영업이익 696억 원(이익률 15.2%), 영업현금흐름 802억 원이고 최근 중간 누적 YoY는 매출 +72.5%, 영업이익 +177.3%로 본업 지표는 강하다. 다만 지배주주순이익은 264억 원으로 영업이익의 약 38%에 그친다. 비지배지분 유출이 원인일 수 있으나 세금·영업외손익과 구분해 확인해야 한다. PER 16.0배, PBR 2.79배는 이 자료만으로 뚜렷한 저평가라고 단정하기 어렵고 업종 비교치도 없다. 제공된 최근 6개월 공시에는 CB·BW·유상증자·지분매도가 없지만, 그 이전에 발행된 미전환 물량과 인수자의 담보·차입 조건은 별도 점검이 필요하다."
+        },
+        {
+          "label": "핵심 리스크",
+          "text": "HIGH (5일 +12.12%, 60일 저점 23,400원 대비 약 72% 상승한 상태다. 20일 고점 48,000원에서 약 16% 밀려 있어 인수 기대가 상당 부분 먼저 반영됐을 가능성이 크고, 공시 이후 재료 소멸 매물에 주의해야 한다. 20일 수익률은 +4.14%로 완만하지만 변동 폭이 매우 컸다.)"
+        },
+        {
+          "label": "edge",
+          "text": "NEUTRAL"
+        },
+        {
+          "label": "analysis",
+          "text": "RVOL 2.02와 OBV 상승은 거래 참여 확대를 보여주고, 종가는 20일 VWAP(39,050원)보다 3.07% 높아 과열 괴리는 크지 않다. 반면 5일 수급은 외국인 -119억 원, 기관 +30억 원, 개인 +97억 원으로 최근 상승 구간에서 외국인 매도를 개인이 상당 부분 받았다. 20일 기준으로도 외국인 -152억 원, 기관 +137억 원으로 합산은 소폭 순매도다. 거래량은 우호적이지만 수급 주체의 방향이 엇갈려 진입 우위로 보기 어렵다."
+        },
+        {
+          "label": "rule score total",
+          "text": "61"
+        },
+        {
+          "label": "live rr",
+          "text": "score: 8 · max: 30 · detail: 현재가 R:R 0.83:1 / 대기 R:R 1.2:1"
+        },
+        {
+          "label": "trend",
+          "text": "score: 20 · max: 20 · detail: 종가>MA20(+7), MA20>MA60(+7), 종가>VWAP20(+6)"
+        }
+      ],
+      "trade_plan": {
+        "plan_source": "python_price_structure",
+        "logic_version": "p2_b3_v1",
+        "price_asof": "2026-12-30",
+        "confirmed_close": 40250.0,
+        "timing": "가격 구조 기반 자동 계획(2026-12-30 확정종가 40,250원): 37,450 ~ 39,850원 구간 분할 접근, 종가 기준 30,600원 이탈 시 손절.",
+        "timing_strategy": "가격 구조 기반 자동 계획(2026-12-30 확정종가 40,250원): 37,450 ~ 39,850원 구간 분할 접근, 종가 기준 30,600원 이탈 시 손절.",
+        "entry": "37,450 ~ 39,850원",
+        "entry_zone_low": 37450,
+        "entry_zone_high": 39850,
+        "reference_entry": 38650,
+        "stop_loss": 30600,
+        "stop_loss_basis": "20일 저점/MA20 지지선 하단 -0.3×ATR14 (허용범위 1.5~3.0×ATR14 클램프, 위험폭 20.83%)",
+        "target_1": 48300,
+        "target_2": 60700,
+        "target_basis": "1차: max(20/60일 고점, 현재가+2×ATR14) · 2차: max(52주고점, 현재가+4×ATR14)",
+        "invalidation": "일봉 종가가 손절가(30,600원)를 하회하면 매매 계획 폐기",
+        "invalidation_conditions": [
+          "일봉 종가가 손절가(30,600원) 하회 시 즉시 폐기"
+        ],
+        "live_rr": 0.83,
+        "limit_rr": 1.2,
+        "rr_ratio": 1.2,
+        "rr_2": 2.74,
+        "risk_pct": 20.83,
+        "reward_1_pct": 24.97,
+        "entry_touch_rate_60d": null
       },
       "tracking": {}
     },
@@ -11142,7 +11397,9 @@
           "[과열경고] 최근 20거래일 +67.02% 급등 상태"
         ]
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": 6.86
+      }
     },
     {
       "live_trade": {
@@ -11398,7 +11655,9 @@
         "reward_1_pct": 88.23,
         "entry_touch_rate_60d": 30.0
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": 1.55
+      }
     },
     {
       "live_trade": {
@@ -11905,7 +12164,9 @@
         "reward_1_pct": 13.24,
         "entry_touch_rate_60d": 45.0
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": 0.06
+      }
     },
     {
       "live_trade": {
@@ -12161,7 +12422,9 @@
         "reward_1_pct": 5.88,
         "entry_touch_rate_60d": 31.7
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": 1.22
+      }
     },
     {
       "live_trade": {
@@ -12375,7 +12638,9 @@
         "reward_1_pct": 38.07,
         "entry_touch_rate_60d": 23.3
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": 1.72
+      }
     },
     {
       "live_trade": {
@@ -12589,7 +12854,9 @@
         "reward_1_pct": 57.65,
         "entry_touch_rate_60d": 33.3
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": 4.83
+      }
     },
     {
       "live_trade": {
@@ -12803,7 +13070,9 @@
         "reward_1_pct": 61.14,
         "entry_touch_rate_60d": 16.7
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": -3.51
+      }
     },
     {
       "live_trade": {
@@ -13013,7 +13282,9 @@
         "reward_1_pct": 10.05,
         "entry_touch_rate_60d": 35.0
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": -2.85
+      }
     },
     {
       "live_trade": {
@@ -13214,7 +13485,9 @@
         "reward_1_pct": 97.82,
         "entry_touch_rate_60d": 11.7
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": 3.86
+      }
     },
     {
       "live_trade": {
@@ -13654,7 +13927,9 @@
         "reward_1_pct": 59.04,
         "entry_touch_rate_60d": 16.7
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": 2.49
+      }
     },
     {
       "live_trade": {
@@ -13884,7 +14159,9 @@
         "reward_1_pct": 138.49,
         "entry_touch_rate_60d": 28.3
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": 8.4
+      }
     },
     {
       "live_trade": {
@@ -14098,7 +14375,9 @@
         "reward_1_pct": 10.42,
         "entry_touch_rate_60d": 20.0
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": -1.9
+      }
     },
     {
       "live_trade": {
@@ -14719,7 +14998,9 @@
         "reward_1_pct": 50.44,
         "entry_touch_rate_60d": 10.0
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": -0.44
+      }
     },
     {
       "live_trade": {
@@ -14920,7 +15201,9 @@
         "reward_1_pct": 67.71,
         "entry_touch_rate_60d": 0.0
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": -1.62
+      }
     },
     {
       "live_trade": {
@@ -15133,7 +15416,9 @@
         "reward_1_pct": 4.59,
         "entry_touch_rate_60d": 5.0
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": 1.77
+      }
     },
     {
       "live_trade": {
@@ -15363,7 +15648,9 @@
         "reward_1_pct": 61.84,
         "entry_touch_rate_60d": 5.0
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": -7.2
+      }
     },
     {
       "live_trade": {
@@ -15770,7 +16057,9 @@
         "reward_1_pct": 6.0,
         "entry_touch_rate_60d": 38.3
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": -1.46
+      }
     },
     {
       "live_trade": {
@@ -16028,7 +16317,9 @@
         "reward_1_pct": 8.38,
         "entry_touch_rate_60d": 41.7
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": 0.38
+      }
     },
     {
       "live_trade": {
@@ -16246,7 +16537,9 @@
         "reward_1_pct": 8.55,
         "entry_touch_rate_60d": 5.0
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": 5.05
+      }
     },
     {
       "live_trade": {
@@ -16464,7 +16757,9 @@
         "reward_1_pct": 19.26,
         "entry_touch_rate_60d": 25.0
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": 1.48
+      }
     },
     {
       "live_trade": {
@@ -16665,7 +16960,9 @@
         "reward_1_pct": 26.14,
         "entry_touch_rate_60d": 18.3
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": 7.27
+      }
     },
     {
       "live_trade": {
@@ -16866,7 +17163,9 @@
         "reward_1_pct": 17.62,
         "entry_touch_rate_60d": 31.7
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": 7.09
+      }
     },
     {
       "live_trade": {
@@ -17067,7 +17366,9 @@
         "reward_1_pct": 10.43,
         "entry_touch_rate_60d": 5.0
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": 6.88
+      }
     }
   ]
 }
