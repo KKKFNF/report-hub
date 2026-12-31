@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 23:06:32 KST",
+  "generated_at": "2026-12-31 23:05:13 KST",
   "total_mentions_1y": 1552,
   "event_stances": {
     "https://blog.naver.com/bambooinvesting/224523550458||TSLA": "중립",
@@ -1573,7 +1573,7 @@
       "mentions": 76,
       "alpha_5d": 2.31,
       "alpha_20d": 6.83,
-      "alpha_60d": 29.26,
+      "alpha_60d": 28.28,
       "win_20d": 58.9,
       "hot_post_ret20": -16.83
     },
@@ -1602,9 +1602,9 @@
       "blog_name": "좋은친구",
       "mentions": 592,
       "alpha_5d": 0.32,
-      "alpha_20d": 0.65,
+      "alpha_20d": 0.63,
       "alpha_60d": 5.15,
-      "win_20d": 52.3,
+      "win_20d": 52.2,
       "hot_post_ret20": 4.79
     },
     {
@@ -1876,8 +1876,8 @@
       "blog_name": "좋은친구",
       "sector": "AI/SW",
       "count": 121,
-      "avg_alpha_20d": 0.97,
-      "win_20d": 44.3
+      "avg_alpha_20d": 0.88,
+      "win_20d": 44.0
     },
     {
       "blog_id": "richyun0108",
@@ -11569,7 +11569,7 @@
     }
   ],
   "scorecard_v6": {
-    "generated_at": "2026-12-30 23:06:33 KST",
+    "generated_at": "2026-12-31 23:05:14 KST",
     "methodology": {
       "episode_cooldown_days": 20,
       "min_episodes_for_rank": 30,
@@ -11589,21 +11589,21 @@
         "independent_episodes": 66,
         "directional_episodes": 14,
         "is_accumulating": false,
-        "reliability_score": 70.4,
+        "reliability_score": 69.3,
         "median_alpha_20d": 2.02,
-        "median_alpha_60d": 10.79,
+        "median_alpha_60d": 9.63,
         "median_alpha_120d": 11.86,
         "median_sector_alpha_20d": 0.29,
-        "median_sector_alpha_60d": 2.76,
+        "median_sector_alpha_60d": 2.62,
         "median_sector_alpha_120d": 6.19,
-        "mean_alpha_60d": 22.25,
+        "mean_alpha_60d": 21.22,
         "median_ret_20d": 2.43,
-        "median_ret_60d": 18.55,
+        "median_ret_60d": 16.21,
         "win_rate_20d": 28.6,
         "win_rate_60d": 61.5,
         "payoff_ratio": 2.43,
         "blowup_rate_20pct": 33.3,
-        "avg_mdd": -17.8,
+        "avg_mdd": -17.81,
         "by_stance": {
           "매수": {
             "count": 14,
@@ -11628,10 +11628,10 @@
             "count": 52,
             "hit_rate": null,
             "median_ret_20d": 5.62,
-            "median_ret_60d": 19.53,
+            "median_ret_60d": 19.44,
             "median_alpha_20d": 3.04,
-            "median_alpha_60d": 13.59,
-            "median_sector_alpha_60d": 4.79
+            "median_alpha_60d": 11.72,
+            "median_sector_alpha_60d": 3.72
           },
           "불명": {
             "count": 0
@@ -11643,7 +11643,7 @@
             6.43
           ],
           "alpha_60d": [
-            1.65,
+            1.55,
             20.49
           ],
           "sector_alpha_20d": [
@@ -11652,7 +11652,7 @@
           ],
           "sector_alpha_60d": [
             -3.63,
-            15.45
+            14.92
           ],
           "win_rate": [
             30.0,
@@ -11664,10 +11664,10 @@
         "sector_ci_includes_zero": true,
         "followup_asymmetry": {
           "up_followup_pct": 53.3,
-          "down_followup_pct": 25.0,
-          "asymmetry_pp": 28.3,
+          "down_followup_pct": 23.5,
+          "asymmetry_pp": 29.8,
           "up_sample": 30,
-          "down_sample": 16,
+          "down_sample": 17,
           "style_tag": "상승 편향(체리피킹 참고)"
         },
         "rank": 1
@@ -11679,7 +11679,7 @@
         "independent_episodes": 101,
         "directional_episodes": 18,
         "is_accumulating": false,
-        "reliability_score": 65.1,
+        "reliability_score": 65.5,
         "median_alpha_20d": -0.7,
         "median_alpha_60d": 0.38,
         "median_alpha_120d": -3.07,
@@ -11692,8 +11692,8 @@
         "win_rate_20d": 72.2,
         "win_rate_60d": 76.5,
         "payoff_ratio": 6.99,
-        "blowup_rate_20pct": 38.9,
-        "avg_mdd": -19.13,
+        "blowup_rate_20pct": 37.8,
+        "avg_mdd": -18.66,
         "by_stance": {
           "매수": {
             "count": 15,
@@ -11783,7 +11783,7 @@
         "win_rate_60d": 66.7,
         "payoff_ratio": 2.87,
         "blowup_rate_20pct": 39.5,
-        "avg_mdd": -18.43,
+        "avg_mdd": -18.46,
         "by_stance": {
           "매수": {
             "count": 25,
@@ -12040,27 +12040,27 @@
         "directional_episodes": 159,
         "is_accumulating": false,
         "reliability_score": 41.0,
-        "median_alpha_20d": -2.6,
+        "median_alpha_20d": -2.75,
         "median_alpha_60d": -2.77,
-        "median_alpha_120d": -8.26,
-        "median_sector_alpha_20d": -1.73,
+        "median_alpha_120d": -8.4,
+        "median_sector_alpha_20d": -1.75,
         "median_sector_alpha_60d": -1.15,
-        "median_sector_alpha_120d": -7.99,
+        "median_sector_alpha_120d": -7.03,
         "mean_alpha_60d": 1.7,
-        "median_ret_20d": -0.47,
+        "median_ret_20d": -0.5,
         "median_ret_60d": -1.39,
-        "win_rate_20d": 51.0,
+        "win_rate_20d": 50.6,
         "win_rate_60d": 45.8,
         "payoff_ratio": 1.55,
         "blowup_rate_20pct": 49.6,
-        "avg_mdd": -21.58,
+        "avg_mdd": -21.59,
         "by_stance": {
           "매수": {
             "count": 150,
             "hit_rate": 47.2,
-            "median_directional_ret_20d": 0.96,
+            "median_directional_ret_20d": 0.75,
             "median_directional_ret_60d": -4.79,
-            "median_directional_alpha_20d": -0.45,
+            "median_directional_alpha_20d": -0.6,
             "median_directional_alpha_60d": 0.2,
             "median_sector_alpha_60d": -0.05
           },
@@ -12090,7 +12090,7 @@
         "ci_95": {
           "alpha_20d": [
             -4.63,
-            -0.45
+            -0.37
           ],
           "alpha_60d": [
             -6.17,
@@ -12098,7 +12098,7 @@
           ],
           "sector_alpha_20d": [
             -3.22,
-            0.02
+            0.16
           ],
           "sector_alpha_60d": [
             -4.51,
@@ -12233,7 +12233,7 @@
         "win_rate_60d": 25.0,
         "payoff_ratio": 0.81,
         "blowup_rate_20pct": 54.0,
-        "avg_mdd": -25.92,
+        "avg_mdd": -25.94,
         "by_stance": {
           "매수": {
             "count": 13,
@@ -12655,21 +12655,21 @@
         "independent_episodes": 66,
         "directional_episodes": 14,
         "is_accumulating": false,
-        "reliability_score": 70.4,
+        "reliability_score": 69.3,
         "median_alpha_20d": 2.02,
-        "median_alpha_60d": 10.79,
+        "median_alpha_60d": 9.63,
         "median_alpha_120d": 11.86,
         "median_sector_alpha_20d": 0.29,
-        "median_sector_alpha_60d": 2.76,
+        "median_sector_alpha_60d": 2.62,
         "median_sector_alpha_120d": 6.19,
-        "mean_alpha_60d": 22.25,
+        "mean_alpha_60d": 21.22,
         "median_ret_20d": 2.43,
-        "median_ret_60d": 18.55,
+        "median_ret_60d": 16.21,
         "win_rate_20d": 28.6,
         "win_rate_60d": 61.5,
         "payoff_ratio": 2.43,
         "blowup_rate_20pct": 33.3,
-        "avg_mdd": -17.8,
+        "avg_mdd": -17.81,
         "by_stance": {
           "매수": {
             "count": 14,
@@ -12694,10 +12694,10 @@
             "count": 52,
             "hit_rate": null,
             "median_ret_20d": 5.62,
-            "median_ret_60d": 19.53,
+            "median_ret_60d": 19.44,
             "median_alpha_20d": 3.04,
-            "median_alpha_60d": 13.59,
-            "median_sector_alpha_60d": 4.79
+            "median_alpha_60d": 11.72,
+            "median_sector_alpha_60d": 3.72
           },
           "불명": {
             "count": 0
@@ -12709,7 +12709,7 @@
             6.43
           ],
           "alpha_60d": [
-            1.65,
+            1.55,
             20.49
           ],
           "sector_alpha_20d": [
@@ -12718,7 +12718,7 @@
           ],
           "sector_alpha_60d": [
             -3.63,
-            15.45
+            14.92
           ],
           "win_rate": [
             30.0,
@@ -12730,10 +12730,10 @@
         "sector_ci_includes_zero": true,
         "followup_asymmetry": {
           "up_followup_pct": 53.3,
-          "down_followup_pct": 25.0,
-          "asymmetry_pp": 28.3,
+          "down_followup_pct": 23.5,
+          "asymmetry_pp": 29.8,
           "up_sample": 30,
-          "down_sample": 16,
+          "down_sample": 17,
           "style_tag": "상승 편향(체리피킹 참고)"
         },
         "rank": 1
@@ -12745,7 +12745,7 @@
         "independent_episodes": 101,
         "directional_episodes": 18,
         "is_accumulating": false,
-        "reliability_score": 65.1,
+        "reliability_score": 65.5,
         "median_alpha_20d": -0.7,
         "median_alpha_60d": 0.38,
         "median_alpha_120d": -3.07,
@@ -12758,8 +12758,8 @@
         "win_rate_20d": 72.2,
         "win_rate_60d": 76.5,
         "payoff_ratio": 6.99,
-        "blowup_rate_20pct": 38.9,
-        "avg_mdd": -19.13,
+        "blowup_rate_20pct": 37.8,
+        "avg_mdd": -18.66,
         "by_stance": {
           "매수": {
             "count": 15,
@@ -12849,7 +12849,7 @@
         "win_rate_60d": 66.7,
         "payoff_ratio": 2.87,
         "blowup_rate_20pct": 39.5,
-        "avg_mdd": -18.43,
+        "avg_mdd": -18.46,
         "by_stance": {
           "매수": {
             "count": 25,
@@ -13106,27 +13106,27 @@
         "directional_episodes": 159,
         "is_accumulating": false,
         "reliability_score": 41.0,
-        "median_alpha_20d": -2.6,
+        "median_alpha_20d": -2.75,
         "median_alpha_60d": -2.77,
-        "median_alpha_120d": -8.26,
-        "median_sector_alpha_20d": -1.73,
+        "median_alpha_120d": -8.4,
+        "median_sector_alpha_20d": -1.75,
         "median_sector_alpha_60d": -1.15,
-        "median_sector_alpha_120d": -7.99,
+        "median_sector_alpha_120d": -7.03,
         "mean_alpha_60d": 1.7,
-        "median_ret_20d": -0.47,
+        "median_ret_20d": -0.5,
         "median_ret_60d": -1.39,
-        "win_rate_20d": 51.0,
+        "win_rate_20d": 50.6,
         "win_rate_60d": 45.8,
         "payoff_ratio": 1.55,
         "blowup_rate_20pct": 49.6,
-        "avg_mdd": -21.58,
+        "avg_mdd": -21.59,
         "by_stance": {
           "매수": {
             "count": 150,
             "hit_rate": 47.2,
-            "median_directional_ret_20d": 0.96,
+            "median_directional_ret_20d": 0.75,
             "median_directional_ret_60d": -4.79,
-            "median_directional_alpha_20d": -0.45,
+            "median_directional_alpha_20d": -0.6,
             "median_directional_alpha_60d": 0.2,
             "median_sector_alpha_60d": -0.05
           },
@@ -13156,7 +13156,7 @@
         "ci_95": {
           "alpha_20d": [
             -4.63,
-            -0.45
+            -0.37
           ],
           "alpha_60d": [
             -6.17,
@@ -13164,7 +13164,7 @@
           ],
           "sector_alpha_20d": [
             -3.22,
-            0.02
+            0.16
           ],
           "sector_alpha_60d": [
             -4.51,
@@ -13299,7 +13299,7 @@
         "win_rate_60d": 25.0,
         "payoff_ratio": 0.81,
         "blowup_rate_20pct": 54.0,
-        "avg_mdd": -25.92,
+        "avg_mdd": -25.94,
         "by_stance": {
           "매수": {
             "count": 13,
