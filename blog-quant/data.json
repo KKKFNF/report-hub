@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 20:16:46 KST",
+  "generated_at": "2027-01-02 07:30:30 KST",
   "github_repo": "KKKFNF/report-hub",
   "dashboard_subdir": "blog-quant",
   "stats": {
@@ -32335,7 +32335,7 @@
     }
   ],
   "forward_test": {
-    "generated_at": "2027-01-01T20:16:46+09:00",
+    "generated_at": "2027-01-02T07:30:30+09:00",
     "total_signals": 113,
     "backfill_excluded_count": 87,
     "system_forward": {
@@ -32603,7 +32603,7 @@
       "[3단계 C4] 독립 표본 100건+ · 거래비용 0.5% 차감 · 섹터 알파 95% CI 하한 > 0 채택 기준 적용"
     ],
     "grade_distribution_monitor": {
-      "record_date": "2027-01-01",
+      "record_date": "2027-01-02",
       "logic_version": "p2_b3_v1",
       "total_signals": 113,
       "distribution": {
@@ -32616,6 +32616,16 @@
       "alert_over_80pct": false,
       "alert_message": null,
       "history_14d": [
+        {
+          "date": "2027-01-02",
+          "total": 113,
+          "BUY_CANDIDATE": 18,
+          "WATCH": 74,
+          "PASS": 21,
+          "dominant_grade": "WATCH",
+          "dominant_pct": 65.5,
+          "alert": false
+        },
         {
           "date": "2027-01-01",
           "total": 113,
@@ -32669,5 +32679,5 @@
       ]
     }
   },
-  "market_refreshed_at": "2027-01-01 20:16:46 KST"
+  "market_refreshed_at": "2027-01-02 07:30:30 KST"
 }
