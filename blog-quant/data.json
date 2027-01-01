@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01 07:30:30 KST",
+  "generated_at": "2027-01-01 17:02:42 KST",
   "github_repo": "KKKFNF/report-hub",
   "dashboard_subdir": "blog-quant",
   "stats": {
-    "total_posts": 275,
-    "stock_posts": 98,
+    "total_posts": 282,
+    "stock_posts": 100,
     "pending_analysis": 0,
     "today_cli_usage": 0,
     "daily_cli_cap": 150
@@ -43,9 +43,9 @@
       "blog_id": "engineerinvestor",
       "blog_name": "공대인",
       "rss_status": "OK",
-      "total_posts": 7,
+      "total_posts": 8,
       "stock_posts": 6,
-      "latest_published": "2026-12-30",
+      "latest_published": "2026-12-31",
       "added_at": "2026-12-22",
       "signal_posts": 3,
       "dropped_posts": 3,
@@ -72,9 +72,9 @@
       "blog_id": "ranto28",
       "blog_name": "메르",
       "rss_status": "OK",
-      "total_posts": 69,
+      "total_posts": 71,
       "stock_posts": 19,
-      "latest_published": "2026-12-31",
+      "latest_published": "2027-01-01",
       "added_at": "2026-12-22",
       "signal_posts": 14,
       "dropped_posts": 5,
@@ -114,14 +114,14 @@
       "blog_id": "rnjs1016k",
       "blog_name": "스마트롱",
       "rss_status": "OK",
-      "total_posts": 30,
-      "stock_posts": 11,
-      "latest_published": "2026-12-29",
+      "total_posts": 32,
+      "stock_posts": 12,
+      "latest_published": "2027-01-01",
       "added_at": "2026-12-22",
       "signal_posts": 9,
-      "dropped_posts": 2,
+      "dropped_posts": 3,
       "drop_reasons": {
-        "티커 미확인": 2
+        "티커 미확인": 3
       }
     },
     {
@@ -143,9 +143,9 @@
       "blog_id": "richyun0108",
       "blog_name": "작은 투자자",
       "rss_status": "OK",
-      "total_posts": 7,
+      "total_posts": 8,
       "stock_posts": 4,
-      "latest_published": "2026-12-16",
+      "latest_published": "2026-12-31",
       "added_at": "2026-12-22",
       "signal_posts": 3,
       "dropped_posts": 1,
@@ -157,16 +157,16 @@
       "blog_id": "cybermw",
       "blog_name": "좋은친구",
       "rss_status": "OK",
-      "total_posts": 63,
-      "stock_posts": 15,
-      "latest_published": "2026-12-31",
+      "total_posts": 64,
+      "stock_posts": 16,
+      "latest_published": "2027-01-01",
       "added_at": "2026-12-22",
       "signal_posts": 12,
-      "dropped_posts": 3,
+      "dropped_posts": 4,
       "drop_reasons": {
         "지원하지 않는 시장": 1,
         "시세 조회 실패": 1,
-        "티커 미확인": 1
+        "티커 미확인": 2
       }
     },
     {
@@ -676,8 +676,8 @@
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
-        "mfe_20d": null,
-        "mae_20d": null,
+        "mfe_20d": -1.09,
+        "mae_20d": -2.47,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "알파벳이 Gemini 모델 코드 유출 사건을 SEC 8-K Item 1.05에 따라 중대한 사이버보안 사고로 공시했으며, 공격자는 직원 인증 정보 취약점을 통해 클라우드 테스트 환경에 침투하여 모델 코드 사본을 확보한 것으로 알려졌다.",
@@ -892,7 +892,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 3.24,
-        "mae_20d": -2.47,
+        "mae_20d": -3.43,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "스페이스X의 엔비디아 AI 칩 구매 전망(334조 원)은 현재 시점의 엔비디아 매출에 이미 상당 부분 반영되어 있으며, 이 주문만으로 향후 반도체 시장의 공급 과잉 우려를 해소하거나 주가 상승의 결정적 동력이 되기는 어렵다는 분석이다.",
@@ -4313,7 +4313,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 2.09,
-        "mae_20d": 0.35,
+        "mae_20d": -0.86,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "노보노디스크와 일라이릴리가 차세대 비만치료제 시장에서 치열한 경쟁을 벌이고 있으며, 각 회사는 각기 다른 기전과 임상 결과를 바탕으로 시장 우위를 점하려 하고 있다. 특히 노보노디스크의 글렘웨이와 일라이릴리의 레타트루타이드가 높은 체중 감량 효과를 보이며 경쟁 구도를 형성하고 있다.",
@@ -4528,7 +4528,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 3.36,
-        "mae_20d": 1.15,
+        "mae_20d": 0.13,
         "outcome_20d": "TARGET1_HIT"
       },
       "post_summary": "노보노디스크와 일라이릴리가 차세대 비만치료제 시장에서 치열한 경쟁을 벌이고 있으며, 각 회사는 각기 다른 기전과 임상 결과를 바탕으로 시장 우위를 점하려 하고 있다. 특히 노보노디스크의 글렘웨이와 일라이릴리의 레타트루타이드가 높은 체중 감량 효과를 보이며 경쟁 구도를 형성하고 있다.",
@@ -4743,7 +4743,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 2.24,
-        "mae_20d": -3.41,
+        "mae_20d": -4.36,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "S&P가 엔비디아의 신용등급을 AA에서 AA-로 강등하고 전망을 부정적으로 바꾼 주된 이유는 기술력이나 재무 상태가 아닌, 경영 관리(Management) 및 지배구조(Governance) 측면의 취약점이 발견되었기 때문이다.",
@@ -5321,7 +5321,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": -1.57,
-        "mae_20d": -9.24,
+        "mae_20d": -11.79,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "주요 메모리 제조사들(삼성, SK, 마이크론)이 빅테크 고객사들과의 장기 공급 계약(LTA) 기간을 5년에서 7년으로 연장하거나 신규 체결하며 향후 매출 인식 기간을 늘리고 있음.",
@@ -8544,7 +8544,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 2.89,
-        "mae_20d": -1.14,
+        "mae_20d": -1.81,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "미국 텍사스는 법인세 및 개인소득세 부재, 저렴한 산업용 전기 등 세금 및 운영 환경적 이점과 함께, 숙련된 인재 풀이 형성되어 있어 글로벌 반도체 기업들의 대규모 투자가 이루어지는 핵심 거점으로 부상하고 있다.",
@@ -9578,7 +9578,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 0.86,
-        "mae_20d": -2.0,
+        "mae_20d": -2.88,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "기업사냥꾼 칼 아이칸은 과거 성공적으로 투자금을 회수했으나, 이후 자신의 투자 결정과 타이밍 오류로 인해 막대한 부를 잃고 디폴트 위기에 처했다.",
@@ -10527,7 +10527,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 3.31,
-        "mae_20d": -8.44,
+        "mae_20d": -11.0,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "마이크론의 이번 실적 발표는 시장 컨센서스를 상회하는 견조한 실적을 기록했으며, 다음 분기 가이던스 유지 및 장기 공급 계약 증가 등 긍정적인 신호를 보냈다.",
@@ -10743,7 +10743,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 3.31,
-        "mae_20d": -8.44,
+        "mae_20d": -11.0,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "마이크론은 HBM 성장에 힘입어 클린룸 공간 부족을 겪고 있으며, 2027년 이후에도 DRAM과 NAND 모두 수요가 공급을 초과할 것으로 전망한다.",
@@ -10959,7 +10959,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 1.77,
-        "mae_20d": -0.32,
+        "mae_20d": -1.23,
         "outcome_20d": "TARGET1_HIT"
       },
       "post_summary": "AI의 차세대 고수익 시장은 소프트웨어 해킹 및 사이버 보안 분야에서 발생하고 있으며, AI 기술은 공격 비용을 낮추면서 보안의 중요성을 극대화하고 있습니다.",
@@ -11496,7 +11496,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 3.31,
-        "mae_20d": -8.44,
+        "mae_20d": -11.0,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "현재 메모리 시장은 낸드 플래시의 가격 하락 압력과 공급 과잉 우려가 높은 상황이며, 투자 관점에서는 단기 실적보다는 향후 공급 안정성과 회사의 미래 가이던스를 확인해야 합니다.",
@@ -12141,7 +12141,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 5.29,
-        "mae_20d": -5.51,
+        "mae_20d": -6.95,
         "outcome_20d": "EXPIRED_UNFILLED"
       },
       "post_summary": "레딧은 높은 사용자 참여도와 수익화 잠재력을 극대화하기 위해 로그인 기반 사용 경험으로의 전환을 가속화하고 있으며, 이는 장기적인 성장에 필수적입니다.",
@@ -12997,7 +12997,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 2.71,
-        "mae_20d": -0.37,
+        "mae_20d": -0.86,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "미국 NSA가 CNSA 2.0 도입을 가속화하며 양자내성암호(PQC)로의 구조적 전환을 추진하고 있으며, 이는 글로벌 네트워크 및 보안 장비 전반에 걸쳐 새로운 교체 수요를 촉발하고 있습니다.",
@@ -13431,7 +13431,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 3.31,
-        "mae_20d": -8.44,
+        "mae_20d": -11.0,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "AI 주도 메모리 슈퍼사이클의 정점 시그널이 나타나고 있으며, 과거와 달리 공급사들은 이미 수요 둔화 가능성을 예측하고 대응책을 마련 중이다.",
@@ -15283,7 +15283,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 2.08,
-        "mae_20d": -1.69,
+        "mae_20d": -3.45,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "AI 시대에는 모든 기업이 같은 영향을 받지 않으며, AI의 변화 속에서 각 산업별 특성과 사용자 경험을 제공하는 플랫폼 기업들이 AI에 순응하거나 이를 활용하며 기회를 찾고 있다.",
@@ -15711,7 +15711,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": -0.82,
-        "mae_20d": -3.72,
+        "mae_20d": -5.58,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "AI 시대에는 모든 기업이 같은 영향을 받지 않으며, AI의 변화 속에서 각 산업별 특성과 사용자 경험을 제공하는 플랫폼 기업들이 AI에 순응하거나 이를 활용하며 기회를 찾고 있다.",
@@ -15928,7 +15928,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 6.34,
-        "mae_20d": -1.21,
+        "mae_20d": -2.42,
         "outcome_20d": "TARGET1_HIT"
       },
       "post_summary": "AI 시대에는 모든 기업이 같은 영향을 받지 않으며, AI의 변화 속에서 각 산업별 특성과 사용자 경험을 제공하는 플랫폼 기업들이 AI에 순응하거나 이를 활용하며 기회를 찾고 있다.",
@@ -25089,7 +25089,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": -1.4,
-        "mae_20d": -7.6,
+        "mae_20d": -7.8,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "트랜스오션의 발라리스 인수가 완료되었으며, 이 합병은 드릴십 규모를 확대하고 재무 지표 개선에 기여할 것으로 보인다.",
@@ -25522,7 +25522,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 3.31,
-        "mae_20d": -8.44,
+        "mae_20d": -11.0,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "Micron은 2027년과 2028년 메모리 수급이 2026년보다 더 타이트할 것으로 예상하며, 이는 강력한 수요와 제한적인 공급 환경이 지속됨을 의미한다.",
@@ -28862,12 +28862,12 @@
         }
       },
       "tracking": {
-        "ret_5d": null,
+        "ret_5d": -4.34,
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 1.31,
-        "mae_20d": -4.87,
+        "mae_20d": -5.68,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "글쓴이는 현재 AI 산업의 투자 열풍이 과거 금융 위기 당시의 신용 위험 과소평가와 유사한 구조적 문제를 안고 있으며, CDS(신용 디폴트 스왑) 시장의 움직임을 통해 현재 AI 관련 기업들의 실제 신용 위험이 시장 평가보다 훨씬 낮게 반영되고 있음을 지적하고 있습니다.",
@@ -29079,12 +29079,12 @@
         }
       },
       "tracking": {
-        "ret_5d": null,
+        "ret_5d": -0.6,
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 16.17,
-        "mae_20d": 2.45,
+        "mae_20d": -1.79,
         "outcome_20d": "TARGET1_HIT"
       },
       "post_summary": "글쓴이는 현재 AI 산업의 투자 열풍이 과거 금융 위기 당시의 신용 위험 과소평가와 유사한 구조적 문제를 안고 있으며, CDS(신용 디폴트 스왑) 시장의 움직임을 통해 현재 AI 관련 기업들의 실제 신용 위험이 시장 평가보다 훨씬 낮게 반영되고 있음을 지적하고 있습니다.",
@@ -29294,12 +29294,12 @@
         }
       },
       "tracking": {
-        "ret_5d": null,
+        "ret_5d": -2.91,
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 1.32,
-        "mae_20d": -3.4,
+        "mae_20d": -4.05,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "글쓴이는 현재 AI 산업의 투자 열풍이 과거 금융 위기 당시의 신용 위험 과소평가와 유사한 구조적 문제를 안고 있으며, CDS(신용 디폴트 스왑) 시장의 움직임을 통해 현재 AI 관련 기업들의 실제 신용 위험이 시장 평가보다 훨씬 낮게 반영되고 있음을 지적하고 있습니다.",
@@ -29509,12 +29509,12 @@
         }
       },
       "tracking": {
-        "ret_5d": null,
+        "ret_5d": 0.7,
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 7.21,
-        "mae_20d": 0.99,
+        "mae_20d": 0.0,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "글쓴이는 현재 AI 산업의 투자 열풍이 과거 금융 위기 당시의 신용 위험 과소평가와 유사한 구조적 문제를 안고 있으며, CDS(신용 디폴트 스왑) 시장의 움직임을 통해 현재 AI 관련 기업들의 실제 신용 위험이 시장 평가보다 훨씬 낮게 반영되고 있음을 지적하고 있습니다.",
@@ -29724,12 +29724,12 @@
         }
       },
       "tracking": {
-        "ret_5d": null,
+        "ret_5d": -5.22,
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 3.12,
-        "mae_20d": -4.41,
+        "mae_20d": -6.53,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "글쓴이는 현재 AI 산업의 투자 열풍이 과거 금융 위기 당시의 신용 위험 과소평가와 유사한 구조적 문제를 안고 있으며, CDS(신용 디폴트 스왑) 시장의 움직임을 통해 현재 AI 관련 기업들의 실제 신용 위험이 시장 평가보다 훨씬 낮게 반영되고 있음을 지적하고 있습니다.",
@@ -30719,7 +30719,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 3.31,
-        "mae_20d": -8.44,
+        "mae_20d": -11.0,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "본 글은 메모리 반도체 업황 하락 사이클 진입 시점의 마이크론 컨퍼런스 콜 내용을 분석하며, B2B 기업이 하락 국면에서 시장 상황을 공식적으로 언급하는 시점의 어려움과 시장의 현실적 괴리를 보여준다.",
@@ -31360,7 +31360,7 @@
         "ret_10d": null,
         "ret_20d": null,
         "ret_60d": null,
-        "mfe_20d": 4.72,
+        "mfe_20d": 4.97,
         "mae_20d": -0.06,
         "outcome_20d": "TRACKING_FILLED"
       },
@@ -32221,7 +32221,7 @@
         "ret_20d": null,
         "ret_60d": null,
         "mfe_20d": 4.11,
-        "mae_20d": -1.98,
+        "mae_20d": -2.21,
         "outcome_20d": "TRACKING_FILLED"
       },
       "post_summary": "테무가 최근 조용해진 것은 광고 집행을 줄이고 비용 효율화에 돌입했음을 의미하며, 이는 단순한 침체가 아닌 사업 모델의 고도화 단계로 해석된다.",
@@ -32241,18 +32241,18 @@
       "avg_20d": null,
       "win_20d": null,
       "avg_mfe": 5.29,
-      "avg_mae": -5.51,
+      "avg_mae": -6.95,
       "target_hits": 0,
       "stop_hits": 0
     },
     {
       "blog_name": "happy",
       "count": 5,
-      "avg_5d": null,
+      "avg_5d": -2.47,
       "avg_20d": null,
       "win_20d": null,
       "avg_mfe": 5.83,
-      "avg_mae": -1.85,
+      "avg_mae": -3.61,
       "target_hits": 1,
       "stop_hits": 0
     },
@@ -32274,7 +32274,7 @@
       "avg_20d": null,
       "win_20d": null,
       "avg_mfe": 5.08,
-      "avg_mae": -1.96,
+      "avg_mae": -2.7,
       "target_hits": 3,
       "stop_hits": 0
     },
@@ -32285,7 +32285,7 @@
       "avg_20d": null,
       "win_20d": null,
       "avg_mfe": 5.89,
-      "avg_mae": -3.81,
+      "avg_mae": -4.2,
       "target_hits": 3,
       "stop_hits": 0
     },
@@ -32296,7 +32296,7 @@
       "avg_20d": null,
       "win_20d": null,
       "avg_mfe": 6.39,
-      "avg_mae": -2.43,
+      "avg_mae": -2.52,
       "target_hits": 5,
       "stop_hits": 0
     },
@@ -32306,8 +32306,8 @@
       "avg_5d": -2.83,
       "avg_20d": null,
       "win_20d": null,
-      "avg_mfe": 2.71,
-      "avg_mae": -4.42,
+      "avg_mfe": 2.73,
+      "avg_mae": -4.63,
       "target_hits": 0,
       "stop_hits": 0
     },
@@ -32329,13 +32329,13 @@
       "avg_20d": null,
       "win_20d": null,
       "avg_mfe": 5.08,
-      "avg_mae": -3.42,
+      "avg_mae": -3.83,
       "target_hits": 2,
       "stop_hits": 0
     }
   ],
   "forward_test": {
-    "generated_at": "2027-01-01T07:30:30+09:00",
+    "generated_at": "2027-01-01T17:02:42+09:00",
     "total_signals": 113,
     "backfill_excluded_count": 87,
     "system_forward": {
@@ -32345,7 +32345,7 @@
       "avg_sys_ret_20d": null,
       "filled_count": 25,
       "unfilled_rate_pct": 3.8,
-      "avg_filled_pnl_pct": 0.55,
+      "avg_filled_pnl_pct": 0.3,
       "unfilled_subsequent_ret_5d": null,
       "unfilled_subsequent_ret_20d": null
     },
@@ -32357,7 +32357,7 @@
         "avg_sys_ret_20d": null,
         "filled_count": 25,
         "unfilled_rate_pct": 3.8,
-        "avg_filled_pnl_pct": 0.55,
+        "avg_filled_pnl_pct": 0.3,
         "unfilled_subsequent_ret_5d": null,
         "unfilled_subsequent_ret_20d": null
       }
@@ -32375,22 +32375,22 @@
       }
     },
     "snapshot_integrity": {
-      "INTACT": 275,
+      "INTACT": 282,
       "MODIFIED": 0,
       "DELETED": 0,
-      "with_snapshot": 275,
-      "total_posts": 275
+      "with_snapshot": 282,
+      "total_posts": 282
     }
   },
   "collection_funnel": {
     "summary": {
-      "total_posts": 275,
-      "stock_posts": 98,
+      "total_posts": 282,
+      "stock_posts": 100,
       "signal_posts": 60,
-      "dropped_posts": 38,
+      "dropped_posts": 40,
       "accounting_balanced": true,
       "drop_reasons": {
-        "티커 미확인": 29,
+        "티커 미확인": 31,
         "지원하지 않는 시장": 6,
         "시세 조회 실패": 1,
         "비상장": 2
@@ -32400,7 +32400,7 @@
       {
         "blog_id": "ranto28",
         "blog_name": "메르",
-        "total_posts": 69,
+        "total_posts": 71,
         "stock_posts": 19,
         "signal_posts": 14,
         "dropped_posts": 5,
@@ -32412,14 +32412,14 @@
       {
         "blog_id": "cybermw",
         "blog_name": "좋은친구",
-        "total_posts": 63,
-        "stock_posts": 15,
+        "total_posts": 64,
+        "stock_posts": 16,
         "signal_posts": 12,
-        "dropped_posts": 3,
+        "dropped_posts": 4,
         "drop_reasons": {
           "지원하지 않는 시장": 1,
           "시세 조회 실패": 1,
-          "티커 미확인": 1
+          "티커 미확인": 2
         }
       },
       {
@@ -32437,12 +32437,12 @@
       {
         "blog_id": "rnjs1016k",
         "blog_name": "스마트롱",
-        "total_posts": 30,
-        "stock_posts": 11,
+        "total_posts": 32,
+        "stock_posts": 12,
         "signal_posts": 9,
-        "dropped_posts": 2,
+        "dropped_posts": 3,
         "drop_reasons": {
-          "티커 미확인": 2
+          "티커 미확인": 3
         }
       },
       {
@@ -32495,7 +32495,7 @@
       {
         "blog_id": "richyun0108",
         "blog_name": "작은 투자자",
-        "total_posts": 7,
+        "total_posts": 8,
         "stock_posts": 4,
         "signal_posts": 3,
         "dropped_posts": 1,
@@ -32506,7 +32506,7 @@
       {
         "blog_id": "engineerinvestor",
         "blog_name": "공대인",
-        "total_posts": 7,
+        "total_posts": 8,
         "stock_posts": 6,
         "signal_posts": 3,
         "dropped_posts": 3,
@@ -32668,6 +32668,5 @@
         }
       ]
     }
-  },
-  "market_refreshed_at": "2027-01-01 07:30:30 KST"
+  }
 }

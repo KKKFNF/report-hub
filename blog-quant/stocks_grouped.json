@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 07:30:29 KST",
+  "generated_at": "2027-01-01 17:02:48 KST",
   "counts": {
     "kr_stocks": 34,
     "us_stocks": 30,
@@ -11658,16 +11658,16 @@
     },
     {
       "live_trade": {
-        "code": "WAITING",
-        "state_kr": "대기",
-        "label": "⏳ 대기 (+1.5%)",
+        "code": "TRACKING_FILLED",
+        "state_kr": "체결 후 추적",
+        "label": "🔵 체결 후 추적",
         "live_action": "WATCH",
         "live_rr": 2.93,
         "gap_from_entry_pct": 1.5,
-        "entry_touched": false,
-        "entry_touched_date": null,
+        "entry_touched": true,
+        "entry_touched_date": "2026-12-31",
         "counts_as_profit": false,
-        "note": "아직 진입 구간에 도달하지 않아 체결 대기 중입니다."
+        "note": "2026-12-31 진입 구간 체결 후 손절·목표 사이에서 유효 추적 중입니다."
       },
       "rep_blog_name": "메르",
       "rep_date": "2026-12-18",
@@ -13693,7 +13693,9 @@
         "reward_1_pct": 36.62,
         "entry_touch_rate_60d": 20.0
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": -5.22
+      }
     },
     {
       "live_trade": {
@@ -15620,7 +15622,9 @@
         "reward_1_pct": 12.51,
         "entry_touch_rate_60d": 11.7
       },
-      "tracking": {}
+      "tracking": {
+        "ret_5d": -4.34
+      }
     },
     {
       "live_trade": {
