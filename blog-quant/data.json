@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-02 07:30:30 KST",
+  "generated_at": "2027-01-02 17:03:02 KST",
   "github_repo": "KKKFNF/report-hub",
   "dashboard_subdir": "blog-quant",
   "stats": {
-    "total_posts": 282,
-    "stock_posts": 100,
+    "total_posts": 287,
+    "stock_posts": 102,
     "pending_analysis": 0,
-    "today_cli_usage": 0,
+    "today_cli_usage": 1,
     "daily_cli_cap": 150
   },
   "blogs": [
@@ -72,11 +72,11 @@
       "blog_id": "ranto28",
       "blog_name": "메르",
       "rss_status": "OK",
-      "total_posts": 71,
-      "stock_posts": 19,
-      "latest_published": "2027-01-01",
+      "total_posts": 73,
+      "stock_posts": 20,
+      "latest_published": "2027-01-02",
       "added_at": "2026-12-22",
-      "signal_posts": 14,
+      "signal_posts": 15,
       "dropped_posts": 5,
       "drop_reasons": {
         "티커 미확인": 3,
@@ -114,9 +114,9 @@
       "blog_id": "rnjs1016k",
       "blog_name": "스마트롱",
       "rss_status": "OK",
-      "total_posts": 32,
+      "total_posts": 33,
       "stock_posts": 12,
-      "latest_published": "2027-01-01",
+      "latest_published": "2027-01-02",
       "added_at": "2026-12-22",
       "signal_posts": 9,
       "dropped_posts": 3,
@@ -157,7 +157,7 @@
       "blog_id": "cybermw",
       "blog_name": "좋은친구",
       "rss_status": "OK",
-      "total_posts": 64,
+      "total_posts": 65,
       "stock_posts": 16,
       "latest_published": "2027-01-01",
       "added_at": "2026-12-22",
@@ -173,18 +173,342 @@
       "blog_id": "show0159",
       "blog_name": "호빵맨의 주식일기",
       "rss_status": "OK",
-      "total_posts": 3,
-      "stock_posts": 2,
-      "latest_published": "2026-12-26",
+      "total_posts": 4,
+      "stock_posts": 3,
+      "latest_published": "2027-01-01",
       "added_at": "2026-12-22",
       "signal_posts": 0,
-      "dropped_posts": 2,
+      "dropped_posts": 3,
       "drop_reasons": {
-        "티커 미확인": 2
+        "티커 미확인": 3
       }
     }
   ],
   "signals": [
+    {
+      "url": "https://blog.naver.com/ranto28/224539637156",
+      "blog_id": "ranto28",
+      "blog_name": "메르",
+      "stock_name": "SK하이닉스",
+      "market": "KR",
+      "ticker": "000660",
+      "action": "WATCH",
+      "action_original": "WATCH",
+      "rule_score_total": 64,
+      "score_breakdown": {
+        "live_rr": {
+          "score": 30,
+          "max": 30,
+          "detail": "현재가 R:R 7.26:1 / 대기 R:R 8.0:1"
+        },
+        "trend": {
+          "score": 0,
+          "max": 20,
+          "detail": "이평·VWAP 하회"
+        },
+        "supply_volume": {
+          "score": 6,
+          "max": 20,
+          "detail": "5일 외인+기관 순매수(+6)"
+        },
+        "valuation": {
+          "score": 18,
+          "max": 20,
+          "detail": "PER 4.21x, 영익YoY +547.3%, PBR 2.58x"
+        },
+        "risk_guards": {
+          "score": 10,
+          "max": 10,
+          "detail": "경고 없음"
+        }
+      },
+      "blogger_stance": "관망",
+      "post_type": "종목 분석",
+      "stock_role": "주제 종목",
+      "evidence_quote": "",
+      "integrity_status": "INTACT",
+      "published_date": "2027-01-02",
+      "published_at": "2027-01-02T00:10:00+09:00",
+      "collected_at": "2027-01-02T17:01:08+09:00",
+      "analyzed_date": "2027-01-02",
+      "analyzed_at": "2027-01-02T17:02:03+09:00",
+      "price_asof": "2026-12-30",
+      "reused_from": null,
+      "logic_version": "p2_b3_v1",
+      "needs_reanalysis": false,
+      "reanalysis_reason": null,
+      "is_backfill": false,
+      "title": "SK하이닉스가 20년된 구형 DUV를 9조원어치나 사는 비밀",
+      "metrics": {
+        "market": "KR",
+        "official_name": "SK하이닉스",
+        "currency": "KRW",
+        "as_of_date": "2026-12-30",
+        "price_asof": "2026-12-30",
+        "price_type": "CONFIRMED",
+        "price_adjusted": true,
+        "trading_days": 246,
+        "insufficient_history_60d": false,
+        "close": 1129000,
+        "intraday_price": null,
+        "intraday_at": null,
+        "market_cap_display": "794조 4,422억원",
+        "avg_trading_val_20d": 35641.87,
+        "avg_trading_val_unit": "억원",
+        "returns_pct": {
+          "5d": -3.5,
+          "20d": -12.21
+        },
+        "price_anchors": {
+          "ma5": 1153200,
+          "ma20": 1210000,
+          "ma60": 1269383,
+          "ma120": 1503300,
+          "vwap_20d": 1227848,
+          "vwap_60d": 1272191,
+          "vwap_20d_gap_pct": -8.05,
+          "low_20d": 1101000,
+          "high_20d": 1431000,
+          "low_60d": 1003000,
+          "high_60d": 1837000,
+          "high_52w": 2987000,
+          "low_52w": 625000,
+          "pos_52w_pct": 21.3
+        },
+        "volatility_volume": {
+          "atr14": 64857,
+          "atr14_pct": 5.74,
+          "rvol_20d": 0.53,
+          "obv_20d_trend": "하락(분산)"
+        },
+        "supply_demand": {
+          "5d": {
+            "foreign_eok": 828.22,
+            "institution_eok": 7046.96,
+            "retail_eok": -7174.86,
+            "smart_money_vs_mcap_pct": 0.099,
+            "smart_money_vs_20d_adv_days": 0.22
+          },
+          "20d": {
+            "foreign_eok": -47617.65,
+            "institution_eok": -10298.7,
+            "retail_eok": -36209.85,
+            "smart_money_vs_mcap_pct": -0.729,
+            "smart_money_vs_20d_adv_days": -1.62
+          }
+        },
+        "fundamentals_and_filings": {
+          "status": "OK",
+          "calc_version": "p1",
+          "recalculated_at": "2027-01-01T20:15:10+09:00",
+          "is_financial_sector": false,
+          "induty_code": "2612",
+          "ni_basis": "parent",
+          "fs_basis": "CFS / 2025연간 + 2026 3Q누적",
+          "recent_6m_filings": [
+            {
+              "date": "20261221",
+              "report_nm": "자기주식취득결과보고서"
+            },
+            {
+              "date": "20261217",
+              "report_nm": "조회공시요구(풍문또는보도)에대한답변(미확정)              "
+            },
+            {
+              "date": "20261210",
+              "report_nm": "주요사항보고서(자기주식처분결정)"
+            },
+            {
+              "date": "20261208",
+              "report_nm": "조회공시요구(풍문또는보도)에대한답변(부인)              "
+            },
+            {
+              "date": "20261201",
+              "report_nm": "조회공시요구(풍문또는보도)에대한답변(부인)              "
+            },
+            {
+              "date": "20261201",
+              "report_nm": "조회공시요구(풍문또는보도)              "
+            },
+            {
+              "date": "20261120",
+              "report_nm": "[기재정정]타법인주식및출자증권취득결정              "
+            },
+            {
+              "date": "20261028",
+              "report_nm": "주요사항보고서(자기주식취득결정)"
+            },
+            {
+              "date": "20261028",
+              "report_nm": "연결재무제표기준영업(잠정)실적(공정공시)              "
+            },
+            {
+              "date": "20261026",
+              "report_nm": "자기주식취득결과보고서"
+            },
+            {
+              "date": "20260918",
+              "report_nm": "조회공시요구(풍문또는보도)에대한답변(미확정)              "
+            },
+            {
+              "date": "20260909",
+              "report_nm": "조회공시요구(풍문또는보도)에대한답변(미확정)              "
+            },
+            {
+              "date": "20260821",
+              "report_nm": "최대주주등소유주식변동신고서              "
+            },
+            {
+              "date": "20260821",
+              "report_nm": "자기주식처분결과보고서"
+            },
+            {
+              "date": "20260821",
+              "report_nm": "조회공시요구(풍문또는보도)에대한답변(미확정)              "
+            }
+          ],
+          "ttm_financials_eok": {
+            "revenue": 2693371.7,
+            "operating_profit": 2006562.8,
+            "net_income": 1889045.9,
+            "operating_cash_flow": 1664960.5,
+            "total_equity": 3084949.4,
+            "op_margin_pct": 74.5,
+            "latest_interim_rev_yoy_pct": 267.7,
+            "latest_interim_op_yoy_pct": 547.3
+          },
+          "valuation": {
+            "ttm_per": 4.21,
+            "pbr": 2.58
+          },
+          "check_reasons": []
+        }
+      },
+      "strategy": {
+        "action": "WATCH",
+        "conviction_score": 6,
+        "one_line_verdict": "PER 4배는 싸 보이지만 추세·거래량·20일 수급이 모두 꺾여 있고 손익비 8배는 먼 목표가가 만든 숫자라, VWAP 회복 확인 전까지는 관망.",
+        "fact_and_risk_audit": {
+          "thesis_validity": "DUV 취득가 9.3조원과 연간 노광 투자 21조원 이상(추정)은 제공된 공시 목록으로 확인되지 않으며, 장비 발주가 곧 이익 증가를 뜻하지도 않습니다. DUV는 EUV와 병행해 쓰는 장비라 '구형 장비 대량 매입'만으로 특별한 우위를 말하기 어렵고, 납품 기간·감가상각 부담·메모리 가격 하락 시 가동률 위험이 빠져 있습니다. 9.3조원은 TTM 영업현금흐름 약 166조원의 5.6% 수준이라 현재 이익 체력에서는 자금 부담이 제한적이며, 쟁점은 자금력보다 증설이 업황 정점과 겹치는지 여부입니다.",
+          "fundamental_and_filing_check": "TTM 매출 약 269조원, 영업이익 약 201조원(영업이익률 74.5%), 지배순이익 약 189조원, PER 4.21배, PBR 2.58배입니다. 최근 누적 매출 +267.7%, 영업이익 +547.3%는 강력하지만, 이익률 74.5%에서의 PER 4배는 저평가보다 시장이 이익 정점 통과를 반영한 것일 수 있습니다. 영업현금흐름은 순이익의 약 88%이며 CAPEX 자료가 없어 FCF는 판단할 수 없습니다. 제공 목록(8/21~12/21)에는 CB·BW·유상증자가 보이지 않으나 6개월 전체를 덮는지는 확인이 필요합니다. 12/10 자기주식처분결정의 목적·규모, 11/20 타법인주식 취득 정정, 12월의 풍문 해명공시 내용은 원문 확인이 필요합니다. 12/21 자기주식취득결과보고서가 10/28 결정분의 종료라면 매입 수급 공백이 위험 요인입니다.",
+          "front_running_risk": "MEDIUM: 20일 -12.21%, 20일 VWAP 대비 -8.05%로 단기 과열은 해소됐습니다. 다만 52주 저점 625,000원에서 고점 2,987,000원까지 오른 이력상 증설·슈퍼사이클 기대는 이미 크게 거래된 재료이며, 장비 투자 뉴스만으로 재평가를 기대하기는 어렵습니다."
+        },
+        "volume_supply_verdict": {
+          "edge": "UNFAVORABLE",
+          "analysis": "종가 1,129,000원은 MA5(1,153,200), MA20(1,210,000), MA60(1,269,383), MA120(1,503,300)과 20일 VWAP(1,227,848)을 모두 밑돕니다. RVOL 0.53에 OBV가 하락(분산)이라 반등 매수세가 확인되지 않습니다. 20일 누적으로 외국인 -4조 7,618억원, 기관 -1조 299억원 순매도입니다. 5일 합산 순매수 +7,875억원은 대부분 기관분이고 20일 평균 거래대금의 0.22일치에 그쳐 추세 전환으로 보기 어려우며, 연말 수급 왜곡 가능성도 있습니다. 개인도 20일 -3조 6,210억원이어서 이 물량은 기타 주체가 받은 것으로 계산됩니다. 자사주 매입이 주된 매수처였다면(추정) 매입 종료 후 하방 지지가 약해질 수 있습니다. 공매도 데이터는 제공되지 않았습니다."
+        },
+        "trade_plan": {
+          "plan_source": "python_price_structure",
+          "logic_version": "p2_b3_v1",
+          "price_asof": "2026-12-30",
+          "confirmed_close": 1129000.0,
+          "timing": "가격 구조 기반 자동 계획(2026-12-30 확정종가 1,129,000원): 1,107,500 ~ 1,134,500원 구간 분할 접근 (최근 60거래일 도달률 23.3%), 종가 기준 1,031,500원 이탈 시 손절.",
+          "timing_strategy": "가격 구조 기반 자동 계획(2026-12-30 확정종가 1,129,000원): 1,107,500 ~ 1,134,500원 구간 분할 접근 (최근 60거래일 도달률 23.3%), 종가 기준 1,031,500원 이탈 시 손절.",
+          "entry": "1,107,500 ~ 1,134,500원",
+          "entry_zone_low": 1107500,
+          "entry_zone_high": 1134500,
+          "reference_entry": 1121000,
+          "stop_loss": 1031500,
+          "stop_loss_basis": "20일 저점/MA20 지지선 하단 -0.3×ATR14 (허용범위 1.5~3.0×ATR14 클램프, 위험폭 7.98%)",
+          "target_1": 1837000,
+          "target_2": 2987000,
+          "target_basis": "1차: max(20/60일 고점, 현재가+2×ATR14) · 2차: max(52주고점, 현재가+4×ATR14)",
+          "invalidation": "일봉 종가가 손절가(1,031,500원)를 하회하면 매매 계획 폐기",
+          "invalidation_conditions": [
+            "일봉 종가가 손절가(1,031,500원) 하회 시 즉시 폐기"
+          ],
+          "live_rr": 7.26,
+          "limit_rr": 8.0,
+          "rr_ratio": 8.0,
+          "rr_2": 20.85,
+          "risk_pct": 7.98,
+          "reward_1_pct": 63.87,
+          "entry_touch_rate_60d": 23.3
+        },
+        "rule_score_total": 64,
+        "score_breakdown": {
+          "live_rr": {
+            "score": 30,
+            "max": 30,
+            "detail": "현재가 R:R 7.26:1 / 대기 R:R 8.0:1"
+          },
+          "trend": {
+            "score": 0,
+            "max": 20,
+            "detail": "이평·VWAP 하회"
+          },
+          "supply_volume": {
+            "score": 6,
+            "max": 20,
+            "detail": "5일 외인+기관 순매수(+6)"
+          },
+          "valuation": {
+            "score": 18,
+            "max": 20,
+            "detail": "PER 4.21x, 영익YoY +547.3%, PBR 2.58x"
+          },
+          "risk_guards": {
+            "score": 10,
+            "max": 10,
+            "detail": "경고 없음"
+          }
+        },
+        "python_quant_check": {
+          "risk_pct": 7.98,
+          "reward_1_pct": 63.87,
+          "rr_1": 8.0,
+          "live_rr": 7.26,
+          "rr_2": 20.85,
+          "entry_touch_rate_60d": 23.3,
+          "hard_warnings": []
+        },
+        "trade_plan_llm_original": {
+          "plan_source": "python_price_structure",
+          "logic_version": "p2_b3_v1",
+          "price_asof": "2026-12-30",
+          "confirmed_close": 1129000.0,
+          "timing": "가격 구조 기반 자동 계획(2026-12-30 확정종가 1,129,000원): 1,107,500 ~ 1,134,500원 구간 분할 접근 (최근 60거래일 도달률 23.3%), 종가 기준 1,031,500원 이탈 시 손절.",
+          "timing_strategy": "가격 구조 기반 자동 계획(2026-12-30 확정종가 1,129,000원): 1,107,500 ~ 1,134,500원 구간 분할 접근 (최근 60거래일 도달률 23.3%), 종가 기준 1,031,500원 이탈 시 손절.",
+          "entry": "1,107,500 ~ 1,134,500원",
+          "entry_zone_low": 1107500,
+          "entry_zone_high": 1134500,
+          "reference_entry": 1121000,
+          "stop_loss": 1031500,
+          "stop_loss_basis": "20일 저점/MA20 지지선 하단 -0.3×ATR14 (허용범위 1.5~3.0×ATR14 클램프, 위험폭 7.98%)",
+          "target_1": 1837000,
+          "target_2": 2987000,
+          "target_basis": "1차: max(20/60일 고점, 현재가+2×ATR14) · 2차: max(52주고점, 현재가+4×ATR14)",
+          "invalidation": "일봉 종가가 손절가(1,031,500원)를 하회하면 매매 계획 폐기",
+          "invalidation_conditions": [
+            "일봉 종가가 손절가(1,031,500원) 하회 시 즉시 폐기"
+          ],
+          "live_rr": 7.26,
+          "limit_rr": 8.0,
+          "rr_ratio": 8.0,
+          "rr_2": 20.85,
+          "risk_pct": 7.98,
+          "reward_1_pct": 63.87,
+          "entry_touch_rate_60d": 23.3
+        },
+        "action_llm_original": "WATCH"
+      },
+      "tracking": {
+        "ret_5d": null,
+        "ret_10d": null,
+        "ret_20d": null,
+        "ret_60d": null,
+        "mfe_20d": null,
+        "mae_20d": null,
+        "outcome_20d": "WAITING"
+      },
+      "post_summary": "SK하이닉스가 메모리 반도체 생산 증설을 위해 ASML로부터 9조 3천억 원 규모의 DUV(Deep Ultraviolet) 노광 장비를 추가로 확보한다는 사실을 다루며, 최신 EUV 장비뿐만 아니라 기존 DUV 장비의 중요성과 대규모 투자의 배경을 설명하고 있습니다.",
+      "post_key_points": [
+        "SK하이닉스는 ASML로부터 9조 3천억 원 규모의 DUV 장비를 추가로 구입하기로 공시했습니다.",
+        "반도체 제조 공정은 EUV와 같은 최신 장비뿐만 아니라, DUV 장비를 수십 번 거치는 등 다양한 공정이 결합되어 있어 DUV 장비의 중요성이 매우 높습니다.",
+        "최근 1년간 SK하이닉스가 공시한 노광 장비 관련 투자액(EUV + DUV)은 21조 원을 넘어섰으며, 이는 공격적인 메모리 반도체 증설 의지를 보여줍니다."
+      ],
+      "stock_thesis": "메모리 반도체 생산 증설을 위해 EUV뿐만 아니라 DUV 장비에도 대규모 투자를 진행하고 있으며, 이는 공정의 복잡성과 장비의 다각적 사용을 시사합니다. 공격적인 투자는 성공 시 큰 성과를 가져올 수 있으나, 그만큼 부담도 큰 베팅입니다."
+    },
     {
       "url": "https://blog.naver.com/engineerinvestor/224537261190",
       "blog_id": "engineerinvestor",
@@ -32335,28 +32659,28 @@
     }
   ],
   "forward_test": {
-    "generated_at": "2027-01-02T07:30:30+09:00",
-    "total_signals": 113,
+    "generated_at": "2027-01-02T17:03:02+09:00",
+    "total_signals": 114,
     "backfill_excluded_count": 87,
     "system_forward": {
-      "count": 26,
+      "count": 27,
       "eval_5d_count": 0,
       "avg_sys_ret_5d": null,
       "avg_sys_ret_20d": null,
       "filled_count": 25,
-      "unfilled_rate_pct": 3.8,
+      "unfilled_rate_pct": 7.4,
       "avg_filled_pnl_pct": 0.3,
       "unfilled_subsequent_ret_5d": null,
       "unfilled_subsequent_ret_20d": null
     },
     "by_logic_version": {
       "p2_b3_v1": {
-        "count": 26,
+        "count": 27,
         "eval_5d_count": 0,
         "avg_sys_ret_5d": null,
         "avg_sys_ret_20d": null,
         "filled_count": 25,
-        "unfilled_rate_pct": 3.8,
+        "unfilled_rate_pct": 7.4,
         "avg_filled_pnl_pct": 0.3,
         "unfilled_subsequent_ret_5d": null,
         "unfilled_subsequent_ret_20d": null
@@ -32369,28 +32693,28 @@
         "avg_blogger_ret_20d": 4.67
       },
       "post_added": {
-        "count": 24,
+        "count": 25,
         "avg_blogger_ret_5d": null,
         "avg_blogger_ret_20d": null
       }
     },
     "snapshot_integrity": {
-      "INTACT": 282,
+      "INTACT": 287,
       "MODIFIED": 0,
       "DELETED": 0,
-      "with_snapshot": 282,
-      "total_posts": 282
+      "with_snapshot": 287,
+      "total_posts": 287
     }
   },
   "collection_funnel": {
     "summary": {
-      "total_posts": 282,
-      "stock_posts": 100,
-      "signal_posts": 60,
-      "dropped_posts": 40,
+      "total_posts": 287,
+      "stock_posts": 102,
+      "signal_posts": 61,
+      "dropped_posts": 41,
       "accounting_balanced": true,
       "drop_reasons": {
-        "티커 미확인": 31,
+        "티커 미확인": 32,
         "지원하지 않는 시장": 6,
         "시세 조회 실패": 1,
         "비상장": 2
@@ -32400,9 +32724,9 @@
       {
         "blog_id": "ranto28",
         "blog_name": "메르",
-        "total_posts": 71,
-        "stock_posts": 19,
-        "signal_posts": 14,
+        "total_posts": 73,
+        "stock_posts": 20,
+        "signal_posts": 15,
         "dropped_posts": 5,
         "drop_reasons": {
           "티커 미확인": 3,
@@ -32412,7 +32736,7 @@
       {
         "blog_id": "cybermw",
         "blog_name": "좋은친구",
-        "total_posts": 64,
+        "total_posts": 65,
         "stock_posts": 16,
         "signal_posts": 12,
         "dropped_posts": 4,
@@ -32437,7 +32761,7 @@
       {
         "blog_id": "rnjs1016k",
         "blog_name": "스마트롱",
-        "total_posts": 32,
+        "total_posts": 33,
         "stock_posts": 12,
         "signal_posts": 9,
         "dropped_posts": 3,
@@ -32517,12 +32841,12 @@
       {
         "blog_id": "show0159",
         "blog_name": "호빵맨의 주식일기",
-        "total_posts": 3,
-        "stock_posts": 2,
+        "total_posts": 4,
+        "stock_posts": 3,
         "signal_posts": 0,
-        "dropped_posts": 2,
+        "dropped_posts": 3,
         "drop_reasons": {
-          "티커 미확인": 2
+          "티커 미확인": 3
         }
       }
     ]
@@ -32605,25 +32929,25 @@
     "grade_distribution_monitor": {
       "record_date": "2027-01-02",
       "logic_version": "p2_b3_v1",
-      "total_signals": 113,
+      "total_signals": 114,
       "distribution": {
         "BUY_CANDIDATE": 18,
-        "WATCH": 74,
+        "WATCH": 75,
         "PASS": 21
       },
       "dominant_grade": "WATCH",
-      "dominant_pct": 65.5,
+      "dominant_pct": 65.8,
       "alert_over_80pct": false,
       "alert_message": null,
       "history_14d": [
         {
           "date": "2027-01-02",
-          "total": 113,
+          "total": 114,
           "BUY_CANDIDATE": 18,
-          "WATCH": 74,
+          "WATCH": 75,
           "PASS": 21,
           "dominant_grade": "WATCH",
-          "dominant_pct": 65.5,
+          "dominant_pct": 65.8,
           "alert": false
         },
         {
@@ -32678,6 +33002,5 @@
         }
       ]
     }
-  },
-  "market_refreshed_at": "2027-01-02 07:30:30 KST"
+  }
 }
